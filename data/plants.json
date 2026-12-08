@@ -1676,9 +1676,10 @@
   "phase": "P2",
   "status": "待核实",
   "sources": [
-   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:332065-2"
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:332065-2",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:525807-1"
   ],
-  "notes": "没有检索到 POWO 的物种页，暂以属页面为来源，原产地需进一步核实。"
+  "notes": "第3阶段补查：POWO 属页把 Wisteria sinensis 列为接受种，多个异名（如 W. brevidentata）也指向它，学名可以确认；但仍未检索到物种页，原产地暂按属页和常见资料填写，待核实。"
  },
  {
   "id": "P070",
@@ -1751,6 +1752,1278 @@
   "status": "已核实",
   "sources": [
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:559120-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P073",
+  "name_zh": "夏枯草",
+  "name_sci": "Prunella vulgaris",
+  "family": "唇形科",
+  "continents": [
+   "亚洲",
+   "欧洲",
+   "非洲",
+   "北美洲"
+  ],
+  "distribution": "北半球温带和亚热带，南至中美洲（含中国大部分地区）",
+  "life_form": "多年生草本",
+  "key_features": "茎四棱；顶生紧密的穗状花序像小棒槌，花序上有宽大的苞片；花后整个花穗变褐色",
+  "leaf": "对生，卵形至长圆形",
+  "flower": "唇形花，蓝紫色",
+  "fruit": "小坚果，藏在宿存花萼内",
+  "confusables": "活血丹（花腋生，茎匍匐）；宝盖草（花轮生在叶腋）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:455176-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P074",
+  "name_zh": "宝盖草",
+  "name_sci": "Lamium amplexicaule",
+  "family": "唇形科",
+  "continents": [
+   "亚洲",
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "欧亚大陆温带、马卡罗尼西亚至埃塞俄比亚（含中国）",
+  "life_form": "一年生或二年生草本",
+  "key_features": "上部叶无柄、半圆形抱茎，一层层像“宝盖”；紫红色细长唇形花轮生在叶腋",
+  "leaf": "对生，圆肾形，边缘圆齿",
+  "flower": "紫红色唇形花，花冠筒细长",
+  "fruit": "小坚果",
+  "confusables": "夏枯草（花集成顶生穗）；野芝麻（花白色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:448797-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P075",
+  "name_zh": "益母草",
+  "name_sci": "Paraleonurus japonicus",
+  "family": "唇形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "东亚（原产地范围未能从 POWO 物种页确认）",
+  "life_form": "一年生或二年生草本",
+  "key_features": "茎四棱；基生叶近圆形，茎中部叶掌状深裂，越往上越细裂；粉紫色唇形花轮生在叶腋",
+  "leaf": "对生，叶形从下到上变化很大",
+  "flower": "粉红至淡紫色唇形花，轮伞花序",
+  "fruit": "小坚果，三棱形",
+  "confusables": "细叶益母草（叶裂片更细，花冠较大）",
+  "caution": "传统药用植物，孕妇不宜自行服用",
+  "danger": "注意",
+  "phase": "P3",
+  "status": "待核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:449195-1",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:449188-1"
+  ],
+  "notes": "POWO 现把 Leonurus japonicus 作为 Paraleonurus japonicus 的异名，国内资料仍多用 Leonurus japonicus。没有检索到新学名的物种页，原产地范围待核实。"
+ },
+ {
+  "id": "P076",
+  "name_zh": "附地菜",
+  "name_sci": "Trigonotis peduncularis",
+  "family": "紫草科",
+  "continents": [
+   "亚洲",
+   "欧洲"
+  ],
+  "distribution": "俄罗斯欧洲部分南部至亚洲温带（含中国大部分地区）",
+  "life_form": "一年生或多年生草本",
+  "key_features": "花序顶端卷曲像蝎子尾，边开边伸直；淡蓝色小花只有约2毫米，中心黄色",
+  "leaf": "互生，匙形或椭圆形",
+  "flower": "淡蓝色五瓣小花，喉部黄色",
+  "fruit": "四个小坚果",
+  "confusables": "勿忘草（花较大，多为栽培）；斑种草（叶有糙毛，花序有苞片）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:121356-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P077",
+  "name_zh": "诸葛菜（二月兰）",
+  "name_sci": "Orychophragmus violaceus",
+  "family": "十字花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国北部和东部至朝鲜半岛北部",
+  "life_form": "一年生或二年生草本",
+  "key_features": "早春成片开放的蓝紫色四瓣花；上部叶基部耳状抱茎",
+  "leaf": "基生叶羽状深裂，上部叶抱茎",
+  "flower": "蓝紫色，四瓣十字形",
+  "fruit": "长角果，四棱形",
+  "confusables": "紫罗兰（栽培，有香味）；芝麻菜（花淡黄有紫脉）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1075897-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P078",
+  "name_zh": "播娘蒿",
+  "name_sci": "Descurainia sophia",
+  "family": "十字花科",
+  "continents": [
+   "亚洲",
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "欧亚大陆温带、北非（含中国北方）",
+  "life_form": "一年生或二年生草本",
+  "key_features": "叶二至三回羽状细裂，像细碎的蒿叶；小黄花，细长角果密集上举",
+  "leaf": "互生，二至三回羽状全裂，裂片线形",
+  "flower": "黄色四瓣小花",
+  "fruit": "细长角果，弯向上方",
+  "confusables": "荠（叶不细裂，短角果三角形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:78248-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P079",
+  "name_zh": "狗牙根",
+  "name_sci": "Cynodon dactylon",
+  "family": "禾本科",
+  "continents": [
+   "亚洲",
+   "欧洲",
+   "非洲",
+   "大洋洲"
+  ],
+  "distribution": "旧大陆温带和亚热带至澳大利亚（含中国）",
+  "life_form": "多年生草本",
+  "key_features": "匍匐茎贴地蔓延，节上生根；穗状花序3–6枚，指状排列在秆顶",
+  "leaf": "线形，短小",
+  "flower": "穗状花序指状排列",
+  "fruit": "颖果",
+  "confusables": "马唐（花序更长，一年生，不形成密集草皮）；牛筋草（穗粗壮、丛生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:397065-1"
+  ],
+  "notes": "常用作草坪草，也是田间难除的杂草。"
+ },
+ {
+  "id": "P080",
+  "name_zh": "白茅",
+  "name_sci": "Imperata cylindrica",
+  "family": "禾本科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "POWO 概述为地中海至非洲和阿富汗；邱园物种简介称原产亚洲、大洋洲、欧洲、美国东南部、墨西哥和非洲",
+  "life_form": "多年生草本",
+  "key_features": "根状茎白色、有甜味；花序圆锥状，密生银白色长丝毛，像一支白色毛笔",
+  "leaf": "线形，边缘粗糙",
+  "flower": "圆锥花序，密生白色长柔毛",
+  "fruit": "颖果，带白毛随风传播",
+  "confusables": "芒（植株高大，花序展开）；荻（花序较大，生于水边）",
+  "caution": "在美国东南部等地为入侵植物",
+  "danger": "无",
+  "phase": "P3",
+  "status": "待核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30138371-2",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30138371-2/general-information",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60462582-2"
+  ],
+  "notes": "POWO 把东亚常见的大白茅（var. major）并入白茅，但其页面概述的原产地不含东亚，与同页邱园物种简介不一致，原产地待核实。"
+ },
+ {
+  "id": "P081",
+  "name_zh": "芦苇",
+  "name_sci": "Phragmites australis",
+  "family": "禾本科",
+  "continents": [
+   "亚洲",
+   "欧洲",
+   "非洲",
+   "北美洲",
+   "南美洲",
+   "大洋洲"
+  ],
+  "distribution": "温带和亚热带，热带地区见于山地，几乎遍布全球（含中国）",
+  "life_form": "多年生高大草本",
+  "key_features": "高可达3米以上，常大片生于水边；秋季顶生大型褐紫色羽毛状圆锥花序",
+  "leaf": "线状披针形，宽，叶鞘包茎",
+  "flower": "大型圆锥花序，小穗有白色长毛",
+  "fruit": "颖果",
+  "confusables": "芦竹（茎更粗、叶更宽、叶基心形）；荻（花序银白，多生于旱地）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30337627-2"
+  ],
+  "notes": "北美原生的是亚种 subsp. americanus，北美常见的入侵类型来自欧亚。"
+ },
+ {
+  "id": "P082",
+  "name_zh": "问荆",
+  "name_sci": "Equisetum arvense",
+  "family": "木贼科",
+  "continents": [
+   "亚洲",
+   "欧洲",
+   "北美洲"
+  ],
+  "distribution": "北半球亚北极和温带（含中国）",
+  "life_form": "多年生蕨类植物（孢子繁殖）",
+  "key_features": "春季先长出淡褐色不分枝的孢子茎，顶端有孢子囊穗；之后长出绿色营养茎，节上轮生细枝，像小松树",
+  "leaf": "叶退化成鞘齿，围在节上",
+  "flower": "无花，靠孢子繁殖",
+  "fruit": "无果实；孢子囊穗",
+  "confusables": "木贼（茎不分枝、粗糙）；节节草（分枝少）",
+  "caution": "有资料提到对家畜有害",
+  "danger": "注意",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:300073-2"
+  ],
+  "notes": "属于蕨类，不开花。"
+ },
+ {
+  "id": "P083",
+  "name_zh": "马齿苋",
+  "name_sci": "Portulaca oleracea",
+  "family": "马齿苋科",
+  "continents": [
+   "非洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "POWO：马卡罗尼西亚、非洲、中东欧和南欧至巴基斯坦和阿拉伯半岛；在中国为归化",
+  "life_form": "一年生肉质草本",
+  "key_features": "茎红褐色、平卧；叶肉质，倒卵形像马齿；小黄花只在晴天上午开",
+  "leaf": "互生或近对生，肉质，倒卵形",
+  "flower": "黄色五瓣小花，单生或簇生枝顶",
+  "fruit": "盖裂蒴果，种子黑色细小",
+  "confusables": "大花马齿苋（栽培，花大而艳，叶圆柱形）",
+  "caution": "可作野菜",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323270-2"
+  ],
+  "notes": "POWO 没有把中国列入原产地，常说的“中国原生野菜”说法与此不符。"
+ },
+ {
+  "id": "P084",
+  "name_zh": "苦苣菜",
+  "name_sci": "Sonchus oleraceus",
+  "family": "菊科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "POWO：马卡罗尼西亚、欧洲至地中海，撒哈拉至阿拉伯半岛",
+  "life_form": "一年生或二年生草本",
+  "key_features": "茎中空，折断有白色乳汁；叶羽状分裂，基部尖耳状抱茎；黄色舌状花头",
+  "leaf": "互生，羽状分裂，边缘有不硬的刺齿",
+  "flower": "黄色头状花序，全为舌状花",
+  "fruit": "瘦果有白色冠毛",
+  "confusables": "花叶滇苦菜（叶缘刺硬、扎手，叶耳圆）；蒲公英（无茎生叶）",
+  "caution": "可作野菜",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:250268-1"
+  ],
+  "notes": "POWO 原产地不含东亚，中国种群应为归化。"
+ },
+ {
+  "id": "P085",
+  "name_zh": "阿拉伯婆婆纳",
+  "name_sci": "Veronica persica",
+  "family": "车前科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "POWO：高加索至伊朗北部；已归化于全世界温带，包括中国",
+  "life_form": "一年生草本",
+  "key_features": "早春贴地开放的蓝色小花，四瓣，上方一瓣最大，有深色脉纹；花梗比叶长",
+  "leaf": "卵圆形，边缘有钝齿，有毛",
+  "flower": "蓝色，四裂，中心白色",
+  "fruit": "倒心形蒴果，两裂片叉开",
+  "confusables": "婆婆纳（花淡紫粉色，较小，果裂片圆）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30198355-2"
+  ],
+  "notes": "名字叫“阿拉伯”，POWO 记的原产地却是高加索至伊朗北部。"
+ },
+ {
+  "id": "P086",
+  "name_zh": "白车轴草（白三叶）",
+  "name_sci": "Trifolium repens",
+  "family": "豆科",
+  "continents": [
+   "非洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "POWO：马卡罗尼西亚、北非西北部、埃及至津巴布韦、欧洲至蒙古和喜马拉雅",
+  "life_form": "多年生草本",
+  "key_features": "茎匍匐、节上生根；三出复叶，小叶常有白色V形斑；白色球形花序有长梗",
+  "leaf": "三出复叶，小叶倒卵形",
+  "flower": "白色或略带粉色的蝶形小花，集成球形头状花序",
+  "fruit": "小荚果，藏在宿存花萼内",
+  "confusables": "红车轴草（花紫红，植株直立）；酢浆草（小叶倒心形，开黄花）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:523626-1"
+  ],
+  "notes": "POWO 没有把中国东部列为原产地，国内多为栽培逸生。"
+ },
+ {
+  "id": "P087",
+  "name_zh": "牵牛（裂叶牵牛）",
+  "name_sci": "Ipomoea nil",
+  "family": "旋花科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "POWO：热带和亚热带美洲；全球广泛栽培和归化",
+  "life_form": "一年生缠绕草本",
+  "key_features": "叶常三裂；喇叭状花清晨开放，中午前闭合；萼片细长、外翻",
+  "leaf": "互生，心形，常三裂",
+  "flower": "漏斗状，蓝、紫或粉色",
+  "fruit": "球形蒴果，种子黑色或米黄",
+  "confusables": "圆叶牵牛（叶不裂，心形）；打碗花（花小，淡粉色）",
+  "caution": "据多种资料，种子（中药“牵牛子”）有毒，切勿误食",
+  "danger": "注意",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1071575-2"
+  ],
+  "notes": "毒性说法暂按常识谨慎表述，第4阶段补充专门来源。"
+ },
+ {
+  "id": "P088",
+  "name_zh": "圆叶牵牛",
+  "name_sci": "Ipomoea purpurea",
+  "family": "旋花科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "POWO：热带和亚热带美洲；已归化于中国各地",
+  "life_form": "一年生缠绕草本",
+  "key_features": "叶宽心形不分裂；花紫红、蓝紫或白色，清晨开放",
+  "leaf": "互生，心形，全缘",
+  "flower": "漏斗状，紫红、蓝紫或白色",
+  "fruit": "球形蒴果",
+  "confusables": "牵牛（叶三裂）",
+  "caution": "种子不可食",
+  "danger": "注意",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30043043-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P089",
+  "name_zh": "鬼针草",
+  "name_sci": "Bidens pilosa",
+  "family": "菊科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "POWO：热带和亚热带美洲；在中国南方为常见入侵杂草",
+  "life_form": "一年生草本",
+  "key_features": "瘦果顶端有2–4根带倒刺的芒，会扎在衣服上；有的类型有白色舌状花",
+  "leaf": "对生，三出或羽状复叶",
+  "flower": "头状花序，管状花黄色，有时有白色舌状花",
+  "fruit": "细长黑色瘦果，顶端有倒刺芒",
+  "confusables": "狼把草（原生，叶不分裂或3–5裂，无舌状花）",
+  "caution": "果实粘附衣物和动物毛",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:32564-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P090",
+  "name_zh": "小蓬草（加拿大飞蓬）",
+  "name_sci": "Erigeron canadensis",
+  "family": "菊科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "POWO：美洲；在中国各地为常见归化杂草",
+  "life_form": "一年生草本",
+  "key_features": "茎直立、上部多分枝，形成大型圆锥状花序；头状花序很小，白色舌状花几乎看不见",
+  "leaf": "互生，线状披针形，密集",
+  "flower": "微小头状花序，数量极多",
+  "fruit": "瘦果有污白色冠毛",
+  "confusables": "苏门白酒草（植株灰绿，毛多）；一年蓬（舌状花明显）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:203653-1"
+  ],
+  "notes": "旧学名 Conyza canadensis。"
+ },
+ {
+  "id": "P091",
+  "name_zh": "一年蓬",
+  "name_sci": "Erigeron annuus",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "POWO：加拿大中东部至美国；在中国为归化",
+  "life_form": "一年生或二年生草本",
+  "key_features": "头状花序像小雏菊，白色或淡紫色舌状花细而多，中心黄色",
+  "leaf": "互生，下部叶有粗齿，上部叶披针形",
+  "flower": "头状花序，舌状花白色细长",
+  "fruit": "瘦果有冠毛",
+  "confusables": "春飞蓬（茎中空，花蕾下垂，花期更早）；小蓬草（舌状花几乎看不见）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:203539-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P092",
+  "name_zh": "加拿大一枝黄花",
+  "name_sci": "Solidago canadensis",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "POWO：北美亚北极至美国；在中国东部为恶性入侵植物",
+  "life_form": "多年生草本",
+  "key_features": "高1–2米，秋季顶生大型金黄色圆锥花序，花序分枝一侧着花、向外弯",
+  "leaf": "互生，披针形，有三条明显的脉",
+  "flower": "黄色小头状花序，排成偏向一侧的圆锥花序",
+  "fruit": "瘦果有冠毛",
+  "confusables": "一枝黄花（原生，植株矮，花序不弯）",
+  "caution": "入侵物种，不宜随意种植或扩散",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:249454-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P093",
+  "name_zh": "反枝苋",
+  "name_sci": "Amaranthus retroflexus",
+  "family": "苋科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "POWO：墨西哥；在中国北方为常见归化杂草",
+  "life_form": "一年生草本",
+  "key_features": "茎粗壮、密生短毛；绿色圆锥花序粗短紧密，苞片尖刺状扎手",
+  "leaf": "互生，菱状卵形，有长柄",
+  "flower": "绿色小花，密集成穗状圆锥花序",
+  "fruit": "胞果，种子黑亮",
+  "confusables": "凹头苋（叶顶凹缺，茎平卧）；绿穗苋（花序较细长）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:10698-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P094",
+  "name_zh": "鳢肠（墨旱莲）",
+  "name_sci": "Eclipta prostrata",
+  "family": "菊科",
+  "continents": [
+   "亚洲",
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "POWO 两个页面说法不一：一处为热带亚洲，另一处为温带和亚热带美洲",
+  "life_form": "一年生草本",
+  "key_features": "茎叶折断后汁液很快变黑；小白花头状，叶对生、粗糙",
+  "leaf": "对生，披针形，两面有糙毛",
+  "flower": "白色小头状花序",
+  "fruit": "瘦果",
+  "confusables": "一点红（花红色，叶不对生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P3",
+  "status": "待核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1186403-2",
+   "https://powo.science.kew.org/taxon/1186403-2"
+  ],
+  "notes": "POWO 同一学名的两个页面给出的原产地不同，需再核实。"
+ },
+ {
+  "id": "P095",
+  "name_zh": "苍耳",
+  "name_sci": "Xanthium strumarium",
+  "family": "菊科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "POWO：中欧南部和南欧至中国和中南半岛、台湾、北非西北部",
+  "life_form": "一年生草本",
+  "key_features": "果实椭圆形、表面密生钩刺，会粘在衣服和动物毛上；叶三角状卵形、粗糙",
+  "leaf": "互生，三角状卵形，边缘不规则齿",
+  "flower": "雌雄同株，花不显眼",
+  "fruit": "带钩刺的总苞包着两枚瘦果",
+  "confusables": "刺苍耳（叶腋有三叉硬刺，入侵）；意大利苍耳（果刺更密长）",
+  "caution": "据多种资料，果实和幼苗有毒，切勿食用",
+  "danger": "注意",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:260893-1"
+  ],
+  "notes": "毒性说法暂按常识谨慎表述，第4阶段补充专门来源。"
+ },
+ {
+  "id": "P096",
+  "name_zh": "龙葵",
+  "name_sci": "Solanum nigrum",
+  "family": "茄科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "POWO：西欧和南欧至东亚温带、马卡罗尼西亚、北非和东北热带非洲",
+  "life_form": "一年生草本",
+  "key_features": "花白色、五裂、花药黄色聚成一圈；浆果小，成熟时黑色",
+  "leaf": "互生，卵形，全缘或有波状齿",
+  "flower": "白色星形小花，聚伞花序",
+  "fruit": "球形浆果，熟时黑色",
+  "confusables": "少花龙葵（果较少，南方常见）；白英（藤本，果红色）",
+  "caution": "据多种资料，未成熟的绿色果实有毒，不要随意食用",
+  "danger": "注意",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30048260-2"
+  ],
+  "notes": "毒性说法暂按常识谨慎表述，第4阶段补充专门来源。"
+ },
+ {
+  "id": "P097",
+  "name_zh": "泽漆",
+  "name_sci": "Euphorbia helioscopia",
+  "family": "大戟科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚、北非、欧亚大陆温带至印度次大陆（含中国）",
+  "life_form": "一年生或二年生草本",
+  "key_features": "茎顶有5片轮生叶状苞片，上面伸出5条伞梗，整株像一把绿色小伞；折断有白色乳汁",
+  "leaf": "互生，倒卵形，上部有细齿",
+  "flower": "黄绿色杯状花序，无花瓣",
+  "fruit": "三棱状蒴果，光滑",
+  "confusables": "猫眼草（乳浆大戟，叶线形）",
+  "caution": "白色乳汁有刺激性，避免接触皮肤和眼睛",
+  "danger": "注意",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:346754-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P098",
+  "name_zh": "荠（荠菜）",
+  "name_sci": "Capsella bursa-pastoris",
+  "family": "十字花科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧亚大陆温带、北非（含中国）",
+  "life_form": "一年生或二年生草本",
+  "key_features": "基生叶莲座状、羽状分裂；短角果倒三角形，像小钱袋",
+  "leaf": "基生叶羽状分裂，茎生叶抱茎",
+  "flower": "白色四瓣小花",
+  "fruit": "倒三角形短角果",
+  "confusables": "播娘蒿（叶细裂，果细长）；碎米荠（果为细长角果）",
+  "caution": "可作野菜",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30092589-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P099",
+  "name_zh": "车前",
+  "name_sci": "Plantago asiatica",
+  "family": "车前科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "亚洲（含中国大部分地区）",
+  "life_form": "多年生草本",
+  "key_features": "叶全部基生，宽卵形，有5–7条近平行的弧形叶脉；从叶丛中伸出细长穗状花序",
+  "leaf": "基生，宽卵形，弧形脉明显",
+  "flower": "小花密集成细长穗状花序",
+  "fruit": "盖裂蒴果，种子细小",
+  "confusables": "平车前（主根明显，叶较窄）；大车前（叶更宽，原产欧亚）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:684897-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P100",
+  "name_zh": "狗尾草",
+  "name_sci": "Setaria viridis",
+  "family": "禾本科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "大洋洲"
+  ],
+  "distribution": "旧大陆至澳大利亚中部和东南部（含中国）",
+  "life_form": "一年生草本",
+  "key_features": "圆柱形穗状圆锥花序，密生绿色刚毛，像毛茸茸的狗尾巴",
+  "leaf": "线形，扁平",
+  "flower": "绿色或带紫色刚毛的穗",
+  "fruit": "颖果",
+  "confusables": "金色狗尾草（刚毛金黄）；谷子（粟，穗大而下垂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1171009-2"
+  ],
+  "notes": "谷子（粟）就是由狗尾草驯化而来。"
+ },
+ {
+  "id": "P101",
+  "name_zh": "马唐",
+  "name_sci": "Digitaria sanguinalis",
+  "family": "禾本科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "POWO：地中海至中亚和马来西亚",
+  "life_form": "一年生草本",
+  "key_features": "茎基部倾斜、节上生根；穗状花序3–10枚，在秆顶呈指状散开",
+  "leaf": "线状披针形，叶鞘有毛",
+  "flower": "细长穗状花序，指状排列",
+  "fruit": "颖果",
+  "confusables": "狗牙根（多年生，匍匐茎形成草皮）；牛筋草（穗粗短、扁平）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:399115-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P102",
+  "name_zh": "牛筋草",
+  "name_sci": "Eleusine indica",
+  "family": "禾本科",
+  "continents": [
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "旧大陆热带和亚热带（含中国）",
+  "life_form": "一年生草本",
+  "key_features": "丛生、茎扁平、极难拔起；2–7枚粗壮穗状花序在秆顶指状排列",
+  "leaf": "线形，对折",
+  "flower": "穗状花序粗扁，小穗排成两行",
+  "fruit": "颖果",
+  "confusables": "马唐（穗细长、茎节生根）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:74675-3"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P103",
+  "name_zh": "繁缕",
+  "name_sci": "Stellaria media",
+  "family": "石竹科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧亚大陆温带、北非和东北热带非洲（含中国）",
+  "life_form": "一年生或二年生草本",
+  "key_features": "茎细弱，一侧有一列短毛；白色小花5瓣，每瓣深裂到基部，看起来像10瓣",
+  "leaf": "对生，卵形",
+  "flower": "白色，花瓣5片深二裂",
+  "fruit": "卵形蒴果",
+  "confusables": "牛繁缕（植株较大，花柱5枚）；鹅肠菜",
+  "caution": "可作野菜",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:159330-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P104",
+  "name_zh": "酢浆草",
+  "name_sci": "Oxalis corniculata",
+  "family": "酢浆草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "POWO：印度次大陆至日本和菲律宾（含中国）；已归化于全球",
+  "life_form": "多年生草本",
+  "key_features": "三出复叶，小叶倒心形，夜间合拢；黄色5瓣小花；果实成熟时一碰就弹出种子",
+  "leaf": "三出复叶，小叶倒心形",
+  "flower": "黄色，五瓣",
+  "fruit": "圆柱形蒴果，有5棱",
+  "confusables": "白车轴草（小叶不凹，花白色球形）；红花酢浆草（花粉红，栽培）",
+  "caution": "茎叶有酸味，含草酸，不宜大量食用",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:177893-2"
+  ],
+  "notes": "POWO 把欧洲和美洲列为归化地。"
+ },
+ {
+  "id": "P105",
+  "name_zh": "鸭跖草",
+  "name_sci": "Commelina communis",
+  "family": "鸭跖草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚至日本和中南半岛（含中国）",
+  "life_form": "一年生草本",
+  "key_features": "花有2片大的蓝色花瓣像一对耳朵，下方1片小而白；花从对折的心形苞片中伸出",
+  "leaf": "互生，披针形，基部有膜质叶鞘",
+  "flower": "两大一小的蓝色花瓣",
+  "fruit": "蒴果",
+  "confusables": "竹节菜（叶较宽）；紫露草（栽培，花三瓣等大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:319150-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P106",
+  "name_zh": "地黄",
+  "name_sci": "Rehmannia glutinosa",
+  "family": "列当科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（华北为主）",
+  "life_form": "多年生草本",
+  "key_features": "全株密生灰白色长柔毛和腺毛，摸着发黏；花冠筒状、外面紫红色内面黄色带紫斑",
+  "leaf": "基生叶莲座状，倒卵形，有皱纹",
+  "flower": "紫红色筒状唇形花",
+  "fruit": "卵形蒴果",
+  "confusables": "毛泡桐的幼苗（叶对生）；野芝麻",
+  "caution": "根是中药材，不宜自行服用",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:808644-1"
+  ],
+  "notes": "旧分类常归玄参科，POWO 归列当科。"
+ },
+ {
+  "id": "P107",
+  "name_zh": "紫花地丁",
+  "name_sci": "Viola philippica",
+  "family": "堇菜科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "亚洲（东至新几内亚，含中国大部分地区）",
+  "life_form": "多年生草本",
+  "key_features": "无地上茎；叶基生、长圆状披针形；花紫堇色，下方花瓣有细长的距",
+  "leaf": "基生，长圆状披针形",
+  "flower": "紫色，五瓣，有距",
+  "fruit": "蒴果三裂，种子弹出",
+  "confusables": "早开堇菜（花期更早，叶较宽）；犁头草",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:868955-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P108",
+  "name_zh": "蛇莓",
+  "name_sci": "Potentilla indica",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿富汗至俄罗斯远东和马来西亚（含中国）",
+  "life_form": "多年生草本",
+  "key_features": "匍匐茎；三出复叶；黄色五瓣花；红色球形聚合果，表面有细小瘦果，看起来像小草莓",
+  "leaf": "三出复叶，小叶有锯齿",
+  "flower": "黄色，五瓣，副萼片比萼片大",
+  "fruit": "红色球形聚合果",
+  "confusables": "草莓（白花，果大）；委陵菜（叶羽状）",
+  "caution": "果味淡，不建议食用",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:728289-1"
+  ],
+  "notes": "旧学名 Duchesnea indica。"
+ },
+ {
+  "id": "P109",
+  "name_zh": "黄鹌菜",
+  "name_sci": "Youngia japonica",
+  "family": "菊科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "热带和亚热带亚洲（含中国）",
+  "life_form": "一年生或二年生草本",
+  "key_features": "基生叶莲座状、羽状分裂；细长花茎顶端有多数黄色小头状花序",
+  "leaf": "基生，倒披针形，羽状分裂",
+  "flower": "黄色小头状花序，全为舌状花",
+  "fruit": "瘦果有白色冠毛",
+  "confusables": "苦苣菜（茎生叶抱茎）；蒲公英（每个花茎只有一个大花头）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1124129-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P110",
+  "name_zh": "艾",
+  "name_sci": "Artemisia argyi",
+  "family": "菊科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国",
+  "life_form": "多年生草本",
+  "key_features": "叶背面密生灰白色绒毛；揉碎有浓烈香气；端午习俗用于挂门",
+  "leaf": "互生，羽状深裂，背面灰白",
+  "flower": "小头状花序，不显眼",
+  "fruit": "瘦果",
+  "confusables": "野艾蒿（叶裂片更细）；北艾",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:179226-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P111",
+  "name_zh": "葎草",
+  "name_sci": "Humulus scandens",
+  "family": "大麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至越南北部和东亚温带（含中国）",
+  "life_form": "一年生缠绕草本",
+  "key_features": "茎和叶柄有倒钩刺，容易划伤皮肤；叶掌状5–7深裂",
+  "leaf": "对生，掌状深裂，粗糙",
+  "flower": "雌雄异株，雄花圆锥状，雌花为苞片包着的短穗",
+  "fruit": "瘦果",
+  "confusables": "啤酒花（多年生，雌花序大、球果状）；栝楼（有卷须）",
+  "caution": "茎有倒刺，接触易划伤皮肤",
+  "danger": "注意",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:584308-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P112",
+  "name_zh": "藜（灰菜）",
+  "name_sci": "Chenopodium album",
+  "family": "苋科",
+  "continents": [
+   "亚洲",
+   "欧洲",
+   "非洲",
+   "北美洲"
+  ],
+  "distribution": "温带至印度次大陆（含中国）",
+  "life_form": "一年生草本",
+  "key_features": "嫩叶表面有白色粉粒，像落了一层灰；叶菱状卵形",
+  "leaf": "互生，菱状卵形，边缘不规则齿",
+  "flower": "黄绿色小花，团伞花序",
+  "fruit": "胞果，种子黑色",
+  "confusables": "小藜（叶小，三浅裂）；灰绿藜（叶背灰白，叶小）",
+  "caution": "可作野菜，但不宜大量食用",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:55993-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P113",
+  "name_zh": "刺儿菜",
+  "name_sci": "Cirsium arvense",
+  "family": "菊科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧亚大陆温带、非洲西北部（含中国）",
+  "life_form": "多年生草本",
+  "key_features": "叶缘有针刺；淡紫红色头状花序；地下有横走根，成片生长",
+  "leaf": "互生，长椭圆形，边缘有刺",
+  "flower": "淡紫红色头状花序，全为管状花",
+  "fruit": "瘦果有白色羽状冠毛",
+  "confusables": "大蓟（叶羽状深裂，花序较大）；飞廉（茎有翅）",
+  "caution": "叶缘有刺",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:195034-1"
+  ],
+  "notes": "国内常用学名 Cirsium setosum 或 C. arvense var. integrifolium，本库按 POWO 种一级的 C. arvense 记录，变种名是否被 POWO 接受待核实。"
+ },
+ {
+  "id": "P114",
+  "name_zh": "田旋花",
+  "name_sci": "Convolvulus arvensis",
+  "family": "旋花科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "旧大陆温带和亚热带（含中国）",
+  "life_form": "多年生缠绕或平卧草本",
+  "key_features": "叶戟形；粉红或白色喇叭状小花；苞片小，远离花萼",
+  "leaf": "互生，戟形或箭形",
+  "flower": "漏斗状，粉红或白色",
+  "fruit": "蒴果",
+  "confusables": "打碗花（苞片大，紧贴包住花萼）；牵牛（花大，叶心形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:265849-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P115",
+  "name_zh": "野胡萝卜",
+  "name_sci": "Daucus carota",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚至北非和埃塞俄比亚，欧洲至中国南部",
+  "life_form": "二年生草本",
+  "key_features": "白色复伞形花序，中央常有一朵深紫色小花；花后花序向内卷曲像鸟巢；揉根有胡萝卜味",
+  "leaf": "二至三回羽状全裂",
+  "flower": "白色小花，复伞形花序，总苞片羽状分裂",
+  "fruit": "双悬果，有钩刺",
+  "confusables": "毒参（茎有紫斑，有恶臭，剧毒）；蛇床（总苞片线形不裂）",
+  "caution": "伞形科有多种剧毒植物，不要采食外形相似的野草",
+  "danger": "注意",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:841063-1"
+  ],
+  "notes": "与第1阶段的毒参外形相似，见 P029。"
+ },
+ {
+  "id": "P116",
+  "name_zh": "喜旱莲子草（空心莲子草）",
+  "name_sci": "Alternanthera philoxeroides",
+  "family": "苋科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "POWO：特立尼达至阿根廷北部；在中国南方为恶性入侵水草",
+  "life_form": "多年生草本",
+  "key_features": "茎中空、匍匐或漂浮；叶对生；白色球形头状花序有长梗",
+  "leaf": "对生，长圆形",
+  "flower": "白色小花组成球形头状花序",
+  "fruit": "胞果（在中国很少结实）",
+  "confusables": "莲子草（茎实心，花序无梗）",
+  "caution": "入侵物种，不宜随意扩散",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1024156-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P117",
+  "name_zh": "豚草",
+  "name_sci": "Ambrosia artemisiifolia",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "POWO：北美亚北极至美国；在中国为入侵植物",
+  "life_form": "一年生草本",
+  "key_features": "叶二回羽状分裂；雄花序在枝顶排成细长的穗，花朵朝下；夏秋散出大量花粉",
+  "leaf": "下部叶对生，上部叶互生，羽状细裂",
+  "flower": "雄头状花序黄绿色、下垂成穗；雌花生于下方叶腋",
+  "fruit": "倒卵形瘦果，顶端有尖喙",
+  "confusables": "三裂叶豚草（叶掌状三裂，植株更高）；艾（叶背灰白，有香味）",
+  "caution": "花粉是重要的过敏原，过敏人群在花期应避开",
+  "danger": "注意",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:176058-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P118",
+  "name_zh": "蒺藜",
+  "name_sci": "Tribulus terrestris",
+  "family": "蒺藜科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "旧大陆（含中国）",
+  "life_form": "一年生草本",
+  "key_features": "茎平卧地面；偶数羽状复叶；果实由5个带硬刺的分果组成，会扎破鞋底",
+  "leaf": "对生，偶数羽状复叶",
+  "flower": "黄色五瓣小花",
+  "fruit": "五角星形果，每瓣有2对硬刺",
+  "confusables": "铺地锦（大戟科，有白色乳汁）",
+  "caution": "果刺坚硬，容易扎伤",
+  "danger": "注意",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:873489-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P119",
+  "name_zh": "碎米荠",
+  "name_sci": "Cardamine hirsuta",
+  "family": "十字花科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "北半球温带和亚热带，至旧大陆热带山地（含中国）",
+  "life_form": "一年生草本",
+  "key_features": "基生叶莲座状、羽状复叶；白色小花；细长角果成熟后一碰就弹裂",
+  "leaf": "奇数羽状复叶，小叶圆形",
+  "flower": "白色四瓣小花",
+  "fruit": "细长角果，开裂时弹出种子",
+  "confusables": "荠（果为倒三角形短角果）；弯曲碎米荠（茎多弯曲）",
+  "caution": "可作野菜",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:280380-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P120",
+  "name_zh": "救荒野豌豆（大巢菜）",
+  "name_sci": "Vicia sativa",
+  "family": "豆科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚、北非至肯尼亚、欧亚大陆温带至阿拉伯半岛（含中国南部）",
+  "life_form": "一年生攀援草本",
+  "key_features": "偶数羽状复叶，顶端有分叉卷须；紫红色蝶形花1–2朵生于叶腋",
+  "leaf": "偶数羽状复叶，小叶长圆形，先端凹并有小尖头",
+  "flower": "紫红色蝶形花",
+  "fruit": "线形荚果，熟时黑色",
+  "confusables": "小巢菜（花白色或淡紫，很小）；广布野豌豆（花多朵成串）",
+  "caution": "种子不宜生食",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:525117-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P121",
+  "name_zh": "红车轴草（红三叶）",
+  "name_sci": "Trifolium pratense",
+  "family": "豆科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚、北非西北部、欧洲至蒙古和喜马拉雅",
+  "life_form": "多年生草本",
+  "key_features": "茎直立；三出复叶，小叶常有白色V形斑；紫红色球形花序，基部紧贴叶片、无长梗",
+  "leaf": "三出复叶，小叶椭圆形",
+  "flower": "紫红色蝶形小花，组成球形头状花序",
+  "fruit": "小荚果",
+  "confusables": "白车轴草（茎匍匐，花白色有长梗）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:523575-1"
+  ],
+  "notes": "国内多为牧草栽培逸生。"
+ },
+ {
+  "id": "P122",
+  "name_zh": "卷茎蓼（蔓首乌）",
+  "name_sci": "Fallopia convolvulus",
+  "family": "蓼科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚至北非、欧亚大陆温带（含中国）",
+  "life_form": "一年生缠绕草本",
+  "key_features": "茎细长缠绕；叶心形或戟形；节上有膜质托叶鞘（蓼科特征）",
+  "leaf": "互生，卵状心形",
+  "flower": "淡绿色小花，花被5裂",
+  "fruit": "三棱形黑色瘦果，包在宿存花被内",
+  "confusables": "田旋花（花大、喇叭状，无托叶鞘）；何首乌（多年生，块根）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P3",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:103354-2"
   ],
   "notes": ""
  }
