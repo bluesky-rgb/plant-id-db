@@ -701,12 +701,13 @@
   "flower": "白色复伞形花序",
   "fruit": "双悬果，有波状棱",
   "confusables": "野胡萝卜（茎有毛）、毒芹（Cicuta）、欧芹",
-  "caution": "全株剧毒，切勿误食",
+  "caution": "NC State 评为高毒，误食可致命；根像胡萝卜，叶像欧芹，切勿采食",
   "danger": "剧毒",
   "phase": "P1",
   "status": "已核实",
   "sources": [
-   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:840668-1"
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:840668-1",
+   "https://plants.ces.ncsu.edu/plants/conium-maculatum/"
   ],
   "notes": ""
  },
@@ -749,14 +750,15 @@
   "flower": "白色或淡紫色，漏斗状，直立",
   "fruit": "蒴果卵形，有硬刺",
   "confusables": "木本曼陀罗（木本，花下垂）、牵牛花",
-  "caution": "全株有毒",
-  "danger": "有毒",
+  "caution": "NC State 评为高毒：误食可致幻觉、抽搐和昏迷；闻花香也可能头痛头晕",
+  "danger": "剧毒",
   "phase": "P1",
   "status": "已核实",
   "sources": [
-   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:314738-2"
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:314738-2",
+   "https://plants.ces.ncsu.edu/plants/datura-stramonium/"
   ],
-  "notes": "原写“原产美洲”，按 POWO 原生地仅为墨西哥。"
+  "notes": "原写“原产美洲”，按 POWO 原生地仅为墨西哥。 第4阶段按 NC State 的高毒评级，危险程度由“有毒”上调为“剧毒”。"
  },
  {
   "id": "P032",
@@ -1574,13 +1576,15 @@
   "flower": "漏斗状，粉红、白或黄色",
   "fruit": "长柱形蓇葖果",
   "confusables": "黄花夹竹桃（叶互生，果三角状）",
-  "caution": "全株剧毒，切勿误食",
+  "caution": "NC State 评为高毒；香港医管局资料记载含强心苷，切勿误食，也不要焚烧",
   "danger": "剧毒",
   "phase": "P2",
   "status": "已核实",
   "sources": [
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:80460-1",
-   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:80460-1/general-information"
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:80460-1/general-information",
+   "https://plants.ces.ncsu.edu/plants/nerium-oleander/",
+   "https://www3.ha.org.hk/toxicplant/en/nerium_oleander.html"
   ],
   "notes": ""
  },
@@ -1623,12 +1627,14 @@
   "flower": "红色，阔漏斗形",
   "fruit": "卵形蒴果，有毛",
   "confusables": "羊踯躅（黄花，有毒）；锦绣杜鹃（花紫红，栽培）",
-  "caution": "杜鹃属部分种有毒，勿随意食花",
+  "caution": "含梫木毒素；香港医管局记录过误食映山红花瓣中毒的病例。NC State 对杜鹃属整体评为低毒",
   "danger": "注意",
   "phase": "P2",
   "status": "已核实",
   "sources": [
-   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:333359-1"
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:333359-1",
+   "https://www3.ha.org.hk/toxicplant/en/rhododendron_simsii.html",
+   "https://plants.ces.ncsu.edu/plants/rhododendron/"
   ],
   "notes": ""
  },
@@ -2136,14 +2142,15 @@
   "flower": "漏斗状，蓝、紫或粉色",
   "fruit": "球形蒴果，种子黑色或米黄",
   "confusables": "圆叶牵牛（叶不裂，心形）；打碗花（花小，淡粉色）",
-  "caution": "据多种资料，种子（中药“牵牛子”）有毒，切勿误食",
+  "caution": "同属的圆叶牵牛被 NC State 评为低毒；种子不可食",
   "danger": "注意",
   "phase": "P3",
   "status": "已核实",
   "sources": [
-   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1071575-2"
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1071575-2",
+   "https://plants.ces.ncsu.edu/plants/ipomoea-purpurea/"
   ],
-  "notes": "毒性说法暂按常识谨慎表述，第4阶段补充专门来源。"
+  "notes": "毒性来源为同属圆叶牵牛（第4阶段补充）。"
  },
  {
   "id": "P088",
@@ -2161,12 +2168,13 @@
   "flower": "漏斗状，紫红、蓝紫或白色",
   "fruit": "球形蒴果",
   "confusables": "牵牛（叶三裂）",
-  "caution": "种子不可食",
+  "caution": "NC State 评为低毒；种子不可食",
   "danger": "注意",
   "phase": "P3",
   "status": "已核实",
   "sources": [
-   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30043043-2"
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30043043-2",
+   "https://plants.ces.ncsu.edu/plants/ipomoea-purpurea/"
   ],
   "notes": ""
  },
@@ -2309,13 +2317,14 @@
   "flower": "白色小头状花序",
   "fruit": "瘦果",
   "confusables": "一点红（花红色，叶不对生）",
-  "caution": "无",
-  "danger": "无",
+  "caution": "NC State 评为低毒，可能引起皮炎、呕吐等",
+  "danger": "注意",
   "phase": "P3",
   "status": "待核实",
   "sources": [
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1186403-2",
-   "https://powo.science.kew.org/taxon/1186403-2"
+   "https://powo.science.kew.org/taxon/1186403-2",
+   "https://plants.ces.ncsu.edu/plants/eclipta-prostrata/common-name/eclipta/"
   ],
   "notes": "POWO 同一学名的两个页面给出的原产地不同，需再核实。"
  },
@@ -2336,14 +2345,15 @@
   "flower": "雌雄同株，花不显眼",
   "fruit": "带钩刺的总苞包着两枚瘦果",
   "confusables": "刺苍耳（叶腋有三叉硬刺，入侵）；意大利苍耳（果刺更密长）",
-  "caution": "据多种资料，果实和幼苗有毒，切勿食用",
-  "danger": "注意",
+  "caution": "NC State 评为高毒：中毒可致呕吐、肌肉痉挛，严重时昏迷死亡；果实和幼苗切勿食用",
+  "danger": "剧毒",
   "phase": "P3",
   "status": "已核实",
   "sources": [
-   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:260893-1"
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:260893-1",
+   "https://plants.ces.ncsu.edu/plants/xanthium-strumarium/"
   ],
-  "notes": "毒性说法暂按常识谨慎表述，第4阶段补充专门来源。"
+  "notes": "第4阶段补充 NC State 来源，危险程度由“注意”上调为“剧毒”。"
  },
  {
   "id": "P096",
@@ -2362,14 +2372,15 @@
   "flower": "白色星形小花，聚伞花序",
   "fruit": "球形浆果，熟时黑色",
   "confusables": "少花龙葵（果较少，南方常见）；白英（藤本，果红色）",
-  "caution": "据多种资料，未成熟的绿色果实有毒，不要随意食用",
-  "danger": "注意",
+  "caution": "NC State 评为高毒：叶和未熟绿果含龙葵碱，中毒可致腹痛、呕吐，可能致死",
+  "danger": "剧毒",
   "phase": "P3",
   "status": "已核实",
   "sources": [
-   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30048260-2"
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30048260-2",
+   "https://plants.ces.ncsu.edu/plants/solanum-nigrum/"
   ],
-  "notes": "毒性说法暂按常识谨慎表述，第4阶段补充专门来源。"
+  "notes": "第4阶段补充 NC State 来源，危险程度由“注意”上调为“剧毒”。注意国内常把熟果当野果吃，风险仍在。"
  },
  {
   "id": "P097",
@@ -2388,12 +2399,13 @@
   "flower": "黄绿色杯状花序，无花瓣",
   "fruit": "三棱状蒴果，光滑",
   "confusables": "猫眼草（乳浆大戟，叶线形）",
-  "caution": "白色乳汁有刺激性，避免接触皮肤和眼睛",
+  "caution": "NC State 将大戟属评为低毒：白色乳汁刺激皮肤和伤口，误食可致恶心呕吐",
   "danger": "注意",
   "phase": "P3",
   "status": "已核实",
   "sources": [
-   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:346754-1"
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:346754-1",
+   "https://plants.ces.ncsu.edu/plants/euphorbia/"
   ],
   "notes": ""
  },
@@ -2840,12 +2852,13 @@
   "flower": "白色小花，复伞形花序，总苞片羽状分裂",
   "fruit": "双悬果，有钩刺",
   "confusables": "毒参（茎有紫斑，有恶臭，剧毒）；蛇床（总苞片线形不裂）",
-  "caution": "伞形科有多种剧毒植物，不要采食外形相似的野草",
+  "caution": "NC State 评为低毒；它常与剧毒的毒参、毒芹混淆，不要采食外形相似的野草",
   "danger": "注意",
   "phase": "P3",
   "status": "已核实",
   "sources": [
-   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:841063-1"
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:841063-1",
+   "https://plants.ces.ncsu.edu/plants/daucus-carota/"
   ],
   "notes": "与第1阶段的毒参外形相似，见 P029。"
  },
@@ -3024,6 +3037,780 @@
   "status": "已核实",
   "sources": [
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:103354-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P123",
+  "name_zh": "乌头",
+  "name_sci": "Aconitum carmichaelii",
+  "family": "毛茛科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至越南北部",
+  "life_form": "多年生草本",
+  "key_features": "蓝紫色花，上萼片高高隆起像头盔；块根倒圆锥形",
+  "leaf": "互生，掌状3深裂，裂片再分裂",
+  "flower": "蓝紫色头盔状花，总状花序",
+  "fruit": "蓇葖果",
+  "confusables": "翠雀（花有长距）；野芹类（伞形科，叶羽状）",
+  "caution": "乌头属被评为高毒，误食可致命；块根常被误当作可食根茎，切勿采食",
+  "danger": "剧毒",
+  "phase": "P4",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:707241-1",
+   "https://plants.ces.ncsu.edu/plants/aconitum/"
+  ],
+  "notes": "毒性等级取自 NC State 乌头属页面（属一级，未单列本种）。"
+ },
+ {
+  "id": "P124",
+  "name_zh": "钩吻（断肠草）",
+  "name_sci": "Gelsemium elegans",
+  "family": "钩吻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度阿萨姆至中国南部、马来西亚西部和台湾",
+  "life_form": "常绿木质藤本",
+  "key_features": "叶对生、全缘；黄色漏斗状小花成簇；常缠绕在其他灌木上",
+  "leaf": "对生，卵状披针形，全缘",
+  "flower": "黄色漏斗状花，五裂，聚伞花序",
+  "fruit": "蒴果卵形，种子有翅",
+  "confusables": "金银花（花白转黄，成对生于叶腋）；五指毛桃等可食草药的根（香港多次因混入钩吻根中毒）",
+  "caution": "香港医管局资料称香港多宗中毒源于草药被钩吻根污染或误认；不要自行采挖草药根",
+  "danger": "剧毒",
+  "phase": "P4",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:546348-1",
+   "https://www3.ha.org.hk/toxicplant/en/gelsemium_elegans.html",
+   "https://journals.sagepub.com/doi/abs/10.1177/1024907918808156"
+  ],
+  "notes": "POWO 归钩吻科（Gelsemiaceae），旧分类归马钱科。"
+ },
+ {
+  "id": "P125",
+  "name_zh": "金银花（忍冬）",
+  "name_sci": "Lonicera japonica",
+  "family": "忍冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至东亚温带",
+  "life_form": "半常绿缠绕藤本",
+  "key_features": "花成对生于叶腋，初开白色、后变黄，同株上黄白相间；有香味",
+  "leaf": "对生，卵形，有毛",
+  "flower": "二唇形，白色渐变黄",
+  "fruit": "黑色球形浆果",
+  "confusables": "钩吻（花黄色漏斗状、成簇，剧毒）",
+  "caution": "NC State 评为中等毒性，主要指果实；花在中国常作茶饮，但不要误采钩吻",
+  "danger": "有毒",
+  "phase": "P4",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:148850-1",
+   "https://plants.ces.ncsu.edu/plants/lonicera-japonica/"
+  ],
+  "notes": "在北美是入侵植物。"
+ },
+ {
+  "id": "P126",
+  "name_zh": "蓖麻",
+  "name_sci": "Ricinus communis",
+  "family": "大戟科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "POWO：仅原产东北热带非洲；全球热带亚热带广泛归化",
+  "life_form": "灌木或小乔木（温带常为一年生草本）",
+  "key_features": "大型掌状叶5–11深裂；种子椭圆形、有大理石样花纹",
+  "leaf": "互生，盾状掌状深裂",
+  "flower": "单性花，雄花在下、雌花在上",
+  "fruit": "有软刺的蒴果，种子有斑纹",
+  "confusables": "油桐（叶不深裂）；木薯（叶掌状全裂）",
+  "caution": "NC State 评为高毒：种子含蓖麻毒素，少量误食即可致命；触碰叶片可能引起皮炎",
+  "danger": "剧毒",
+  "phase": "P4",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:355498-1",
+   "https://plants.ces.ncsu.edu/plants/ricinus-communis/"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P127",
+  "name_zh": "相思子",
+  "name_sci": "Abrus precatorius",
+  "family": "豆科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "旧大陆热带和亚热带至澳大利亚北部和东部（含中国南方）",
+  "life_form": "缠绕藤本",
+  "key_features": "种子鲜红色、一端黑色，十分光亮，常被做成饰品",
+  "leaf": "偶数羽状复叶，小叶多对",
+  "flower": "淡紫色蝶形花，总状花序",
+  "fruit": "荚果开裂露出红黑两色种子",
+  "confusables": "海红豆（种子全红，略呈心形）；红豆杉（假种皮红色）",
+  "caution": "NC State 评为高毒，毒素为相思子毒蛋白；香港研究也列为可致严重中毒的植物，不要让儿童玩弄种子",
+  "danger": "剧毒",
+  "phase": "P4",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:469605-1",
+   "https://plants.ces.ncsu.edu/plants/abrus-precatorius/common-name/seminole-bead/",
+   "https://www.hkmj.org/system/files/hkmj187745.pdf"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P128",
+  "name_zh": "毛地黄（洋地黄）",
+  "name_sci": "Digitalis purpurea",
+  "family": "车前科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "西欧和西南欧至摩洛哥北部",
+  "life_form": "二年生或多年生草本",
+  "key_features": "高大花葶上一侧排列紫红色钟形花，花冠内有深色斑点",
+  "leaf": "基生叶莲座状，卵状披针形，有毛",
+  "flower": "紫红色钟形花，下垂",
+  "fruit": "蒴果",
+  "confusables": "聚合草、毛蕊花的莲座叶（误采叶片泡茶曾引起中毒）",
+  "caution": "NC State 评为高毒，可引起心律失常甚至死亡",
+  "danger": "剧毒",
+  "phase": "P4",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:802077-1",
+   "https://plants.ces.ncsu.edu/plants/digitalis-purpurea/"
+  ],
+  "notes": "强心药地高辛最初来自洋地黄类植物。"
+ },
+ {
+  "id": "P129",
+  "name_zh": "铃兰",
+  "name_sci": "Convallaria majalis",
+  "family": "天门冬科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至高加索",
+  "life_form": "多年生草本",
+  "key_features": "通常两片宽椭圆叶抱茎；白色小铃铛状花一侧下垂，香气浓",
+  "leaf": "基生2片，椭圆形，平行脉",
+  "flower": "白色钟形，6裂",
+  "fruit": "红色浆果",
+  "confusables": "熊葱（叶有蒜味，花白色星形）；秋水仙的叶",
+  "caution": "NC State 对本种评为低毒，但同页面上的近缘种美洲铃兰被评为高毒；仍应避免误食",
+  "danger": "注意",
+  "phase": "P4",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:533487-1",
+   "https://plants.ces.ncsu.edu/plants/convallaria-majalis/"
+  ],
+  "notes": "欧洲常见误把铃兰叶当作熊葱采食。"
+ },
+ {
+  "id": "P130",
+  "name_zh": "熊葱",
+  "name_sci": "Allium ursinum",
+  "family": "石蒜科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "西欧和中欧至高加索",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "叶片宽、有柄，揉碎有浓烈蒜味；白色星形花组成伞形花序",
+  "leaf": "基生，宽披针形，有长柄",
+  "flower": "白色六瓣星形花",
+  "fruit": "蒴果",
+  "confusables": "铃兰（无蒜味，花铃铛状）；秋水仙（叶无柄，无蒜味）",
+  "caution": "可食；采摘时务必闻气味，与有毒的铃兰、秋水仙区分",
+  "danger": "无",
+  "phase": "P4",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:529088-1"
+  ],
+  "notes": "列入本阶段是为了和铃兰、秋水仙对照。"
+ },
+ {
+  "id": "P131",
+  "name_zh": "秋水仙",
+  "name_sci": "Colchicum autumnale",
+  "family": "秋水仙科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲",
+  "life_form": "多年生球茎草本",
+  "key_features": "秋季先开花，粉紫色花直接从地下伸出；叶在次年春天才长出",
+  "leaf": "春季长出，宽带形",
+  "flower": "粉紫色，6裂，花冠筒很长",
+  "fruit": "蒴果",
+  "confusables": "番红花（雄蕊3枚，柱头红色）；熊葱的叶",
+  "caution": "NC State 评为高毒，误食可致命",
+  "danger": "剧毒",
+  "phase": "P4",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:533232-1",
+   "https://plants.ces.ncsu.edu/plants/colchicum-autumnale/"
+  ],
+  "notes": "秋水仙有6枚雄蕊，番红花只有3枚。"
+ },
+ {
+  "id": "P132",
+  "name_zh": "毒芹",
+  "name_sci": "Cicuta virosa",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "北半球亚北极和温带（含中国北方）",
+  "life_form": "多年生草本",
+  "key_features": "生于水边；根状茎粗、纵切可见横隔腔；复伞形花序白色",
+  "leaf": "二至三回羽状复叶，小叶披针形有锯齿",
+  "flower": "白色小花，复伞形花序",
+  "fruit": "双悬果，近球形",
+  "confusables": "毒参（茎有紫斑，有鼠臭味）；水芹（可食，常同生水边）；野胡萝卜",
+  "caution": "同属的斑点毒芹被 NC State 评为高毒，所有部位有毒、根最毒；切勿采食水边伞形科野菜",
+  "danger": "剧毒",
+  "phase": "P4",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:840414-1",
+   "https://plants.ces.ncsu.edu/plants/cicuta-maculata/"
+  ],
+  "notes": "毒性来源为同属的斑点毒芹（属一级）。"
+ },
+ {
+  "id": "P133",
+  "name_zh": "颠茄",
+  "name_sci": "Atropa bella-donna",
+  "family": "茄科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至伊朗北部、非洲西北部",
+  "life_form": "多年生草本",
+  "key_features": "叶腋生单朵暗紫色钟形花；浆果有光泽，熟时紫黑色，下托五裂星形萼片",
+  "leaf": "互生，卵形，全缘",
+  "flower": "暗紫褐色钟形花，单生",
+  "fruit": "球形浆果，紫黑色",
+  "confusables": "龙葵（果成簇、较小）；蓝莓（灌木，果成串）",
+  "caution": "NC State 评为高毒，浆果味甜，儿童易误食",
+  "danger": "剧毒",
+  "phase": "P4",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:814358-1",
+   "https://plants.ces.ncsu.edu/plants/atropa-bella-donna/"
+  ],
+  "notes": "POWO 学名写作 bella-donna（带连字符）。"
+ },
+ {
+  "id": "P134",
+  "name_zh": "天仙子（莨菪）",
+  "name_sci": "Hyoscyamus niger",
+  "family": "茄科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "POWO：地中海至伊朗；在中国北方为归化",
+  "life_form": "一年生或二年生草本",
+  "key_features": "全株有黏毛和臭味；淡黄色花冠上布满紫色网纹",
+  "leaf": "互生，羽状浅裂，有黏毛",
+  "flower": "淡黄色钟形花，有紫色网脉",
+  "fruit": "蒴果藏在宿存萼内，盖裂",
+  "confusables": "曼陀罗（花白色或淡紫色、长喇叭状）",
+  "caution": "NC State 评为高毒",
+  "danger": "剧毒",
+  "phase": "P4",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:815932-1",
+   "https://plants.ces.ncsu.edu/plants/hyoscyamus-niger/"
+  ],
+  "notes": "POWO 把中国列为引种地。"
+ },
+ {
+  "id": "P135",
+  "name_zh": "垂序商陆（美洲商陆）",
+  "name_sci": "Phytolacca americana",
+  "family": "商陆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "POWO：加拿大东部至墨西哥；在中国为常见入侵植物",
+  "life_form": "多年生草本",
+  "key_features": "茎粗、常带紫红色；果序下垂，紫黑色扁球形浆果成串",
+  "leaf": "互生，椭圆形，全缘",
+  "flower": "白色或淡粉小花，总状花序",
+  "fruit": "扁球形浆果，紫黑色，汁液深紫",
+  "confusables": "葡萄（藤本，有卷须）；人参（根被误认）",
+  "caution": "NC State 对本种评为中等毒性，对其变种评为高毒并注明可能致命；根、果和成熟植株有毒",
+  "danger": "有毒",
+  "phase": "P4",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323290-2",
+   "https://plants.ces.ncsu.edu/plants/phytolacca-americana/"
+  ],
+  "notes": "中国本土还有商陆（P. acinosa，果序直立）。"
+ },
+ {
+  "id": "P136",
+  "name_zh": "海芋",
+  "name_sci": "Alocasia odora",
+  "family": "天南星科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度东部至日本南部和婆罗洲（含中国南方）",
+  "life_form": "大型多年生草本",
+  "key_features": "叶巨大，盾状箭形，叶柄粗；茎干粗壮",
+  "leaf": "盾状箭形，长可达1米",
+  "flower": "佛焰苞黄绿色，肉穗花序",
+  "fruit": "红色浆果",
+  "confusables": "芋（叶面不沾水、叶柄紫或绿，地下有球茎可食）；滴水观音（同属栽培种）",
+  "caution": "NC State 将海芋属评为中等毒性，含草酸钙针晶；香港医管局记录误食后口腔灼痛、吞咽困难，汁液入眼可致严重损伤",
+  "danger": "有毒",
+  "phase": "P4",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60469948-2",
+   "https://plants.ces.ncsu.edu/plants/alocasia/",
+   "https://www3.ha.org.hk/toxicplant/en/alocasia_macrorrhizos.html"
+  ],
+  "notes": "香港资料以 A. macrorrhizos 记“海芋”；POWO 中两者为不同种，中国常见的是 A. odora。"
+ },
+ {
+  "id": "P137",
+  "name_zh": "芋（芋头）",
+  "name_sci": "Colocasia esculenta",
+  "family": "天南星科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度至中国南部和苏门答腊",
+  "life_form": "多年生草本",
+  "key_features": "叶盾状心形，叶柄着生在叶片中部偏下；叶面水珠滚动不沾湿；地下有可食球茎",
+  "leaf": "盾状心形",
+  "flower": "很少开花，佛焰苞黄色",
+  "fruit": "少见",
+  "confusables": "海芋（叶柄着生在叶片基部缺口处，植株高大，有毒）",
+  "caution": "NC State 评为中等毒性：生食所有部位有刺激性，球茎必须充分煮熟",
+  "danger": "有毒",
+  "phase": "P4",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1170772-2",
+   "https://plants.ces.ncsu.edu/plants/colocasia-esculenta/"
+  ],
+  "notes": "与海芋最实用的区别：芋的叶柄连在叶片中间，形成“盾状”。"
+ },
+ {
+  "id": "P138",
+  "name_zh": "马缨丹（五色梅）",
+  "name_sci": "Lantana camara",
+  "family": "马鞭草科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "POWO：墨西哥至热带美洲；在中国南方为入侵植物",
+  "life_form": "常绿灌木",
+  "key_features": "花序由多色小花组成，外圈与中心颜色不同且会变色；枝有倒钩刺，叶揉之有气味",
+  "leaf": "对生，卵形，粗糙",
+  "flower": "黄、橙、红、粉等多色小花组成头状花序",
+  "fruit": "小核果，熟时紫黑色",
+  "confusables": "马樱丹以外的栽培五色梅品种",
+  "caution": "NC State 评为中等毒性，未熟绿果有毒，对牲畜有毒",
+  "danger": "有毒",
+  "phase": "P4",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:325686-2",
+   "https://plants.ces.ncsu.edu/plants/lantana-camara/"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P139",
+  "name_zh": "黄花夹竹桃",
+  "name_sci": "Cascabela thevetia",
+  "family": "夹竹桃科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带南美洲",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶互生、线形有光泽；黄色漏斗状花；果实三角状扁球形",
+  "leaf": "互生，线形",
+  "flower": "黄色漏斗状花",
+  "fruit": "三角状核果，熟时黑色",
+  "confusables": "夹竹桃（叶3片轮生，花粉白）",
+  "caution": "NC State 评为高毒，全株有毒，乳汁可致皮肤过敏，燃烧的烟也有毒",
+  "danger": "剧毒",
+  "phase": "P4",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:47927-2",
+   "https://plants.ces.ncsu.edu/plants/cascabela-thevetia/"
+  ],
+  "notes": "旧学名 Thevetia peruviana。"
+ },
+ {
+  "id": "P140",
+  "name_zh": "一品红",
+  "name_sci": "Euphorbia pulcherrima",
+  "family": "大戟科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至危地马拉",
+  "life_form": "灌木",
+  "key_features": "顶端一圈鲜红色叶状苞片，真正的花是中间的黄绿色小杯状花序；有白色乳汁",
+  "leaf": "互生，卵状椭圆形",
+  "flower": "苞片红、粉或白，花小",
+  "fruit": "蒴果",
+  "confusables": "红色叶的观叶植物",
+  "caution": "NC State 评为低毒：需吃下大量才会胃部不适；乳汁可能让乳胶过敏者产生反应",
+  "danger": "注意",
+  "phase": "P4",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30176564-2",
+   "https://plants.ces.ncsu.edu/plants/euphorbia-pulcherrima/"
+  ],
+  "notes": "常说“一品红剧毒”是夸大，NC State 认为毒性低。"
+ },
+ {
+  "id": "P141",
+  "name_zh": "白屈菜",
+  "name_sci": "Chelidonium majus",
+  "family": "罂粟科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚、欧洲至西伯利亚西部、地中海至伊朗北部（含中国北方）",
+  "life_form": "多年生草本",
+  "key_features": "折断茎叶流出橙黄色乳汁；黄色四瓣花",
+  "leaf": "互生，羽状全裂",
+  "flower": "黄色，四瓣",
+  "fruit": "细长蒴果",
+  "confusables": "毛茛（花5瓣、有光泽，无黄色乳汁）",
+  "caution": "NC State 评为高毒，可致肝损伤，乳汁刺激皮肤和眼睛",
+  "danger": "剧毒",
+  "phase": "P4",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:303589-2",
+   "https://plants.ces.ncsu.edu/plants/chelidonium-majus/"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P142",
+  "name_zh": "大花曼陀罗（木本曼陀罗）",
+  "name_sci": "Brugmansia suaveolens",
+  "family": "茄科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（巴伊亚南部至南里奥格兰德北部）",
+  "life_form": "灌木或小乔木",
+  "key_features": "巨大喇叭状花下垂（曼陀罗的花朝上）；夜间香气浓",
+  "leaf": "互生，大型椭圆形",
+  "flower": "白、黄或粉色长喇叭状花，下垂",
+  "fruit": "纺锤形浆果状蒴果，无刺",
+  "confusables": "曼陀罗（草本，花直立，果有刺）",
+  "caution": "NC State 将木本曼陀罗属评为高毒，称其为毒性最强的观赏植物之一",
+  "danger": "剧毒",
+  "phase": "P4",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77109576-1",
+   "https://plants.ces.ncsu.edu/plants/brugmansia/"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P143",
+  "name_zh": "石蒜（彼岸花）",
+  "name_sci": "Lycoris radiata",
+  "family": "石蒜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至日本中南部（含中国中部和南部）",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "秋季先花后叶：红色花瓣强烈反卷，雄蕊远伸出花外",
+  "leaf": "冬季长出，狭带形",
+  "flower": "红色，花被反卷皱缩",
+  "fruit": "通常不结实",
+  "confusables": "韭菜、野蒜（叶有葱蒜味）；忽地笑（花黄色）",
+  "caution": "NC State 评为低毒，但大量食用鳞茎可致呕吐、抽搐，甚至死亡",
+  "danger": "注意",
+  "phase": "P4",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60455959-2",
+   "https://plants.ces.ncsu.edu/plants/lycoris-radiata/"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P144",
+  "name_zh": "水仙",
+  "name_sci": "Narcissus tazetta",
+  "family": "石蒜科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "加那利群岛、地中海至巴基斯坦，中国东南部至日本",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "白色花瓣中间有黄色杯状副花冠；鳞茎像洋葱",
+  "leaf": "基生，扁平带状",
+  "flower": "白色，副花冠黄色，有香味",
+  "fruit": "蒴果",
+  "confusables": "洋葱、大蒜（有葱蒜味）；韭菜（叶有味）",
+  "caution": "NC State 对本种评为低毒，鳞茎毒性最强，大量误食可致抽搐和心律失常",
+  "danger": "注意",
+  "phase": "P4",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:66240-1",
+   "https://plants.ces.ncsu.edu/plants/narcissus-tazetta/"
+  ],
+  "notes": "中国水仙为亚种 subsp. chinensis，POWO 记其原产福建、浙江沿海和日本。"
+ },
+ {
+  "id": "P145",
+  "name_zh": "楝（苦楝）",
+  "name_sci": "Melia azedarach",
+  "family": "楝科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带亚洲至澳大利亚北部和东部（含中国）",
+  "life_form": "落叶乔木",
+  "key_features": "二至三回羽状复叶；淡紫色小花有香味；冬季黄色核果挂满枝头",
+  "leaf": "二至三回奇数羽状复叶",
+  "flower": "淡紫色五瓣小花，圆锥花序",
+  "fruit": "球形核果，熟时黄色",
+  "confusables": "香椿（一回羽状复叶，果为蒴果）",
+  "caution": "NC State 评为中等毒性",
+  "danger": "有毒",
+  "phase": "P4",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:578949-1",
+   "https://plants.ces.ncsu.edu/plants/melia-azedarach/"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P146",
+  "name_zh": "雷公藤",
+  "name_sci": "Tripterygium wilfordii",
+  "family": "卫矛科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至缅甸东北部、台湾",
+  "life_form": "藤状灌木",
+  "key_features": "小枝有4–6棱、密生锈色毛；果实有三片膜质翅",
+  "leaf": "互生，椭圆形，有锯齿",
+  "flower": "黄白色小花，圆锥花序",
+  "fruit": "三翅果",
+  "confusables": "昆明山海棠（POWO 已并入本种）",
+  "caution": "多篇综述指出其有效成分雷公藤甲素治疗窗窄、对肝肾等多器官有毒，不可自行用药",
+  "danger": "剧毒",
+  "phase": "P4",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:162908-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9449346",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8650721"
+  ],
+  "notes": "POWO 把 T. hypoglaucum（昆明山海棠）作为本种异名。"
+ },
+ {
+  "id": "P147",
+  "name_zh": "巨独活（大猪草）",
+  "name_sci": "Heracleum mantegazzianum",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "高加索",
+  "life_form": "二年生或多年生巨型草本",
+  "key_features": "高可达3–5米；茎粗、有紫斑和刚毛；白色复伞形花序直径可超过半米",
+  "leaf": "大型羽状深裂叶，宽可达1米以上",
+  "flower": "白色复伞形花序",
+  "fruit": "双悬果，扁平",
+  "confusables": "野胡萝卜、当归、毒参（均较矮小）",
+  "caution": "NC State 评为高毒：汁液会让皮肤对阳光敏感，造成严重灼伤和水疱，接触时需全身防护",
+  "danger": "剧毒",
+  "phase": "P4",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:843084-1",
+   "https://plants.ces.ncsu.edu/plants/heracleum-mantegazzianum/"
+  ],
+  "notes": "在欧洲和北美是入侵植物。"
+ },
+ {
+  "id": "P148",
+  "name_zh": "苏铁（铁树）",
+  "name_sci": "Cycas revoluta",
+  "family": "苏铁科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国福建、日本九州南部至台湾东部",
+  "life_form": "常绿木本（裸子植物）",
+  "key_features": "粗壮树干顶端丛生羽状大叶，小叶边缘向下反卷；雌株顶端有橙红色种子",
+  "leaf": "羽状复叶，小叶线形、坚硬，边缘反卷",
+  "flower": "雌雄异株，雄球花圆柱形，雌株为大孢子叶球",
+  "fruit": "橙红色种子",
+  "confusables": "棕榈类（叶掌状或羽状，无反卷小叶）",
+  "caution": "NC State 评为高毒，全株含苏铁苷，种子含量最高",
+  "danger": "剧毒",
+  "phase": "P4",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:328823-2",
+   "https://plants.ces.ncsu.edu/plants/cycas-revoluta/"
+  ],
+  "notes": "不是棕榈，是古老的裸子植物。"
+ },
+ {
+  "id": "P149",
+  "name_zh": "狼毒（瑞香狼毒）",
+  "name_sci": "Stellera chamaejasme",
+  "family": "瑞香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚南部至朝鲜半岛和喜马拉雅（含中国北部和西部）",
+  "life_form": "多年生草本",
+  "key_features": "丛生，花序头状，花蕾红色、开放后白色或黄色，远看红白相间",
+  "leaf": "互生，披针形，密集",
+  "flower": "头状花序，花冠筒细长",
+  "fruit": "小坚果",
+  "confusables": "草原上的其他红色野花",
+  "caution": "研究指出其毒性可使放牧牲畜急性中毒甚至死亡，常成片出现在退化草原",
+  "danger": "有毒",
+  "phase": "P4",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:832760-1",
+   "https://www.cambridge.org/core/product/C3CD8C7542E37CF9FD40D4B16461A001"
+  ],
+  "notes": "被视为草原退化的指示植物。"
+ },
+ {
+  "id": "P150",
+  "name_zh": "花叶万年青",
+  "name_sci": "Dieffenbachia seguine",
+  "family": "天南星科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "加勒比至热带南美洲",
+  "life_form": "常绿多年生草本",
+  "key_features": "茎粗、直立；大叶片上有白色或黄色斑块",
+  "leaf": "互生，椭圆形，常有斑纹",
+  "flower": "佛焰苞，室内很少开花",
+  "fruit": "浆果",
+  "confusables": "粗肋草（侧脉较少）；绿萝等室内观叶植物",
+  "caution": "NC State 评为高毒：汁液可使口腔和声带麻痹肿胀（英文名“哑巴甘蔗”），注意儿童和宠物",
+  "danger": "剧毒",
+  "phase": "P4",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:86911-1",
+   "https://plants.ces.ncsu.edu/plants/dieffenbachia-seguine/"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P151",
+  "name_zh": "南天竹",
+  "name_sci": "Nandina domestica",
+  "family": "小檗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部",
+  "life_form": "常绿灌木",
+  "key_features": "茎丛生不分枝像竹子；二至三回羽状复叶，冬季变红；红色小浆果成串",
+  "leaf": "二至三回羽状复叶",
+  "flower": "白色小花，圆锥花序",
+  "fruit": "红色球形浆果",
+  "confusables": "冬青（单叶）；火棘（有刺）",
+  "caution": "NC State 评为高毒：叶和浆果含氰化物，大量食用有毒，美国曾记录太平鸟因吃果中毒死亡",
+  "danger": "剧毒",
+  "phase": "P4",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:107544-1",
+   "https://plants.ces.ncsu.edu/plants/nandina-domestica/"
+  ],
+  "notes": "在美国东南部为入侵植物。"
+ },
+ {
+  "id": "P152",
+  "name_zh": "洋常春藤",
+  "name_sci": "Hedera helix",
+  "family": "五加科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲、地中海至伊朗",
+  "life_form": "常绿攀援藤本",
+  "key_features": "靠气生根攀爬墙面和树干；营养枝叶3–5裂，开花枝叶不裂；秋季开黄绿色花",
+  "leaf": "互生，掌状3–5浅裂或卵形",
+  "flower": "黄绿色小花，伞形花序",
+  "fruit": "蓝黑色浆果",
+  "confusables": "中华常春藤（叶较狭，原生中国）；爬山虎（有吸盘，秋叶变红）",
+  "caution": "NC State 评为中等毒性，叶和浆果对人有毒，汁液可致皮炎",
+  "danger": "有毒",
+  "phase": "P4",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90723-1",
+   "https://plants.ces.ncsu.edu/plants/hedera-helix/"
   ],
   "notes": ""
  }
