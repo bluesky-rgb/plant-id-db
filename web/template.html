@@ -49,9 +49,10 @@
   .tag.pending { background: #eee; color: #666; }
   .detail { display: none; margin-top: 10px; border-top: 1px dashed var(--line); padding-top: 10px; font-size: 14px; }
   .card.open .detail { display: block; }
-  .detail dl { display: grid; grid-template-columns: 64px 1fr; gap: 4px 10px; margin: 0; }
+  .detail dl { display: grid; grid-template-columns: 72px 1fr; gap: 4px 10px; margin: 0; }
   .detail dt { color: var(--muted); }
   .detail dd { margin: 0; }
+  .detail a { color: var(--green); }
   .empty { text-align: center; color: var(--muted); padding: 40px; }
   section.page { display: none; }
   section.page.on { display: block; }
@@ -115,7 +116,7 @@
     <table><thead><tr><th>阶段</th><th>目标</th><th>进度</th><th>状态</th></tr></thead><tbody id="road-body"></tbody></table>
   </section>
 </main>
-<footer>数据存放在 GitHub 仓库的 data/plants.json，由 scripts/build.py 校验后生成本页。条目标为“待核实”的内容尚未逐条对照权威资料。</footer>
+<footer>数据存放在 GitHub 仓库的 data/plants.json，由 scripts/build.py 校验后生成本页。“已核实”指学名、科和原产地已对照 POWO（英国皇家植物园邱园）核对，毒性说法另附来源。</footer>
 
 <script>
 const DATA = /*__DATA__*/null;
@@ -150,7 +151,7 @@ function match(p) {
 function card(p) {
   const rows = [["分布", p.distribution], ["生活型", p.life_form], ["叶", p.leaf], ["花", p.flower],
     ["果实", p.fruit], ["易混淆", p.confusables], ["注意", p.caution]];
-  if (p.sources && p.sources.length) rows.push(["来源", p.sources.join("；")]);
+  if (p.notes) rows.push(["核实备注", p.notes]);
   return `<div class="card" onclick="this.classList.toggle('open')">
     <h3><span>${esc(p.name_zh)}</span><span class="id">${esc(p.id)}</span></h3>
     <div class="sci">${esc(p.name_sci)}</div>
@@ -161,7 +162,8 @@ function card(p) {
       <span class="tag">${esc(phaseName[p.phase])}</span>
       <span class="tag ${p.status === "待核实" ? "pending" : ""}">${esc(p.status)}</span>
     </div>
-    <div class="detail"><dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join("")}</dl></div>
+    <div class="detail"><dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join("")}
+      ${p.sources && p.sources.length ? `<dt>来源</dt><dd>${p.sources.map((u, i) => `<a href="${esc(u)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${u.includes("powo") && i === 0 ? "POWO" : "资料" + i}</a>`).join("、")}</dd>` : ""}</dl></div>
   </div>`;
 }
 

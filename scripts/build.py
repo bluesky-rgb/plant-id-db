@@ -56,10 +56,11 @@ def validate(plants, roadmap):
 def write_csv(plants):
     with open(DATA / "plants.csv", "w", newline="", encoding="utf-8-sig") as f:
         w = csv.writer(f)
-        w.writerow([label for _, label in FIELDS] + ["来源"])
+        w.writerow([label for _, label in FIELDS] + ["来源", "核实备注"])
         for p in plants:
             row = ["、".join(p[k]) if isinstance(p[k], list) else p[k] for k, _ in FIELDS]
             row.append("；".join(p.get("sources", [])))
+            row.append(p.get("notes", ""))
             w.writerow(row)
 
 
