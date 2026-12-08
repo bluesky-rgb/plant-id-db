@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全球植物识别库</title>
+<style>
+  :root {
+    --bg: #f6f5ef; --card: #ffffff; --ink: #1f2a1f; --muted: #5f6b5f; --line: #e2e3d8;
+    --green: #2f6b3a; --green-soft: #e4efe1; --warn: #a15c00; --warn-soft: #fbefd9;
+    --bad: #a42828; --bad-soft: #f8e0dd;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 15px/1.65 -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; }
+  header { background: var(--green); color: #fff; padding: 28px 20px 0; }
+  .wrap { max-width: 1080px; margin: 0 auto; }
+  h1 { margin: 0; font-size: 26px; letter-spacing: 1px; }
+  .sub { opacity: .85; margin: 4px 0 18px; font-size: 14px; }
+  nav { display: flex; gap: 4px; }
+  nav button { background: none; border: 0; color: #fff; opacity: .75; padding: 10px 14px; font: inherit;
+    cursor: pointer; border-radius: 8px 8px 0 0; }
+  nav button.on { opacity: 1; background: var(--bg); color: var(--green); font-weight: 600; }
+  main { padding: 20px; }
+  .stats { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 10px 16px; }
+  .stat b { font-size: 22px; color: var(--green); margin-right: 4px; }
+  .tools { display: grid; gap: 10px; margin-bottom: 18px; }
+  input[type=search] { width: 100%; padding: 11px 14px; border: 1px solid var(--line); border-radius: 10px;
+    font: inherit; background: var(--card); }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .chips span.lbl { color: var(--muted); font-size: 13px; margin-right: 4px; min-width: 56px; }
+  .chip { border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 3px 12px;
+    font: inherit; font-size: 13px; cursor: pointer; color: var(--ink); }
+  .chip.on { background: var(--green); border-color: var(--green); color: #fff; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; cursor: pointer;
+    transition: box-shadow .15s; }
+  .card:hover { box-shadow: 0 2px 10px rgba(0,0,0,.07); }
+  .card h3 { margin: 0; font-size: 17px; display: flex; justify-content: space-between; gap: 8px; }
+  .card .id { color: var(--muted); font-weight: 400; font-size: 12px; }
+  .sci { font-style: italic; color: var(--muted); font-size: 13px; }
+  .meta { font-size: 12px; color: var(--muted); margin: 4px 0 8px; }
+  .key { margin: 0; }
+  .tags { margin-top: 8px; display: flex; gap: 6px; flex-wrap: wrap; }
+  .tag { font-size: 12px; border-radius: 6px; padding: 1px 8px; background: var(--green-soft); color: var(--green); }
+  .tag.注意 { background: var(--warn-soft); color: var(--warn); }
+  .tag.有毒, .tag.剧毒 { background: var(--bad-soft); color: var(--bad); font-weight: 600; }
+  .tag.pending { background: #eee; color: #666; }
+  .detail { display: none; margin-top: 10px; border-top: 1px dashed var(--line); padding-top: 10px; font-size: 14px; }
+  .card.open .detail { display: block; }
+  .detail dl { display: grid; grid-template-columns: 64px 1fr; gap: 4px 10px; margin: 0; }
+  .detail dt { color: var(--muted); }
+  .detail dd { margin: 0; }
+  .empty { text-align: center; color: var(--muted); padding: 40px; }
+  section.page { display: none; }
+  section.page.on { display: block; }
+  .steps { counter-reset: s; display: grid; gap: 12px; }
+  .step { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px 14px 56px; position: relative; }
+  .step::before { counter-increment: s; content: counter(s); position: absolute; left: 16px; top: 14px; width: 28px; height: 28px;
+    border-radius: 50%; background: var(--green); color: #fff; text-align: center; line-height: 28px; font-weight: 600; }
+  .step h3 { margin: 0 0 4px; font-size: 16px; }
+  .step p { margin: 0; color: #333; }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border-radius: 12px; overflow: hidden; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); font-size: 14px; vertical-align: top; }
+  th { background: var(--green-soft); color: var(--green); }
+  .bar { height: 6px; background: var(--line); border-radius: 3px; margin-top: 6px; min-width: 80px; }
+  .bar i { display: block; height: 100%; background: var(--green); border-radius: 3px; }
+  .st { font-size: 12px; padding: 1px 8px; border-radius: 6px; white-space: nowrap; }
+  .st.已完成 { background: var(--green-soft); color: var(--green); }
+  .st.进行中 { background: #e1ecfa; color: #1f5aa6; }
+  .st.待开始 { background: #eee; color: #666; }
+  ul.tasks { margin: 6px 0 0; padding-left: 0; list-style: none; font-size: 13px; color: var(--muted); }
+  footer { color: var(--muted); font-size: 12px; text-align: center; padding: 30px 20px; }
+  @media (max-width: 600px) { th:nth-child(2), td:nth-child(2) { display: none; } }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>全球植物识别库</h1>
+  <p class="sub">按阶段整理世界各地植物的识别特征：看叶、看花、看果，并分清容易混淆的相似种</p>
+  <nav>
+    <button data-page="lib" class="on">植物库</button>
+    <button data-page="how">识别方法</button>
+    <button data-page="road">进展与规划</button>
+  </nav>
+</div></header>
+
+<main class="wrap">
+  <section class="page on" id="lib">
+    <div class="stats" id="stats"></div>
+    <div class="tools">
+      <input type="search" id="q" placeholder="搜索中文名、学名、科或特征，比如“对生”“乳汁”“柏科”">
+      <div class="chips" id="f-cont"><span class="lbl">大洲</span></div>
+      <div class="chips" id="f-danger"><span class="lbl">危险程度</span></div>
+      <div class="chips" id="f-phase"><span class="lbl">阶段</span></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="page" id="how">
+    <div class="steps">
+      <div class="step"><h3>先看叶子</h3><p>形状（心形、针形、掌状）、边缘（全缘还是锯齿）、排列方式（对生、互生、轮生），以及是单叶还是复叶。这是最常用、全年都能看到的线索。</p></div>
+      <div class="step"><h3>看花和果实</h3><p>花瓣数、颜色、花序形状，果实是荚果、浆果、翅果还是球果。花果往往能直接把范围缩小到某一科。</p></div>
+      <div class="step"><h3>看茎和树皮</h3><p>草本还是木本，茎是圆的还是方的（方茎多见于唇形科），有没有刺，树皮光滑、开裂还是成条剥落。</p></div>
+      <div class="step"><h3>闻一闻、摸一摸</h3><p>揉碎叶子闻气味（樟树、桉树、薄荷都很好认），看有没有毛、有没有乳汁。不认识的植物不要尝，有些有剧毒，比如毒参。</p></div>
+      <div class="step"><h3>结合环境和季节</h3><p>水边、沙漠、林下还是高山；什么季节开花、落叶。生境能排除大量候选。</p></div>
+      <div class="step"><h3>对照易混淆种</h3><p>认出一个候选后，查一下它的“易混淆种”一栏，逐条核对区别特征再下结论。本库每种植物都记录了这一项。</p></div>
+      <div class="step"><h3>用工具交叉确认</h3><p>拍照识别（形色、花伴侣、iNaturalist、Google Lens）给出候选，再用植物志或 POWO 等权威资料核对。</p></div>
+    </div>
+  </section>
+
+  <section class="page" id="road">
+    <div class="stats" id="road-stats"></div>
+    <table><thead><tr><th>阶段</th><th>目标</th><th>进度</th><th>状态</th></tr></thead><tbody id="road-body"></tbody></table>
+  </section>
+</main>
+<footer>数据存放在 GitHub 仓库的 data/plants.json，由 scripts/build.py 校验后生成本页。条目标为“待核实”的内容尚未逐条对照权威资料。</footer>
+
+<script>
+const DATA = /*__DATA__*/null;
+const plants = DATA.plants, phases = DATA.roadmap.phases;
+const phaseName = Object.fromEntries(phases.map(p => [p.id, p.name.split("：")[0]]));
+const state = { q: "", cont: null, danger: null, phase: null };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function chips(id, key, values) {
+  const box = document.getElementById(id);
+  values.forEach(v => {
+    const b = document.createElement("button");
+    b.className = "chip"; b.textContent = key === "phase" ? phaseName[v] : v;
+    b.onclick = () => { state[key] = state[key] === v ? null : v;
+      box.querySelectorAll(".chip").forEach(c => c.classList.toggle("on", c === b && state[key] === v)); render(); };
+    box.appendChild(b);
+  });
+}
+chips("f-cont", "cont", ["亚洲", "欧洲", "非洲", "北美洲", "南美洲", "大洋洲"]);
+chips("f-danger", "danger", ["无", "注意", "有毒", "剧毒"]);
+chips("f-phase", "phase", [...new Set(plants.map(p => p.phase))]);
+document.getElementById("q").oninput = e => { state.q = e.target.value.trim().toLowerCase(); render(); };
+
+function match(p) {
+  if (state.cont && !p.continents.includes(state.cont)) return false;
+  if (state.danger && p.danger !== state.danger) return false;
+  if (state.phase && p.phase !== state.phase) return false;
+  if (!state.q) return true;
+  return Object.values(p).join(" ").toLowerCase().includes(state.q);
+}
+
+function card(p) {
+  const rows = [["分布", p.distribution], ["生活型", p.life_form], ["叶", p.leaf], ["花", p.flower],
+    ["果实", p.fruit], ["易混淆", p.confusables], ["注意", p.caution]];
+  if (p.sources && p.sources.length) rows.push(["来源", p.sources.join("；")]);
+  return `<div class="card" onclick="this.classList.toggle('open')">
+    <h3><span>${esc(p.name_zh)}</span><span class="id">${esc(p.id)}</span></h3>
+    <div class="sci">${esc(p.name_sci)}</div>
+    <div class="meta">${esc(p.family)} · ${esc(p.continents.join("、"))}</div>
+    <p class="key">${esc(p.key_features)}</p>
+    <div class="tags">
+      ${p.danger !== "无" ? `<span class="tag ${esc(p.danger)}">${esc(p.danger)}</span>` : ""}
+      <span class="tag">${esc(phaseName[p.phase])}</span>
+      <span class="tag ${p.status === "待核实" ? "pending" : ""}">${esc(p.status)}</span>
+    </div>
+    <div class="detail"><dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join("")}</dl></div>
+  </div>`;
+}
+
+function render() {
+  const list = plants.filter(match);
+  document.getElementById("grid").innerHTML = list.length ? list.map(card).join("")
+    : `<div class="empty">没有符合条件的植物</div>`;
+}
+
+const families = new Set(plants.map(p => p.family)).size;
+const toxic = plants.filter(p => ["有毒", "剧毒"].includes(p.danger)).length;
+const verified = plants.filter(p => p.status === "已核实").length;
+document.getElementById("stats").innerHTML =
+  `<div class="stat"><b>${plants.length}</b>种植物</div><div class="stat"><b>${families}</b>个科</div>` +
+  `<div class="stat"><b>${toxic}</b>种有毒</div><div class="stat"><b>${verified}</b>种已核实</div>`;
+
+const planned = phases.reduce((s, p) => s + (p.target || 0), 0);
+document.getElementById("road-stats").innerHTML =
+  `<div class="stat"><b>${plants.length}</b>/ ${planned} 种计划收录</div><div class="stat"><b>${phases.length}</b>个阶段</div>` +
+  `<div class="stat">更新于 ${esc(DATA.roadmap.updated)}</div>`;
+document.getElementById("road-body").innerHTML = phases.map(ph => {
+  const n = plants.filter(p => p.phase === ph.id).length;
+  const pct = ph.target ? Math.min(100, Math.round(n / ph.target * 100)) : null;
+  const tasks = ph.tasks.length ? `<ul class="tasks">${ph.tasks.map(([t, d]) => `<li>${d ? "✅" : "⬜"} ${esc(t)}</li>`).join("")}</ul>` : "";
+  return `<tr><td><b>${esc(ph.name)}</b>${tasks}</td><td>${esc(ph.goal)}</td>
+    <td>${ph.target ? `${n} / ${ph.target}<div class="bar"><i style="width:${pct}%"></i></div>` : "—"}</td>
+    <td><span class="st ${esc(ph.status)}">${esc(ph.status)}</span></td></tr>`;
+}).join("");
+
+document.querySelectorAll("nav button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("nav button").forEach(x => x.classList.toggle("on", x === b));
+  document.querySelectorAll("section.page").forEach(s => s.classList.toggle("on", s.id === b.dataset.page));
+});
+render();
+</script>
+</body>
+</html>

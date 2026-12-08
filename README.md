@@ -1,0 +1,35 @@
+# 全球植物识别库
+
+按阶段整理世界各地植物的识别特征：看叶、看花、看果，并分清容易混淆的相似种。范围不只中国，覆盖全球，一个阶段一个阶段地迭代补充。
+
+**网页是这个项目的核心展示方式：<https://bluesky-rgb.github.io/plant-id-db/>**
+
+所有数据最终都通过网页呈现；JSON 是数据源，CSV 由脚本生成，可以直接用表格软件打开。
+
+## 现状
+
+- 已收录：32 种（第1阶段“全球明星植物”，覆盖六大洲），目前全部标为“待核实”
+- 规划：共 9 个阶段、约 360 种，详见网页“进展与规划”或 `docs/roadmap.md`
+
+## 目录
+
+| 路径 | 内容 |
+| --- | --- |
+| `data/plants.json` | 植物档案（每种植物一条） |
+| `data/roadmap.json` | 阶段划分、目标数量和任务清单 |
+| `data/plants.csv` | 由脚本生成的表格版本 |
+| `web/template.html` | 网页模板 |
+| `site/index.html` | 由脚本生成的网页，部署到 GitHub Pages（不提交） |
+| `docs/data-standards.md` | 字段说明与核实规则 |
+| `docs/roadmap.md` | 进展与规划（脚本自动生成） |
+| `scripts/build.py` | 校验数据并生成网页、CSV 和规划文档 |
+
+## 更新数据
+
+1. 编辑 `data/plants.json`（新增条目时编号顺延，阶段填 `roadmap.json` 里的编号）
+2. 运行 `python3 scripts/build.py`，脚本会检查必填字段、编号、大洲、危险程度和来源
+3. 提交并推送到 `main`，GitHub Actions 会自动重新部署网页
+
+## 首次部署
+
+在仓库的 Settings → Pages 里，把 Source 设为 **GitHub Actions**。
