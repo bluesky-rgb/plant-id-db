@@ -8002,5 +8002,996 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:261684-1"
   ],
   "notes": ""
+ },
+ {
+  "id": "P323",
+  "name_zh": "龟背竹",
+  "name_sci": "Monstera deliciosa",
+  "family": "天南星科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（韦拉克鲁斯、瓦哈卡、恰帕斯）至危地马拉",
+  "life_form": "常绿攀援藤本",
+  "key_features": "成年叶羽状深裂并有椭圆形穿孔，像龟甲；茎上长出粗壮褐色气生根",
+  "leaf": "互生，心形大叶，成年后深裂兼穿孔，幼叶全缘",
+  "flower": "白色船形佛焰苞包着乳白色肉穗",
+  "fruit": "肉穗花序发育成绿色聚合浆果，熟透才可食",
+  "confusables": "麒麟叶 Epipremnum pinnatum（叶羽裂但少穿孔）；仙羽蔓绿绒（叶羽裂，无孔）；迷你龟背竹 Rhaphidophora tetrasperma（植株小）",
+  "caution": "NC State 评为低毒：含草酸钙，误食刺激口腔和消化道",
+  "danger": "注意",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:87478-1",
+   "https://plants.ces.ncsu.edu/plants/monstera-deliciosa/"
+  ],
+  "notes": "NC State 指出它虽被叫作“裂叶蔓绿绒”，却不是蔓绿绒属。"
+ },
+ {
+  "id": "P324",
+  "name_zh": "绿萝（黄金葛）",
+  "name_sci": "Epipremnum aureum",
+  "family": "天南星科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "POWO 原产地：社会群岛（莫雷阿岛）",
+  "life_form": "常绿攀援藤本",
+  "key_features": "心形叶有光泽，常带黄色或白色斑纹；叶柄有沟槽；新叶基部没有明显的托叶",
+  "leaf": "互生，心形，革质有光泽",
+  "flower": "室内极少开花",
+  "fruit": "浆果",
+  "confusables": "心叶蔓绿绒（叶柄无沟、新芽有托叶，叶更薄更软）；合果芋（幼叶箭形）",
+  "caution": "NC State 评为中毒：含草酸钙，误食可致口腔肿痛、流涎、呕吐",
+  "danger": "有毒",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:87014-1",
+   "https://plants.ces.ncsu.edu/plants/epipremnum-aureum/"
+  ],
+  "notes": "POWO 只把法属波利尼西亚的莫雷阿岛列为原产地，其他热带地区均为引种。"
+ },
+ {
+  "id": "P325",
+  "name_zh": "白鹤芋（白掌、和平百合）",
+  "name_sci": "Spathiphyllum wallisii",
+  "family": "天南星科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "哥伦比亚至委内瑞拉",
+  "life_form": "多年生常绿草本",
+  "key_features": "无茎，叶丛生；白色佛焰苞像一面小白旗，竖在长花葶上包着肉穗",
+  "leaf": "基生，长椭圆状披针形，深绿有光泽",
+  "flower": "白色佛焰苞，后转绿",
+  "fruit": "浆果",
+  "confusables": "马蹄莲（佛焰苞漏斗状、叶箭形）；红掌（佛焰苞红色、蜡质）",
+  "caution": "NC State（白鹤芋属）评为中毒：大量误食叶片有毒",
+  "danger": "有毒",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:89011-1",
+   "https://plants.ces.ncsu.edu/plants/spathiphyllum/"
+  ],
+  "notes": "毒性来源为属级资料。园艺商品多为杂交品种。"
+ },
+ {
+  "id": "P326",
+  "name_zh": "金钱树（雪铁芋、ZZ植物）",
+  "name_sci": "Zamioculcas zamiifolia",
+  "family": "天南星科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "肯尼亚至南非夸祖鲁-纳塔尔",
+  "life_form": "多年生常绿草本（块茎）",
+  "key_features": "地下有肥大块茎；羽状复叶从土中直立伸出，叶轴基部膨大，小叶厚而油亮",
+  "leaf": "羽状复叶，小叶6–8对，椭圆形，革质",
+  "flower": "佛焰苞贴地开放，不显眼",
+  "fruit": "浆果",
+  "confusables": "苏铁（小叶针状）；袖珍椰子（叶薄、无块茎）",
+  "caution": "NC State 评为中毒：含草酸钙，大量误食可致呕吐、腹泻，对猫狗毒性中等",
+  "danger": "有毒",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:89402-1",
+   "https://plants.ces.ncsu.edu/plants/zamioculcas-zamiifolia/"
+  ],
+  "notes": "本属只有这一种。"
+ },
+ {
+  "id": "P327",
+  "name_zh": "心叶蔓绿绒",
+  "name_sci": "Philodendron hederaceum",
+  "family": "天南星科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带美洲（含加勒比）",
+  "life_form": "常绿攀援藤本",
+  "key_features": "叶心形、柔软、先端渐尖；新芽外包一片明显的托叶（鞘），叶柄圆而无沟",
+  "leaf": "互生，心形，较薄",
+  "flower": "佛焰苞，室内罕见",
+  "fruit": "浆果",
+  "confusables": "绿萝（叶柄有沟、无明显托叶、叶更厚）",
+  "caution": "NC State 评为低毒：误食有毒，汁液可致接触性皮炎",
+  "danger": "注意",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:87797-1",
+   "https://plants.ces.ncsu.edu/plants/philodendron-hederaceum/"
+  ],
+  "notes": "NC State 给出的区分要点：看新芽是否有托叶、叶柄是否有沟。"
+ },
+ {
+  "id": "P328",
+  "name_zh": "粗肋草（亮丝草）",
+  "name_sci": "Aglaonema commutatum",
+  "family": "天南星科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "菲律宾、苏拉威西",
+  "life_form": "多年生常绿草本",
+  "key_features": "叶面有银灰色羽状斑纹；主侧脉只有5–8对，比花叶万年青少",
+  "leaf": "互生，长椭圆形，有银斑",
+  "flower": "绿白色佛焰苞",
+  "fruit": "浆果，熟时红色",
+  "confusables": "花叶万年青 Dieffenbachia（侧脉多于8对，常20对以上）；白鹤芋",
+  "caution": "NC State（广东万年青属）评为低毒：含草酸钙，误食或接触汁液可致刺激",
+  "danger": "注意",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:84050-1",
+   "https://plants.ces.ncsu.edu/plants/aglaonema/"
+  ],
+  "notes": "毒性来源为属级资料。按 NC State，数侧脉是区分它与花叶万年青的办法。"
+ },
+ {
+  "id": "P329",
+  "name_zh": "红掌（花烛）",
+  "name_sci": "Anthurium andraeanum",
+  "family": "天南星科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "哥伦比亚至厄瓜多尔",
+  "life_form": "附生多年生草本",
+  "key_features": "心形佛焰苞鲜红、蜡质有光泽、表面起皱，中间伸出一根直立肉穗",
+  "leaf": "基生，心形，革质，叶柄长",
+  "flower": "红、粉、白色心形佛焰苞，肉穗黄白",
+  "fruit": "浆果",
+  "confusables": "火鹤 A. scherzerianum（肉穗卷曲、叶长形）；白鹤芋（佛焰苞白色、非蜡质）",
+  "caution": "NC State 评为低毒：误食对人和宠物有毒",
+  "danger": "注意",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:84549-1",
+   "https://plants.ces.ncsu.edu/plants/anthurium-andraeanum/"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P330",
+  "name_zh": "合果芋（箭头藤）",
+  "name_sci": "Syngonium podophyllum",
+  "family": "天南星科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带美洲",
+  "life_form": "常绿攀援藤本",
+  "key_features": "幼叶箭头形、常有浅色叶脉斑；成年叶裂成3–5片掌状，茎有乳汁",
+  "leaf": "互生，幼叶箭形，老叶掌状分裂",
+  "flower": "佛焰苞，室内罕见",
+  "fruit": "聚合浆果",
+  "confusables": "绿萝（叶心形不分裂）；喜林芋（叶不呈箭形）",
+  "caution": "NC State 评为中毒：误食对人有毒，对猫狗马有害",
+  "danger": "有毒",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:89152-1",
+   "https://plants.ces.ncsu.edu/plants/syngonium-podophyllum/"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P331",
+  "name_zh": "虎尾兰（虎皮兰）",
+  "name_sci": "Dracaena trifasciata",
+  "family": "天门冬科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "尼日利亚南部至中西部热带非洲、坦桑尼亚",
+  "life_form": "多年生草本（根状茎）",
+  "key_features": "剑形厚叶从土中直立丛生，叶面有深浅相间的横向虎纹，常有黄边",
+  "leaf": "基生，剑形，肉质坚硬",
+  "flower": "绿白色小花，总状花序，夜间有香气",
+  "fruit": "浆果",
+  "confusables": "圆叶虎尾兰 D. angolensis（叶圆柱形）；鲨鱼鳍虎尾兰 D. masoniana（叶宽大）",
+  "caution": "NC State 评为低毒：误食有毒，对儿童和宠物有害",
+  "danger": "注意",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77164235-1",
+   "https://plants.ces.ncsu.edu/plants/dracaena-trifasciata/"
+  ],
+  "notes": "旧名 Sansevieria trifasciata，现按 POWO 并入龙血树属。"
+ },
+ {
+  "id": "P332",
+  "name_zh": "香龙血树（巴西木）",
+  "name_sci": "Dracaena fragrans",
+  "family": "天门冬科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "茎干粗直，顶端簇生宽带状叶，常有黄绿色纵纹；商品常截成木段再发芽",
+  "leaf": "簇生茎顶，宽带状，下垂",
+  "flower": "白色小花簇生，夜间极香",
+  "fruit": "橙红色浆果",
+  "confusables": "朱蕉（叶柄明显、常带红色）；龙血树 D. draco（叶灰绿坚硬）",
+  "caution": "NC State（龙血树属）指出误食对猫狗有毒",
+  "danger": "注意",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:534207-1",
+   "https://plants.ces.ncsu.edu/plants/dracaena/"
+  ],
+  "notes": "毒性来源为属级资料。俗称“巴西木”，但原产热带非洲。"
+ },
+ {
+  "id": "P333",
+  "name_zh": "吊兰",
+  "name_sci": "Chlorophytum comosum",
+  "family": "天门冬科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "西部热带非洲至喀麦隆、埃塞俄比亚至南非",
+  "life_form": "多年生常绿草本",
+  "key_features": "细长带状叶丛生，常有白边或白色中带；从叶丛中抽出长匍匐茎，茎节上长出小植株",
+  "leaf": "基生，线形至带状",
+  "flower": "白色星形小花，6瓣",
+  "fruit": "三棱形蒴果",
+  "confusables": "吊竹梅（叶卵形、紫色条纹）；沿阶草（无匍匐茎）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:532810-1"
+  ],
+  "notes": "POWO 属页（引自 Flora Zambesiaca）说明：常栽培的是叶有斑纹、花序节上长小苗的类型。"
+ },
+ {
+  "id": "P334",
+  "name_zh": "橡皮树（印度榕）",
+  "name_sci": "Ficus elastica",
+  "family": "桑科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中国云南西部和马来西亚西部",
+  "life_form": "常绿乔木",
+  "key_features": "大型厚革质叶油亮；新叶外包一片红色托叶鞘，展叶后脱落；折断流白色乳汁",
+  "leaf": "互生，椭圆形，厚革质，中脉凸起",
+  "flower": "隐头花序",
+  "fruit": "成对的小型隐花果",
+  "confusables": "琴叶榕（叶提琴形）；圆叶椒草（草本、无乳汁）",
+  "caution": "NC State（榕属）评为低毒：乳汁可致轻微皮肤刺激，日晒后更明显",
+  "danger": "注意",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60458499-2",
+   "https://plants.ces.ncsu.edu/plants/ficus/"
+  ],
+  "notes": "毒性来源为属级资料。"
+ },
+ {
+  "id": "P335",
+  "name_zh": "琴叶榕",
+  "name_sci": "Ficus lyrata",
+  "family": "桑科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "西部和中西部热带非洲",
+  "life_form": "常绿乔木（半附生）",
+  "key_features": "叶大而硬、上宽下窄呈提琴形，叶缘波状，叶脉明显凹陷",
+  "leaf": "互生，提琴形，厚革质",
+  "flower": "隐头花序",
+  "fruit": "球形隐花果，绿色带斑点",
+  "confusables": "橡皮树（叶椭圆、光滑）；垂叶榕（叶小）",
+  "caution": "NC State（榕属）评为低毒：乳汁可刺激皮肤",
+  "danger": "注意",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:853158-1",
+   "https://plants.ces.ncsu.edu/plants/ficus/"
+  ],
+  "notes": "毒性来源为属级资料。"
+ },
+ {
+  "id": "P336",
+  "name_zh": "垂叶榕",
+  "name_sci": "Ficus benjamina",
+  "family": "桑科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带亚洲至澳大利亚北部",
+  "life_form": "常绿乔木",
+  "key_features": "枝条下垂；叶小而薄、有光泽、先端尾尖；易因环境变化大量落叶",
+  "leaf": "互生，卵形，先端尾状渐尖",
+  "flower": "隐头花序",
+  "fruit": "成对的小型隐花果，熟时红黄",
+  "confusables": "细叶榕（叶先端钝、枝不下垂）；橡皮树",
+  "caution": "NC State（榕属）评为低毒：乳汁可刺激皮肤",
+  "danger": "注意",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:852486-1",
+   "https://plants.ces.ncsu.edu/plants/ficus/"
+  ],
+  "notes": "毒性来源为属级资料。"
+ },
+ {
+  "id": "P337",
+  "name_zh": "青苹果竹芋（圆叶竹芋）",
+  "name_sci": "Goeppertia orbifolia",
+  "family": "竹芋科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东部",
+  "life_form": "多年生常绿草本",
+  "key_features": "圆形大叶淡绿色，叶面有银绿相间的平行条纹；叶片夜间会向上合拢",
+  "leaf": "基生，圆形，有银色条纹",
+  "flower": "白色小花，室内罕见",
+  "fruit": "蒴果",
+  "confusables": "孔雀竹芋 G. makoyana（叶有深色斑块）；豹纹竹芋",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60461168-2"
+  ],
+  "notes": "旧名 Calathea orbifolia，现归 Goeppertia 属。"
+ },
+ {
+  "id": "P338",
+  "name_zh": "豹纹竹芋（祈祷草）",
+  "name_sci": "Maranta leuconeura",
+  "family": "竹芋科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西中部和东部",
+  "life_form": "多年生常绿草本",
+  "key_features": "叶面主脉两侧有深色斑块，常有红色或白色叶脉；夜间叶片竖起合拢，像双手祈祷",
+  "leaf": "互生，椭圆形，有斑块和彩色叶脉",
+  "flower": "白色或淡紫色小花",
+  "fruit": "蒴果",
+  "confusables": "青苹果竹芋（叶圆、条纹银色）；其他竹芋",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:797361-1"
+  ],
+  "notes": "竹芋科植物叶柄顶端有一个膨大的“叶枕”，可以调整叶片角度。"
+ },
+ {
+  "id": "P339",
+  "name_zh": "圆叶椒草（豆瓣绿）",
+  "name_sci": "Peperomia obtusifolia",
+  "family": "胡椒科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "佛罗里达至热带美洲",
+  "life_form": "多年生肉质草本",
+  "key_features": "叶厚肉质、倒卵形、先端钝圆，有光泽；开花时抽出细长的鼠尾状花穗",
+  "leaf": "互生，倒卵形，肉质",
+  "flower": "绿白色细长穗状花序",
+  "fruit": "极小的浆果",
+  "confusables": "橡皮树（木本、有乳汁）；镜面草（叶盾状圆形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:679269-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P340",
+  "name_zh": "镜面草（铜钱草、金钱草）",
+  "name_sci": "Pilea peperomioides",
+  "family": "荨麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国四川西南部、云南西部",
+  "life_form": "多年生草本",
+  "key_features": "圆形盾状叶，叶柄着生在叶片中央，像一根根撑起的小圆盘；常在根部长出小苗",
+  "leaf": "互生，圆形，盾状着生，肉质",
+  "flower": "细小花序",
+  "fruit": "瘦果",
+  "confusables": "天胡荽/铜钱草 Hydrocotyle（叶缘有圆齿、匍匐生长）；圆叶椒草",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:855664-1"
+  ],
+  "notes": "原产中国西南，POWO 列出的引种地只有比利时。"
+ },
+ {
+  "id": "P341",
+  "name_zh": "鹅掌藤（鹅掌柴、小叶鹅掌柴）",
+  "name_sci": "Heptapleurum arboricola",
+  "family": "五加科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "海南、台湾",
+  "life_form": "常绿蔓生灌木",
+  "key_features": "掌状复叶有7–9片小叶，像一把撑开的小伞；常带黄斑",
+  "leaf": "互生，掌状复叶，小叶倒卵形",
+  "flower": "红色小花，圆锥花序",
+  "fruit": "球形核果，由橙转黑",
+  "confusables": "澳洲鸭脚木 H. actinophyllum（植株大、小叶更多更长）；八角金盘（单叶掌裂）",
+  "caution": "NC State 评为低毒，但说明全株对猫狗有严重毒性",
+  "danger": "注意",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90845-1",
+   "https://plants.ces.ncsu.edu/plants/heptapleurum-arboricola/"
+  ],
+  "notes": "旧名 Schefflera arboricola。"
+ },
+ {
+  "id": "P342",
+  "name_zh": "蜘蛛抱蛋（一叶兰）",
+  "name_sci": "Aspidistra elatior",
+  "family": "天门冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本南部",
+  "life_form": "多年生常绿草本（根状茎）",
+  "key_features": "每片宽大叶从地下单独伸出、叶柄长；紫褐色花贴地开在土面上，不易发现",
+  "leaf": "基生，长椭圆形，革质，叶柄长",
+  "flower": "紫褐色钟形花，单生于地面",
+  "fruit": "浆果",
+  "confusables": "铃兰（植株小、花白色成串）；白鹤芋（有佛焰苞）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:531586-1"
+  ],
+  "notes": "POWO 只把日本南部列为原产地，把中国列为引种地。"
+ },
+ {
+  "id": "P343",
+  "name_zh": "吊竹梅（斑叶鸭跖草）",
+  "name_sci": "Tradescantia zebrina",
+  "family": "鸭跖草科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至哥伦比亚",
+  "life_form": "多年生匍匐草本",
+  "key_features": "叶面有两条银白色纵带和紫绿条纹，叶背紫红；茎节易生根",
+  "leaf": "互生，卵形，基部抱茎",
+  "flower": "粉紫色三瓣小花",
+  "fruit": "蒴果",
+  "confusables": "紫竹梅 T. pallida（全株紫色）；吊兰",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77369906-1"
+  ],
+  "notes": "POWO 列出的引种地遍及全球热带，不少地方已归化。"
+ },
+ {
+  "id": "P344",
+  "name_zh": "燕子掌（玉树、翡翠木）",
+  "name_sci": "Crassula ovata",
+  "family": "景天科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "莫桑比克东南部至南非东开普省",
+  "life_form": "多年生肉质灌木",
+  "key_features": "茎粗壮分枝，像小树；叶对生、肥厚、倒卵形，边缘常带红色",
+  "leaf": "对生，倒卵形，肉质，有光泽",
+  "flower": "白色或粉色星状小花",
+  "fruit": "蓇葖果",
+  "confusables": "长寿花（叶缘有圆齿）；落地生根",
+  "caution": "NC State（斑叶品种页）评为低毒：误食可致呕吐、精神沉郁、共济失调，对猫狗有害",
+  "danger": "注意",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:273350-1",
+   "https://plants.ces.ncsu.edu/plants/crassula-ovata-variegata/"
+  ],
+  "notes": "毒性来源为本种斑叶品种的页面。"
+ },
+ {
+  "id": "P345",
+  "name_zh": "月影（雪莲）",
+  "name_sci": "Echeveria elegans",
+  "family": "景天科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥东北部（至韦拉克鲁斯）",
+  "life_form": "多年生肉质草本",
+  "key_features": "叶排成紧密的莲座，灰蓝色带白粉，叶缘半透明；侧芽多，易成丛",
+  "leaf": "莲座状，倒卵形，肥厚带白粉",
+  "flower": "粉色带黄尖的钟形花，花序弯垂",
+  "fruit": "蓇葖果",
+  "confusables": "石莲花属 Graptopetalum（花星形张开）；长生草 Sempervivum（耐寒、叶尖有刺）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:86934-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P346",
+  "name_zh": "条纹十二卷（锦鸡尾）",
+  "name_sci": "Haworthiopsis attenuata",
+  "family": "阿福花科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省南部",
+  "life_form": "多年生肉质草本",
+  "key_features": "深绿色三角形硬叶排成莲座，叶面和叶背有一道道白色凸起横纹",
+  "leaf": "莲座状，三角状披针形，有白色疣点横纹",
+  "flower": "白色小管花，生于细长花葶",
+  "fruit": "蒴果",
+  "confusables": "芦荟幼株（叶软、多汁）；虎尾兰（叶大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77138002-1"
+  ],
+  "notes": "旧名 Haworthia attenuata。"
+ },
+ {
+  "id": "P347",
+  "name_zh": "长寿花（伽蓝菜）",
+  "name_sci": "Kalanchoe blossfeldiana",
+  "family": "景天科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马达加斯加东北部",
+  "life_form": "多年生肉质草本",
+  "key_features": "叶对生、肥厚、深绿有光泽，边缘有圆齿；冬春开一簇簇鲜艳小花",
+  "leaf": "对生，卵形，肉质，边缘圆齿",
+  "flower": "红、橙、黄、粉色4瓣小花，聚伞花序",
+  "fruit": "蓇葖果",
+  "confusables": "燕子掌（叶全缘）；落地生根（叶缘长小苗）",
+  "caution": "NC State（伽蓝菜属）评为中毒：误食可致恶心、呕吐、腹泻和心律异常",
+  "danger": "有毒",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:274279-1",
+   "https://plants.ces.ncsu.edu/plants/kalanchoe/"
+  ],
+  "notes": "毒性来源为属级资料。"
+ },
+ {
+  "id": "P348",
+  "name_zh": "蟹爪兰（圣诞仙人掌）",
+  "name_sci": "Schlumbergera truncata",
+  "family": "仙人掌科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东南部",
+  "life_form": "附生肉质植物",
+  "key_features": "扁平茎节一节节相连，边缘有尖锐齿突像蟹爪；冬季在节端开两侧对称的花",
+  "leaf": "无叶，茎节扁平",
+  "flower": "粉红、红、白色管状花，花瓣反卷",
+  "fruit": "浆果",
+  "confusables": "仙人指 S. × buckleyi（茎节边缘圆钝）；昙花（茎节大而长）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:229597-2"
+  ],
+  "notes": "POWO 指出园艺上的仙人指是本种与 S. russelliana 的人工杂交种。"
+ },
+ {
+  "id": "P349",
+  "name_zh": "翡翠珠（珍珠吊兰）",
+  "name_sci": "Curio rowleyanus",
+  "family": "菊科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南部非洲（POWO 属页；物种页待核实）",
+  "life_form": "多年生肉质藤本",
+  "key_features": "细茎下垂，上面串着豌豆大小的圆球形叶，每颗叶上有一道半透明“窗”",
+  "leaf": "互生，球形，肉质，有一条透明纹",
+  "flower": "白色头状花序，有肉桂香",
+  "fruit": "瘦果",
+  "confusables": "弦月 C. radicans（叶香蕉形）；爱之蔓（叶心形）",
+  "caution": "NC State 评为低毒：误食叶片可致呕吐、腹泻，汁液可致皮疹，含吡咯里西啶生物碱",
+  "danger": "注意",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:997618-1",
+   "https://plants.ces.ncsu.edu/plants/curio-rowleyanus/"
+  ],
+  "notes": "本阶段只检索到 POWO 属页（属下列为接受种），物种页分布待核实。旧名 Senecio rowleyanus。"
+ },
+ {
+  "id": "P350",
+  "name_zh": "爱之蔓（吊金钱）",
+  "name_sci": "Ceropegia woodii",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "津巴布韦至南非",
+  "life_form": "多年生攀援草本（块茎）",
+  "key_features": "细丝状茎下垂，叶对生、小心形，叶面有银灰色网纹；茎节上长出小珠芽",
+  "leaf": "对生，心形，肉质，有银斑",
+  "flower": "紫褐色灯笼状管花，顶端合拢",
+  "fruit": "细长蓇葖果",
+  "confusables": "翡翠珠（叶球形）；球兰（叶大、花成球）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:95848-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P351",
+  "name_zh": "酒瓶兰",
+  "name_sci": "Beaucarnea recurvata",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（瓦哈卡、普埃布拉、圣路易斯波托西、塔毛利帕斯、韦拉克鲁斯）",
+  "life_form": "常绿树状植物",
+  "key_features": "树干基部极度膨大如酒瓶，用来贮水；顶端簇生细长下垂的带状叶",
+  "leaf": "簇生茎顶，细长线形，下垂",
+  "flower": "乳白色小花，大型圆锥花序",
+  "fruit": "有翅蒴果",
+  "confusables": "龙血树（基部不膨大）；苏铁（羽状叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:531735-1"
+  ],
+  "notes": "旧名 Nolina recurvata。"
+ },
+ {
+  "id": "P352",
+  "name_zh": "蟆叶秋海棠（毛叶秋海棠）",
+  "name_sci": "Begonia rex",
+  "family": "秋海棠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "不丹南部至缅甸北部",
+  "life_form": "多年生草本（根状茎）",
+  "key_features": "叶片歪斜不对称，表面有银、红、紫等金属光泽斑纹，叶背和叶柄多毛",
+  "leaf": "基生，斜卵形，两侧不对称",
+  "flower": "粉白色单性小花",
+  "fruit": "有翅蒴果",
+  "confusables": "竹节秋海棠（茎直立成节）；彩叶草（叶对生、茎方形）",
+  "caution": "NC State（蟆叶秋海棠类）评为低毒：含草酸钙，根部最毒",
+  "danger": "注意",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:105573-1",
+   "https://plants.ces.ncsu.edu/plants/begonia-rex-types/"
+  ],
+  "notes": "秋海棠属的叶片基部常歪斜，是认属的快捷线索。"
+ },
+ {
+  "id": "P353",
+  "name_zh": "非洲紫罗兰（非洲堇）",
+  "name_sci": "Streptocarpus ionanthus",
+  "family": "苦苣苔科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "坦桑尼亚东部和西南部、肯尼亚",
+  "life_form": "多年生莲座状草本",
+  "key_features": "叶圆形肉质、密被绒毛，平铺成莲座；花紫、蓝、粉或白色，中间有黄色花药",
+  "leaf": "基生，卵圆形，被毛，叶柄长",
+  "flower": "5裂小花，簇生于短花葶",
+  "fruit": "蒴果",
+  "confusables": "真正的紫罗兰（十字花科）；堇菜（花有距）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77117375-1"
+  ],
+  "notes": "原学名 Saintpaulia ionantha，POWO 已把它并入海角苣苔属 Streptocarpus。"
+ },
+ {
+  "id": "P354",
+  "name_zh": "仙客来",
+  "name_sci": "Cyclamen persicum",
+  "family": "报春花科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "阿尔及利亚至东地中海（希腊、土耳其、塞浦路斯、黎巴嫩、以色列等）",
+  "life_form": "多年生草本（块茎）",
+  "key_features": "扁圆块茎上长出心形叶，叶面有银色斑纹；花瓣向上翻卷，像兔耳",
+  "leaf": "基生，心形，有银色斑纹",
+  "flower": "花瓣5片强烈反卷，粉、红、白色",
+  "fruit": "蒴果，花梗常卷曲下垂",
+  "confusables": "其他仙客来（花小）；报春花（花瓣不反卷）",
+  "caution": "NC State 评为低毒：块茎有毒，生食可致严重腹泻甚至死亡",
+  "danger": "注意",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:700765-1",
+   "https://plants.ces.ncsu.edu/plants/cyclamen-persicum/"
+  ],
+  "notes": "种加词意为“波斯的”，但 POWO 的原产地不包括伊朗。"
+ },
+ {
+  "id": "P355",
+  "name_zh": "球兰",
+  "name_sci": "Hoya carnosa",
+  "family": "夹竹桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至老挝、日本九州南部至台湾",
+  "life_form": "常绿攀援藤本",
+  "key_features": "叶厚肉质、对生；花多数聚成球形伞形花序，花冠蜡质星形、中心有红色副花冠，有蜜露",
+  "leaf": "对生，卵形，肉质",
+  "flower": "白色或粉色蜡质星形花，伞形花序",
+  "fruit": "细长蓇葖果",
+  "confusables": "爱之蔓（叶小、花灯笼状）；绿萝（叶心形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:107308-3"
+  ],
+  "notes": "POWO 引东非植物志说明它的花香浓、会滴下大量花蜜。"
+ },
+ {
+  "id": "P356",
+  "name_zh": "高大肾蕨（波士顿蕨）",
+  "name_sci": "Nephrolepis exaltata",
+  "family": "水龙骨科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带美洲（含佛罗里达、得州）、夏威夷",
+  "life_form": "多年生蕨类",
+  "key_features": "一回羽状长叶下垂如喷泉，羽片两列密生；有细长匍匐茎",
+  "leaf": "一回羽状，长可达1米",
+  "flower": "无花，以孢子繁殖",
+  "fruit": "孢子囊群生于羽片边缘附近",
+  "confusables": "肾蕨 N. cordifolia（有块茎、叶较直立）；铁线蕨",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17160830-1"
+  ],
+  "notes": "园艺上的“波士顿蕨”被 POWO 并入本种原亚种。"
+ },
+ {
+  "id": "P357",
+  "name_zh": "鸟巢蕨（巢蕨）",
+  "name_sci": "Asplenium nidus",
+  "family": "铁角蕨科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "马来群岛至昆士兰北部和东北部",
+  "life_form": "附生蕨类",
+  "key_features": "宽大不分裂的带状叶围成漏斗状，中心像鸟巢，可积聚落叶",
+  "leaf": "单叶，带状披针形，全缘，中脉黑褐",
+  "flower": "无花，以孢子繁殖",
+  "fruit": "线形孢子囊群沿侧脉排列",
+  "confusables": "台湾山苏花 A. antiquum（东亚种）；虎尾兰（叶直立、无孢子）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17048040-1"
+  ],
+  "notes": "POWO 显示，东亚的山苏花 A. antiquum 曾被部分文献记作本种。"
+ },
+ {
+  "id": "P358",
+  "name_zh": "二歧鹿角蕨",
+  "name_sci": "Platycerium bifurcatum",
+  "family": "水龙骨科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部、豪勋爵岛、新喀里多尼亚",
+  "life_form": "附生蕨类",
+  "key_features": "两种叶：圆盾形的“营养叶”贴着树干包住根部，后转褐；绿色“能育叶”向外下垂、多次二叉分枝像鹿角",
+  "leaf": "两型叶：盾状营养叶和二叉分裂的能育叶",
+  "flower": "无花，以孢子繁殖",
+  "fruit": "孢子囊群生于能育叶裂片末端背面",
+  "confusables": "其他鹿角蕨（分裂方式不同）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17177460-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P359",
+  "name_zh": "袖珍椰子（玲珑椰子）",
+  "name_sci": "Chamaedorea elegans",
+  "family": "棕榈科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至洪都拉斯",
+  "life_form": "常绿灌木（棕榈）",
+  "key_features": "单干细矮；羽状叶细柔，小叶对生；花序从叶下抽出，小花橙黄，果熟时黑色",
+  "leaf": "羽状复叶，小叶12–20对",
+  "flower": "雌雄异株，黄色小花，分枝花序",
+  "fruit": "黑色小核果",
+  "confusables": "散尾葵（丛生、叶柄黄色）；棕竹（掌状叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:54865-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P360",
+  "name_zh": "散尾葵",
+  "name_sci": "Chrysalidocarpus lutescens",
+  "family": "棕榈科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马达加斯加东部",
+  "life_form": "常绿丛生灌木或小乔木（棕榈）",
+  "key_features": "多干丛生，茎有环纹像竹子；叶柄和叶鞘金黄色，羽状叶弯垂",
+  "leaf": "羽状复叶，小叶40–60对",
+  "flower": "黄白色小花，圆锥花序",
+  "fruit": "核果",
+  "confusables": "袖珍椰子（单干矮小）；棕竹（掌状叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P9",
+  "status": "待核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:665962-1",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:985360-1"
+  ],
+  "notes": "园艺上常用旧名 Dypsis lutescens，POWO 现接受名为 Chrysalidocarpus lutescens。"
+ },
+ {
+  "id": "P361",
+  "name_zh": "棕竹",
+  "name_sci": "Rhapis excelsa",
+  "family": "棕榈科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国广东至越南中北部",
+  "life_form": "常绿丛生灌木（棕榈）",
+  "key_features": "多干丛生，茎细如竹、包着褐色纤维状叶鞘；叶掌状深裂成5–10片宽裂片",
+  "leaf": "掌状深裂，裂片宽线形",
+  "flower": "雌雄异株，淡黄色小花",
+  "fruit": "球形浆果",
+  "confusables": "矮棕竹 R. humilis（裂片更多更窄）；袖珍椰子（羽状叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:669577-1"
+  ],
+  "notes": "POWO 把日本和琉球列为引种地。"
+ },
+ {
+  "id": "P362",
+  "name_zh": "瓜栗（发财树、马拉巴栗）",
+  "name_sci": "Pachira aquatica",
+  "family": "锦葵科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至南美热带",
+  "life_form": "常绿乔木",
+  "key_features": "掌状复叶有5–9片小叶；花瓣细长反卷、中间是一大团长雄蕊；室内盆栽常把几根树干编成辫子",
+  "leaf": "互生，掌状复叶，小叶长椭圆形",
+  "flower": "白色或淡黄色花瓣，雄蕊数百枚，顶端红色",
+  "fruit": "木质大蒴果，种子可食",
+  "confusables": "鹅掌藤（小叶较小、无编辫树干）；木棉（花红色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P9",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:179762-2"
+  ],
+  "notes": ""
  }
 ]
