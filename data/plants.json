@@ -4788,5 +4788,1024 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:829954-1"
   ],
   "notes": "常用旧名 Camellia chrysantha（金花茶），POWO 已作为本种异名。"
+ },
+ {
+  "id": "P193",
+  "name_zh": "欧洲水青冈（欧洲山毛榉）",
+  "name_sci": "Fagus sylvatica",
+  "family": "壳斗科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲",
+  "life_form": "落叶乔木",
+  "key_features": "树皮光滑、银灰色，像大象皮；叶缘有柔毛，枯叶冬季常挂在枝上不落",
+  "leaf": "互生，卵形，全缘或微波状，侧脉直而平行",
+  "flower": "雄花头状下垂，雌花成对",
+  "fruit": "三棱形坚果，2枚包在有软刺的壳斗中",
+  "confusables": "鹅耳枥（叶缘有重锯齿）；紫叶山毛榉是其变异品种",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:305836-2"
+  ],
+  "notes": "POWO 把爱尔兰列为引种地。"
+ },
+ {
+  "id": "P194",
+  "name_zh": "夏栎（英国栎）",
+  "name_sci": "Quercus robur",
+  "family": "壳斗科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至伊朗",
+  "life_form": "落叶大乔木",
+  "key_features": "叶片羽状深裂成圆钝的波状裂片，叶柄极短、叶基有两片小耳；橡子有长柄",
+  "leaf": "互生，倒卵形，5–7对圆裂",
+  "flower": "柔荑花序",
+  "fruit": "长卵形橡子，果柄长2–8厘米",
+  "confusables": "无梗栎（橡子几乎无柄，叶柄较长）；红栎（裂片尖，原产北美）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:304293-2"
+  ],
+  "notes": "英国的象征树种，可活千年以上。"
+ },
+ {
+  "id": "P195",
+  "name_zh": "垂枝桦（欧洲白桦）",
+  "name_sci": "Betula pendula",
+  "family": "桦木科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "北美洲"
+  ],
+  "distribution": "欧亚温带、非洲西北部、阿拉斯加至加拿大",
+  "life_form": "落叶乔木",
+  "key_features": "树皮白色、成纸状剥落，基部有黑色菱形裂纹；细枝下垂",
+  "leaf": "互生，三角状菱形，重锯齿",
+  "flower": "雌雄同株，柔荑花序",
+  "fruit": "小坚果有膜质翅",
+  "confusables": "毛桦（枝不下垂、有毛）；白杨（树皮无纸状剥落）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295174-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P196",
+  "name_zh": "欧洲云杉",
+  "name_sci": "Picea abies",
+  "family": "松科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲",
+  "life_form": "常绿乔木",
+  "key_features": "塔形树冠，侧枝下垂；针叶四棱形、单生，着生在木钉状叶枕上；球果下垂、很长",
+  "leaf": "四棱状条形，螺旋排列",
+  "flower": "雌雄同株",
+  "fruit": "下垂长圆柱形球果，长10–18厘米",
+  "confusables": "冷杉（球果直立，叶扁平，背面有白带）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262609-1"
+  ],
+  "notes": "欧洲传统圣诞树。"
+ },
+ {
+  "id": "P197",
+  "name_zh": "欧洲赤松",
+  "name_sci": "Pinus sylvestris",
+  "family": "松科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至俄罗斯远东和高加索（含中国东北、内蒙古）",
+  "life_form": "常绿乔木",
+  "key_features": "树干上部树皮橙红色、薄片剥落；针叶2针一束、常扭曲、蓝绿色",
+  "leaf": "2针一束，长3–7厘米",
+  "flower": "雌雄同株",
+  "fruit": "卵圆锥形小球果",
+  "confusables": "油松（针叶较长、树皮不呈橙红）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263353-1"
+  ],
+  "notes": "中国东北的樟子松为其变种 var. mongholica。"
+ },
+ {
+  "id": "P198",
+  "name_zh": "欧洲七叶树（马栗）",
+  "name_sci": "Aesculus hippocastanum",
+  "family": "无患子科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "POWO 原产地：巴尔干中部至土耳其",
+  "life_form": "落叶乔木",
+  "key_features": "掌状复叶有5–7片无柄小叶；白花有黄红斑，圆锥花序直立；果壳有刺",
+  "leaf": "对生，掌状复叶，小叶倒卵形",
+  "flower": "白色带红黄斑，花序如塔",
+  "fruit": "球形蒴果，有软刺，内有光亮栗褐色种子",
+  "confusables": "欧洲栗（单叶，壳斗刺密而尖，可食）——马栗不能吃",
+  "caution": "NC State 评为高毒，可能致命：种子以及用叶和嫩芽泡的茶有毒，毒素为七叶苷和七叶皂苷",
+  "danger": "剧毒",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:781594-1",
+   "https://plants.ces.ncsu.edu/plants/aesculus-hippocastanum/"
+  ],
+  "notes": "POWO 把法国、德国、英国等西欧国家列为引种地；常见的欧洲行道树其实原生于巴尔干。"
+ },
+ {
+  "id": "P199",
+  "name_zh": "心叶椴（小叶椴）",
+  "name_sci": "Tilia cordata",
+  "family": "锦葵科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚中部和伊朗北部",
+  "life_form": "落叶乔木",
+  "key_features": "叶心形、背面脉腋有锈色簇毛；花序柄与一片舌状苞片合生",
+  "leaf": "互生，心形，叶基偏斜",
+  "flower": "黄白色小花，香气浓",
+  "fruit": "球形小坚果，连同苞片一起随风飘落",
+  "confusables": "阔叶椴（叶较大、背面毛白色）",
+  "caution": "椴花茶常见",
+  "danger": "无",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:835277-1"
+  ],
+  "notes": "POWO 把椴属归入广义锦葵科。"
+ },
+ {
+  "id": "P200",
+  "name_zh": "欧洲花楸",
+  "name_sci": "Sorbus aucuparia",
+  "family": "蔷薇科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至伊朗，俄罗斯远东至中国北部和朝鲜半岛",
+  "life_form": "落叶小乔木",
+  "key_features": "奇数羽状复叶；秋季成串橙红色小果，非常醒目",
+  "leaf": "互生，羽状复叶，小叶9–15片，有锯齿",
+  "flower": "白色小花，复伞房花序",
+  "fruit": "球形梨果，橙红色",
+  "confusables": "接骨木（叶对生，果黑色）；火棘（有刺）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:741641-1"
+  ],
+  "notes": "中国北方的百花花楸被 POWO 并入本种（亚种 pohuashanensis）。"
+ },
+ {
+  "id": "P201",
+  "name_zh": "欧亚槭（假悬铃木）",
+  "name_sci": "Acer pseudoplatanus",
+  "family": "无患子科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲至高加索西部",
+  "life_form": "落叶大乔木",
+  "key_features": "叶掌状5裂，形似悬铃木叶，但叶对生；翅果两翅夹角近直角",
+  "leaf": "对生，掌状5裂，有粗锯齿",
+  "flower": "黄绿色小花，下垂圆锥花序",
+  "fruit": "双翅果",
+  "confusables": "悬铃木（叶互生，球状果序）；挪威槭（叶缘尖齿，有白色乳汁）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:781462-1"
+  ],
+  "notes": "POWO 把英国列为引种地，在当地常被视为入侵树种。"
+ },
+ {
+  "id": "P202",
+  "name_zh": "欧洲冬青（圣诞冬青）",
+  "name_sci": "Ilex aquifolium",
+  "family": "冬青科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "欧洲、非洲西北部",
+  "life_form": "常绿灌木或乔木",
+  "key_features": "叶厚革质有光泽，叶缘有硬刺齿（高处老枝叶常全缘）；冬季红果",
+  "leaf": "互生，卵形，边缘波状有刺",
+  "flower": "白色小花，雌雄异株",
+  "fruit": "红色球形核果",
+  "confusables": "枸骨（叶近方形、刺少，原产中国）；十大功劳（复叶）",
+  "caution": "NC State 评为低毒：叶和果毒性低，大量误食可致呕吐腹泻，儿童尤须注意",
+  "danger": "注意",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:83051-1",
+   "https://plants.ces.ncsu.edu/plants/ilex-aquifolium/"
+  ],
+  "notes": "瑞典已灭绝。"
+ },
+ {
+  "id": "P203",
+  "name_zh": "欧洲栗（甜栗）",
+  "name_sci": "Castanea sativa",
+  "family": "壳斗科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "POWO 原产地：巴尔干半岛至伊朗北部",
+  "life_form": "落叶大乔木",
+  "key_features": "叶长披针形、边缘有尖锯齿；壳斗密生长刺，内含2–3枚可食栗子",
+  "leaf": "互生，长椭圆状披针形，锯齿芒状",
+  "flower": "柔荑花序直立",
+  "fruit": "刺苞包被坚果",
+  "confusables": "欧洲七叶树（掌状复叶，种子有毒）",
+  "caution": "可食用（需煮熟）",
+  "danger": "无",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295349-1"
+  ],
+  "notes": "POWO 把法国、意大利、西班牙、英国等地列为引种地，多为罗马时代传入。"
+ },
+ {
+  "id": "P204",
+  "name_zh": "欧洲落叶松",
+  "name_sci": "Larix decidua",
+  "family": "松科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "阿尔卑斯山、苏台德山脉、喀尔巴阡山",
+  "life_form": "落叶乔木",
+  "key_features": "针叶在短枝上簇生，秋季变金黄后脱落；球果直立",
+  "leaf": "短枝上簇生30–40枚",
+  "flower": "雌球花红色",
+  "fruit": "卵形小球果，宿存",
+  "confusables": "云杉、冷杉（常绿）；金钱松（叶簇更大、平展）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262420-1"
+  ],
+  "notes": "欧洲唯一的原生落叶松。"
+ },
+ {
+  "id": "P205",
+  "name_zh": "西洋接骨木（黑接骨木）",
+  "name_sci": "Sambucus nigra",
+  "family": "荚蒾科（五福花科）",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "亚速尔群岛、欧洲至伊朗西部",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "奇数羽状复叶揉碎有异味；奶油色平顶花序；果熟时紫黑色下垂",
+  "leaf": "对生，羽状复叶，小叶5–7片",
+  "flower": "白色小花，平顶聚伞花序",
+  "fruit": "紫黑色浆果状核果",
+  "confusables": "接骨木（中国种，果红色）；毒参、大猪草（伞形科，草本，花序相似）",
+  "caution": "NC State 评为中等毒性：可致恶心、呕吐、腹泻；生果、叶、茎不可食，加工前须充分煮熟",
+  "danger": "有毒",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30122169-2",
+   "https://plants.ces.ncsu.edu/plants/sambucus-nigra/"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P206",
+  "name_zh": "欧洲榛",
+  "name_sci": "Corylus avellana",
+  "family": "桦木科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至高加索",
+  "life_form": "落叶灌木",
+  "key_features": "早春先叶开花，雄花序黄色柔荑下垂如流苏；坚果包在叶状总苞中",
+  "leaf": "互生，近圆形，重锯齿，有毛",
+  "flower": "雄花柔荑，雌花芽状、仅露红色柱头",
+  "fruit": "球形坚果（榛子）",
+  "confusables": "平榛（中国北方，叶先端截形）",
+  "caution": "可食用",
+  "danger": "无",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295446-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P207",
+  "name_zh": "白果槲寄生（欧洲槲寄生）",
+  "name_sci": "Viscum album",
+  "family": "檀香科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至黎巴嫩和尼泊尔、阿尔及利亚东北部",
+  "life_form": "半寄生常绿小灌木",
+  "key_features": "寄生在树枝上形成球形绿色团丛；枝二叉分枝；白色黏性浆果",
+  "leaf": "对生，厚革质，倒披针形",
+  "flower": "小，黄绿色",
+  "fruit": "白色半透明黏质浆果",
+  "confusables": "槲寄生（中国北方种，果黄或橙）",
+  "caution": "未查到本种的 NC State 评级；美国常拿来替代本种做圣诞装饰的美洲槲寄生（另一属）被评为中等毒性、果肉有毒。不要让儿童或宠物误食浆果",
+  "danger": "注意",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:300881-2",
+   "https://plants.ces.ncsu.edu/plants/phoradendron-leucarpum/"
+  ],
+  "notes": "毒性来源为同科不同属的美洲槲寄生，仅作提醒。"
+ },
+ {
+  "id": "P208",
+  "name_zh": "栓皮栎（欧洲栓皮栎）",
+  "name_sci": "Quercus suber",
+  "family": "壳斗科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "地中海西部和中部",
+  "life_form": "常绿乔木",
+  "key_features": "树皮极厚、海绵状，可剥下做软木塞，剥皮后树干呈红褐色",
+  "leaf": "互生，卵形，边缘有刺齿，背面灰白有毛",
+  "flower": "柔荑花序",
+  "fruit": "橡子",
+  "confusables": "圣栎（树皮不呈厚软木）；中国栓皮栎 Q. variabilis（落叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:296785-1"
+  ],
+  "notes": "葡萄酒软木塞的来源。"
+ },
+ {
+  "id": "P209",
+  "name_zh": "圣栎（冬青栎）",
+  "name_sci": "Quercus ilex",
+  "family": "壳斗科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲中南部至地中海",
+  "life_form": "常绿乔木",
+  "key_features": "叶深绿、背面灰白有毛，幼树叶缘有刺齿像冬青，老树叶常全缘",
+  "leaf": "互生，卵状披针形，革质",
+  "flower": "柔荑花序",
+  "fruit": "橡子",
+  "confusables": "冬青（叶无毛、果红色）；栓皮栎（树皮厚软木）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:296290-1"
+  ],
+  "notes": "POWO 把英国、爱尔兰列为引种地。"
+ },
+ {
+  "id": "P210",
+  "name_zh": "地中海柏木（意大利柏木）",
+  "name_sci": "Cupressus sempervirens",
+  "family": "柏科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "POWO 原产地：地中海东部至伊朗（塞浦路斯、克里特、土耳其、黎巴嫩、利比亚等）",
+  "life_form": "常绿乔木",
+  "key_features": "常见栽培型树冠极窄、像绿色火焰或铅笔，托斯卡纳风光标志",
+  "leaf": "鳞形叶，紧贴小枝",
+  "flower": "雌雄同株",
+  "fruit": "球形球果，木质",
+  "confusables": "侧柏（小枝扁平排成一平面）；龙柏",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:261974-1"
+  ],
+  "notes": "POWO 把意大利、法国、西班牙列为引种地；“意大利柏木”其实原产地中海东部。"
+ },
+ {
+  "id": "P211",
+  "name_zh": "意大利石松（伞松）",
+  "name_sci": "Pinus pinea",
+  "family": "松科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "南欧至黎巴嫩",
+  "life_form": "常绿乔木",
+  "key_features": "成年树冠扁平如伞；树皮红褐色深裂；松子大",
+  "leaf": "2针一束，长10–20厘米",
+  "flower": "雌雄同株",
+  "fruit": "大型卵球形球果，种子可食",
+  "confusables": "阿勒颇松（树冠不规则，球果小）",
+  "caution": "可食用（松子）",
+  "danger": "无",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263221-1"
+  ],
+  "notes": "罗马城市景观的代表树。"
+ },
+ {
+  "id": "P212",
+  "name_zh": "黎巴嫩雪松",
+  "name_sci": "Cedrus libani",
+  "family": "松科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其南部至黎巴嫩",
+  "life_form": "常绿大乔木",
+  "key_features": "老树树冠层层平展如台阶；针叶在短枝上簇生；球果直立桶形",
+  "leaf": "针叶簇生，长1–3厘米",
+  "flower": "雌雄同株",
+  "fruit": "直立桶形球果，成熟时种鳞散落",
+  "confusables": "雪松（喜马拉雅，枝梢下垂）；北非雪松（叶蓝灰）",
+  "caution": "野生种被 IUCN 列为易危",
+  "danger": "无",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:676705-1"
+  ],
+  "notes": "黎巴嫩国旗图案。"
+ },
+ {
+  "id": "P213",
+  "name_zh": "月桂",
+  "name_sci": "Laurus nobilis",
+  "family": "樟科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "地中海",
+  "life_form": "常绿乔木或灌木",
+  "key_features": "叶革质、边缘微波状，揉碎有香气，即厨房里的“香叶”",
+  "leaf": "互生，长椭圆形，革质",
+  "flower": "黄白色小花，雌雄异株",
+  "fruit": "黑色卵形浆果",
+  "confusables": "桂樱（Prunus laurocerasus，叶大有光泽，揉碎有杏仁味）——NC State 评为高毒，不能当香叶用；夹竹桃（叶3片轮生）",
+  "caution": "可作香料",
+  "danger": "无",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:465049-1",
+   "https://plants.ces.ncsu.edu/plants/prunus-laurocerasus/"
+  ],
+  "notes": "英文 laurel 常指多种植物，采叶前要确认是月桂。"
+ },
+ {
+  "id": "P214",
+  "name_zh": "迷迭香",
+  "name_sci": "Salvia rosmarinus",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "地中海",
+  "life_form": "常绿灌木",
+  "key_features": "叶针状、边缘反卷，正面深绿、背面白；揉碎有浓烈松脂香",
+  "leaf": "对生，线形，革质",
+  "flower": "淡蓝紫色二唇形花",
+  "fruit": "小坚果",
+  "confusables": "薰衣草（叶灰绿较宽，花穗长）",
+  "caution": "可作香料",
+  "danger": "无",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:457138-1"
+  ],
+  "notes": "原学名 Rosmarinus officinalis，POWO 已并入鼠尾草属。"
+ },
+ {
+  "id": "P215",
+  "name_zh": "香桃木（爱神木）",
+  "name_sci": "Myrtus communis",
+  "family": "桃金娘科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚至巴基斯坦",
+  "life_form": "常绿灌木",
+  "key_features": "叶对生、有透明油点，揉碎芳香；白花雄蕊多而突出",
+  "leaf": "对生，卵状披针形，有油点",
+  "flower": "白色，雄蕊多数如绒球",
+  "fruit": "蓝黑色浆果",
+  "confusables": "黄杨（叶无香味、无油点）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:599719-1"
+  ],
+  "notes": "地中海唯一原生的桃金娘科植物。"
+ },
+ {
+  "id": "P216",
+  "name_zh": "草莓树（洋杨梅）",
+  "name_sci": "Arbutus unedo",
+  "family": "杜鹃花科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "地中海",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "秋冬同时开白色壶形花并挂着去年的红色疣状果；树皮红褐色",
+  "leaf": "互生，椭圆形，有锯齿",
+  "flower": "白色或淡粉色坛状花",
+  "fruit": "球形浆果，表面有疣突，熟时红色",
+  "confusables": "杨梅（果实结构不同，雌雄异株）；荔枝",
+  "caution": "果可食，但口感平淡",
+  "danger": "无",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:326526-1"
+  ],
+  "notes": "POWO 把爱尔兰列为引种地。"
+ },
+ {
+  "id": "P217",
+  "name_zh": "无花果",
+  "name_sci": "Ficus carica",
+  "family": "桑科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "POWO 原产地：地中海东部至中亚和西喜马拉雅",
+  "life_form": "落叶小乔木或灌木",
+  "key_features": "叶大而粗糙，掌状3–5深裂；“果实”是中空的隐头花序，花开在里面",
+  "leaf": "互生，掌状深裂，粗糙",
+  "flower": "隐头花序，外面看不到花",
+  "fruit": "梨形隐花果，熟时紫褐或绿",
+  "confusables": "桑树（叶不深裂或裂片不规则，有聚花果）",
+  "caution": "NC State 评为低毒：白色乳汁沾皮肤后再晒太阳可引起光敏性皮炎",
+  "danger": "注意",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:852556-1",
+   "https://plants.ces.ncsu.edu/plants/ficus-carica/"
+  ],
+  "notes": "POWO 把意大利、西班牙、中国列为引种地。"
+ },
+ {
+  "id": "P218",
+  "name_zh": "南欧紫荆（犹大树）",
+  "name_sci": "Cercis siliquastrum",
+  "family": "豆科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "POWO 原产地：法国至阿富汗（含意大利、希腊、土耳其、黎巴嫩、伊朗）",
+  "life_form": "落叶小乔木",
+  "key_features": "早春先叶开花，紫红色蝶形花成簇直接长在老枝和树干上；叶圆形",
+  "leaf": "互生，近圆形，基部心形，全缘",
+  "flower": "紫红色蝶形花，簇生于枝干",
+  "fruit": "扁平荚果，紫褐色，冬季宿存",
+  "confusables": "紫荆（中国种，叶先端尖、花较小）；加拿大紫荆（叶尖心形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:485691-1"
+  ],
+  "notes": "POWO 把西班牙、葡萄牙、英国等地列为引种地。"
+ },
+ {
+  "id": "P219",
+  "name_zh": "角豆树（长角豆）",
+  "name_sci": "Ceratonia siliqua",
+  "family": "豆科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "地中海至伊朗",
+  "life_form": "常绿乔木",
+  "key_features": "偶数羽状复叶厚革质；花直接开在老枝和树干上；长条形褐色荚果",
+  "leaf": "偶数羽状复叶，小叶2–5对",
+  "flower": "无花瓣小花，红色",
+  "fruit": "长10–30厘米的扁平荚果，熟时深褐",
+  "confusables": "皂荚（有分枝刺）",
+  "caution": "可食用（荚果磨粉）",
+  "danger": "无",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:485647-1"
+  ],
+  "notes": "POWO 把葡萄牙列为引种地。"
+ },
+ {
+  "id": "P220",
+  "name_zh": "刺山柑（续随子）",
+  "name_sci": "Capparis spinosa",
+  "family": "山柑科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "大洋洲"
+  ],
+  "distribution": "地中海至蒙古和印度次大陆、菲律宾至西南太平洋",
+  "life_form": "匍匐或悬垂小灌木",
+  "key_features": "常从石墙缝中垂下；叶腋有一对钩刺；花大、白色，雄蕊极长呈紫色",
+  "leaf": "互生，近圆形，肉质",
+  "flower": "白色或淡粉，雄蕊多而长",
+  "fruit": "长圆形浆果",
+  "confusables": "无明显易混种",
+  "caution": "花蕾腌制后即调味品“酸豆”",
+  "danger": "无",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:146789-1"
+  ],
+  "notes": "中国新疆也有分布。"
+ },
+ {
+  "id": "P221",
+  "name_zh": "欧洲矮棕",
+  "name_sci": "Chamaerops humilis",
+  "family": "棕榈科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "地中海西部和中部",
+  "life_form": "丛生灌木状棕榈",
+  "key_features": "地中海西部原生的矮棕榈；多干丛生，叶柄有刺",
+  "leaf": "掌状深裂，扇形",
+  "flower": "雌雄异株，黄色肉穗花序",
+  "fruit": "黄褐色核果",
+  "confusables": "棕榈（单干，叶柄无明显刺）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:665917-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P222",
+  "name_zh": "百里香（普通百里香）",
+  "name_sci": "Thymus vulgaris",
+  "family": "唇形科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "西南欧、意大利东南部",
+  "life_form": "常绿亚灌木",
+  "key_features": "低矮多分枝，叶极小、边缘反卷，揉碎有强烈香气",
+  "leaf": "对生，线形至椭圆形，长3–8毫米",
+  "flower": "淡紫或白色小唇形花",
+  "fruit": "小坚果",
+  "confusables": "铺地百里香（匍匐，原生中国北方）",
+  "caution": "可作香料",
+  "danger": "无",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:461765-1"
+  ],
+  "notes": "POWO 把英国、德国列为引种地。"
+ },
+ {
+  "id": "P223",
+  "name_zh": "虞美人（丽春花）",
+  "name_sci": "Papaver rhoeas",
+  "family": "罂粟科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚、欧洲至地中海和西喜马拉雅",
+  "life_form": "一年生草本",
+  "key_features": "红色花瓣4片、薄如绸缎，基部常有黑斑；全株有毛，折断有白色乳汁",
+  "leaf": "羽状分裂，有粗毛",
+  "flower": "鲜红色，单生，花蕾下垂",
+  "fruit": "倒卵形蒴果，顶部有盘状柱头",
+  "confusables": "罂粟（全株无毛、粉绿色，禁止种植）；花菱草",
+  "caution": "NC State 罂粟属页面指出部分种富含生物碱，乳汁也可能有害；不要食用",
+  "danger": "注意",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:306058-2",
+   "https://plants.ces.ncsu.edu/plants/papaver/common-name/poppy/"
+  ],
+  "notes": "一战纪念日的象征花。毒性来源为属一级页面。"
+ },
+ {
+  "id": "P224",
+  "name_zh": "矢车菊",
+  "name_sci": "Centaurea cyanus",
+  "family": "菊科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "POWO 原产地：地中海中部和东部",
+  "life_form": "一年生草本",
+  "key_features": "边缘一圈漏斗状大花瓣（实为不育小花）呈鲜蓝色、边缘有齿",
+  "leaf": "互生，线状披针形，有白毛",
+  "flower": "头状花序，蓝色为主",
+  "fruit": "瘦果有冠毛",
+  "confusables": "菊苣（花瓣舌状，淡蓝）；蓝刺头（球形头状花序）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:190310-1"
+  ],
+  "notes": "POWO 把北欧、西欧以至中国新疆都列为引种地，它是随麦田杂草扩散开的。"
+ },
+ {
+  "id": "P225",
+  "name_zh": "帚石楠（欧石楠）",
+  "name_sci": "Calluna vulgaris",
+  "family": "杜鹃花科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚、欧洲至西伯利亚中部、摩洛哥北部",
+  "life_form": "常绿小灌木",
+  "key_features": "成片覆盖荒原，夏末秋初开成紫红色花海；叶极小呈鳞片状、交互对生排成四列",
+  "leaf": "鳞片状，交互对生",
+  "flower": "淡紫红色钟形小花，花萼比花冠长且同色",
+  "fruit": "蒴果",
+  "confusables": "欧石南属 Erica（叶针状轮生，花冠比花萼长）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:327305-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P226",
+  "name_zh": "荆豆",
+  "name_sci": "Ulex europaeus",
+  "family": "豆科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "马德拉、西欧和中欧、阿尔及利亚",
+  "life_form": "常绿多刺灌木",
+  "key_features": "全株几乎是刺，叶退化为针刺；金黄色蝶形花有椰子香味，几乎全年开花",
+  "leaf": "退化为刺",
+  "flower": "金黄色蝶形花",
+  "fruit": "黑色小荚果，成熟时爆裂",
+  "confusables": "金雀儿（无刺）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:524298-1"
+  ],
+  "notes": "POWO 把新西兰、夏威夷、阿根廷、哥伦比亚、南非等多地列为引种地。"
+ },
+ {
+  "id": "P227",
+  "name_zh": "雪滴花（雪花莲）",
+  "name_sci": "Galanthus nivalis",
+  "family": "石蒜科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "比利牛斯山至乌克兰",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "冬末春初开花，白花下垂；外3片花被长、内3片短且有绿色斑",
+  "leaf": "2片，线形，灰绿色",
+  "flower": "白色，下垂，单生",
+  "fruit": "蒴果",
+  "confusables": "夏雪片莲（6片花被等长、尖端绿点）",
+  "caution": "NC State 评为低毒：鳞茎有毒，大量误食可致恶心、呕吐、腹泻",
+  "danger": "注意",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:64496-1",
+   "https://plants.ces.ncsu.edu/plants/galanthus-nivalis/"
+  ],
+  "notes": "POWO 和 Kew 都指出它在英国、北欧为引种归化。"
+ },
+ {
+  "id": "P228",
+  "name_zh": "无茎龙胆（高山龙胆）",
+  "name_sci": "Gentiana acaulis",
+  "family": "龙胆科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "西班牙东北部至阿尔卑斯山、意大利中部至喀尔巴阡山",
+  "life_form": "多年生草本",
+  "key_features": "几乎无茎，巨大深蓝色喇叭花直接从莲座叶上伸出",
+  "leaf": "基生莲座状，椭圆形",
+  "flower": "深蓝色喇叭状，喉部有绿色斑点",
+  "fruit": "蒴果",
+  "confusables": "克氏龙胆 G. clusii（喉部无斑，生于石灰岩）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:367703-1"
+  ],
+  "notes": "出现在奥地利1欧分硬币上。"
+ },
+ {
+  "id": "P229",
+  "name_zh": "锈叶杜鹃（阿尔卑斯玫瑰）",
+  "name_sci": "Rhododendron ferrugineum",
+  "family": "杜鹃花科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "比利牛斯山、法国东部至巴尔干西北、波兰",
+  "life_form": "常绿小灌木",
+  "key_features": "高山林线附近成片生长；叶背密布锈褐色鳞片；夏季开粉红色花",
+  "leaf": "互生，椭圆形，背面锈褐色",
+  "flower": "粉红至深红漏斗状花，簇生",
+  "fruit": "蒴果",
+  "confusables": "毛杜鹃 R. hirsutum（叶缘有毛，喜石灰岩）",
+  "caution": "NC State 将杜鹃属整体评为低毒",
+  "danger": "注意",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:332420-1",
+   "https://plants.ces.ncsu.edu/plants/rhododendron/"
+  ],
+  "notes": "德语名 Alpenrose。"
+ },
+ {
+  "id": "P230",
+  "name_zh": "异株荨麻（大荨麻）",
+  "name_sci": "Urtica dioica",
+  "family": "荨麻科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至西伯利亚和中国西部、非洲西北部",
+  "life_form": "多年生草本",
+  "key_features": "全株密生刺毛，碰触后皮肤刺痛灼热；茎四棱",
+  "leaf": "对生，卵状披针形，粗锯齿",
+  "flower": "雌雄异株，下垂穗状花序",
+  "fruit": "小瘦果",
+  "confusables": "野芝麻、宝盖草（唇形科，无刺毛，花明显）",
+  "caution": "NC State 评为低毒：茎叶刺毛可引起持续数分钟的强烈灼痛和瘙痒；嫩叶煮熟后可食",
+  "danger": "注意",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:260630-2",
+   "https://plants.ces.ncsu.edu/plants/urtica-dioica/"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P231",
+  "name_zh": "锦熟黄杨（欧洲黄杨）",
+  "name_sci": "Buxus sempervirens",
+  "family": "黄杨科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至伊朗北部、北非",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶小、对生、有光泽，枝条四棱；欧洲园林绿篱和造型树的主角",
+  "leaf": "对生，椭圆形，全缘，革质",
+  "flower": "黄绿色小花，簇生叶腋",
+  "fruit": "蒴果，顶端有3个角",
+  "confusables": "小叶黄杨（原产东亚，叶更小）；女贞（叶大、果黑）",
+  "caution": "NC State 评为低毒；对猫狗马有毒",
+  "danger": "注意",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:340317-1",
+   "https://plants.ces.ncsu.edu/plants/buxus-sempervirens/"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P232",
+  "name_zh": "欧洲越橘（黑果越橘）",
+  "name_sci": "Vaccinium myrtillus",
+  "family": "杜鹃花科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "格陵兰、欧亚温带、加拿大西部至美国西北",
+  "life_form": "落叶小灌木",
+  "key_features": "绿色有棱的枝条；单生蓝黑色小浆果，果肉也是紫色（栽培蓝莓果肉白绿）",
+  "leaf": "互生，卵形，细锯齿",
+  "flower": "淡粉色坛状小花，单生",
+  "fruit": "蓝黑色球形浆果，顶端有环状萼痕",
+  "confusables": "颠茄（果单生但下有星形萼片、草本，剧毒）；栽培蓝莓（灌木较高、果成串）",
+  "caution": "可食用",
+  "danger": "无",
+  "phase": "P6",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30006039-2"
+  ],
+  "notes": "北欧森林里的野生“蓝莓”。"
  }
 ]
