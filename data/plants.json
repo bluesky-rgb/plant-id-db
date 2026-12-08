@@ -783,5 +783,975 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:254151-1"
   ],
   "notes": "POWO 把 Taraxacum officinale 归入 Taraxacum sect. Taraxacum 处理。"
+ },
+ {
+  "id": "P033",
+  "name_zh": "二球悬铃木（法国梧桐）",
+  "name_sci": "Platanus × hispanica",
+  "family": "悬铃木科",
+  "continents": [
+   "北美洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "人工杂交种，亲本为北美的一球悬铃木和东南欧至西亚的三球悬铃木；现全球温带城市广泛栽培",
+  "life_form": "落叶乔木",
+  "key_features": "树皮大片剥落成迷彩状斑块；球形果序常2个一串悬挂，冬季宿存",
+  "leaf": "互生，掌状3–5裂；叶柄基部膨大，包住腋芽",
+  "flower": "头状花序球形，不显眼",
+  "fruit": "球形聚花果，成熟后散出带毛的小坚果",
+  "confusables": "鸡爪槭等槭树（叶对生）；梧桐（树皮青绿光滑）",
+  "caution": "叶和果上的毛可能引起呼吸道不适",
+  "danger": "注意",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:685854-1",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:685873-1/general-information"
+  ],
+  "notes": "俗称“法国梧桐”，但它既不是梧桐，也不原产法国。POWO 记为人工杂交种（一球悬铃木 × 三球悬铃木），大洲一栏按亲本原产地填写。"
+ },
+ {
+  "id": "P034",
+  "name_zh": "国槐",
+  "name_sci": "Styphnolobium japonicum",
+  "family": "豆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部；北方城市广泛栽培",
+  "life_form": "落叶乔木",
+  "key_features": "奇数羽状复叶，小叶卵形、先端尖；小枝绿色；念珠状荚果冬季挂在树上",
+  "leaf": "奇数羽状复叶，小叶7–15片，无托叶刺",
+  "flower": "黄白色蝶形花，夏季开放，圆锥花序",
+  "fruit": "念珠状肉质荚果，不开裂",
+  "confusables": "刺槐（有托叶刺，春季开白花，荚果扁平）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1119529-2",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1119529-2/general-information"
+  ],
+  "notes": "学名 japonicum 是因为最早依据日本栽培材料命名，邱园说明它实际原产中国。旧学名 Sophora japonica。"
+ },
+ {
+  "id": "P035",
+  "name_zh": "刺槐（洋槐）",
+  "name_sci": "Robinia pseudoacacia",
+  "family": "豆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中东部和东部；中国各地广泛栽培",
+  "life_form": "落叶乔木",
+  "key_features": "小叶着生处的枝上有一对托叶刺；春季白色蝶形花成串下垂，有香味",
+  "leaf": "奇数羽状复叶，小叶椭圆形、先端圆或微凹",
+  "flower": "白色蝶形花，总状花序下垂",
+  "fruit": "扁平荚果，褐色",
+  "confusables": "国槐（无刺，夏季开黄白花，荚果念珠状）",
+  "caution": "枝上有刺",
+  "danger": "注意",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30034699-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P036",
+  "name_zh": "毛白杨",
+  "name_sci": "Populus × tomentosa",
+  "family": "杨柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（华北为主）",
+  "life_form": "落叶乔木",
+  "key_features": "树干灰白，布满菱形皮孔（像“眼睛”）；叶背和幼枝有白色绒毛",
+  "leaf": "三角状卵形，边缘波状齿，叶柄侧扁",
+  "flower": "柔荑花序，早春先于叶开放",
+  "fruit": "蒴果，种子带白色绒毛（杨絮）",
+  "confusables": "银白杨（叶掌状浅裂、背面银白）；加杨（叶无毛）",
+  "caution": "雌株春季飞絮",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776882-1"
+  ],
+  "notes": "POWO 记为天然杂交种，亲本为响叶杨和银白杨。"
+ },
+ {
+  "id": "P037",
+  "name_zh": "垂柳",
+  "name_sci": "Salix babylonica",
+  "family": "杨柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国北部和东部至朝鲜半岛",
+  "life_form": "落叶乔木",
+  "key_features": "枝条细长下垂；叶狭披针形",
+  "leaf": "狭披针形，边缘细锯齿",
+  "flower": "柔荑花序，早春开放",
+  "fruit": "蒴果，种子带白色绒毛（柳絮）",
+  "confusables": "旱柳（枝条直立或斜展）",
+  "caution": "雌株春季飞絮",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:777133-1"
+  ],
+  "notes": "学名 babylonica（巴比伦）是误称，POWO 记其原产中国至朝鲜半岛。"
+ },
+ {
+  "id": "P038",
+  "name_zh": "榆树（白榆）",
+  "name_sci": "Ulmus pumila",
+  "family": "榆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中亚至西伯利亚南部和朝鲜半岛（含中国北方）",
+  "life_form": "落叶乔木",
+  "key_features": "叶基两侧不对称、边缘重锯齿；早春先叶结出圆形翅果“榆钱”",
+  "leaf": "椭圆状卵形，基部偏斜，重锯齿",
+  "flower": "小花簇生，早春先叶开放",
+  "fruit": "近圆形翅果，种子位于中央",
+  "confusables": "榔榆（秋季开花，叶小，树皮斑驳剥落）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:303333-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P039",
+  "name_zh": "白蜡树",
+  "name_sci": "Fraxinus chinensis",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至日本和中南半岛（含中国大部分地区）",
+  "life_form": "落叶乔木",
+  "key_features": "奇数羽状复叶对生；翅果单个、倒披针形，成串悬挂",
+  "leaf": "奇数羽状复叶，对生，小叶5–9片",
+  "flower": "圆锥花序，花小",
+  "fruit": "单翅果，倒披针形",
+  "confusables": "臭椿（叶互生，小叶基部有腺齿）；美国白蜡（引种）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:608968-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P040",
+  "name_zh": "栾树",
+  "name_sci": "Koelreuteria paniculata",
+  "family": "无患子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至朝鲜半岛",
+  "life_form": "落叶乔木",
+  "key_features": "夏季满树黄色小花；秋季结出膨大的三角状“小灯笼”果",
+  "leaf": "一回或不完全二回羽状复叶，小叶有粗齿",
+  "flower": "黄色小花，大型顶生圆锥花序",
+  "fruit": "三瓣膨大囊状蒴果，由绿转红褐",
+  "confusables": "复羽叶栾树（二回羽状复叶，果粉红色，多见于南方）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:783426-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P041",
+  "name_zh": "臭椿",
+  "name_sci": "Ailanthus altissima",
+  "family": "苦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国、台湾",
+  "life_form": "落叶乔木",
+  "key_features": "大型羽状复叶，小叶基部有1–2对粗齿，齿端有腺点；揉叶有臭味",
+  "leaf": "奇数羽状复叶，长可达60厘米以上",
+  "flower": "小花黄绿色，圆锥花序",
+  "fruit": "长椭圆形翅果，种子位于中央",
+  "confusables": "香椿（小叶无腺齿，揉之有香味，果为蒴果）",
+  "caution": "在欧洲和北美是常见入侵树种",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:813521-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P042",
+  "name_zh": "香椿",
+  "name_sci": "Toona sinensis",
+  "family": "楝科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中国中南部和马来西亚西部",
+  "life_form": "落叶乔木",
+  "key_features": "嫩芽红褐色、有特殊香味（可食）；树皮条状剥落",
+  "leaf": "羽状复叶，小叶全缘或有疏齿，无腺点",
+  "flower": "小花白色，圆锥花序下垂",
+  "fruit": "木质蒴果五裂，种子一端有翅",
+  "confusables": "臭椿（小叶基部有腺齿，有臭味）",
+  "caution": "嫩芽可食",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:579315-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P043",
+  "name_zh": "合欢",
+  "name_sci": "Albizia julibrissin",
+  "family": "豆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "外高加索东部至日本（含中国大部分地区）",
+  "life_form": "落叶乔木",
+  "key_features": "二回羽状复叶，小叶细小、镰刀形，夜间闭合；夏季开粉红色绒球状花",
+  "leaf": "二回羽状复叶",
+  "flower": "粉红色头状花序，花丝细长如绒球",
+  "fruit": "扁平带状荚果",
+  "confusables": "含羞草（草本，触碰后合拢）；凤凰木（红花，热带）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:473275-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P044",
+  "name_zh": "鹅掌楸（马褂木）",
+  "name_sci": "Liriodendron chinense",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至越南北部",
+  "life_form": "落叶乔木",
+  "key_features": "叶形像马褂：两侧各一裂，先端截形凹入",
+  "leaf": "互生，马褂形",
+  "flower": "杯状，黄绿色，形似郁金香",
+  "fruit": "聚合翅果，纺锤形",
+  "confusables": "北美鹅掌楸（叶两侧常各2裂，花有橙色带）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554609-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P045",
+  "name_zh": "荷花玉兰（广玉兰）",
+  "name_sci": "Magnolia grandiflora",
+  "family": "木兰科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部至得克萨斯；中国南方城市广泛栽培",
+  "life_form": "常绿乔木",
+  "key_features": "叶厚革质，正面亮绿，背面有锈褐色绒毛；初夏开碗大白花",
+  "leaf": "厚革质，长椭圆形",
+  "flower": "白色大花，有香味",
+  "fruit": "聚合蓇葖果，成熟后露出红色种子",
+  "confusables": "玉兰（落叶，早春先花后叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554723-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P046",
+  "name_zh": "玉兰（白玉兰）",
+  "name_sci": "Magnolia denudata",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东部和南部",
+  "life_form": "落叶乔木",
+  "key_features": "早春先花后叶，白色大花；冬芽密被灰白长毛（像毛笔头）",
+  "leaf": "倒卵形，先端突尖",
+  "flower": "白色，花被片9片",
+  "fruit": "聚合蓇葖果",
+  "confusables": "紫玉兰（花紫色，灌木）；二乔玉兰（花外紫内白）；广玉兰（常绿）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554678-1"
+  ],
+  "notes": "国内常用学名 Yulania denudata；POWO 把玉兰属（Yulania）并入木兰属（Magnolia）。"
+ },
+ {
+  "id": "P047",
+  "name_zh": "桂花",
+  "name_sci": "Osmanthus fragrans",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至日本南部和中南半岛",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶对生、革质；秋季叶腋簇生小花，香气浓郁",
+  "leaf": "对生，革质，全缘或上半部有齿",
+  "flower": "小花四裂，金桂黄、银桂白、丹桂橙红",
+  "fruit": "紫黑色核果，次年春季成熟",
+  "confusables": "女贞（花序顶生，初夏开）；柊树（叶缘有刺齿）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:610878-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P048",
+  "name_zh": "女贞",
+  "name_sci": "Ligustrum lucidum",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔、缅甸东北部至中国中南部、海南、韩国南部",
+  "life_form": "常绿乔木",
+  "key_features": "叶对生、革质有光泽；初夏顶生白色圆锥花序；冬季蓝黑色小果成串",
+  "leaf": "对生，卵形，全缘",
+  "flower": "白色小花，顶生圆锥花序",
+  "fruit": "蓝黑色浆果状核果",
+  "confusables": "桂花（花腋生，秋季开）；小蜡（叶小，半常绿）",
+  "caution": "果实不宜食用",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:610017-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P049",
+  "name_zh": "雪松",
+  "name_sci": "Cedrus deodara",
+  "family": "松科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿富汗东北部至尼泊尔西部和印度西北部",
+  "life_form": "常绿乔木",
+  "key_features": "树冠宝塔形，大枝平展、枝梢下垂；针叶在短枝上簇生",
+  "leaf": "针形，在长枝上螺旋排列，在短枝上簇生",
+  "flower": "雌雄异株或同株，球花直立",
+  "fruit": "球果直立，成熟后种鳞脱落",
+  "confusables": "落叶松（冬季落叶）；黎巴嫩雪松（枝梢不下垂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:676701-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P050",
+  "name_zh": "侧柏",
+  "name_sci": "Platycladus orientalis",
+  "family": "柏科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国中东部和朝鲜半岛",
+  "life_form": "常绿乔木",
+  "key_features": "小枝扁平，排成一个竖立的平面（像竖起的手掌）；鳞叶交互对生",
+  "leaf": "鳞片状，交互对生",
+  "flower": "不显眼",
+  "fruit": "球果蓝绿色被白粉，熟后木质开裂，种鳞有钩状尖",
+  "confusables": "圆柏（有刺叶和鳞叶两种叶，小枝圆柱形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:677124-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P051",
+  "name_zh": "圆柏（桧柏）",
+  "name_sci": "Juniperus chinensis",
+  "family": "柏科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至缅甸北部和东亚温带（含中国大部分地区）",
+  "life_form": "常绿乔木",
+  "key_features": "同一株上有两种叶：针状刺叶和鳞叶；小枝圆柱形",
+  "leaf": "刺叶三枚轮生，鳞叶交互对生",
+  "flower": "雌雄异株，不显眼",
+  "fruit": "球果浆果状，熟时暗褐色被白粉，不开裂",
+  "confusables": "侧柏（小枝扁平成面）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30044367-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P052",
+  "name_zh": "油松",
+  "name_sci": "Pinus tabuliformis",
+  "family": "松科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至朝鲜半岛",
+  "life_form": "常绿乔木",
+  "key_features": "针叶2针一束、粗硬；老树树冠常呈平顶",
+  "leaf": "针叶2针一束",
+  "flower": "雌雄同株，球花不显眼",
+  "fruit": "卵形球果，常在枝上宿存多年",
+  "confusables": "白皮松（3针一束，树皮白色斑块）；华山松（5针一束）；黑松（冬芽白色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263356-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P053",
+  "name_zh": "鸡爪槭",
+  "name_sci": "Acer palmatum",
+  "family": "无患子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "POWO：韩国西南部、日本中南部；中国各地广泛栽培",
+  "life_form": "落叶小乔木",
+  "key_features": "叶对生，掌状5–9深裂，裂片有细重锯齿；秋叶红色",
+  "leaf": "对生，掌状深裂",
+  "flower": "小花紫红色，伞房花序",
+  "fruit": "翅果成对，两翅成钝角",
+  "confusables": "悬铃木（叶互生）；五角枫（叶5裂较浅）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927504-1"
+  ],
+  "notes": "POWO 把中国列为引种地，而国内资料常记为原产，两者有分歧。槭属旧归槭树科，现归无患子科。"
+ },
+ {
+  "id": "P054",
+  "name_zh": "枫香",
+  "name_sci": "Liquidambar formosana",
+  "family": "蕈树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "韩国南部、台湾、中国中南部至越南北部",
+  "life_form": "落叶乔木",
+  "key_features": "叶互生，掌状3裂；秋叶红黄；球形果序表面有刺（“路路通”）",
+  "leaf": "互生，掌状3裂，有锯齿",
+  "flower": "头状花序",
+  "fruit": "球形聚合果，有刺状宿存花柱",
+  "confusables": "槭树（叶对生）；悬铃木（果序无刺，树皮剥落）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430709-1"
+  ],
+  "notes": "旧分类归金缕梅科，现归蕈树科（Altingiaceae）。"
+ },
+ {
+  "id": "P055",
+  "name_zh": "无患子",
+  "name_sci": "Sapindus mukorossi",
+  "family": "无患子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部",
+  "life_form": "落叶乔木",
+  "key_features": "偶数羽状复叶；秋叶金黄；球形果实，果皮传统上用于洗涤",
+  "leaf": "偶数羽状复叶，小叶8–16片",
+  "flower": "小花，圆锥花序",
+  "fruit": "球形核果，黄褐色，种子黑色坚硬",
+  "confusables": "栾树（果为膨大囊状蒴果）",
+  "caution": "果实不可食",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:784657-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P056",
+  "name_zh": "梧桐（青桐）",
+  "name_sci": "Firmiana simplex",
+  "family": "锦葵科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "孟加拉东南至中国中南部和越南，日本南部至台湾",
+  "life_form": "落叶乔木",
+  "key_features": "树皮青绿光滑；叶大、掌状3–5裂",
+  "leaf": "大型，掌状3–5裂",
+  "flower": "小花黄绿色，圆锥花序",
+  "fruit": "蓇葖果开裂成叶片状小舟，种子着生在边缘",
+  "confusables": "悬铃木（俗称法国梧桐，树皮剥落、果球形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:823357-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P057",
+  "name_zh": "构树",
+  "name_sci": "Broussonetia papyrifera",
+  "family": "桑科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度至朝鲜半岛和中南半岛",
+  "life_form": "落叶乔木",
+  "key_features": "叶形多变（不裂或3–5裂），两面粗糙有毛；折断有白色乳汁",
+  "leaf": "形状多变，边缘有锯齿，粗糙",
+  "flower": "雌雄异株，雄花为柔荑花序，雌花为球形头状花序",
+  "fruit": "球形聚花果，成熟时橙红色",
+  "confusables": "桑树（叶较光滑，果为长圆形桑葚）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:850861-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P058",
+  "name_zh": "桑树",
+  "name_sci": "Morus alba",
+  "family": "桑科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部；世界各地广泛栽培",
+  "life_form": "落叶乔木",
+  "key_features": "叶卵形有锯齿，有时分裂；有白色乳汁；结桑葚",
+  "leaf": "卵形，边缘锯齿，有时分裂",
+  "flower": "柔荑花序",
+  "fruit": "聚花果（桑葚），紫黑色或白色",
+  "confusables": "构树（叶粗糙多毛，果球形橙红）",
+  "caution": "果可食",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30051955-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P059",
+  "name_zh": "柿树",
+  "name_sci": "Diospyros kaki",
+  "family": "柿科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度阿萨姆至中国中南部和越南、台湾",
+  "life_form": "落叶乔木",
+  "key_features": "树皮方块状开裂；叶宽椭圆、革质；果实顶部有宿存的四裂萼片（柿蒂）",
+  "leaf": "宽椭圆形，革质",
+  "flower": "黄白色，四裂",
+  "fruit": "大型浆果，橙黄色，有宿存萼",
+  "confusables": "君迁子（果小，熟时蓝黑色）",
+  "caution": "果可食",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:322553-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P060",
+  "name_zh": "石榴",
+  "name_sci": "Punica granatum",
+  "family": "千屈菜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其东北部至巴基斯坦西部和北部",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "花橙红、萼筒肉质；果实顶部有宿存萼片形成的“王冠”；小枝常有刺",
+  "leaf": "对生或簇生，长圆形，有光泽",
+  "flower": "橙红色，花瓣皱，萼筒肉质",
+  "fruit": "球形浆果，内有多数带肉质外种皮的种子",
+  "confusables": "无明显相似种",
+  "caution": "果可食",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554129-1"
+  ],
+  "notes": "旧分类单列石榴科，现归千屈菜科。"
+ },
+ {
+  "id": "P061",
+  "name_zh": "东京樱花（染井吉野）",
+  "name_sci": "Prunus × yedoensis",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "人工杂交种，亲本为江户彼岸樱和大岛樱，在日本育成",
+  "life_form": "落叶乔木",
+  "key_features": "早春先花后叶，花白至淡粉，花梗和萼筒有毛；树皮有横向皮孔",
+  "leaf": "卵状椭圆形，边缘重锯齿",
+  "flower": "白色至淡粉色，伞形花序，有长梗",
+  "fruit": "小核果，熟时黑紫色",
+  "confusables": "日本晚樱（花重瓣，花叶同放）；梅（花几无梗，有香味）；山桃（花梗极短）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30119904-2"
+  ],
+  "notes": "POWO 记为人工杂交种（P. itosakura × P. speciosa）。国内常用学名 Cerasus × yedoensis。"
+ },
+ {
+  "id": "P062",
+  "name_zh": "紫叶李（红叶李）",
+  "name_sci": "Prunus cerasifera",
+  "family": "蔷薇科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "原种樱桃李产东南欧至中亚和喜马拉雅（含新疆）；紫叶类型广泛栽培",
+  "life_form": "落叶小乔木",
+  "key_features": "全年紫红色叶；早春开淡粉白小花，与叶同放，花常单生",
+  "leaf": "卵形，紫红色，边缘细锯齿",
+  "flower": "淡粉白色，常单生",
+  "fruit": "小核果，暗红色",
+  "confusables": "紫叶桃（花大，叶披针形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:729568-1"
+  ],
+  "notes": "紫叶李是樱桃李的栽培类型（'Pissardii'），POWO 把 Prunus pissardii 作为异名并入樱桃李。"
+ },
+ {
+  "id": "P063",
+  "name_zh": "桃（碧桃）",
+  "name_sci": "Prunus persica",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "POWO：作为栽培植物起源于中国中北部",
+  "life_form": "落叶小乔木",
+  "key_features": "叶披针形；花几乎无梗、贴枝而生；碧桃是重瓣观赏品种",
+  "leaf": "披针形，边缘细锯齿",
+  "flower": "粉红、红或白色，单瓣或重瓣，几乎无梗",
+  "fruit": "核果有绒毛，果核有深沟纹",
+  "confusables": "樱花（花有长梗）；梅（花有香，叶卵形有尾尖）",
+  "caution": "果可食",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1212858-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P064",
+  "name_zh": "紫薇",
+  "name_sci": "Lagerstroemia indica",
+  "family": "千屈菜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国南部和中南半岛",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "树皮光滑、薄片状剥落；夏季花期很长，花瓣皱缩、有长爪",
+  "leaf": "近对生，椭圆形",
+  "flower": "粉、红、紫或白色，花瓣6片皱缩",
+  "fruit": "近球形蒴果",
+  "confusables": "无明显相似种",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:553576-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P065",
+  "name_zh": "夹竹桃",
+  "name_sci": "Nerium oleander",
+  "family": "夹竹桃科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "地中海至缅甸；中国各地广泛栽培",
+  "life_form": "常绿灌木",
+  "key_features": "叶3片轮生、狭长革质；花粉红、白或黄色，漏斗状，顶生",
+  "leaf": "3片轮生，狭披针形，革质",
+  "flower": "漏斗状，粉红、白或黄色",
+  "fruit": "长柱形蓇葖果",
+  "confusables": "黄花夹竹桃（叶互生，果三角状）",
+  "caution": "全株剧毒，切勿误食",
+  "danger": "剧毒",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:80460-1",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:80460-1/general-information"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P066",
+  "name_zh": "海桐",
+  "name_sci": "Pittosporum tobira",
+  "family": "海桐科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "POWO：韩国南部、日本中南部至琉球、台湾；中国大陆广泛栽培",
+  "life_form": "常绿灌木",
+  "key_features": "叶倒卵形、革质，在枝顶簇生如轮生；初夏开白花，渐变黄，有香味",
+  "leaf": "倒卵形，革质，边缘略反卷",
+  "flower": "白色渐变黄，有香味",
+  "fruit": "蒴果三裂，种子红色、有黏液",
+  "confusables": "大叶黄杨（叶对生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:684716-1"
+  ],
+  "notes": "POWO 把中国大陆列为引种地，只把台湾列为原生地。"
+ },
+ {
+  "id": "P067",
+  "name_zh": "映山红（杜鹃）",
+  "name_sci": "Rhododendron simsii",
+  "family": "杜鹃花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至中南半岛，琉球至台湾",
+  "life_form": "落叶或半常绿灌木",
+  "key_features": "春季开红花，花冠阔漏斗形，上方裂片有深红色斑点；枝叶有糙伏毛",
+  "leaf": "椭圆形，有糙伏毛",
+  "flower": "红色，阔漏斗形",
+  "fruit": "卵形蒴果，有毛",
+  "confusables": "羊踯躅（黄花，有毒）；锦绣杜鹃（花紫红，栽培）",
+  "caution": "杜鹃属部分种有毒，勿随意食花",
+  "danger": "注意",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:333359-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P068",
+  "name_zh": "月季",
+  "name_sci": "Rosa chinensis",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（陕西、四川、湖北、贵州）；世界各地广泛栽培",
+  "life_form": "常绿或半常绿灌木",
+  "key_features": "茎有钩状皮刺；奇数羽状复叶，小叶3–5片；花期很长，几乎四季开放",
+  "leaf": "奇数羽状复叶，小叶光滑",
+  "flower": "红、粉、黄、白等，单生或数朵",
+  "fruit": "球形蔷薇果，红色",
+  "confusables": "玫瑰（茎密生刺毛，叶面皱，一年一花）；蔷薇（攀援，花小成簇）",
+  "caution": "茎有刺",
+  "danger": "注意",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:732029-1"
+  ],
+  "notes": "城市里栽培的多是现代月季杂交品种。"
+ },
+ {
+  "id": "P069",
+  "name_zh": "紫藤",
+  "name_sci": "Wisteria sinensis",
+  "family": "豆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国",
+  "life_form": "落叶木质藤本",
+  "key_features": "春季紫色蝶形花组成下垂的长总状花序，整串花几乎同时开放",
+  "leaf": "奇数羽状复叶，小叶7–13片",
+  "flower": "紫色蝶形花，总状花序下垂",
+  "fruit": "荚果密被绒毛",
+  "confusables": "多花紫藤（日本紫藤，花序更长，花从基部向顶端依次开放）",
+  "caution": "种子和荚果不可食",
+  "danger": "注意",
+  "phase": "P2",
+  "status": "待核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:332065-2"
+  ],
+  "notes": "没有检索到 POWO 的物种页，暂以属页面为来源，原产地需进一步核实。"
+ },
+ {
+  "id": "P070",
+  "name_zh": "木芙蓉",
+  "name_sci": "Hibiscus mutabilis",
+  "family": "锦葵科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部、台湾",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "叶大、掌状5–7浅裂，有星状毛；秋季开花，花色在一天中由白变粉再变深红",
+  "leaf": "掌状浅裂，被星状毛",
+  "flower": "大花，白至粉红，有重瓣品种",
+  "fruit": "扁球形蒴果，有毛",
+  "confusables": "木槿（叶小、菱状卵形，夏季开花）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:560549-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P071",
+  "name_zh": "细叶榕（小叶榕）",
+  "name_sci": "Ficus microcarpa",
+  "family": "桑科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带亚洲至西太平洋（含中国南方）",
+  "life_form": "常绿乔木",
+  "key_features": "枝上垂下气生根，入土后变成支柱根，可“独木成林”；有白色乳汁",
+  "leaf": "倒卵形，革质，全缘",
+  "flower": "隐头花序（藏在榕果里）",
+  "fruit": "小榕果成对腋生，熟时紫黑",
+  "confusables": "高山榕（叶大）；垂叶榕（叶尖长、枝下垂）；菩提树（叶有长尾尖）",
+  "caution": "乳汁可能刺激皮肤",
+  "danger": "注意",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:853217-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P072",
+  "name_zh": "木棉",
+  "name_sci": "Bombax ceiba",
+  "family": "锦葵科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带亚洲至澳大利亚北部（含中国南方）",
+  "life_form": "落叶大乔木",
+  "key_features": "树干有圆锥状皮刺；早春先花后叶，大红花五瓣肉质，整朵落地",
+  "leaf": "掌状复叶，小叶5–7片",
+  "flower": "大型红色花，五瓣，肉质",
+  "fruit": "长椭圆形蒴果，开裂后露出白色棉絮",
+  "confusables": "美丽异木棉（花粉紫色，秋冬开，树干绿色瓶状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P2",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:559120-1"
+  ],
+  "notes": ""
  }
 ]
