@@ -14987,5 +14987,997 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30222858-2"
   ],
   "notes": "常用旧名 Heteromeles arbutifolia，POWO 现归入石楠属。"
+ },
+ {
+  "id": "P603",
+  "name_zh": "北美水青冈",
+  "name_sci": "Fagus grandifolia",
+  "family": "壳斗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中部和东部",
+  "life_form": "落叶乔木",
+  "key_features": "树皮光滑浅灰色，老树也不开裂；冬芽细长如雪茄；枯叶常整冬挂在树上",
+  "leaf": "互生，椭圆形，侧脉平行直达齿尖",
+  "flower": "雌雄同株，雄花头状下垂",
+  "fruit": "三棱形坚果，2枚包在有软刺的壳斗中",
+  "confusables": "欧洲水青冈（叶缘波状少齿）；鹅耳枥（树皮有肌肉状棱）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295597-1"
+  ],
+  "notes": "欧洲水青冈（Fagus sylvatica）已在库中，可对照识别。"
+ },
+ {
+  "id": "P604",
+  "name_zh": "蒙古栎",
+  "name_sci": "Quercus mongolica",
+  "family": "壳斗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚东南部至日本和中国北部",
+  "life_form": "落叶乔木",
+  "key_features": "叶集生枝顶，倒卵形，边缘有粗大波状钝齿，叶柄极短",
+  "leaf": "互生，倒卵形，有7–10对粗钝齿",
+  "flower": "雌雄同株，柔荑花序",
+  "fruit": "卵形坚果，壳斗鳞片呈瘤状",
+  "confusables": "槲树（叶背有毛、壳斗鳞片长而反卷）；欧洲栎",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:50874074-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P605",
+  "name_zh": "欧洲鹅耳枥",
+  "name_sci": "Carpinus betulus",
+  "family": "桦木科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至伊朗",
+  "life_form": "落叶乔木",
+  "key_features": "树干常有纵向扭曲的棱，像肌肉；叶缘重锯齿、侧脉平行",
+  "leaf": "互生，卵形，重锯齿，侧脉多而平行",
+  "flower": "雌雄同株，柔荑花序",
+  "fruit": "小坚果，着生于三裂叶状苞片基部",
+  "confusables": "欧洲水青冈（叶缘近全缘、树皮光滑无棱）；榆",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295248-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P606",
+  "name_zh": "美洲椴",
+  "name_sci": "Tilia americana",
+  "family": "锦葵科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至墨西哥",
+  "life_form": "落叶乔木",
+  "key_features": "叶大、心形、基部偏斜；花序梗与一枚舌状苞片合生",
+  "leaf": "互生，宽心形，基部不对称，有锯齿",
+  "flower": "淡黄色芳香小花，聚伞花序",
+  "fruit": "球形小坚果，悬于舌状苞片下",
+  "confusables": "心叶椴（叶小、背面脉腋有褐色簇毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:286108-2"
+  ],
+  "notes": "心叶椴（Tilia cordata）已在库中，可对照识别。"
+ },
+ {
+  "id": "P607",
+  "name_zh": "欧洲白蜡",
+  "name_sci": "Fraxinus excelsior",
+  "family": "木樨科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至伊朗",
+  "life_form": "落叶乔木",
+  "key_features": "冬芽黑色，十分醒目；奇数羽状复叶；翅果成串",
+  "leaf": "对生，奇数羽状复叶，小叶7–13片",
+  "flower": "花无花瓣，早春先叶开放",
+  "fruit": "单翅果，成簇下垂",
+  "confusables": "美国白蜡（冬芽褐色）；花楸（互生叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:609009-1"
+  ],
+  "notes": "Kew 资料称其为欧洲最大的落叶树种之一。"
+ },
+ {
+  "id": "P608",
+  "name_zh": "纸皮桦",
+  "name_sci": "Betula papyrifera",
+  "family": "桦木科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "北美亚北极地区至加拿大，美国北部至弗吉尼亚",
+  "life_form": "落叶乔木",
+  "key_features": "树皮白色，可成大片纸状剥落，有横向皮孔",
+  "leaf": "互生，卵形，重锯齿",
+  "flower": "雌雄同株，柔荑花序",
+  "fruit": "小坚果有翅，果序圆柱形",
+  "confusables": "垂枝桦（枝下垂、树皮基部黑色深裂）；白桦",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:32197-2"
+  ],
+  "notes": "垂枝桦（Betula pendula）已在库中，可对照识别。"
+ },
+ {
+  "id": "P609",
+  "name_zh": "美洲栗",
+  "name_sci": "Castanea dentata",
+  "family": "壳斗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中北部和东部",
+  "life_form": "落叶乔木",
+  "key_features": "叶长披针形，边缘有尖锐的芒状锯齿；壳斗密生长刺",
+  "leaf": "互生，长披针形，粗锯齿带芒尖",
+  "flower": "雄花组成直立的白色长柔荑花序",
+  "fruit": "1–3枚坚果包在多刺壳斗中",
+  "confusables": "欧洲栗（叶背有毛、坚果较大）；北美水青冈",
+  "caution": "壳斗多刺",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295320-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P610",
+  "name_zh": "胡桃楸",
+  "name_sci": "Juglans mandshurica",
+  "family": "胡桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国和东亚温带",
+  "life_form": "落叶乔木",
+  "key_features": "大型奇数羽状复叶，叶轴和嫩枝有腺毛；核果有尖头，核壳有深刻纹",
+  "leaf": "互生，奇数羽状复叶，小叶9–17片",
+  "flower": "雌雄同株，雄花柔荑花序",
+  "fruit": "卵形核果，顶端尖，核坚硬有棱",
+  "confusables": "核桃（小叶少、全缘）；黑胡桃",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:442388-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P611",
+  "name_zh": "粗皮山核桃",
+  "name_sci": "Carya ovata",
+  "family": "胡桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中部和东部、墨西哥东北部",
+  "life_form": "落叶乔木",
+  "key_features": "树皮裂成长条状翘起，整棵树像披着蓬乱的外衣",
+  "leaf": "互生，奇数羽状复叶，小叶通常5片",
+  "flower": "雌雄同株，雄花柔荑花序三枚一束",
+  "fruit": "球形坚果，外果皮厚、成熟时4瓣裂",
+  "confusables": "黑胡桃（小叶多）；美国山核桃",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30122806-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P612",
+  "name_zh": "欧洲桤木（黑桤木）",
+  "name_sci": "Alnus glutinosa",
+  "family": "桦木科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至西西伯利亚和伊朗，北非",
+  "life_form": "落叶乔木",
+  "key_features": "叶顶端圆钝或微凹，嫩叶有黏性；常生于水边；有小球果状宿存果序",
+  "leaf": "互生，倒卵圆形，顶端圆或凹",
+  "flower": "雌雄同株，雄花柔荑花序下垂",
+  "fruit": "木质小球果状果序，宿存",
+  "confusables": "桦（叶尖锐）；榛（叶大而有重锯齿）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30036759-2"
+  ],
+  "notes": "POWO 记录其原生分布包括阿尔及利亚、摩洛哥、突尼斯等北非地区。"
+ },
+ {
+  "id": "P613",
+  "name_zh": "颤杨",
+  "name_sci": "Populus tremuloides",
+  "family": "杨柳科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "北美亚北极地区至墨西哥",
+  "life_form": "落叶乔木",
+  "key_features": "树皮光滑白绿色；叶柄侧扁，微风中树叶不停颤动；常靠根蘖成片生长",
+  "leaf": "互生，近圆形，细锯齿，叶柄扁",
+  "flower": "雌雄异株，柔荑花序",
+  "fruit": "蒴果，种子带白絮",
+  "confusables": "欧洲山杨（叶齿较粗）；纸皮桦（树皮剥落）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:208337-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P614",
+  "name_zh": "加拿大铁杉",
+  "name_sci": "Tsuga canadensis",
+  "family": "松科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中北部和东部",
+  "life_form": "常绿乔木",
+  "key_features": "枝梢下垂；扁平短针叶，背面有两条白色气孔带，叶柄短",
+  "leaf": "线形扁平，排成两列，背面两条白带",
+  "flower": "雌雄同株",
+  "fruit": "小卵形球果，下垂",
+  "confusables": "冷杉（叶无柄、球果直立）；红豆杉（叶背无白带）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:264005-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P615",
+  "name_zh": "欧洲冷杉（银冷杉）",
+  "name_sci": "Abies alba",
+  "family": "松科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "比利牛斯山至喀尔巴阡山和巴尔干半岛",
+  "life_form": "常绿乔木",
+  "key_features": "树冠尖塔形；扁平针叶背面有两条白带，叶脱落后留下圆形叶痕；球果直立",
+  "leaf": "线形扁平，先端微凹，背面两条白带",
+  "flower": "雌雄同株",
+  "fruit": "圆柱形球果直立，成熟时种鳞散落",
+  "confusables": "欧洲云杉（针叶四棱、球果下垂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60468511-2"
+  ],
+  "notes": "欧洲云杉（Picea abies）已在库中，可对照识别。"
+ },
+ {
+  "id": "P616",
+  "name_zh": "黄檗（黄柏）",
+  "name_sci": "Phellodendron amurense",
+  "family": "芸香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国北部和东部、东亚温带",
+  "life_form": "落叶乔木",
+  "key_features": "树皮厚而软木质，内皮鲜黄色；奇数羽状复叶揉碎有气味",
+  "leaf": "对生，奇数羽状复叶，小叶5–13片",
+  "flower": "雌雄异株，小型黄绿色花",
+  "fruit": "球形核果，熟时黑色",
+  "confusables": "胡桃楸（互生叶）；臭椿",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:774774-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P617",
+  "name_zh": "刺楸",
+  "name_sci": "Kalopanax septemlobus",
+  "family": "五加科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国和东亚温带",
+  "life_form": "落叶乔木",
+  "key_features": "枝干上有宽扁的硬刺；叶掌状5–7裂，像枫叶",
+  "leaf": "互生，掌状5–7浅裂至深裂，长柄",
+  "flower": "小型白色花，伞形花序组成圆锥状",
+  "fruit": "球形核果，熟时蓝黑",
+  "confusables": "枫树类（叶对生、无刺）；辽东楤木（羽状复叶）",
+  "caution": "枝干多刺",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90968-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P618",
+  "name_zh": "北美檫木",
+  "name_sci": "Sassafras albidum",
+  "family": "樟科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中部和东部",
+  "life_form": "落叶乔木",
+  "key_features": "同一株上有三种叶形：不裂、二裂（似手套）和三裂；揉碎有香气",
+  "leaf": "互生，全缘，不裂、2裂或3裂",
+  "flower": "雌雄异株，黄绿色小花",
+  "fruit": "蓝黑色核果，着生于红色杯状果托上",
+  "confusables": "枫香（叶掌状5裂有齿）",
+  "caution": "含黄樟素，勿长期内服",
+  "danger": "注意",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:468624-1",
+   "https://plants.ces.ncsu.edu/plants/sassafras-albidum/"
+  ],
+  "notes": "NC State 评为低毒：毒性成分为黄樟素，在动物实验中显示为弱致癌物。"
+ },
+ {
+  "id": "P619",
+  "name_zh": "北美金缕梅",
+  "name_sci": "Hamamelis virginiana",
+  "family": "金缕梅科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中部和东部、墨西哥东北部",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "秋冬落叶前后开花，花瓣黄色细带状、皱缩；叶基部偏斜",
+  "leaf": "互生，倒卵形，基部不对称，波状粗齿",
+  "flower": "4枚黄色细带状花瓣",
+  "fruit": "木质蒴果，成熟时弹射种子",
+  "confusables": "其他金缕梅（花期在早春）；榛",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430697-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P620",
+  "name_zh": "北美山胡椒",
+  "name_sci": "Lindera benzoin",
+  "family": "樟科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中部和东部",
+  "life_form": "落叶灌木",
+  "key_features": "早春叶前开满黄色小花簇；枝叶揉碎有辛香",
+  "leaf": "互生，倒卵形，全缘",
+  "flower": "雌雄异株，黄色小花簇生节上",
+  "fruit": "椭圆形核果，熟时鲜红",
+  "confusables": "北美金缕梅（秋冬开花、花瓣带状）；连翘",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:140503-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P621",
+  "name_zh": "巴婆果（泡泡果）",
+  "name_sci": "Asimina triloba",
+  "family": "番荔枝科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中部和东部",
+  "life_form": "落叶小乔木",
+  "key_features": "叶很大，揉碎有青椒味；花深紫红色、下垂；果实似短香蕉",
+  "leaf": "互生，倒卵形，大，全缘",
+  "flower": "紫红色下垂花，6枚花瓣",
+  "fruit": "长圆形浆果，熟时黄绿，内含大粒种子",
+  "confusables": "番荔枝（热带、果有鳞片）",
+  "caution": "果皮和种子不可食用",
+  "danger": "注意",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:72521-1",
+   "https://plants.ces.ncsu.edu/plants/asimina-triloba/"
+  ],
+  "notes": "NC State 评为低毒：食用果皮或种子可引起胃肠疼痛，处理果实可致皮肤刺激。"
+ },
+ {
+  "id": "P622",
+  "name_zh": "欧洲荚蒾（欧洲雪球原种）",
+  "name_sci": "Viburnum opulus",
+  "family": "荚蒾科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至西伯利亚和土耳其，阿尔及利亚北部",
+  "life_form": "落叶灌木",
+  "key_features": "叶三裂像枫叶；花序外圈为大型不育白花，中间为小型可育花；果实鲜红半透明",
+  "leaf": "对生，3裂，有粗齿",
+  "flower": "平顶聚伞花序，外圈白色大花不育",
+  "fruit": "球形核果，熟时鲜红",
+  "confusables": "枫树类（乔木、翅果）；三裂荚蒾",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:326268-2",
+   "https://plants.ces.ncsu.edu/plants/viburnum-opulus/"
+  ],
+  "notes": "NC State 指出它在北美有入侵倾向。"
+ },
+ {
+  "id": "P623",
+  "name_zh": "欧洲卫矛",
+  "name_sci": "Euonymus europaeus",
+  "family": "卫矛科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至高加索",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "秋季蒴果粉红色、四棱，开裂露出橙色假种皮包裹的种子",
+  "leaf": "对生，椭圆形，细锯齿",
+  "flower": "小型黄绿色花，4数",
+  "fruit": "粉红色四棱蒴果，种子有橙色假种皮",
+  "confusables": "卫矛（枝有木栓翅）",
+  "caution": "全株有毒，勿食用果实",
+  "danger": "注意",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:160876-1",
+   "https://plants.ces.ncsu.edu/plants/euonymus-europaeus/"
+  ],
+  "notes": "NC State 评为低毒：卫矛属植物大量食用有毒，果实和花都不应食用。"
+ },
+ {
+  "id": "P624",
+  "name_zh": "单子山楂",
+  "name_sci": "Crataegus monogyna",
+  "family": "蔷薇科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至高加索，北非至伊拉克",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "枝有刺；叶深裂；果实红色，内只有1粒核",
+  "leaf": "互生，3–7深裂",
+  "flower": "白色小花，伞房花序",
+  "fruit": "小型红色梨果，单核",
+  "confusables": "钝裂叶山楂（果有2–3核、叶浅裂）；黑刺李",
+  "caution": "枝有刺",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:723820-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P625",
+  "name_zh": "辽东楤木（刺龙牙）",
+  "name_sci": "Aralia elata",
+  "family": "五加科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国和东亚温带",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "茎干密生皮刺；二至三回羽状大复叶集生茎顶，像伞",
+  "leaf": "互生，二至三回羽状复叶，叶轴有刺",
+  "flower": "白色小花，伞形花序组成大型圆锥状",
+  "fruit": "球形浆果，熟时黑色",
+  "confusables": "刺楸（单叶掌状裂）；漆树",
+  "caution": "茎叶多刺",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:89629-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P626",
+  "name_zh": "欧亚瑞香（欧瑞香）",
+  "name_sci": "Daphne mezereum",
+  "family": "瑞香科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚西南部和伊朗北部",
+  "life_form": "落叶灌木",
+  "key_features": "早春叶前开花，紫红色小花紧贴枝条，极香；夏季结鲜红浆果",
+  "leaf": "互生，倒披针形，簇生枝顶",
+  "flower": "紫红色4裂小花，贴枝簇生",
+  "fruit": "红色浆果",
+  "confusables": "瑞香属其他种；单子山楂（果红但有刺）",
+  "caution": "全株剧毒，果实尤甚；汁液可致皮炎",
+  "danger": "剧毒",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:831294-1",
+   "https://plants.ces.ncsu.edu/plants/daphne-mezereum/"
+  ],
+  "notes": "NC State 评为高毒，并列有接触性皮炎。"
+ },
+ {
+  "id": "P627",
+  "name_zh": "五味子",
+  "name_sci": "Schisandra chinensis",
+  "family": "五味子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国北部和日本中部",
+  "life_form": "落叶木质藤本",
+  "key_features": "缠绕茎；雌花后花托伸长，红色浆果排成一长串下垂",
+  "leaf": "互生，倒卵形，边缘有疏齿",
+  "flower": "雌雄异株，乳白至粉色单花",
+  "fruit": "聚合果穗状，浆果红色",
+  "confusables": "软枣猕猴桃（叶大、果为单果）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60456331-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P628",
+  "name_zh": "软枣猕猴桃",
+  "name_sci": "Actinidia arguta",
+  "family": "猕猴桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国和东亚温带",
+  "life_form": "落叶木质藤本",
+  "key_features": "粗壮缠绕藤本；果实如大葡萄，表皮光滑无毛，可连皮吃",
+  "leaf": "互生，宽卵形，锐锯齿，叶柄常带红色",
+  "flower": "白色芳香花，花药黑色",
+  "fruit": "光滑绿色浆果",
+  "confusables": "中华猕猴桃（果大有毛）；五味子",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:316460-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P629",
+  "name_zh": "林地银莲花",
+  "name_sci": "Anemone nemorosa",
+  "family": "毛茛科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至高加索西部",
+  "life_form": "多年生根茎草本",
+  "key_features": "早春成片开白色小花；茎上有三枚轮生的掌状深裂苞叶",
+  "leaf": "基生叶掌状3深裂；茎生总苞叶3枚轮生",
+  "flower": "单花，白色或带粉，花被片6–8枚",
+  "fruit": "聚合瘦果",
+  "confusables": "大花延龄草（叶和花瓣各3枚，叶不裂）；獐耳细辛",
+  "caution": "全株有毒，汁液可刺激皮肤",
+  "danger": "有毒",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:13472-2",
+   "https://plants.ces.ncsu.edu/plants/anemone/"
+  ],
+  "notes": "POWO 接受名为 Anemone nemorosa，Anemonoides nemorosa 作为其异名并入。毒性依据 NC State 对银莲花属的整体评价（中等），非本种专门记录。"
+ },
+ {
+  "id": "P630",
+  "name_zh": "英国蓝铃花",
+  "name_sci": "Hyacinthoides non-scripta",
+  "family": "天门冬科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "西欧至葡萄牙西北部",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "花序顶端向一侧弯垂；蓝紫色钟状花偏向一侧，花被片顶端反卷；有香气",
+  "leaf": "基生，带状",
+  "flower": "蓝紫色窄钟形花，偏生一侧",
+  "fruit": "蒴果",
+  "confusables": "西班牙蓝铃花（花序直立、花朝四周）；风信子",
+  "caution": "鳞茎和全株有毒",
+  "danger": "剧毒",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:971733-1",
+   "https://plants.ces.ncsu.edu/plants/hyacinthoides-hispanica/"
+  ],
+  "notes": "毒性依据 NC State 对同属西班牙蓝铃花（H. hispanica）的评价（高），非本种专门记录。Kew 资料称全球近一半的野生种群在英国。"
+ },
+ {
+  "id": "P631",
+  "name_zh": "香猪殃殃（车叶草）",
+  "name_sci": "Galium odoratum",
+  "family": "茜草科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧亚温带，阿尔及利亚",
+  "life_form": "多年生草本",
+  "key_features": "叶6–9枚轮生成星状；白色小花；干后有香草般气味",
+  "leaf": "6–9枚轮生，披针形",
+  "flower": "白色小花，4裂",
+  "fruit": "球形小坚果，有钩毛",
+  "confusables": "猪殃殃（茎有倒刺、蔓生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:750339-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P632",
+  "name_zh": "大花延龄草",
+  "name_sci": "Trillium grandiflorum",
+  "family": "藜芦科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中北部和东部",
+  "life_form": "多年生根茎草本",
+  "key_features": "茎顶3枚轮生大叶，上方一朵白色大花，花瓣3枚，开久后转粉",
+  "leaf": "3枚轮生于茎顶，宽卵形",
+  "flower": "单花，白色，3枚大花瓣",
+  "fruit": "浆果",
+  "confusables": "林地银莲花（叶裂）；四叶重楼（叶4枚）",
+  "caution": "误食有毒",
+  "danger": "注意",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:542553-1",
+   "https://plants.ces.ncsu.edu/plants/trillium-grandiflorum/"
+  ],
+  "notes": "NC State 评为低毒。"
+ },
+ {
+  "id": "P633",
+  "name_zh": "美洲猪牙花",
+  "name_sci": "Erythronium americanum",
+  "family": "百合科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中北部和东部",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "两片基生叶有紫褐色斑纹，像鳟鱼背；花黄色下垂，花被片反卷",
+  "leaf": "基生2枚，长椭圆形，带褐色斑",
+  "flower": "单花下垂，黄色，花被片反卷",
+  "fruit": "蒴果",
+  "confusables": "猪牙花（花紫红）；百合",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:276827-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P634",
+  "name_zh": "血根草",
+  "name_sci": "Sanguinaria canadensis",
+  "family": "罂粟科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中部和东部",
+  "life_form": "多年生根茎草本",
+  "key_features": "折断根茎流出橙红色汁液；单叶掌状浅裂，早春包着花茎一同钻出",
+  "leaf": "基生单叶，肾圆形，掌状浅裂",
+  "flower": "单花，白色，花瓣8–12枚",
+  "fruit": "长椭圆形蒴果",
+  "confusables": "血水草；林地银莲花",
+  "caution": "全株有毒，汁液可刺激皮肤",
+  "danger": "剧毒",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:673993-1",
+   "https://plants.ces.ncsu.edu/plants/sanguinaria-canadensis/"
+  ],
+  "notes": "NC State 评为高毒。"
+ },
+ {
+  "id": "P635",
+  "name_zh": "三叶天南星（印第安天南星）",
+  "name_sci": "Arisaema triphyllum",
+  "family": "天南星科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中部和东部",
+  "life_form": "多年生块茎草本",
+  "key_features": "佛焰苞绿色或带紫条纹，顶端盔状弯曲盖住肉穗花序；叶通常两枚、各3小叶",
+  "leaf": "1–2枚，各具3枚小叶",
+  "flower": "佛焰苞和肉穗花序",
+  "fruit": "红色浆果密集成簇",
+  "confusables": "其他天南星（小叶数不同）；美洲鬼臼",
+  "caution": "全株含草酸钙针晶，误食刺激口腔",
+  "danger": "注意",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1107169-2",
+   "https://plants.ces.ncsu.edu/plants/arisaema-triphyllum/"
+  ],
+  "notes": "NC State 评为低毒：含草酸钙结晶，误食对人有毒。"
+ },
+ {
+  "id": "P636",
+  "name_zh": "弗吉尼亚滨紫草",
+  "name_sci": "Mertensia virginica",
+  "family": "紫草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中北部和东部",
+  "life_form": "多年生草本",
+  "key_features": "全株光滑蓝绿；花序下垂，花蕾粉红，开放后变天蓝色喇叭状",
+  "leaf": "互生，椭圆形，全缘，蓝绿",
+  "flower": "下垂喇叭状花，先粉后蓝",
+  "fruit": "小坚果",
+  "confusables": "勿忘草（花小而平展）；聚合草（多毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:118695-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P637",
+  "name_zh": "玉竹",
+  "name_sci": "Polygonatum odoratum",
+  "family": "天门冬科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至日本（含摩洛哥）",
+  "life_form": "多年生根茎草本",
+  "key_features": "茎弓形弯曲，叶互生两列；白色筒状花1–2朵从叶腋垂下",
+  "leaf": "互生，排成两列，椭圆形",
+  "flower": "白色筒状花，顶端绿色，下垂",
+  "fruit": "蓝黑色浆果",
+  "confusables": "黄精（叶轮生）；铃兰（叶基生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:540195-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P638",
+  "name_zh": "四叶重楼",
+  "name_sci": "Paris quadrifolia",
+  "family": "藜芦科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至蒙古",
+  "life_form": "多年生根茎草本",
+  "key_features": "茎顶4枚叶十字轮生，中央单生一朵绿色细瘦的花，结一颗黑色浆果",
+  "leaf": "通常4枚轮生，宽卵形",
+  "flower": "单花，花被片绿色细长，雄蕊金黄",
+  "fruit": "单个蓝黑色浆果",
+  "confusables": "大花延龄草（3枚叶、花大白色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:539724-1"
+  ],
+  "notes": "Kew 资料描述其叶常为4枚（有时3–8枚），花不显眼但有金黄雄蕊。"
+ },
+ {
+  "id": "P639",
+  "name_zh": "欧洲獐耳细辛",
+  "name_sci": "Hepatica nobilis",
+  "family": "毛茛科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚",
+  "life_form": "多年生草本",
+  "key_features": "叶三浅裂、似肝脏形，越冬常带紫色；早春开蓝紫色小花",
+  "leaf": "基生，3浅裂，革质",
+  "flower": "蓝紫、粉或白色花，下有3枚绿色萼状苞片",
+  "fruit": "聚合瘦果",
+  "confusables": "林地银莲花（叶深裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:711404-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P640",
+  "name_zh": "欧细辛",
+  "name_sci": "Asarum europaeum",
+  "family": "马兜铃科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚中部",
+  "life_form": "多年生常绿草本",
+  "key_features": "匍匐地面，肾形叶深绿光亮；花褐紫色、壶形，藏在叶下贴地开放",
+  "leaf": "基生，肾形，有光泽，成对",
+  "flower": "褐紫色壶状花，贴地",
+  "fruit": "蒴果",
+  "confusables": "欧洲獐耳细辛（叶3裂）；堇菜",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:302682-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P641",
+  "name_zh": "欧洲鳞毛蕨",
+  "name_sci": "Dryopteris filix-mas",
+  "family": "鳞毛蕨科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "北美洲"
+  ],
+  "distribution": "北半球温带",
+  "life_form": "多年生蕨类",
+  "key_features": "叶丛生成漏斗状；二回羽状深裂，叶柄有褐色鳞片；孢子囊群圆肾形",
+  "leaf": "二回羽状深裂，叶柄被褐色鳞片",
+  "flower": "无花",
+  "fruit": "孢子囊群生于小羽片背面",
+  "confusables": "荚果蕨（不育叶与能育叶异形）；蹄盖蕨",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30345915-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P642",
+  "name_zh": "荚果蕨",
+  "name_sci": "Onoclea struthiopteris",
+  "family": "球子蕨科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧亚温带",
+  "life_form": "多年生蕨类",
+  "key_features": "不育叶排成羽毛球状漏斗；能育叶短而直立，褐色似鸵鸟羽毛；春季嫩芽卷曲如提琴头",
+  "leaf": "不育叶一回羽状深裂；能育叶狭窄、褐色",
+  "flower": "无花",
+  "fruit": "孢子包在反卷的能育小羽片内",
+  "confusables": "欧洲鳞毛蕨（叶同形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P16",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17275510-1"
+  ],
+  "notes": "常用旧名 Matteuccia struthiopteris，POWO 现归入 Onoclea 属；北美类群 POWO 另作 Onoclea pensylvanica。"
  }
 ]
