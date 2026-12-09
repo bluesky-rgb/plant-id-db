@@ -20001,5 +20001,995 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17416560-1"
   ],
   "notes": ""
+ },
+ {
+  "id": "P803",
+  "name_zh": "非洲菌花（猪仔花）",
+  "name_sci": "Hydnora africana",
+  "family": "马兜铃科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "纳米比亚至南非",
+  "life_form": "全寄生草本",
+  "key_features": "几乎整株埋在沙土中，只有肉质花露出地面；花外面褐色粗糙，张开后内部橙红色",
+  "leaf": "无叶",
+  "flower": "肉质花，3裂，外褐内橙红",
+  "fruit": "地下肉质浆果",
+  "confusables": "大王花（花大、5裂、生于藤上）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:316041-1"
+  ],
+  "notes": "POWO 记为全寄生植物，主要生于荒漠或干旱灌丛环境。"
+ },
+ {
+  "id": "P804",
+  "name_zh": "日本菟丝子（金灯藤）",
+  "name_sci": "Cuscuta japonica",
+  "family": "旋花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中南半岛至俄罗斯远东，东亚温带",
+  "life_form": "全寄生一年生藤本",
+  "key_features": "茎粗、黄色至橙红色、常有紫斑，缠绕在灌木和乔木上，没有叶片",
+  "leaf": "无叶（退化成鳞片）",
+  "flower": "淡红或白色小钟形花，穗状花序",
+  "fruit": "蒴果",
+  "confusables": "菟丝子类其他种（茎更细）；无根藤（茎绿色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:267500-1"
+  ],
+  "notes": "POWO 记为全寄生一年生植物。"
+ },
+ {
+  "id": "P805",
+  "name_zh": "美洲槲寄生",
+  "name_sci": "Phoradendron leucarpum",
+  "family": "檀香科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部至墨西哥",
+  "life_form": "半寄生灌木",
+  "key_features": "在落叶树枝上形成绿色球状丛；叶厚革质；冬季结白色浆果",
+  "leaf": "对生，倒卵形，厚革质",
+  "flower": "小花，不显眼",
+  "fruit": "白色黏质浆果",
+  "confusables": "白果槲寄生（叶更窄、欧洲产）",
+  "caution": "果实有毒，勿食",
+  "danger": "有毒",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1085915-2",
+   "https://plants.ces.ncsu.edu/plants/phoradendron-leucarpum/"
+  ],
+  "notes": "NC State 将其列为中毒（中等），有毒部位为果实。白果槲寄生（Viscum album）已在库中。"
+ },
+ {
+  "id": "P806",
+  "name_zh": "分枝列当",
+  "name_sci": "Orobanche ramosa",
+  "family": "列当科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚，地中海西部和中部至东北热带非洲",
+  "life_form": "全寄生草本",
+  "key_features": "无绿色；茎淡黄或带紫、常分枝；寄生在番茄、烟草等作物根上",
+  "leaf": "退化成鳞片",
+  "flower": "淡紫至蓝白色管状花，穗状",
+  "fruit": "蒴果",
+  "confusables": "其他列当（茎不分枝）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:662640-1"
+  ],
+  "notes": "常用旧名 Phelipanche ramosa，POWO 采用 Orobanche ramosa。"
+ },
+ {
+  "id": "P807",
+  "name_zh": "独脚金（巫婆草）",
+  "name_sci": "Striga hermonthica",
+  "family": "列当科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "非洲（含沙特阿拉伯、也门）",
+  "life_form": "半寄生一年生草本",
+  "key_features": "茎直立、粗糙有毛；花粉红色；寄生于高粱、玉米等禾本科作物的根",
+  "leaf": "对生，狭披针形",
+  "flower": "粉红色小花，穗状",
+  "fruit": "蒴果，种子极多",
+  "confusables": "其他独脚金（花红色或黄色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:810025-1"
+  ],
+  "notes": "POWO 引用的资料称独脚金属是非洲和亚洲最严重的农田杂草之一。"
+ },
+ {
+  "id": "P808",
+  "name_zh": "地中海寄生花（岩蔷薇寄生）",
+  "name_sci": "Cytinus hypocistis",
+  "family": "寄生花科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "地中海地区",
+  "life_form": "全寄生草本",
+  "key_features": "寄生在岩蔷薇根部，在地面冒出一簇鲜黄或橙红色的花，像一团小火苗",
+  "leaf": "退化成鳞片，橙红色",
+  "flower": "黄色肉质小花，簇生",
+  "fruit": "肉质浆果",
+  "confusables": "列当（花序高、非簇生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:316032-1"
+  ],
+  "notes": "POWO 归入寄生花科（Cytinaceae），记为全寄生植物。"
+ },
+ {
+  "id": "P809",
+  "name_zh": "紫色齿鳞草",
+  "name_sci": "Lathraea clandestina",
+  "family": "列当科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "比利时至西班牙北部和意大利中南部",
+  "life_form": "全寄生多年生草本",
+  "key_features": "春季在树下地面冒出一簇鲜紫色的花，无叶、无绿色",
+  "leaf": "无叶",
+  "flower": "鲜紫色兜状花，簇生地面",
+  "fruit": "蒴果",
+  "confusables": "堇菜（有绿叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:662042-1"
+  ],
+  "notes": "Kew 物种资料称其主要寄生在杨树和柳树根上。"
+ },
+ {
+  "id": "P810",
+  "name_zh": "水晶兰（印第安烟斗）",
+  "name_sci": "Monotropa uniflora",
+  "family": "杜鹃花科",
+  "continents": [
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "巴基斯坦北部至俄罗斯远东和日本，加拿大至墨西哥",
+  "life_form": "全寄生草本",
+  "key_features": "全株白色半透明、无叶绿素；每茎只顶生一朵下垂的花，像烟斗",
+  "leaf": "退化成白色鳞片",
+  "flower": "白色单花，下垂",
+  "fruit": "蒴果，成熟后直立",
+  "confusables": "松下兰（每茎多花、黄色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:281016-2"
+  ],
+  "notes": "POWO 记为全寄生植物。"
+ },
+ {
+  "id": "P811",
+  "name_zh": "西澳圣诞树（努伊茨树）",
+  "name_sci": "Nuytsia floribunda",
+  "family": "桑寄生科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "西澳大利亚西部和西南部",
+  "life_form": "半寄生乔木",
+  "key_features": "能独立站立的寄生树；夏季满树橙黄色花",
+  "leaf": "狭长，肉质",
+  "flower": "橙黄色花，大型总状花序",
+  "fruit": "有翅干果",
+  "confusables": "澳洲金合欢（花球状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:550616-1"
+  ],
+  "notes": "POWO 记为乔木。"
+ },
+ {
+  "id": "P812",
+  "name_zh": "檀香",
+  "name_sci": "Santalum album",
+  "family": "檀香科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "爪哇至澳大利亚北部",
+  "life_form": "半寄生乔木或灌木",
+  "key_features": "根能寄生在周围植物根上；叶对生；心材有香气",
+  "leaf": "对生，椭圆形",
+  "flower": "小花，先淡黄后变紫红",
+  "fruit": "球形核果，熟时紫黑",
+  "confusables": "其他檀香属（产太平洋岛屿）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:780592-1"
+  ],
+  "notes": "POWO 显示已被引种到印度、斯里兰卡等地。"
+ },
+ {
+  "id": "P813",
+  "name_zh": "小鼻花（黄响铃）",
+  "name_sci": "Rhinanthus minor",
+  "family": "列当科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西西伯利亚和高加索",
+  "life_form": "半寄生一年生草本",
+  "key_features": "叶对生、有齿；花黄色二唇形；萼片果期膨大，干后种子摇动作响",
+  "leaf": "对生，披针形，有齿",
+  "flower": "黄色二唇形花",
+  "fruit": "包在膨大萼内的蒴果",
+  "confusables": "马先蒿（叶羽裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30116962-2"
+  ],
+  "notes": "Kew 物种资料称其根可穿入其他植物的根中。"
+ },
+ {
+  "id": "P814",
+  "name_zh": "无根藤（罗网藤）",
+  "name_sci": "Cassytha filiformis",
+  "family": "樟科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "北美洲",
+   "南美洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带",
+  "life_form": "全寄生缠绕藤本",
+  "key_features": "绿色或橙黄色细丝状茎缠绕在其他植物上，形态很像菟丝子",
+  "leaf": "退化成鳞片",
+  "flower": "白色小花，穗状",
+  "fruit": "小浆果",
+  "confusables": "菟丝子（属旋花科，茎黄或橙、花钟形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:463202-1"
+  ],
+  "notes": "POWO 记为全寄生植物。"
+ },
+ {
+  "id": "P815",
+  "name_zh": "野菰（烟管头草）",
+  "name_sci": "Aeginetia indica",
+  "family": "列当科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带亚洲（含新几内亚）",
+  "life_form": "全寄生草本",
+  "key_features": "寄生于芒草、甘蔗等禾草根部；花梗长，顶生一朵弯垂的紫红色管状花，像烟斗",
+  "leaf": "无叶",
+  "flower": "紫红色弯管状花，单生",
+  "fruit": "蒴果",
+  "confusables": "水晶兰（全株白色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:661840-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P816",
+  "name_zh": "寄生花",
+  "name_sci": "Sapria himalayana",
+  "family": "大花草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "不丹至中国云南南部和中南半岛",
+  "life_form": "全寄生多年生草本",
+  "key_features": "寄生在藤本植物根部；花朵直接从地面长出，深红色带黄斑",
+  "leaf": "无叶",
+  "flower": "深红色大花，10裂，有黄色斑点",
+  "fruit": "肉质果",
+  "confusables": "大王花（花更大、5裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:316082-1"
+  ],
+  "notes": "大王花（Rafflesia arnoldi）已在库中，同科可对照。"
+ },
+ {
+  "id": "P817",
+  "name_zh": "欧洲桑寄生（橡树寄生）",
+  "name_sci": "Loranthus europaeus",
+  "family": "桑寄生科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "中欧东部和东南欧至伊朗西部，东喜马拉雅至孟加拉",
+  "life_form": "半寄生灌木",
+  "key_features": "寄生在栎树枝上；冬季落叶，挂满黄色浆果",
+  "leaf": "对生，倒卵形",
+  "flower": "黄绿色小花，穗状",
+  "fruit": "黄色黏质浆果",
+  "confusables": "白果槲寄生（常绿、白果）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:549404-1"
+  ],
+  "notes": "POWO 记为半寄生植物。"
+ },
+ {
+  "id": "P818",
+  "name_zh": "猩红火焰草（印第安画笔）",
+  "name_sci": "Castilleja coccinea",
+  "family": "列当科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中东部至美国中部和东部",
+  "life_form": "一年生或二年生草本",
+  "key_features": "顶部苞片鲜红色，像蘸了红颜料的画笔；真正的花藏在苞片间",
+  "leaf": "互生，基生叶全缘，茎生叶3–5裂",
+  "flower": "黄绿色管状花，藏于红色苞片中",
+  "fruit": "蒴果",
+  "confusables": "红花鼠尾草（花为红色、无大苞片）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30322452-2"
+  ],
+  "notes": "POWO 显示其已在部分美国州灭绝。"
+ },
+ {
+  "id": "P819",
+  "name_zh": "红冬蛇菰（蛇菰）",
+  "name_sci": "Balanophora fungosa",
+  "family": "蛇菰科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带亚洲至西太平洋",
+  "life_form": "全寄生多年生草本",
+  "key_features": "形似蘑菇；块茎上长出红色或黄白色的棒状花序",
+  "leaf": "退化成鳞片",
+  "flower": "极小的花，密生在头状花序上",
+  "fruit": "极小的坚果",
+  "confusables": "菌类（无鳞片、无花）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:103250-1"
+  ],
+  "notes": "POWO 记为全寄生多年生植物。"
+ },
+ {
+  "id": "P820",
+  "name_zh": "铁兰（紫花凤梨）",
+  "name_sci": "Wallisia cyanea",
+  "family": "凤梨科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "厄瓜多尔至秘鲁西北部",
+  "life_form": "附生草本",
+  "key_features": "叶细长、排成莲座；中央抽出扁平的粉红色苞片穗，两侧依次开出蓝紫色小花",
+  "leaf": "线形，莲座状",
+  "flower": "蓝紫色花，生于粉红色扁平苞片穗",
+  "fruit": "蒴果",
+  "confusables": "松萝凤梨（悬垂丝状）；果子蔓",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77158962-1"
+  ],
+  "notes": "常用旧名 Tillandsia cyanea，POWO 现归入 Wallisia 属。"
+ },
+ {
+  "id": "P821",
+  "name_zh": "丝苇（槲寄生仙人掌）",
+  "name_sci": "Rhipsalis baccifera",
+  "family": "仙人掌科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "热带和亚热带美洲，非洲，斯里兰卡",
+  "life_form": "附生肉质植物",
+  "key_features": "细长圆柱形绿色茎成丛下垂，无刺；结白色小浆果，远看像槲寄生",
+  "leaf": "无叶",
+  "flower": "乳白色小花",
+  "fruit": "白色小浆果",
+  "confusables": "松萝凤梨（灰白、不肉质）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:219250-2"
+  ],
+  "notes": "POWO 所引资料指出，它是仙人掌科中唯一原产旧世界的物种。"
+ },
+ {
+  "id": "P822",
+  "name_zh": "昙花",
+  "name_sci": "Epiphyllum oxypetalum",
+  "family": "仙人掌科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥中部至尼加拉瓜",
+  "life_form": "附生肉质灌木",
+  "key_features": "茎扁平如叶、边缘波状；夜间开大型白色芳香花",
+  "leaf": "无真叶，叶状茎扁平",
+  "flower": "白色大花，夜间开放",
+  "fruit": "红色浆果",
+  "confusables": "蟹爪兰（茎节短、花红）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:132938-1"
+  ],
+  "notes": "蟹爪兰（Schlumbergera truncata）已在库中，可对照识别。"
+ },
+ {
+  "id": "P823",
+  "name_zh": "石斛（金钗石斛）",
+  "name_sci": "Dendrobium nobile",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中国南部和中南半岛",
+  "life_form": "附生或石生兰",
+  "key_features": "茎肉质、有节、稍扁；花白色带紫红色尖端，唇瓣中央有深紫斑",
+  "leaf": "二列，长圆形",
+  "flower": "白色带紫红尖的花，唇瓣有深紫斑",
+  "fruit": "蒴果",
+  "confusables": "蝴蝶兰（无明显茎节）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:628105-1"
+  ],
+  "notes": "Kew 物种资料称其主要见于喜马拉雅山麓海拔1500–2000米的落叶林。"
+ },
+ {
+  "id": "P824",
+  "name_zh": "火剑凤梨（虎纹凤梨）",
+  "name_sci": "Lutheria splendens",
+  "family": "凤梨科",
+  "continents": [
+   "南美洲",
+   "北美洲"
+  ],
+  "distribution": "哥伦比亚东部至特立尼达和多巴哥",
+  "life_form": "附生草本",
+  "key_features": "叶有深紫色横带纹；中央抽出扁平剑状的红色苞片穗",
+  "leaf": "带状，有紫褐色横纹",
+  "flower": "黄色小花，生于红色扁平苞片穗",
+  "fruit": "蒴果",
+  "confusables": "果子蔓（叶无横纹）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77158988-1"
+  ],
+  "notes": "常用旧名 Vriesea splendens，POWO 现归入 Lutheria 属。"
+ },
+ {
+  "id": "P825",
+  "name_zh": "口红花（毛萼口红花）",
+  "name_sci": "Aeschynanthus radicans",
+  "family": "苦苣苔科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "缅甸南部至马来西亚西部和中部",
+  "life_form": "附生或石生草本",
+  "key_features": "茎蔓生下垂；花红色管状，从深色筒状花萼中伸出，像口红",
+  "leaf": "对生，卵形，肉质",
+  "flower": "红色管状花，花萼筒状深紫",
+  "fruit": "细长蒴果",
+  "confusables": "金鱼吊兰（花橙色、形似金鱼）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:377844-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P826",
+  "name_zh": "美叶光萼荷（蜻蜓凤梨）",
+  "name_sci": "Aechmea fasciata",
+  "family": "凤梨科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（里约热内卢）",
+  "life_form": "附生草本",
+  "key_features": "叶宽带状、表面有银白色横纹，排成杯状莲座；中央抽出粉红色带刺苞片的花序",
+  "leaf": "带状，边缘有刺，银色横纹",
+  "flower": "蓝紫色小花，藏于粉红色苞片间",
+  "fruit": "浆果",
+  "confusables": "果子蔓（苞片红、叶无银纹）",
+  "caution": "叶缘有细刺",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:121640-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P827",
+  "name_zh": "蚁巢玉（贝氏蚁巢木）",
+  "name_sci": "Myrmecodia beccarii",
+  "family": "茜草科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚昆士兰（约克角）",
+  "life_form": "附生块茎植物",
+  "key_features": "基部膨大成多刺的块茎，内部有迷宫般的空腔，供蚂蚁居住",
+  "leaf": "对生，簇生于茎顶",
+  "flower": "白色小花",
+  "fruit": "橙色小浆果",
+  "confusables": "眼树莲（无块茎）",
+  "caution": "块茎表面有刺",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:756956-1"
+  ],
+  "notes": "POWO 记为附生块茎植物。"
+ },
+ {
+  "id": "P828",
+  "name_zh": "大瓶眼树莲（瓶子藤）",
+  "name_sci": "Dischidia major",
+  "family": "夹竹桃科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带亚洲至澳大利亚昆士兰北部",
+  "life_form": "附生攀援草本",
+  "key_features": "部分叶片变成中空的囊袋，蚂蚁会在里面筑巢，植物从囊内长出根吸收养分",
+  "leaf": "普通叶小而圆，部分叶变成囊状",
+  "flower": "小花，不显眼",
+  "fruit": "蓇葖果",
+  "confusables": "球兰（叶正常、花序伞状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:96981-1"
+  ],
+  "notes": "球兰（Hoya carnosa）已在库中，同科可对照。"
+ },
+ {
+  "id": "P829",
+  "name_zh": "好望角茅膏菜（叉叶毛毡苔）",
+  "name_sci": "Drosera capensis",
+  "family": "茅膏菜科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省南部",
+  "life_form": "多年生食虫草本",
+  "key_features": "叶长条形、密布红色腺毛，腺毛顶端有亮晶晶的黏液，虫被粘住后叶片会卷起",
+  "leaf": "长条形，密生腺毛",
+  "flower": "粉红色5瓣花，花葶高",
+  "fruit": "蒴果",
+  "confusables": "圆叶茅膏菜（叶圆形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:321806-1"
+  ],
+  "notes": "圆叶茅膏菜（Drosera rotundifolia）已在库中，可对照识别。"
+ },
+ {
+  "id": "P830",
+  "name_zh": "黄瓶子草",
+  "name_sci": "Sarracenia flava",
+  "family": "瓶子草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部",
+  "life_form": "多年生食虫草本",
+  "key_features": "叶变成直立的长喇叭状捕虫瓶，瓶口有盖，黄绿色，常带红色脉纹",
+  "leaf": "筒状捕虫叶，顶部有盖",
+  "flower": "黄色大花，下垂，单生",
+  "fruit": "蒴果",
+  "confusables": "紫瓶子草（瓶短、斜卧）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30118747-2"
+  ],
+  "notes": "紫瓶子草（Sarracenia purpurea）已在库中，可对照识别。"
+ },
+ {
+  "id": "P831",
+  "name_zh": "眼镜蛇瓶子草",
+  "name_sci": "Darlingtonia californica",
+  "family": "瓶子草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国俄勒冈西南部至加州北部",
+  "life_form": "多年生食虫草本",
+  "key_features": "捕虫瓶顶部弯成球状头罩，前面挂着两片“蛇信”般的附属物，像昂起的眼镜蛇",
+  "leaf": "管状捕虫叶，顶端球状",
+  "flower": "黄绿色花，带紫红色花瓣，下垂",
+  "fruit": "蒴果",
+  "confusables": "黄瓶子草（瓶口张开）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:76771-2"
+  ],
+  "notes": "POWO 记为多年生植物。"
+ },
+ {
+  "id": "P832",
+  "name_zh": "澳洲瓶子草（土瓶草）",
+  "name_sci": "Cephalotus follicularis",
+  "family": "土瓶草科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "西澳大利亚西南部",
+  "life_form": "多年生食虫草本",
+  "key_features": "贴地生长；捕虫瓶小而肥、像带盖的小壶，瓶口有齿状肋",
+  "leaf": "两型：普通叶和小壶状捕虫叶",
+  "flower": "白色小花，花葶高",
+  "fruit": "蓇葖果",
+  "confusables": "猪笼草（瓶挂在卷须上）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:790476-1"
+  ],
+  "notes": "POWO 归入土瓶草科（Cephalotaceae）。"
+ },
+ {
+  "id": "P833",
+  "name_zh": "奇异猪笼草",
+  "name_sci": "Nepenthes mirabilis",
+  "family": "猪笼草科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中南半岛至中国广东，澳大利亚昆士兰东北部，加罗林群岛",
+  "life_form": "攀援藤本",
+  "key_features": "叶尖卷须末端挂着圆筒形捕虫笼，笼口有唇",
+  "leaf": "长椭圆形，卷须挂笼",
+  "flower": "雌雄异株，总状花序",
+  "fruit": "蒴果",
+  "confusables": "莱佛士猪笼草（笼口宽、颜色深）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:603761-1"
+  ],
+  "notes": "猪笼草属其他种已在库中，可对照识别。"
+ },
+ {
+  "id": "P834",
+  "name_zh": "丝叶狸藻（普通狸藻）",
+  "name_sci": "Utricularia vulgaris",
+  "family": "狸藻科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至西伯利亚和西藏，非洲西北部",
+  "life_form": "水生食虫草本",
+  "key_features": "无根、漂浮在静水中；细裂的叶上长满小囊，能瞬间吸入水中小虫；黄色花伸出水面",
+  "leaf": "细丝状多裂，带捕虫囊",
+  "flower": "黄色二唇形花，有距",
+  "fruit": "蒴果",
+  "confusables": "金鱼藻（无捕虫囊、无黄花）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:527199-1"
+  ],
+  "notes": "POWO 记为水生亚灌木。"
+ },
+ {
+  "id": "P835",
+  "name_zh": "貉藻",
+  "name_sci": "Aldrovanda vesiculosa",
+  "family": "茅膏菜科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "大洋洲"
+  ],
+  "distribution": "旧大陆至澳大利亚",
+  "life_form": "水生食虫一年生草本",
+  "key_features": "无根漂浮；叶轮生，叶片像微型捕蝇草夹子，能在水下快速闭合捕捉小动物",
+  "leaf": "轮生，两瓣夹状",
+  "flower": "白色小花",
+  "fruit": "蒴果",
+  "confusables": "捕蝇草（陆生）；狸藻（囊状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:321755-1"
+  ],
+  "notes": "属内仅此一种（POWO）。POWO 显示其已在奥地利、意大利、韩国等地灭绝。"
+ },
+ {
+  "id": "P836",
+  "name_zh": "普通捕虫堇",
+  "name_sci": "Pinguicula vulgaris",
+  "family": "狸藻科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "欧洲至西伯利亚，亚北极美洲至美国中北部和东北部",
+  "life_form": "多年生食虫草本",
+  "key_features": "黄绿色叶贴地排成星状莲座，叶面油亮黏滑可粘住小虫；花紫色有距",
+  "leaf": "椭圆形，黏腺密布，边缘内卷",
+  "flower": "紫色花，单生，有距",
+  "fruit": "蒴果",
+  "confusables": "瓦利捕虫堇（叶长带状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:526527-1"
+  ],
+  "notes": "瓦利捕虫堇（Pinguicula vallisneriifolia）已在库中。"
+ },
+ {
+  "id": "P837",
+  "name_zh": "葡萄牙露叶草（露松）",
+  "name_sci": "Drosophyllum lusitanicum",
+  "family": "露叶毛毡苔科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "葡萄牙中南部至西班牙中南部，摩洛哥北部",
+  "life_form": "食虫亚灌木",
+  "key_features": "生于干燥地方；线形叶上密布带黏液的腺毛，叶片不会卷动",
+  "leaf": "线形，密生腺毛",
+  "flower": "鲜黄色5瓣花",
+  "fruit": "蒴果",
+  "confusables": "茅膏菜（叶会卷起）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:321999-1"
+  ],
+  "notes": "POWO 归入露叶毛毡苔科（Drosophyllaceae）。"
+ },
+ {
+  "id": "P838",
+  "name_zh": "彩虹草（亚麻花捕虫草）",
+  "name_sci": "Byblis liniflora",
+  "family": "腺毛草科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新几内亚至澳大利亚北部",
+  "life_form": "一年生食虫草本",
+  "key_features": "细长线形叶布满腺毛，在阳光下闪烁；花紫色、5瓣",
+  "leaf": "线形，密生腺毛",
+  "flower": "紫色至粉红5瓣花",
+  "fruit": "蒴果",
+  "confusables": "茅膏菜（叶有柄、腺毛红色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:321761-1"
+  ],
+  "notes": "POWO 将 Byblidaceae 作为独立科。"
+ },
+ {
+  "id": "P839",
+  "name_zh": "太阳瓶子草",
+  "name_sci": "Heliamphora nutans",
+  "family": "瓶子草科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "委内瑞拉（玻利瓦尔州）至圭亚那和巴西北部",
+  "life_form": "多年生食虫草本",
+  "key_features": "捕虫瓶筒状、顶部有一个小匙状的“蜜勺”；生于圭亚那高原的高地",
+  "leaf": "筒状捕虫叶，顶端有小匙",
+  "flower": "白色至粉色下垂花",
+  "fruit": "蒴果",
+  "confusables": "黄瓶子草（有大瓶盖）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:790110-1"
+  ],
+  "notes": "POWO 在 Kew 资料中称其为“委内瑞拉沼泽瓶子草”。"
+ },
+ {
+  "id": "P840",
+  "name_zh": "捕虫木（蝇灌木）",
+  "name_sci": "Roridula gorgonias",
+  "family": "捕虫木科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "亚灌木",
+  "key_features": "叶上布满长腺毛，能粘住昆虫",
+  "leaf": "线形，密生长腺毛",
+  "flower": "粉红色5瓣花",
+  "fruit": "蒴果",
+  "confusables": "茅膏菜（草本、叶会卷）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:322011-1"
+  ],
+  "notes": "POWO 归入捕虫木科（Roridulaceae）。"
+ },
+ {
+  "id": "P841",
+  "name_zh": "罐凤梨（筒凤梨）",
+  "name_sci": "Brocchinia reducta",
+  "family": "凤梨科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "委内瑞拉（玻利瓦尔州）至圭亚那和巴西（罗赖马州）",
+  "life_form": "多年生草本",
+  "key_features": "黄绿色叶片直立紧抱，围成一个蓄水的长筒",
+  "leaf": "带状，直立，蜡质",
+  "flower": "白色小花，花序高",
+  "fruit": "蒴果",
+  "confusables": "果子蔓（叶展开成杯状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:122255-1"
+  ],
+  "notes": "POWO 引用的资料称该属为圭亚那地盾特有。"
+ },
+ {
+  "id": "P842",
+  "name_zh": "叉叶茅膏菜（叉叶毛毡苔）",
+  "name_sci": "Drosera binata",
+  "family": "茅膏菜科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚南部和东部，新西兰，查塔姆群岛",
+  "life_form": "多年生食虫草本",
+  "key_features": "叶细长并分叉成Y形，密生腺毛",
+  "leaf": "Y形分叉，线形，密生腺毛",
+  "flower": "白色或粉色5瓣花",
+  "fruit": "蒴果",
+  "confusables": "好望角茅膏菜（叶不分叉）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P21",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:321796-1"
+  ],
+  "notes": ""
  }
 ]
