@@ -17017,5 +17017,1031 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:603103-1"
   ],
   "notes": ""
+ },
+ {
+  "id": "P683",
+  "name_zh": "黑云杉",
+  "name_sci": "Picea mariana",
+  "family": "松科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "北美亚北极地区至美国中北部和东北部",
+  "life_form": "常绿乔木",
+  "key_features": "树冠窄而尖，顶部常有一团密集的“棒槌”状枝；常生于沼泽地",
+  "leaf": "针叶短，四棱形，蓝绿色",
+  "flower": "雌雄同株",
+  "fruit": "小卵形球果，紫褐色，宿存多年",
+  "confusables": "白云杉（球果较长、早落）；北美落叶松（秋季落叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:195883-2"
+  ],
+  "notes": "欧洲云杉（Picea abies）已在库中，可对照识别。"
+ },
+ {
+  "id": "P684",
+  "name_zh": "白云杉",
+  "name_sci": "Picea laxa",
+  "family": "松科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "阿拉斯加至美国北部",
+  "life_form": "常绿乔木",
+  "key_features": "树冠圆锥形，针叶揉碎有刺鼻气味；球果细长柱形",
+  "leaf": "针叶四棱形，蓝绿色，较黑云杉长",
+  "flower": "雌雄同株",
+  "fruit": "圆柱形球果，鳞片边缘全缘，成熟后脱落",
+  "confusables": "黑云杉（球果小而宿存）；香脂冷杉（叶扁平）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:195881-2",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:195874-2"
+  ],
+  "notes": "常用名 Picea glauca，POWO 现作为 Picea laxa 的异名处理。"
+ },
+ {
+  "id": "P685",
+  "name_zh": "西伯利亚云杉",
+  "name_sci": "Picea obovata",
+  "family": "松科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "北欧至俄罗斯远东和蒙古",
+  "life_form": "常绿乔木",
+  "key_features": "泰加林中的主要云杉；球果较短，鳞片顶端圆",
+  "leaf": "针叶四棱形，较短",
+  "flower": "雌雄同株",
+  "fruit": "卵状圆柱形球果，下垂",
+  "confusables": "欧洲云杉（球果长、鳞片尖）；西伯利亚冷杉（叶扁）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262697-1"
+  ],
+  "notes": "POWO 记录它与欧洲云杉在北欧形成杂种 Picea × fennica。"
+ },
+ {
+  "id": "P686",
+  "name_zh": "西伯利亚落叶松",
+  "name_sci": "Larix sibirica",
+  "family": "松科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲东北部至蒙古",
+  "life_form": "落叶乔木",
+  "key_features": "秋季针叶变金黄后全部脱落；短枝上针叶簇生",
+  "leaf": "针叶在短枝上簇生，柔软",
+  "flower": "雌雄同株，雌球花红色",
+  "fruit": "卵形球果，直立",
+  "confusables": "兴安落叶松（球果小、鳞片少）；欧洲落叶松",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262455-1"
+  ],
+  "notes": "欧洲落叶松（Larix decidua）已在库中，可对照识别。"
+ },
+ {
+  "id": "P687",
+  "name_zh": "兴安落叶松",
+  "name_sci": "Larix gmelinii",
+  "family": "松科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚至堪察加和中国",
+  "life_form": "落叶乔木",
+  "key_features": "东西伯利亚和大兴安岭的主要树种，能生长在永久冻土上；秋季全树金黄",
+  "leaf": "针叶在短枝上簇生",
+  "flower": "雌雄同株",
+  "fruit": "小卵形球果，鳞片较少",
+  "confusables": "西伯利亚落叶松（球果较大）；日本落叶松",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77092562-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P688",
+  "name_zh": "北美落叶松",
+  "name_sci": "Larix laricina",
+  "family": "松科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "北美亚北极地区至马里兰",
+  "life_form": "落叶乔木",
+  "key_features": "北美唯一广布于泰加林的落叶松；常生于泥炭沼泽；球果很小",
+  "leaf": "针叶簇生于短枝，柔软",
+  "flower": "雌雄同株",
+  "fruit": "极小的球果，长约1–2厘米",
+  "confusables": "黑云杉（常绿）；欧洲落叶松（球果大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262435-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P689",
+  "name_zh": "香脂冷杉",
+  "name_sci": "Abies balsamea",
+  "family": "松科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至弗吉尼亚",
+  "life_form": "常绿乔木",
+  "key_features": "树皮光滑、有充满树脂的鼓包；针叶扁平、揉碎有香脂味；球果直立",
+  "leaf": "针叶扁平，背面两条白带",
+  "flower": "雌雄同株",
+  "fruit": "直立圆柱形球果，成熟后鳞片散落",
+  "confusables": "白云杉（叶四棱）；加拿大铁杉（叶短有柄）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1084057-2"
+  ],
+  "notes": "欧洲冷杉（Abies alba）已在库中，可对照识别。"
+ },
+ {
+  "id": "P690",
+  "name_zh": "西伯利亚冷杉",
+  "name_sci": "Abies sibirica",
+  "family": "松科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "东欧至俄罗斯远东和新疆",
+  "life_form": "常绿乔木",
+  "key_features": "树冠窄塔形；针叶柔软扁平、有香气；球果直立",
+  "leaf": "针叶扁平，背面两条白带",
+  "flower": "雌雄同株",
+  "fruit": "直立圆柱形球果，熟时鳞片散落",
+  "confusables": "西伯利亚云杉（叶四棱、球果下垂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:261635-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P691",
+  "name_zh": "西伯利亚红松",
+  "name_sci": "Pinus sibirica",
+  "family": "松科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲东北部至中国北部",
+  "life_form": "常绿乔木",
+  "key_features": "针叶5针一束；球果大，种子无翅，可食（松子）",
+  "leaf": "针叶5针一束，较长",
+  "flower": "雌雄同株",
+  "fruit": "卵形大球果，成熟时不开裂",
+  "confusables": "红松（球果更大）；欧洲五针松",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77095028-1"
+  ],
+  "notes": "红松（Pinus koraiensis）已在库中，可对照识别。"
+ },
+ {
+  "id": "P692",
+  "name_zh": "偃松",
+  "name_sci": "Pinus pumila",
+  "family": "松科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚至中国北部和日本",
+  "life_form": "常绿匍匐灌木",
+  "key_features": "枝干贴地匍匐生长，形成低矮密丛；生于高山和亚北极",
+  "leaf": "针叶5针一束，短",
+  "flower": "雌雄同株",
+  "fruit": "小卵形球果，种子无翅",
+  "confusables": "西伯利亚红松（乔木）；欧洲山松",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263243-1"
+  ],
+  "notes": "POWO 将其记为灌木。"
+ },
+ {
+  "id": "P693",
+  "name_zh": "北美短叶松",
+  "name_sci": "Pinus banksiana",
+  "family": "松科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "北美亚北极地区至美国中北部和东北部",
+  "life_form": "常绿乔木",
+  "key_features": "针叶2针一束、短而扭曲；球果弯曲、常紧闭多年，遇火才开裂",
+  "leaf": "针叶2针一束，短",
+  "flower": "雌雄同株",
+  "fruit": "弯曲不对称的球果，宿存",
+  "confusables": "欧洲赤松（针叶较长、球果对称）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262801-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P694",
+  "name_zh": "毛桦（欧洲白桦）",
+  "name_sci": "Betula pubescens",
+  "family": "桦木科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "纽芬兰至格陵兰，欧洲至俄罗斯远东和伊朗北部",
+  "life_form": "落叶乔木或灌木",
+  "key_features": "树皮白色但不深裂；小枝有毛、不下垂；常生于潮湿地",
+  "leaf": "互生，卵形，单锯齿",
+  "flower": "雌雄同株，柔荑花序",
+  "fruit": "小坚果有翅",
+  "confusables": "垂枝桦（枝下垂、无毛、有疣点）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295185-1"
+  ],
+  "notes": "垂枝桦（Betula pendula）已在库中，可对照识别。"
+ },
+ {
+  "id": "P695",
+  "name_zh": "欧洲山杨",
+  "name_sci": "Populus tremula",
+  "family": "杨柳科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "温带欧亚大陆，阿尔及利亚",
+  "life_form": "落叶乔木",
+  "key_features": "叶近圆形、边缘有波状粗齿，叶柄侧扁，微风中颤动",
+  "leaf": "互生，近圆形，粗波状齿",
+  "flower": "雌雄异株，柔荑花序",
+  "fruit": "蒴果，种子带白絮",
+  "confusables": "颤杨（北美种、叶齿细）；毛桦",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:302387-2"
+  ],
+  "notes": "颤杨（Populus tremuloides）已在库中，可对照识别。"
+ },
+ {
+  "id": "P696",
+  "name_zh": "矮桦",
+  "name_sci": "Betula nana",
+  "family": "桦木科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "亚北极地区至欧洲山地",
+  "life_form": "落叶矮灌木",
+  "key_features": "高常不足1米；叶小而圆，像硬币，边缘有圆齿",
+  "leaf": "互生，圆形，小，圆齿",
+  "flower": "雌雄同株，小柔荑花序",
+  "fruit": "小坚果",
+  "confusables": "毛桦（乔木、叶大）；北极柳",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:301322-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P697",
+  "name_zh": "草本柳（极地矮柳）",
+  "name_sci": "Salix herbacea",
+  "family": "杨柳科",
+  "continents": [
+   "欧洲",
+   "北美洲"
+  ],
+  "distribution": "亚北极和亚高山欧洲，亚北极美洲",
+  "life_form": "匍匐小灌木",
+  "key_features": "枝埋在地下，地面上只露出几片圆叶，看上去像草本",
+  "leaf": "互生，圆形，有细齿，光亮",
+  "flower": "雌雄异株，小柔荑花序",
+  "fruit": "蒴果",
+  "confusables": "北极柳（叶背有毛）；矮桦",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:302928-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P698",
+  "name_zh": "北极柳",
+  "name_sci": "Salix arctica",
+  "family": "杨柳科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "亚北极地区至新疆和美国西北部",
+  "life_form": "匍匐小灌木",
+  "key_features": "枝贴地匍匐；叶背有长绢毛；柔荑花序直立、毛茸茸",
+  "leaf": "互生，倒卵形，背面有毛",
+  "flower": "雌雄异株，直立柔荑花序",
+  "fruit": "蒴果，种子带绵毛",
+  "confusables": "草本柳（叶圆光亮）；矮桦",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:777076-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P699",
+  "name_zh": "杜香",
+  "name_sci": "Rhododendron tomentosum",
+  "family": "杜鹃花科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "亚北极和亚高山地区至加拿大",
+  "life_form": "常绿小灌木",
+  "key_features": "叶线形、边缘反卷，背面密生锈色毛；揉碎有浓烈香气",
+  "leaf": "互生，线形，边缘反卷，背面有锈毛",
+  "flower": "白色小花，伞房花序",
+  "fruit": "蒴果",
+  "confusables": "格陵兰杜香（叶较宽）；沼迷迭香（叶背白色无毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:961622-1"
+  ],
+  "notes": "常用旧名 Ledum palustre，POWO 现归入杜鹃花属。毒性未找到可靠分级，这里不作判断。"
+ },
+ {
+  "id": "P700",
+  "name_zh": "格陵兰杜香（拉布拉多茶）",
+  "name_sci": "Rhododendron groenlandicum",
+  "family": "杜鹃花科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "北美亚北极地区至美国北部",
+  "life_form": "常绿小灌木",
+  "key_features": "叶较杜香宽，边缘反卷，背面密生锈色毛",
+  "leaf": "互生，长椭圆形，背面锈色毛",
+  "flower": "白色小花，伞房花序",
+  "fruit": "蒴果",
+  "confusables": "杜香（叶更窄）；沼迷迭香",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:284230-2"
+  ],
+  "notes": "常用旧名 Ledum groenlandicum。"
+ },
+ {
+  "id": "P701",
+  "name_zh": "越橘（红豆越橘）",
+  "name_sci": "Vaccinium vitis-idaea",
+  "family": "杜鹃花科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "北半球亚北极和温带",
+  "life_form": "常绿小灌木",
+  "key_features": "叶革质、背面有黑色腺点；秋季结鲜红色小浆果",
+  "leaf": "互生，倒卵形，革质，背面有腺点",
+  "flower": "白色或粉色钟形小花",
+  "fruit": "红色浆果，酸",
+  "confusables": "熊果（叶背无腺点、果粉质）；欧洲越橘",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:293975-2"
+  ],
+  "notes": "欧洲越橘（Vaccinium myrtillus）已在库中，可对照识别。"
+ },
+ {
+  "id": "P702",
+  "name_zh": "笃斯越橘（蓝莓越橘）",
+  "name_sci": "Vaccinium uliginosum",
+  "family": "杜鹃花科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "北半球亚北极和温带",
+  "life_form": "落叶小灌木",
+  "key_features": "叶蓝绿色、全缘；果实蓝黑色带白粉；生于沼泽和苔原",
+  "leaf": "互生，倒卵形，全缘，蓝绿色",
+  "flower": "白色或淡粉色坛状小花",
+  "fruit": "蓝黑色浆果，有白粉",
+  "confusables": "欧洲越橘（叶有细齿、果汁紫红）；岩高兰",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30184367-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P703",
+  "name_zh": "岩高兰",
+  "name_sci": "Empetrum nigrum",
+  "family": "杜鹃花科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "北半球亚北极至亚高山",
+  "life_form": "常绿匍匐小灌木",
+  "key_features": "枝叶像微型针叶树；叶线形、边缘反卷；结黑色亮果",
+  "leaf": "互生，线形，边缘反卷",
+  "flower": "微小紫红色花",
+  "fruit": "黑色球形核果",
+  "confusables": "石楠（叶交互对生）；四棱岩须",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30371508-2"
+  ],
+  "notes": "POWO 将其归入杜鹃花科。"
+ },
+ {
+  "id": "P704",
+  "name_zh": "熊果",
+  "name_sci": "Arctostaphylos uva-ursi",
+  "family": "杜鹃花科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "亚北极至美国北部、西部和中部",
+  "life_form": "常绿匍匐小灌木",
+  "key_features": "茎红褐色、匍匐成垫；叶倒卵形革质；结红色粉质浆果",
+  "leaf": "互生，倒卵形，革质，全缘",
+  "flower": "白色或粉色坛状小花",
+  "fruit": "红色浆果，粉质",
+  "confusables": "越橘（叶背有黑腺点）；北极果（落叶、果黑）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1024084-2",
+   "https://plants.ces.ncsu.edu/plants/arctostaphylos-uva-ursi/"
+  ],
+  "notes": "NC State 指出其果可食但口感粉、风味差。"
+ },
+ {
+  "id": "P705",
+  "name_zh": "北极果（天栌）",
+  "name_sci": "Arctous alpina",
+  "family": "杜鹃花科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "亚北极和亚高山地区",
+  "life_form": "落叶匍匐小灌木",
+  "key_features": "叶边缘有细齿、网脉明显；秋季叶变鲜红；果黑色",
+  "leaf": "互生，倒卵形，有细齿，网脉明显",
+  "flower": "白色坛状小花",
+  "fruit": "黑色浆果",
+  "confusables": "熊果（常绿、果红）；笃斯越橘",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17976-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P706",
+  "name_zh": "四棱岩须",
+  "name_sci": "Cassiope tetragona",
+  "family": "杜鹃花科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "北半球亚北极至加拿大",
+  "life_form": "常绿小灌木",
+  "key_features": "小叶紧密排成四列，枝条像四棱形的绳子；白色铃铛花下垂",
+  "leaf": "鳞片状，交互对生，紧贴枝条排成4列",
+  "flower": "白色钟形花，单生下垂",
+  "fruit": "蒴果",
+  "confusables": "岩高兰（叶线形）；石松",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1043713-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P707",
+  "name_zh": "沼迷迭香",
+  "name_sci": "Andromeda polifolia",
+  "family": "杜鹃花科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "北半球温带和亚北极",
+  "life_form": "常绿小灌木",
+  "key_features": "叶窄、边缘反卷、背面灰白；粉色坛状小花成簇下垂；生于泥炭沼泽",
+  "leaf": "互生，线状披针形，背面白色",
+  "flower": "粉色或白色坛状花，顶生伞形花序",
+  "fruit": "蒴果",
+  "confusables": "沼泽山月桂（叶对生）；杜香（叶背锈毛）",
+  "caution": "全株有毒，勿食",
+  "danger": "有毒",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30021967-2",
+   "https://plants.ces.ncsu.edu/plants/andromeda-polifolia/"
+  ],
+  "notes": "NC State 评为中等毒性，列出的有毒部位包括树皮、花和果实。"
+ },
+ {
+  "id": "P708",
+  "name_zh": "地桂（甸杜）",
+  "name_sci": "Chamaedaphne calyculata",
+  "family": "杜鹃花科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "亚北极至日本北部和美国中北部、东部",
+  "life_form": "常绿小灌木",
+  "key_features": "叶革质、两面有锈色鳞片；白色坛状小花排成一侧的总状花序",
+  "leaf": "互生，长椭圆形，有鳞片",
+  "flower": "白色坛状花，偏向一侧",
+  "fruit": "扁球形蒴果",
+  "confusables": "沼迷迭香（叶背白）；越橘",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1058520-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P709",
+  "name_zh": "欧洲刺柏",
+  "name_sci": "Juniperus communis",
+  "family": "柏科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲",
+   "非洲"
+  ],
+  "distribution": "北半球亚北极和温带",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "针叶3枚轮生，上面有一条白带；球果肉质像浆果，蓝黑色带白粉",
+  "leaf": "3枚轮生，刺状，上面有白色气孔带",
+  "flower": "雌雄异株",
+  "fruit": "肉质球果，第二年成熟，蓝黑色",
+  "confusables": "圆柏（有鳞叶）；欧洲红豆杉（叶扁）",
+  "caution": "大量食用球果可致腹泻",
+  "danger": "注意",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30088655-2",
+   "https://plants.ces.ncsu.edu/plants/juniperus-communis-var-communis/",
+   "https://plants.ces.ncsu.edu/plants/juniperus-communis-hibernica/"
+  ],
+  "notes": "NC State 评为低毒：毒性成分为含侧柏酮的挥发油，大量食用可致腹泻；并称它是地理分布最广的木本植物。"
+ },
+ {
+  "id": "P710",
+  "name_zh": "云莓",
+  "name_sci": "Rubus chamaemorus",
+  "family": "蔷薇科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "北半球亚北极和亚高山",
+  "life_form": "多年生根茎草本",
+  "key_features": "植株矮小不带刺；单叶掌状浅裂；每株只开一朵白花；聚合果熟时琥珀黄色",
+  "leaf": "单叶，肾圆形，5浅裂",
+  "flower": "白色单花，雌雄异株",
+  "fruit": "聚合核果，由红转琥珀黄",
+  "confusables": "其他悬钩子（有刺）；北极悬钩子",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:735780-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P711",
+  "name_zh": "北极花（林奈木）",
+  "name_sci": "Linnaea borealis",
+  "family": "忍冬科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲",
+   "非洲"
+  ],
+  "distribution": "亚北极和亚高山欧亚至阿拉斯加，乌干达鲁文佐里山",
+  "life_form": "常绿匍匐亚灌木",
+  "key_features": "细长枝匍匐；花梗顶端分叉，各挂一朵粉白色小铃铛",
+  "leaf": "对生，圆形，有少数浅齿",
+  "flower": "成对下垂的粉白色钟形花，芳香",
+  "fruit": "小瘦果，有黏腺毛",
+  "confusables": "加拿大草茱萸（叶轮生）；越橘",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:140689-2"
+  ],
+  "notes": "属名纪念林奈。POWO 记录的原生分布还包括乌干达鲁文佐里山。"
+ },
+ {
+  "id": "P712",
+  "name_zh": "加拿大草茱萸",
+  "name_sci": "Cornus canadensis",
+  "family": "山茱萸科",
+  "continents": [
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "俄罗斯远东至日本，北美亚北极至美国中北部",
+  "life_form": "多年生根茎草本",
+  "key_features": "茎顶6片叶轮生；中央4枚白色大苞片像一朵花；结一簇红果",
+  "leaf": "4–6片轮生于茎顶",
+  "flower": "中央小花，4枚白色花瓣状苞片",
+  "fruit": "鲜红色核果成簇",
+  "confusables": "北极花（叶对生）；大花延龄草（3叶3瓣）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271519-1"
+  ],
+  "notes": "大花四照花（Cornus florida）已在库中，两者苞片结构相似，可对照识别。"
+ },
+ {
+  "id": "P713",
+  "name_zh": "沼泽山月桂",
+  "name_sci": "Kalmia polifolia",
+  "family": "杜鹃花科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "北美亚北极至美国中北部和东北部",
+  "life_form": "常绿小灌木",
+  "key_features": "叶对生、边缘反卷、背面灰白；粉红色碟形花，雄蕊嵌在花冠小凹里",
+  "leaf": "对生，线状长椭圆形，背面白",
+  "flower": "粉红色碟形花，顶生",
+  "fruit": "蒴果",
+  "confusables": "沼迷迭香（叶互生、花坛状）；杜香",
+  "caution": "全株剧毒，勿食",
+  "danger": "剧毒",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:330898-1",
+   "https://plants.ces.ncsu.edu/plants/kalmia-polifolia/"
+  ],
+  "notes": "NC State 评为高毒，毒性成分为木藜芦毒素（梫木毒素）等。山月桂（Kalmia latifolia）已在库中。"
+ },
+ {
+  "id": "P714",
+  "name_zh": "东方羊胡子草",
+  "name_sci": "Eriophorum angustifolium",
+  "family": "莎草科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "北半球亚北极和温带",
+  "life_form": "多年生根茎草本",
+  "key_features": "果期多个白色棉絮状穗下垂成簇，沼泽中远看如白雪",
+  "leaf": "叶线形，基部有鞘",
+  "flower": "小穗数个，花被变成白色长丝",
+  "fruit": "小坚果，带白色长绵毛",
+  "confusables": "白毛羊胡子草（只有1个穗）；棉花",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:307335-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P715",
+  "name_zh": "岩梅（拉普兰岩梅）",
+  "name_sci": "Diapensia lapponica",
+  "family": "岩梅科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "亚北极至英国苏格兰西北部和美国东北部",
+  "life_form": "常绿垫状亚灌木",
+  "key_features": "形成紧密的圆垫；早夏在垫子上开出单朵白花",
+  "leaf": "小匙形叶，密集莲座状",
+  "flower": "白色5裂小花，单生",
+  "fruit": "蒴果",
+  "confusables": "无茎蝇子草（花粉红）；虎耳草类",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:316120-1"
+  ],
+  "notes": "无茎蝇子草（Silene acaulis）已在库中，同为垫状植物，可对照识别。"
+ },
+ {
+  "id": "P716",
+  "name_zh": "山酸模（肾叶山蓼）",
+  "name_sci": "Oxyria digyna",
+  "family": "蓼科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "亚北极和亚高山地区",
+  "life_form": "多年生草本",
+  "key_features": "叶肾形、肉质略厚，味酸；果实扁平有宽翅，常带红色",
+  "leaf": "基生，肾圆形，长柄",
+  "flower": "绿色小花，圆锥花序",
+  "fruit": "扁平圆形翅果，红色",
+  "confusables": "酸模（叶箭形）；珠芽拳参",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:694858-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P717",
+  "name_zh": "柳兰",
+  "name_sci": "Epilobium angustifolium",
+  "family": "柳叶菜科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲",
+   "非洲"
+  ],
+  "distribution": "北半球温带至墨西哥东北部，摩洛哥",
+  "life_form": "多年生草本",
+  "key_features": "常在火烧迹地和采伐地成片生长；粉紫色长穗状花序",
+  "leaf": "互生，披针形，似柳叶",
+  "flower": "粉紫色4瓣花，长总状花序",
+  "fruit": "细长蒴果，种子带白色长毛",
+  "confusables": "千屈菜（叶对生、花6瓣）；毛地黄",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:92411-2",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:611374-1"
+  ],
+  "notes": "常用名 Chamaenerion angustifolium（或 Chamerion），POWO 将其作为 Epilobium angustifolium 的异名。"
+ },
+ {
+  "id": "P718",
+  "name_zh": "七瓣莲",
+  "name_sci": "Lysimachia europaea",
+  "family": "报春花科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "温带欧亚，北美亚北极至加利福尼亚",
+  "life_form": "多年生根茎草本",
+  "key_features": "茎顶叶片轮生；白色星形小花常为7瓣",
+  "leaf": "茎顶5–7片轮生",
+  "flower": "白色星状花，常7裂",
+  "fruit": "球形蒴果",
+  "confusables": "加拿大草茱萸（苞片4枚）；林地银莲花",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77100395-1"
+  ],
+  "notes": "常用旧名 Trientalis europaea，POWO 现归入珍珠菜属。"
+ },
+ {
+  "id": "P719",
+  "name_zh": "全缘叶仙女木",
+  "name_sci": "Dryas integrifolia",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "西伯利亚至俄罗斯远东，北美亚北极至加拿大",
+  "life_form": "常绿匍匐亚灌木",
+  "key_features": "叶全缘或近全缘、边缘反卷；花白色8瓣；果期花柱伸长成羽毛状",
+  "leaf": "互生，长椭圆形，全缘",
+  "flower": "白色花，8枚花瓣",
+  "fruit": "瘦果带白色羽状长花柱",
+  "confusables": "仙女木（叶有圆齿）；云莓",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:724667-1"
+  ],
+  "notes": "仙女木（Dryas octopetala）已在库中，两者以叶缘区分。"
+ },
+ {
+  "id": "P720",
+  "name_zh": "珠芽拳参（珠芽蓼）",
+  "name_sci": "Bistorta vivipara",
+  "family": "蓼科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "亚北极和亚高山地区",
+  "life_form": "多年生草本",
+  "key_features": "穗状花序上部开白花，下部长出紫褐色小珠芽，可直接长成新株",
+  "leaf": "基生叶长椭圆形，茎生叶线形",
+  "flower": "白色或淡粉小花，穗状花序上部",
+  "fruit": "下部为珠芽，少结果",
+  "confusables": "拳参（无珠芽）；山酸模",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60430544-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P721",
+  "name_zh": "拉普兰马先蒿",
+  "name_sci": "Pedicularis lapponica",
+  "family": "列当科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "亚北极至加拿大东部",
+  "life_form": "多年生草本（半寄生）",
+  "key_features": "叶羽状深裂像蕨叶；花淡黄色，上唇呈镰刀状弯曲",
+  "leaf": "互生，羽状深裂",
+  "flower": "淡黄色二唇形花，头状排列",
+  "fruit": "蒴果",
+  "confusables": "其他马先蒿；山酸模",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:807256-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P722",
+  "name_zh": "多穗石松（杉蔓石松）",
+  "name_sci": "Lycopodium annotinum",
+  "family": "石松科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "欧洲至俄罗斯远东，北美",
+  "life_form": "多年生蕨类（石松类）",
+  "key_features": "长匍匐茎贴地蔓延；直立枝上每年的生长段之间有明显缩缢；孢子叶穗单生无柄",
+  "leaf": "线状披针形小叶，螺旋排列",
+  "flower": "无花",
+  "fruit": "孢子叶穗单生于枝顶，无柄",
+  "confusables": "石松（孢子叶穗有长柄）；欧洲云杉幼苗",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P18",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:304983-2",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1127211-2"
+  ],
+  "notes": "有时被归入 Spinulum annotinum，POWO 将其作为本种的异名。"
  }
 ]
