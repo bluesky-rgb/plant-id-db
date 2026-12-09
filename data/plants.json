@@ -19008,5 +19008,998 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:667636-1"
   ],
   "notes": "属内仅此一种。"
+ },
+ {
+  "id": "P763",
+  "name_zh": "长叶虎耳草（比利牛斯虎耳草）",
+  "name_sci": "Saxifraga longifolia",
+  "family": "虎耳草科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "比利牛斯山至西班牙北部和东部，摩洛哥",
+  "life_form": "多年生莲座状草本",
+  "key_features": "岩壁上贴生一个大而平的银灰色莲座，叶缘有白色石灰质小点；开花时抽出下垂的大圆锥花序",
+  "leaf": "狭长带形，排成密集莲座，叶缘有白色钙质斑点",
+  "flower": "白色小花，数百朵组成弯垂圆锥花序",
+  "fruit": "蒴果",
+  "confusables": "圆锥虎耳草（莲座小、成丛）；长生草（叶肉质无白点）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:793997-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P764",
+  "name_zh": "比利牛斯岩苣苔（拉蒙达）",
+  "name_sci": "Ramonda myconi",
+  "family": "苦苣苔科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "比利牛斯山中部和东部至西班牙东北部",
+  "life_form": "多年生岩生草本",
+  "key_features": "叶贴着岩缝排成平莲座，叶面皱、密生锈色毛；花紫色、花冠平展、黄色花药突出",
+  "leaf": "卵形，皱缩，边缘有圆齿，背面密生锈色毛",
+  "flower": "淡紫至蓝紫色平展花，4–5裂，中央黄色",
+  "fruit": "蒴果",
+  "confusables": "哈伯尔苣苔（花冠筒状）；非洲堇（叶较平滑）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77084126-1"
+  ],
+  "notes": "POWO 记为石生植物。"
+ },
+ {
+  "id": "P765",
+  "name_zh": "哈伯尔苣苔（巴尔干苣苔）",
+  "name_sci": "Haberlea rhodopensis",
+  "family": "苦苣苔科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "保加利亚中部和南部至希腊东北部",
+  "life_form": "多年生岩生草本",
+  "key_features": "叶片莲座状、有毛，花淡紫色、花冠筒状、略呈二唇形，常数朵生于花葶顶端",
+  "leaf": "倒卵形，边缘有齿，被毛",
+  "flower": "淡紫色筒状花，喉部带黄斑",
+  "fruit": "蒴果",
+  "confusables": "比利牛斯岩苣苔（花冠平展）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:381327-1"
+  ],
+  "notes": "属内仅此一种（POWO）。"
+ },
+ {
+  "id": "P766",
+  "name_zh": "奥林匹斯岩苣苔（简凯苣苔）",
+  "name_sci": "Ramonda heldreichii",
+  "family": "苦苣苔科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "希腊中部（奥林匹斯山）",
+  "life_form": "多年生岩生草本",
+  "key_features": "小莲座叶正面密生银白色丝毛，背面锈色；淡紫色钟形小花",
+  "leaf": "卵圆形，银白色绒毛",
+  "flower": "淡紫色钟形花，4裂",
+  "fruit": "蒴果",
+  "confusables": "比利牛斯岩苣苔（叶大、花平展）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:382348-1"
+  ],
+  "notes": "常用旧名 Jankaea heldreichii，POWO 现归入 Ramonda 属，记为石生植物。"
+ },
+ {
+  "id": "P767",
+  "name_zh": "阿氏报春（岩缝报春）",
+  "name_sci": "Primula allionii",
+  "family": "报春花科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "阿尔卑斯山西南部（法国、意大利）",
+  "life_form": "多年生垫状草本",
+  "key_features": "在岩壁阴面形成低矮垫状丛，叶有黏腺毛；粉红色花几乎贴着叶丛开放",
+  "leaf": "匙形，黏质，被腺毛",
+  "flower": "粉红至淡紫色花，花冠平展",
+  "fruit": "蒴果",
+  "confusables": "高山报春；无茎龙胆（花蓝色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:701524-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P768",
+  "name_zh": "魔爪花（簇花风铃草）",
+  "name_sci": "Physoplexis comosa",
+  "family": "桔梗科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "意大利北部至斯洛文尼亚",
+  "life_form": "多年生岩生草本",
+  "key_features": "花淡紫色、瓶状，顶端深紫色并伸出细长的柱头，许多花聚成一簇，像爪子",
+  "leaf": "基生叶肾形、有齿；茎生叶较窄",
+  "flower": "淡紫色瓶状花，顶端暗紫，聚成头状",
+  "fruit": "蒴果",
+  "confusables": "风铃草类（花钟形张开）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:144302-1"
+  ],
+  "notes": "属内仅此一种（POWO）。"
+ },
+ {
+  "id": "P769",
+  "name_zh": "佐伊斯风铃草",
+  "name_sci": "Favratia zoysii",
+  "family": "桔梗科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "阿尔卑斯山东南部",
+  "life_form": "多年生岩生草本",
+  "key_features": "矮小丛生，花淡蓝色、细长管状，花口收缩折叠",
+  "leaf": "小而圆的基生叶",
+  "flower": "淡蓝色管状花，口部收窄",
+  "fruit": "蒴果",
+  "confusables": "风铃草类（花口张开）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:142494-1"
+  ],
+  "notes": "常用旧名 Campanula zoysii，POWO 现归入 Favratia 属。"
+ },
+ {
+  "id": "P770",
+  "name_zh": "石生瑞香",
+  "name_sci": "Daphne petraea",
+  "family": "瑞香科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "意大利北部（伊德罗湖一带）",
+  "life_form": "矮生亚灌木",
+  "key_features": "贴着石灰岩缝生长的极矮小灌木；叶小而厚，枝顶簇生芳香的粉红色花",
+  "leaf": "小，倒披针形，革质，簇生",
+  "flower": "粉红色四裂管状花，芳香",
+  "fruit": "核果",
+  "confusables": "欧亚瑞香（较高、花先叶开放）",
+  "caution": "全株有毒，勿食；汁液可刺激皮肤",
+  "danger": "剧毒",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:831330-1",
+   "https://plants.ces.ncsu.edu/plants/daphne-mezereum/",
+   "https://plants.ces.ncsu.edu/plants/daphne-odora/"
+  ],
+  "notes": "毒性依据 NC State 对同属欧亚瑞香和瑞香的记录（高），非本种专门记录。欧亚瑞香（Daphne mezereum）已在库中。"
+ },
+ {
+  "id": "P771",
+  "name_zh": "岩生蓝蓟（莫尔特草）",
+  "name_sci": "Moltkia petraea",
+  "family": "紫草科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "巴尔干半岛",
+  "life_form": "亚灌木",
+  "key_features": "低矮多分枝，叶窄、被糙毛；花蓝紫色、管状，雄蕊伸出花冠",
+  "leaf": "线形至狭披针形，被糙毛",
+  "flower": "蓝紫色小管状花，簇生枝顶",
+  "fruit": "小坚果",
+  "confusables": "薰衣草（有香味、花穗状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:118813-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P772",
+  "name_zh": "瓦利捕虫堇（西班牙岩壁捕虫堇）",
+  "name_sci": "Pinguicula vallisneriifolia",
+  "family": "狸藻科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "西班牙中东部和东南部山地",
+  "life_form": "多年生食虫草本",
+  "key_features": "长在滴水的石灰岩壁上；叶长带状、黏滑下垂，可粘住小虫；花淡紫色有距",
+  "leaf": "长带形，黏腺密布，边缘内卷",
+  "flower": "淡紫至白色花，具长距",
+  "fruit": "蒴果",
+  "confusables": "普通捕虫堇（叶短、贴地）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:526519-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P773",
+  "name_zh": "高山狐地黄（岩缝花）",
+  "name_sci": "Erinus alpinus",
+  "family": "车前科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "中欧南部至地中海西部（含阿尔及利亚、摩洛哥）",
+  "life_form": "多年生草本",
+  "key_features": "矮小丛生于岩缝和石墙；叶小而有齿；花粉紫色、5裂、花冠略呈二唇形",
+  "leaf": "匙形，边缘有齿",
+  "flower": "粉紫色小花，总状花序",
+  "fruit": "蒴果",
+  "confusables": "蔓柳穿鱼（叶圆、匍匐）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:802227-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P774",
+  "name_zh": "屋顶长生草",
+  "name_sci": "Sempervivum tectorum",
+  "family": "景天科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "比利牛斯山至巴尔干半岛西部",
+  "life_form": "多肉多年生草本",
+  "key_features": "肉质叶排成紧密莲座，叶尖常带紫红色；母株周围长出许多小莲座",
+  "leaf": "肉质，倒披针形，尖端红褐",
+  "flower": "粉红色星状花，开花后该莲座死亡",
+  "fruit": "蓇葖果",
+  "confusables": "石莲花（叶更厚、无红尖）；长叶虎耳草",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:276682-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P775",
+  "name_zh": "蔓柳穿鱼（墙生铙钹花）",
+  "name_sci": "Cymbalaria muralis",
+  "family": "车前科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "阿尔卑斯山南部，意大利中南部，巴尔干半岛西北部",
+  "life_form": "匍匐亚灌木",
+  "key_features": "细茎从墙缝垂下；叶圆形掌状浅裂；淡紫色小花有黄色喉斑",
+  "leaf": "互生，圆肾形，5–7浅裂",
+  "flower": "淡紫色二唇形小花，有距",
+  "fruit": "蒴果",
+  "confusables": "高山狐地黄（叶有齿、不垂挂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:325773-2"
+  ],
+  "notes": "POWO 显示已归化到世界许多地区。"
+ },
+ {
+  "id": "P776",
+  "name_zh": "圆锥虎耳草（银边虎耳草）",
+  "name_sci": "Saxifraga paniculata",
+  "family": "虎耳草科",
+  "continents": [
+   "北美洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "亚北极美洲至美国北部；欧洲亚北极及亚高山至伊朗北部",
+  "life_form": "亚灌木",
+  "key_features": "岩缝中成片的小莲座，叶缘有白色石灰质小点；花白色常带红点",
+  "leaf": "匙形，叶缘有细齿和白色钙质斑点",
+  "flower": "白色5瓣小花，圆锥花序",
+  "fruit": "蒴果",
+  "confusables": "长叶虎耳草（莲座大、单生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:794228-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P777",
+  "name_zh": "铁角蕨（墙芸香）",
+  "name_sci": "Asplenium ruta-muraria",
+  "family": "铁角蕨科",
+  "continents": [
+   "北美洲",
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "加拿大东部至美国中北部和东部，温带欧亚，非洲西北部",
+  "life_form": "多年生石生蕨类",
+  "key_features": "很小的蕨，叶片分裂成扇形小羽片，像芸香叶；常见于石灰岩缝和老墙",
+  "leaf": "二至三回羽状，小羽片扇形或菱形",
+  "flower": "无花",
+  "fruit": "孢子囊群线形，生于小羽片背面",
+  "confusables": "铁角蕨类其他种（羽片窄长）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:311563-2"
+  ],
+  "notes": "POWO 记为多年生或石生植物。"
+ },
+ {
+  "id": "P778",
+  "name_zh": "欧亚药蕨（鳞背铁角蕨）",
+  "name_sci": "Asplenium ceterach",
+  "family": "铁角蕨科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至西藏，非洲西北部",
+  "life_form": "多年生石生蕨类",
+  "key_features": "羽片圆钝、互生不分裂；叶背密被锈褐色鳞片；干旱时叶卷起，遇水展开",
+  "leaf": "一回羽状深裂，裂片圆钝，背面密被鳞片",
+  "flower": "无花",
+  "fruit": "孢子囊群藏于叶背鳞片下",
+  "confusables": "多足蕨（叶背无鳞片）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17040860-1"
+  ],
+  "notes": "常用旧名 Ceterach officinarum，POWO 归入铁角蕨属，记为石生植物。"
+ },
+ {
+  "id": "P779",
+  "name_zh": "对开蕨（鹿舌蕨）",
+  "name_sci": "Asplenium scolopendrium",
+  "family": "铁角蕨科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲",
+   "非洲"
+  ],
+  "distribution": "北半球温带至墨西哥和北非",
+  "life_form": "多年生蕨类",
+  "key_features": "叶片完整不分裂、带状有光泽，像舌头；常见于阴湿岩壁、井口和石灰岩沟谷",
+  "leaf": "单叶，带形，基部心形",
+  "flower": "无花",
+  "fruit": "孢子囊群线形，成对斜列于叶背",
+  "confusables": "鸟巢蕨（叶丛生成巢状、热带）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30216020-2"
+  ],
+  "notes": "鸟巢蕨（Asplenium nidus）已在库中，可对照识别。"
+ },
+ {
+  "id": "P780",
+  "name_zh": "北方铁角蕨（叉叶铁角蕨）",
+  "name_sci": "Asplenium septentrionale",
+  "family": "铁角蕨科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲",
+   "非洲"
+  ],
+  "distribution": "北半球温带至墨西哥（含摩洛哥、加那利群岛）",
+  "life_form": "多年生石生蕨类",
+  "key_features": "叶极窄，像一簇草，顶端分叉成2–3条细裂片；生于酸性岩缝",
+  "leaf": "叶片线形，顶端叉状分裂",
+  "flower": "无花",
+  "fruit": "孢子囊群线形，几乎覆盖裂片背面",
+  "confusables": "禾草（无孢子囊）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:304469-2"
+  ],
+  "notes": "POWO 记为多年生或石生植物。"
+ },
+ {
+  "id": "P781",
+  "name_zh": "基拉尼膜蕨（美丽膜蕨）",
+  "name_sci": "Trichomanes speciosum",
+  "family": "膜蕨科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚，西欧至意大利",
+  "life_form": "多年生蕨类",
+  "key_features": "叶片薄如蝉翼、半透明，深绿色；生于洞口、瀑布旁等极潮湿阴暗处",
+  "leaf": "二至三回羽状，叶片仅一层细胞厚",
+  "flower": "无花",
+  "fruit": "孢子囊生于叶缘杯状囊苞内",
+  "confusables": "其他膜蕨；铁线蕨（叶柄黑亮）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17232430-1"
+  ],
+  "notes": "常用旧名 Vandenboschia speciosa。分布含亚速尔群岛（欧洲）和加那利群岛（非洲）。"
+ },
+ {
+  "id": "P782",
+  "name_zh": "钙生羽节蕨（石灰岩橡蕨）",
+  "name_sci": "Gymnocarpium robertianum",
+  "family": "铁角蕨科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲",
+   "非洲"
+  ],
+  "distribution": "北半球温带",
+  "life_form": "根状茎蕨类",
+  "key_features": "叶三角形、二至三回羽状，叶轴和叶面有细腺毛；多生于石灰岩碎石和岩缝",
+  "leaf": "三角形，二至三回羽状，有腺毛",
+  "flower": "无花",
+  "fruit": "孢子囊群小，圆形，无盖",
+  "confusables": "橡叶蕨（Gymnocarpium dryopteris，无腺毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17112130-1"
+  ],
+  "notes": "科名按 POWO 归入铁角蕨科；部分资料将羽节蕨属放在冷蕨科。"
+ },
+ {
+  "id": "P783",
+  "name_zh": "铁线蕨（维纳斯发丝蕨）",
+  "name_sci": "Adiantum capillus-veneris",
+  "family": "凤尾蕨科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "北美洲",
+   "南美洲",
+   "大洋洲"
+  ],
+  "distribution": "世界广布",
+  "life_form": "多年生蕨类",
+  "key_features": "叶柄黑亮如铁丝；小羽片扇形、薄而柔软，常见于滴水石灰岩壁和洞口",
+  "leaf": "二至三回羽状，小羽片扇形，边缘浅裂",
+  "flower": "无花",
+  "fruit": "孢子囊群生于反卷的小羽片边缘",
+  "confusables": "基拉尼膜蕨（叶半透明）；铁角蕨（叶柄非黑亮）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:325030-2"
+  ],
+  "notes": "POWO 记为多年生或石生植物。"
+ },
+ {
+  "id": "P784",
+  "name_zh": "脐景天（墙脐草）",
+  "name_sci": "Umbilicus rupestris",
+  "family": "景天科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚，西欧至地中海，阿拉伯半岛，印度西南部",
+  "life_form": "多肉块根草本",
+  "key_features": "叶圆形盾状，叶柄着生在叶片中心，中央凹陷像肚脐；长在石墙和岩缝",
+  "leaf": "圆形，盾状，肉质，中央凹陷",
+  "flower": "淡绿白色管状小花，长穗状",
+  "fruit": "蓇葖果",
+  "confusables": "天竺葵（叶非盾状）；旱金莲",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:277005-1"
+  ],
+  "notes": "属内仅此一种（POWO）。"
+ },
+ {
+  "id": "P785",
+  "name_zh": "红缬草（红花距药草）",
+  "name_sci": "Valeriana rubra",
+  "family": "忍冬科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "亚速尔群岛，南欧，非洲西北部",
+  "life_form": "多年生草本",
+  "key_features": "常从石墙、岩坡和铁路边长出；叶灰绿色、对生；顶生红色或粉色密集花序",
+  "leaf": "对生，卵状披针形，灰绿色",
+  "flower": "红、粉或白色小管状花，具短距",
+  "fruit": "具冠毛的瘦果",
+  "confusables": "缬草（花白、叶羽裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:860141-1"
+  ],
+  "notes": "常用旧名 Centranthus ruber，POWO 现归入缬草属。"
+ },
+ {
+  "id": "P786",
+  "name_zh": "墙草（犹太墙草）",
+  "name_sci": "Parietaria judaica",
+  "family": "荨麻科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚，北非，欧洲至中亚和喜马拉雅中部",
+  "life_form": "多年生草本",
+  "key_features": "茎带红色、多分枝，常从墙缝长出；叶互生、全缘；叶腋簇生绿色小花",
+  "leaf": "互生，卵形，全缘，无刺毛",
+  "flower": "绿色不显眼小花，簇生叶腋",
+  "fruit": "小瘦果",
+  "confusables": "荨麻（有刺毛、叶有齿）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:854934-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P787",
+  "name_zh": "杏黄兜兰",
+  "name_sci": "Paphiopedilum armeniacum",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国云南西部至缅甸北部",
+  "life_form": "多年生石生兰",
+  "key_features": "叶带深浅相间的网格斑；花杏黄色，唇瓣膨大成兜状",
+  "leaf": "带状，有斑纹，2–5片",
+  "flower": "单花，杏黄色，唇瓣兜状",
+  "fruit": "蒴果",
+  "confusables": "硬叶兜兰（花粉白、唇瓣大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:900468-1"
+  ],
+  "notes": "Kew 物种资料称其见于石灰岩山地，常长在河流上方的崖壁上，IUCN 评为濒危。"
+ },
+ {
+  "id": "P788",
+  "name_zh": "硬叶兜兰",
+  "name_sci": "Paphiopedilum micranthum",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国云南东南部、广西西南部、贵州南部至越南北部",
+  "life_form": "多年生石生兰",
+  "key_features": "叶硬革质、有网格斑；花大，唇瓣粉白色、极度膨大如气球",
+  "leaf": "长圆形，硬革质，背面有紫斑",
+  "flower": "单花，萼片和花瓣带紫纹，唇瓣大",
+  "fruit": "蒴果",
+  "confusables": "杏黄兜兰（花黄）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:649798-1"
+  ],
+  "notes": "POWO 记为多年生或石生植物。"
+ },
+ {
+  "id": "P789",
+  "name_zh": "铁十字秋海棠",
+  "name_sci": "Begonia masoniana",
+  "family": "秋海棠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国广西至越南",
+  "life_form": "根状茎草本",
+  "key_features": "叶面皱缩有毛，中央有一个深褐色的“十字”状斑纹",
+  "leaf": "斜心形，叶面泡状隆起，有褐色十字斑",
+  "flower": "绿白色小花",
+  "fruit": "蒴果，有翅",
+  "confusables": "蟆叶秋海棠（斑纹不成十字）",
+  "caution": "汁液可刺激皮肤",
+  "danger": "注意",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:105166-1",
+   "https://plants.ces.ncsu.edu/plants/begonia-masoniana/"
+  ],
+  "notes": "NC State 将本种列为低毒，毒性成分为可溶性草酸钙。蟆叶秋海棠（Begonia rex）已在库中。"
+ },
+ {
+  "id": "P790",
+  "name_zh": "德保苏铁",
+  "name_sci": "Cycas debaoensis",
+  "family": "苏铁科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国广西（及云南东南部）",
+  "life_form": "苏铁类灌木",
+  "key_features": "茎矮或藏于地下；叶为三回羽状分裂，小羽片多次叉分，与常见苏铁的一回羽叶很不同",
+  "leaf": "三回羽状，小羽片细裂",
+  "flower": "雌雄异株，球花",
+  "fruit": "种子卵形",
+  "confusables": "苏铁（一回羽状叶、硬而尖）",
+  "caution": "全株有毒，种子毒性最强",
+  "danger": "剧毒",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:999350-1",
+   "https://plants.ces.ncsu.edu/plants/cycas/"
+  ],
+  "notes": "毒性依据 NC State 对苏铁属的整体评价（高，含苏铁苷），非本种专门记录。POWO 引用的 IUCN 评级为极危（CR）。苏铁（Cycas revoluta）已在库中。"
+ },
+ {
+  "id": "P791",
+  "name_zh": "蚬木",
+  "name_sci": "Burretiodendron tonkinense",
+  "family": "锦葵科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国云南东南部、广西至越南北部",
+  "life_form": "常绿乔木",
+  "key_features": "喀斯特石山上的高大乔木；叶宽卵形、基部三出脉；果实有5条翅",
+  "leaf": "互生，宽卵形，基出脉3条",
+  "flower": "小花，圆锥花序",
+  "fruit": "有5翅的蒴果",
+  "confusables": "其他椴树类（果无翅或翅少）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:833396-1"
+  ],
+  "notes": "国内常用学名 Excentrodendron tonkinense，POWO 将其归入 Burretiodendron。"
+ },
+ {
+  "id": "P792",
+  "name_zh": "卷柏（还魂草）",
+  "name_sci": "Selaginella tamariscina",
+  "family": "卷柏科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至日本，马来西亚中部和南部",
+  "life_form": "多年生石松类",
+  "key_features": "叶丛呈莲座状；干旱时整丛向内卷成球，遇水重新展开",
+  "leaf": "鳞片状小叶，紧贴小枝",
+  "flower": "无花",
+  "fruit": "孢子囊穗生于枝端",
+  "confusables": "鳞叶卷柏（北美复活草）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60467461-2"
+  ],
+  "notes": "鳞叶卷柏（Selaginella lepidophylla）已在库中，可对照识别。"
+ },
+ {
+  "id": "P793",
+  "name_zh": "滇泰石蝴蝶",
+  "name_sci": "Petrocosmea kerrii",
+  "family": "苦苣苔科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国云南西南部至中南半岛北部",
+  "life_form": "多年生石生草本",
+  "key_features": "小莲座贴生于阴湿岩石；叶有毛；花白色，上唇小、下唇大",
+  "leaf": "卵形，被毛，莲座状",
+  "flower": "白色二唇形花，下唇常有黄斑",
+  "fruit": "蒴果",
+  "confusables": "非洲堇（花瓣近整齐）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:382294-1"
+  ],
+  "notes": "POWO 记为石生植物。"
+ },
+ {
+  "id": "P794",
+  "name_zh": "吊石苣苔",
+  "name_sci": "Lysionotus pauciflorus",
+  "family": "苦苣苔科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至越南北部，日本中南部至台湾",
+  "life_form": "附生小灌木",
+  "key_features": "攀附岩石或树干生长；叶3枚轮生、狭长有齿；花白色带紫纹、筒状",
+  "leaf": "3叶轮生，狭长，边缘有齿",
+  "flower": "白色至淡紫色筒状花",
+  "fruit": "细长蒴果",
+  "confusables": "石蝴蝶（无茎）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:381745-1"
+  ],
+  "notes": "POWO 记为附生植物。"
+ },
+ {
+  "id": "P795",
+  "name_zh": "阿尔伯兹垫状报春（垫报春）",
+  "name_sci": "Dionysia aretioides",
+  "family": "报春花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "伊朗（阿尔伯兹山脉）",
+  "life_form": "亚灌木",
+  "key_features": "在岩壁上形成坚硬的半球形垫丛；开花时黄色小花铺满整个垫面",
+  "leaf": "极小，密集，有毛",
+  "flower": "黄色小花，花冠管细长",
+  "fruit": "蒴果",
+  "confusables": "阿氏报春（花粉红）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:700817-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P796",
+  "name_zh": "岩生露薇花（卢伊斯草）",
+  "name_sci": "Lewisia cotyledon",
+  "family": "水卷耳科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国俄勒冈西南部至加州西北部",
+  "life_form": "半肉质多年生草本",
+  "key_features": "肉质叶排成莲座，常斜生于岩缝；花有粉、橙、白色条纹",
+  "leaf": "匙形，肉质，莲座状",
+  "flower": "粉红带深色条纹的花，多花",
+  "fruit": "蒴果",
+  "confusables": "长生草（叶尖红、花星状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:139315-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P797",
+  "name_zh": "岩绣线菊（垫状岩梅）",
+  "name_sci": "Petrophytum caespitosum",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国西部和中部至墨西哥东北部",
+  "life_form": "垫状灌木",
+  "key_features": "贴着岩面铺成扁平的垫子；夏季抽出密集的白色小穗状花序",
+  "leaf": "极小，匙形，有绢毛",
+  "flower": "白色小花，密集穗状",
+  "fruit": "小蓇葖果",
+  "confusables": "苔藓（无花）；仙女木（花大、8瓣）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:191242-2"
+  ],
+  "notes": "POWO 记为灌木。"
+ },
+ {
+  "id": "P798",
+  "name_zh": "粉叶仙女杯",
+  "name_sci": "Dudleya pulverulenta",
+  "family": "景天科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国加州南部至墨西哥（下加利福尼亚北部）",
+  "life_form": "多肉亚灌木",
+  "key_features": "叶宽、被厚厚的白粉，排成大莲座，常长在崖壁上；红色花序下垂",
+  "leaf": "宽匙形，被白粉",
+  "flower": "红色管状花，花序弯垂",
+  "fruit": "蓇葖果",
+  "confusables": "石莲花（花序直立）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:85620-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P799",
+  "name_zh": "巴西雪绒苣苔（断崖女王）",
+  "name_sci": "Sinningia leucotricha",
+  "family": "苦苣苔科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（巴拉那州）",
+  "life_form": "块根石生草本",
+  "key_features": "地下有大块根；茎叶密生银白色绒毛；花橙红色管状",
+  "leaf": "对生，卵圆形，密被银白绒毛",
+  "flower": "橙红色管状花",
+  "fruit": "蒴果",
+  "confusables": "大岩桐（花钟形、叶不银白）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:237094-2"
+  ],
+  "notes": "POWO 记为块根石生植物。"
+ },
+ {
+  "id": "P800",
+  "name_zh": "雷克斯旋果苣苔",
+  "name_sci": "Streptocarpus rexii",
+  "family": "苦苣苔科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非东开普至夸祖鲁-纳塔尔",
+  "life_form": "石生或多年生草本",
+  "key_features": "叶长、有皱、丛生；花淡紫色、喇叭形，下部有紫色条纹；果实成熟后螺旋扭转",
+  "leaf": "长条形，有皱，被毛",
+  "flower": "淡紫至白色漏斗状花",
+  "fruit": "螺旋扭转的细长蒴果",
+  "confusables": "非洲堇（花瓣平展、叶圆）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:383012-1"
+  ],
+  "notes": "非洲堇（Streptocarpus ionanthus）已在库中，同属可对照。"
+ },
+ {
+  "id": "P801",
+  "name_zh": "岩生石斛（悉尼岩兰）",
+  "name_sci": "Dendrobium speciosum",
+  "family": "兰科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部和东南部",
+  "life_form": "假鳞茎石生或附生兰",
+  "key_features": "粗壮的假鳞茎顶端生2–4片厚革质叶；春季开出密集的乳白至黄色花穗",
+  "leaf": "厚革质，椭圆形",
+  "flower": "乳白至淡黄色花，长总状花序",
+  "fruit": "蒴果",
+  "confusables": "其他石斛（假鳞茎细长）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:628644-1"
+  ],
+  "notes": "POWO 记为石生或附生植物。"
+ },
+ {
+  "id": "P802",
+  "name_zh": "岩生石韦",
+  "name_sci": "Pyrrosia rupestris",
+  "family": "水龙骨科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新几内亚至澳大利亚维多利亚州，诺福克岛",
+  "life_form": "附生或石生蕨类",
+  "key_features": "细长根状茎攀附岩石；叶两型，营养叶小而圆、肉质，能育叶较长",
+  "leaf": "两型，肉质，背面有星状毛",
+  "flower": "无花",
+  "fruit": "孢子囊群生于能育叶背面",
+  "confusables": "石韦（叶大、不两型）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P20",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17416560-1"
+  ],
+  "notes": ""
  }
 ]
