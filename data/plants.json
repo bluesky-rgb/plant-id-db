@@ -18043,5 +18043,970 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1127211-2"
   ],
   "notes": "有时被归入 Spinulum annotinum，POWO 将其作为本种的异名。"
+ },
+ {
+  "id": "P723",
+  "name_zh": "多形铁心木（ʻōhiʻa lehua）",
+  "name_sci": "Metrosideros polymorpha",
+  "family": "桃金娘科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "夏威夷群岛",
+  "life_form": "常绿乔木或灌木",
+  "key_features": "花由大量红色长雄蕊组成，像一团红色刷子；叶形变化极大，从光滑到密生白毛",
+  "leaf": "对生，椭圆形至圆形，形态多变",
+  "flower": "雄蕊多数，鲜红色（偶见黄色），聚伞花序",
+  "fruit": "蒴果",
+  "confusables": "新西兰圣诞树（叶背白毛、花期12月）；红千层（穗状花序）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:598292-1"
+  ],
+  "notes": "新西兰圣诞树（Metrosideros excelsa）已在库中，可对照识别。"
+ },
+ {
+  "id": "P724",
+  "name_zh": "银剑草",
+  "name_sci": "Argyroxiphium sandwicense",
+  "family": "菊科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "夏威夷群岛（夏威夷岛）",
+  "life_form": "多年生莲座状草本",
+  "key_features": "叶剑形、密被银白色绒毛，排成球形莲座；一生只开一次花，抽出高大花序后死亡",
+  "leaf": "剑形，肉质，密被银色毛",
+  "flower": "紫红色头状花序，多数排成高大圆锥状",
+  "fruit": "瘦果",
+  "confusables": "威尔克斯草（叶绿色、无银毛）；龙舌兰",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:178841-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P725",
+  "name_zh": "夏威夷棕榈（布里格姆木）",
+  "name_sci": "Brighamia insignis",
+  "family": "桔梗科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "夏威夷群岛（尼豪岛、考艾岛）",
+  "life_form": "肉质灌木",
+  "key_features": "茎肥厚不分枝，顶端一簇莲座状叶，整体像一棵小棕榈或一根插着卷心菜的棒子",
+  "leaf": "互生，倒卵形，肉质，集生茎顶",
+  "flower": "淡黄色长管状花，芳香",
+  "fruit": "蒴果",
+  "confusables": "棕榈类（叶为羽状或扇状）；德氏木",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:139643-1"
+  ],
+  "notes": "POWO 记为肉质灌木。"
+ },
+ {
+  "id": "P726",
+  "name_zh": "寇阿相思树（夏威夷相思）",
+  "name_sci": "Acacia koa",
+  "family": "豆科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "夏威夷群岛",
+  "life_form": "常绿乔木",
+  "key_features": "幼苗为二回羽状复叶，长大后叶片退化成镰刀形的叶状柄",
+  "leaf": "成年为镰刀形叶状柄，幼苗为二回羽状复叶",
+  "flower": "淡黄色球形头状花序",
+  "fruit": "扁平荚果",
+  "confusables": "银荆（终生羽状复叶）；按树（叶对生有香气）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "待核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:470659-1"
+  ],
+  "notes": "POWO 名称处理不一致：Acacia koa 有独立接受名页面，但 POWO 也收录 Acacia heterophylla subsp. koa。名称处理有分歧，暂列待核实。"
+ },
+ {
+  "id": "P727",
+  "name_zh": "威尔克斯草（考艾银剑）",
+  "name_sci": "Wilkesia gymnoxiphium",
+  "family": "菊科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "夏威夷群岛（考艾岛）",
+  "life_form": "单茎亚灌木",
+  "key_features": "细高的茎顶端有一大团绿色剑形叶，像插在棍子上的莲座",
+  "leaf": "线形，轮生于茎顶",
+  "flower": "奶黄色头状花序，排成大型圆锥花序",
+  "fruit": "瘦果",
+  "confusables": "银剑草（叶银白）；龙血树",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:260490-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P728",
+  "name_zh": "库氏棉木（库克棉）",
+  "name_sci": "Kokia cookei",
+  "family": "锦葵科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "夏威夷群岛（莫洛凯岛西部）",
+  "life_form": "落叶小乔木",
+  "key_features": "叶大、掌状浅裂；花橙红色，苞片宿存",
+  "leaf": "互生，掌状5–7浅裂",
+  "flower": "橙红色大花，花瓣反卷",
+  "fruit": "木质蒴果",
+  "confusables": "夏威夷木槿（花冠不反卷）；棉花",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:561049-1"
+  ],
+  "notes": "POWO 将其在夏威夷的状态标为“已灭绝”（指野外）。"
+ },
+ {
+  "id": "P729",
+  "name_zh": "夏威夷田菁（ʻōhai）",
+  "name_sci": "Sesbania tomentosa",
+  "family": "豆科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "夏威夷群岛",
+  "life_form": "匍匐或直立灌木",
+  "key_features": "全株被灰白色绒毛；花橙红色、蝶形；生于海岸沙地",
+  "leaf": "偶数羽状复叶，小叶多对，被毛",
+  "flower": "橙红至鲑红色蝶形花，总状花序",
+  "fruit": "细长荚果",
+  "confusables": "田菁（无毛、花黄）；海刀豆",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:518550-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P730",
+  "name_zh": "茉莉柱（加拉帕戈斯烛台仙人掌）",
+  "name_sci": "Jasminocereus thouarsii",
+  "family": "仙人掌科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "加拉帕戈斯群岛",
+  "life_form": "肉质乔木状仙人掌",
+  "key_features": "分枝像烛台；茎有棱和刺，节段明显；夜间开淡黄绿色花",
+  "leaf": "无叶，茎有棱",
+  "flower": "淡黄色至黄绿色管状花，夜间开放",
+  "fruit": "肉质浆果",
+  "confusables": "熔岩仙人掌（矮小匍匐）；仙人掌属（茎扁平）",
+  "caution": "茎有刺",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:131414-2"
+  ],
+  "notes": "POWO 记为肉质乔木。"
+ },
+ {
+  "id": "P731",
+  "name_zh": "熔岩仙人掌",
+  "name_sci": "Brachycereus nesioticus",
+  "family": "仙人掌科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "加拉帕戈斯群岛",
+  "life_form": "肉质亚灌木",
+  "key_features": "生长在新凝固的熔岩上，常成丛；茎短圆柱形，密被黄褐色刺",
+  "leaf": "无叶",
+  "flower": "奶白色花，清晨开放",
+  "fruit": "小果，有刺",
+  "confusables": "茉莉柱（高大、烛台状）",
+  "caution": "密被硬刺",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:35892-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P732",
+  "name_zh": "大猴面包树（格兰迪迪埃猴面包树）",
+  "name_sci": "Adansonia grandidieri",
+  "family": "锦葵科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马达加斯加西部",
+  "life_form": "落叶乔木",
+  "key_features": "树干圆柱形、粗大笔直，树皮红褐色光滑；树冠扁平",
+  "leaf": "互生，掌状复叶",
+  "flower": "白色大花，花瓣开放时反卷",
+  "fruit": "卵形大果，外壳坚硬",
+  "confusables": "猴面包树（非洲种、树干矮粗）；扎氏猴面包树",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:558630-1"
+  ],
+  "notes": "猴面包树（Adansonia digitata）已在库中，可对照识别。"
+ },
+ {
+  "id": "P733",
+  "name_zh": "亚龙木（马岛章鱼树）",
+  "name_sci": "Didierea madagascariensis",
+  "family": "刺戟木科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马达加斯加西南部",
+  "life_form": "肉质灌木或乔木",
+  "key_features": "枝条粗而直立、长满长刺，旱季无叶，像章鱼的触手",
+  "leaf": "细长线形叶，与刺一起簇生",
+  "flower": "雌雄异株，花小",
+  "fruit": "小坚果",
+  "confusables": "刺戟木（Alluaudia，叶片扁圆）；仙人掌",
+  "caution": "枝条多长刺",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:69521-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P734",
+  "name_zh": "亚森丹斯树（刺戟木）",
+  "name_sci": "Alluaudia procera",
+  "family": "刺戟木科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马达加斯加南部",
+  "life_form": "肉质乔木",
+  "key_features": "茎干灰白、直立少分枝，表面布满刺，刺间排列着小圆叶",
+  "leaf": "小卵圆形叶，成对贴生于刺旁",
+  "flower": "花小，簇生于枝顶",
+  "fruit": "小坚果",
+  "confusables": "亚龙木（叶细长）；奥寇梯罗",
+  "caution": "茎有刺",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:316435-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P735",
+  "name_zh": "仙女之舞（贝哈伽蓝菜）",
+  "name_sci": "Kalanchoe beharensis",
+  "family": "景天科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马达加斯加南部",
+  "life_form": "肉质灌木",
+  "key_features": "叶大、三角状箭形，边缘波状，两面密被褐色或银色绒毛，摸起来像毛毡",
+  "leaf": "对生，三角状，被绒毛",
+  "flower": "黄绿色小花，聚伞花序",
+  "fruit": "蓇葖果",
+  "confusables": "熊童子；长寿花（叶光滑）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:274270-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P736",
+  "name_zh": "大彗星风兰（达尔文兰）",
+  "name_sci": "Angraecum sesquipedale",
+  "family": "兰科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马达加斯加东部和东南部",
+  "life_form": "附生草本",
+  "key_features": "叶两列排列、厚革质；花大、白色星形，唇瓣后方有一根极长的距",
+  "leaf": "二列，带状，厚革质",
+  "flower": "白色至象牙色星形大花，距极长",
+  "fruit": "蒴果",
+  "confusables": "其他风兰属（距较短）；蝴蝶兰（无长距）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:616416-1"
+  ],
+  "notes": "POWO 记为附生植物。"
+ },
+ {
+  "id": "P737",
+  "name_zh": "酒瓶椰子",
+  "name_sci": "Hyophorbe lagenicaulis",
+  "family": "棕榈科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "毛里求斯",
+  "life_form": "常绿棕榈",
+  "key_features": "树干下部膨大如酒瓶；羽状叶仅4–6片，叶柄常带红色",
+  "leaf": "羽状全裂，叶少",
+  "flower": "花序生于冠茎下",
+  "fruit": "椭圆形果",
+  "confusables": "棍棒椰子（树干上粗下细）；大王椰子",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:667453-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P738",
+  "name_zh": "海椰子（复椰子）",
+  "name_sci": "Lodoicea maldivica",
+  "family": "棕榈科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "塞舌尔（库瑞尔岛、普拉兰岛）",
+  "life_form": "常绿棕榈",
+  "key_features": "高大单干；叶巨大扇形；雌株结巨大的双瓣坚果",
+  "leaf": "掌状大扇形叶",
+  "flower": "雌雄异株，雄花序长条形",
+  "fruit": "巨大坚果，通常两瓣",
+  "confusables": "贝叶棕（叶大但果小）；椰子（果实单瓣）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:668084-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P739",
+  "name_zh": "罗岛咖啡（Café marron）",
+  "name_sci": "Ramosmania rodriguesii",
+  "family": "茜草科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "罗德里格斯岛（吕班山）",
+  "life_form": "常绿灌木",
+  "key_features": "幼叶窄长、有斑纹，成叶较宽；白色星形花",
+  "leaf": "对生，叶形随年龄变化",
+  "flower": "白色星状花",
+  "fruit": "肉质果",
+  "confusables": "咖啡（叶始终宽大）；其他茜草科灌木",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:936959-1"
+  ],
+  "notes": "罗德里格斯岛属毛里求斯；在本库按非洲计。"
+ },
+ {
+  "id": "P740",
+  "name_zh": "水母树",
+  "name_sci": "Medusagyne oppositifolia",
+  "family": "金莲木科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "塞舌尔（马埃岛）",
+  "life_form": "常绿小乔木",
+  "key_features": "果实开裂后像倒挂的小水母；叶对生、革质",
+  "leaf": "对生，椭圆形，革质",
+  "flower": "白色小花",
+  "fruit": "蒴果，开裂后呈伞状",
+  "confusables": "其他塞舌尔灌木",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:829118-1"
+  ],
+  "notes": "POWO 将其归入金莲木科。"
+ },
+ {
+  "id": "P741",
+  "name_zh": "新西兰蜜花树（Rewarewa）",
+  "name_sci": "Knightia excelsa",
+  "family": "山龙眼科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰（北岛、南岛）",
+  "life_form": "常绿乔木",
+  "key_features": "树冠窄而直立如塔；叶狭长、硬革质、边缘有粗齿；花红褐色，卷曲成刷状",
+  "leaf": "互生，狭长圆形，硬革质，有粗锯齿",
+  "flower": "红褐色花，花被卷曲，总状花序",
+  "fruit": "木质蓇葖果，有绒毛",
+  "confusables": "银桦（叶羽状深裂）；班克木",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:704692-1"
+  ],
+  "notes": "属内仅此一种（POWO）。银蕨（Alsophila dealbata）已在库中（P025）。"
+ },
+ {
+  "id": "P742",
+  "name_zh": "新西兰陆均松（Rimu）",
+  "name_sci": "Dacrydium cupressinum",
+  "family": "罗汉松科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰",
+  "life_form": "常绿乔木",
+  "key_features": "枝条细长下垂，小叶鳞片状，整体像垂柳般的针叶树",
+  "leaf": "钻形小叶，螺旋排列",
+  "flower": "雌雄异株",
+  "fruit": "种子着生于红色肉质托上",
+  "confusables": "贝壳杉（叶宽）；新西兰罗汉松",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60471363-2"
+  ],
+  "notes": "新西兰贝壳杉（Agathis australis）已在库中，可对照识别。"
+ },
+ {
+  "id": "P743",
+  "name_zh": "尼考棕（新西兰椰子）",
+  "name_sci": "Rhopalostylis sapida",
+  "family": "棕榈科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰北部和中部，查塔姆群岛",
+  "life_form": "常绿棕榈",
+  "key_features": "冠茎鼓胀、光滑绿色，像一个瓶子；叶羽状、斜向上伸",
+  "leaf": "羽状全裂",
+  "flower": "淡紫色花，花序生于冠茎下",
+  "fruit": "红色小核果",
+  "confusables": "散尾葵（丛生）；王棕",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:669611-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P744",
+  "name_zh": "剑叶木（新西兰矛木）",
+  "name_sci": "Pseudopanax crassifolius",
+  "family": "五加科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰",
+  "life_form": "常绿乔木",
+  "key_features": "幼树期叶片又长又窄、坚硬向下，像一把把匕首；成年后叶变短宽",
+  "leaf": "幼叶极长窄、硬革质；成叶较短",
+  "flower": "小花，伞形花序",
+  "fruit": "小核果",
+  "confusables": "新西兰朱蕉（叶簇生枝顶、柔软）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:91851-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P745",
+  "name_zh": "松红梅（麦卢卡）",
+  "name_sci": "Leptospermum scoparium",
+  "family": "桃金娘科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东南部，新西兰，查塔姆群岛",
+  "life_form": "常绿灌木",
+  "key_features": "叶小而尖，揉碎有香气；花白色或粉色，5瓣、中心深色",
+  "leaf": "互生，披针形，小而尖",
+  "flower": "白、粉或红色5瓣花",
+  "fruit": "木质蒴果，宿存",
+  "confusables": "卡奴卡（叶较软）；茶树",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:597505-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P746",
+  "name_zh": "瓜树（索岛黄瓜树）",
+  "name_sci": "Dendrosicyos socotranus",
+  "family": "葫芦科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "索科特拉岛（含萨姆哈岛）",
+  "life_form": "半肉质乔木或灌木",
+  "key_features": "树干肥厚如酒瓶，顶部长出稀疏枝叶；是葫芦科中少见的树",
+  "leaf": "互生，掌状浅裂，粗糙",
+  "flower": "黄色小花",
+  "fruit": "小型瓜果",
+  "confusables": "沙漠玫瑰（花大、粉红）；龙血树",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:292552-1"
+  ],
+  "notes": "索科特拉龙血树（Dracaena cinnabari）已在库中，同为索科特拉岛代表植物。"
+ },
+ {
+  "id": "P747",
+  "name_zh": "红蓝蓟（泰德峰蓝蓟）",
+  "name_sci": "Echium wildpretii",
+  "family": "紫草科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "加那利群岛（特内里费岛中部）",
+  "life_form": "二年生草本或亚灌木",
+  "key_features": "第一年形成银灰色莲座叶，第二年抽出高达2米的红色塔形花序",
+  "leaf": "披针形，密被银毛，莲座状",
+  "flower": "红色漏斗状小花，密集成塔状",
+  "fruit": "小坚果",
+  "confusables": "骄傲蓝蓟（花蓝紫色、灌木）",
+  "caution": "全株有毒，勿食",
+  "danger": "有毒",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:115955-1",
+   "https://plants.ces.ncsu.edu/plants/echium/"
+  ],
+  "notes": "毒性依据 NC State 对蓝蓟属的整体评价（中等），非本种专门记录。"
+ },
+ {
+  "id": "P748",
+  "name_zh": "加那利松",
+  "name_sci": "Pinus canariensis",
+  "family": "松科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "加那利群岛",
+  "life_form": "常绿乔木",
+  "key_features": "针叶3针一束，长而下垂；树干上常萌出短枝；树皮极厚",
+  "leaf": "针叶3针一束，长20–30厘米",
+  "flower": "雌雄同株",
+  "fruit": "卵状圆锥形大球果",
+  "confusables": "海岸松（2针一束）；长叶松",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262832-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P749",
+  "name_zh": "加那利大戟",
+  "name_sci": "Euphorbia canariensis",
+  "family": "大戟科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "加那利群岛",
+  "life_form": "肉质灌木",
+  "key_features": "茎4–5棱、直立丛生，像仙人掌；棱上有成对的短刺；折断流白色乳汁",
+  "leaf": "几乎无叶",
+  "flower": "红色小杯状花序，生于棱上",
+  "fruit": "三棱形蒴果",
+  "confusables": "仙人掌（无乳汁、刺座有毛）；霸王鞭",
+  "caution": "乳汁有毒，可刺激皮肤和眼睛",
+  "danger": "注意",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:345920-1",
+   "https://plants.ces.ncsu.edu/plants/euphorbia/"
+  ],
+  "notes": "毒性依据 NC State 对大戟属的整体评价（低）：割伤后流出有毒乳汁，毒性成分为二萜酯类。"
+ },
+ {
+  "id": "P750",
+  "name_zh": "加那利海枣",
+  "name_sci": "Phoenix canariensis",
+  "family": "棕榈科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "加那利群岛",
+  "life_form": "常绿棕榈",
+  "key_features": "树干粗壮，布满菱形叶基痕；树冠大而浓密；叶基部小叶变成硬刺",
+  "leaf": "羽状全裂，基部小叶变为刺",
+  "flower": "雌雄异株，黄色小花",
+  "fruit": "橙黄色小椰枣",
+  "confusables": "海枣（树干细、叶灰绿）；银海枣",
+  "caution": "叶基硬刺极尖锐",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:668909-1",
+   "https://plants.ces.ncsu.edu/plants/phoenix-canariensis/"
+  ],
+  "notes": "NC State 提醒其叶基刺非常锋利，常伤及修剪工人。海枣（Phoenix dactylifera）已在库中，可对照识别。"
+ },
+ {
+  "id": "P751",
+  "name_zh": "莲花掌（树莲花）",
+  "name_sci": "Aeonium arboreum",
+  "family": "景天科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "加那利群岛，摩洛哥西南部",
+  "life_form": "肉质亚灌木",
+  "key_features": "枝顶生出盘状莲座叶丛；叶匙形、有光泽；黄色圆锥花序",
+  "leaf": "匙形，肉质，莲座状",
+  "flower": "黄色星状小花，大型圆锥花序",
+  "fruit": "蓇葖果",
+  "confusables": "石莲花（无茎）；山地玫瑰",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:272194-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P752",
+  "name_zh": "骄傲蓝蓟（马德拉蓝蓟）",
+  "name_sci": "Echium candicans",
+  "family": "紫草科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "马德拉岛中部",
+  "life_form": "常绿灌木",
+  "key_features": "叶灰绿色、被银毛；春季顶生大量蓝紫色圆锥状花序",
+  "leaf": "披针形，被银毛",
+  "flower": "蓝紫色小花，密集成圆锥状",
+  "fruit": "小坚果",
+  "confusables": "红蓝蓟（花红）；薰衣草",
+  "caution": "全株有毒，勿食",
+  "danger": "有毒",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:115594-1",
+   "https://plants.ces.ncsu.edu/plants/echium/"
+  ],
+  "notes": "马德拉岛属葡萄牙，在本库按欧洲计。毒性依据 NC State 对蓝蓟属的整体评价（中等），非本种专门记录。"
+ },
+ {
+  "id": "P753",
+  "name_zh": "加那利风铃草",
+  "name_sci": "Canarina canariensis",
+  "family": "桔梗科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "加那利群岛",
+  "life_form": "攀援块根草本",
+  "key_features": "冬季开花；花橙红色、钟形，有深色脉纹；结黑紫色浆果",
+  "leaf": "对生或轮生，三角状戟形，有齿",
+  "flower": "橙红色大钟形花，单生",
+  "fruit": "黑紫色肉质浆果，似无花果",
+  "confusables": "风铃草（花蓝紫）；凌霄（藤本木质）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:141368-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P754",
+  "name_zh": "加那利冬青",
+  "name_sci": "Ilex canariensis",
+  "family": "冬青科",
+  "continents": [
+   "非洲",
+   "欧洲"
+  ],
+  "distribution": "加那利群岛，马德拉",
+  "life_form": "常绿灌木或乔木",
+  "key_features": "叶全缘或少齿、革质有光泽，不像欧洲冬青那样多刺；结红色果",
+  "leaf": "互生，椭圆形，全缘或微齿",
+  "flower": "白色小花",
+  "fruit": "红色核果",
+  "confusables": "欧洲冬青（叶缘多刺）；月桂",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:83124-1"
+  ],
+  "notes": "欧洲冬青（Ilex aquifolium）已在库中，可对照识别。"
+ },
+ {
+  "id": "P755",
+  "name_zh": "荷威椰子（肯蒂亚棕）",
+  "name_sci": "Howea forsteriana",
+  "family": "棕榈科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "豪勋爵岛",
+  "life_form": "常绿棕榈",
+  "key_features": "单干、羽状叶平展下垂；耐阴，是常见室内棕榈",
+  "leaf": "羽状全裂，小叶下垂",
+  "flower": "花序从叶间生出，穗状",
+  "fruit": "卵形核果",
+  "confusables": "散尾葵（丛生）；袖珍椰子",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:667434-1"
+  ],
+  "notes": "豪勋爵岛属澳大利亚，POWO 归入诺福克岛地理区。"
+ },
+ {
+  "id": "P756",
+  "name_zh": "柱状南洋杉（库克松）",
+  "name_sci": "Araucaria columnaris",
+  "family": "南洋杉科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新喀里多尼亚东南部（含洛亚蒂群岛）",
+  "life_form": "常绿乔木",
+  "key_features": "树冠极窄、柱状，短侧枝层层轮生，远看像一根柱子",
+  "leaf": "鳞片状，紧贴小枝",
+  "flower": "雌雄同株",
+  "fruit": "大型球果",
+  "confusables": "异叶南洋杉（树冠较宽、层次分明）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:261688-1"
+  ],
+  "notes": "异叶南洋杉（Araucaria heterophylla）已在库中，可对照识别。"
+ },
+ {
+  "id": "P757",
+  "name_zh": "小苏铁（古巴软木苏铁）",
+  "name_sci": "Microcycas calocoma",
+  "family": "泽米铁科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "古巴西部",
+  "life_form": "苏铁类乔木",
+  "key_features": "树干粗壮，顶生一簇羽状叶；树皮软木质；雌球果大",
+  "leaf": "羽状复叶，小叶多数",
+  "flower": "雌雄异株，球果",
+  "fruit": "种子红色，聚生于大球果",
+  "confusables": "苏铁（小叶窄硬）；泽米铁",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1075555-2"
+  ],
+  "notes": "属内仅此一种，POWO 记录仅分布于古巴西部。"
+ },
+ {
+  "id": "P758",
+  "name_zh": "马来王猪笼草（王侯猪笼草）",
+  "name_sci": "Nepenthes rajah",
+  "family": "猪笼草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "婆罗洲（沙巴）",
+  "life_form": "攀援灌木",
+  "key_features": "捕虫笼极大、红褐色，笼口宽并带厚唇；笼盖大",
+  "leaf": "叶片长椭圆形，中脉延伸为卷须挂笼",
+  "flower": "雌雄异株，总状花序",
+  "fruit": "蒴果",
+  "confusables": "莱佛士猪笼草（笼较小、绿色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:603791-1"
+  ],
+  "notes": "莱佛士猪笼草（Nepenthes rafflesiana）已在库中，可对照识别。"
+ },
+ {
+  "id": "P759",
+  "name_zh": "托罗米罗树",
+  "name_sci": "Sophora toromiro",
+  "family": "豆科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "复活节岛",
+  "life_form": "灌木或小乔木",
+  "key_features": "小叶多而细小；花黄色管状",
+  "leaf": "奇数羽状复叶，小叶多对",
+  "flower": "黄色管状蝶形花",
+  "fruit": "念珠状荚果",
+  "confusables": "小叶槐（新西兰）；金合欢",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:518957-1"
+  ],
+  "notes": "POWO 引用的 IUCN 评级为“野外灭绝”（EW）。小叶槐（Sophora microphylla）已在库中。"
+ },
+ {
+  "id": "P760",
+  "name_zh": "克里特榉",
+  "name_sci": "Zelkova abelicea",
+  "family": "榆科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "克里特岛",
+  "life_form": "落叶乔木或灌木",
+  "key_features": "叶小、边缘有粗钝齿；常受放牧啃食而呈矮灌木状",
+  "leaf": "互生，卵形，粗钝锯齿",
+  "flower": "雌雄同株，花小",
+  "fruit": "小核果",
+  "confusables": "榉树（叶较大）；榆",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:858071-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P761",
+  "name_zh": "拉克托草",
+  "name_sci": "Lactoris fernandeziana",
+  "family": "马兜铃科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "胡安·费尔南德斯群岛（鲁滨逊·克鲁索岛）",
+  "life_form": "亚灌木",
+  "key_features": "低矮多分枝；叶小、有托叶；花极小",
+  "leaf": "互生，小，倒卵形",
+  "flower": "微小黄绿色花",
+  "fruit": "蓇葖果",
+  "confusables": "胡椒属植物",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:677733-1"
+  ],
+  "notes": "属内仅此一种，POWO 将其归入马兜铃科。"
+ },
+ {
+  "id": "P762",
+  "name_zh": "胡安棕（智利海岛棕）",
+  "name_sci": "Juania australis",
+  "family": "棕榈科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "胡安·费尔南德斯群岛（鲁滨逊·克鲁索岛）",
+  "life_form": "常绿棕榈",
+  "key_features": "单干，树干光滑有环纹；羽状叶",
+  "leaf": "羽状全裂",
+  "flower": "花序生于叶间",
+  "fruit": "球形果",
+  "confusables": "智利蜜椰（树干粗）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P19",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:667636-1"
+  ],
+  "notes": "属内仅此一种。"
  }
 ]
