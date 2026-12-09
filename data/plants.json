@@ -23969,5 +23969,1028 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:311841-1"
   ],
   "notes": ""
+ },
+ {
+  "id": "P963",
+  "name_zh": "欧洲蕨（蕨）",
+  "name_sci": "Pteridium aquilinum",
+  "family": "碗蕨科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚、非洲东北部热带地区、阿拉伯半岛、欧洲至西伯利亚和伊朗",
+  "life_form": "多年生草本蕨类",
+  "key_features": "根状茎长而横走，叶单生、间隔着从地下冒出，常成大片群落；叶柄粗硬，叶片大、三角形，三回羽状",
+  "leaf": "三角形，二至三回羽状，革质",
+  "flower": "无花，孢子囊群沿小羽片边缘线形着生，被反卷的叶缘覆盖",
+  "fruit": "无果实，以孢子繁殖",
+  "confusables": "鳞毛蕨（叶簇生成丛）；碗蕨（Dennstaedtia，叶更细软、有香气）",
+  "caution": "全株有毒，勿食嫩叶（蕨菜）；对家畜危害大",
+  "danger": "剧毒",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17210060-1",
+   "https://plants.ces.ncsu.edu/plants/pteridium-latiusculum/"
+  ],
+  "notes": "毒性依据 NC State 对北美东部欧洲蕨（Pteridium latiusculum，曾归入广义的 P. aquilinum）的记录（高，含硫胺素酶抑制物），非本种专门记录。"
+ },
+ {
+  "id": "P964",
+  "name_zh": "蜈蚣草（蜈蚣凤尾蕨）",
+  "name_sci": "Pteris vittata",
+  "family": "凤尾蕨科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "旧世界热带和亚热带至西南太平洋",
+  "life_form": "多年生草本蕨类",
+  "key_features": "叶簇生，一回羽状，羽片多数、狭长条形，两侧排列像蜈蚣脚；常长在墙缝、石灰岩上",
+  "leaf": "一回羽状，羽片条形，基部羽片渐短",
+  "flower": "无花，孢子囊群沿羽片边缘线形连续着生",
+  "fruit": "无果实",
+  "confusables": "井栏边草（Pteris multifida，羽片少而叶轴有翅）；肾蕨（羽片短、边缘有齿）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17217500-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P965",
+  "name_zh": "大叶井口边草（凤尾蕨）",
+  "name_sci": "Pteris cretica",
+  "family": "凤尾蕨科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲南部、非洲至亚洲",
+  "life_form": "多年生草本蕨类",
+  "key_features": "叶簇生，羽片少（常2–5对），狭长带状；园艺上常见带白色中脉的品种",
+  "leaf": "一回羽状，羽片带状，不育叶羽片边缘有细齿",
+  "flower": "无花，孢子囊群沿羽片边缘线形着生",
+  "fruit": "无果实",
+  "confusables": "蜈蚣草（羽片多而密）；井栏边草",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17211870-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P966",
+  "name_zh": "掌叶铁线蕨",
+  "name_sci": "Adiantum pedatum",
+  "family": "凤尾蕨科",
+  "continents": [
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "北美洲和东亚",
+  "life_form": "多年生草本蕨类",
+  "key_features": "黑紫色发亮的细叶柄顶端分叉，羽片呈扇形或马蹄形向两侧展开，像一只摊开的手掌",
+  "leaf": "二叉状掌状分枝，小羽片扇状长方形",
+  "flower": "无花，孢子囊群生在小羽片上缘反卷的假囊群盖下",
+  "fruit": "无果实",
+  "confusables": "铁线蕨（叶不呈掌状分叉）；楔叶铁线蕨",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30004419-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P967",
+  "name_zh": "楔叶铁线蕨（扇叶铁线蕨）",
+  "name_sci": "Adiantum raddianum",
+  "family": "凤尾蕨科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带美洲",
+  "life_form": "多年生草本蕨类",
+  "key_features": "叶柄黑色发亮、纤细，叶片三角形，二至三回羽状，小羽片小而呈楔形或扇形；常见盆栽",
+  "leaf": "小羽片楔形至扇形，边缘浅裂",
+  "flower": "无花，孢子囊群生在小羽片边缘反卷的假囊群盖下",
+  "fruit": "无果实",
+  "confusables": "铁线蕨（小羽片较大、扇形）；掌叶铁线蕨（掌状分叉）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17012580-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P968",
+  "name_zh": "日本蹄盖蕨（华东蹄盖蕨）",
+  "name_sci": "Athyrium niponicum",
+  "family": "铁角蕨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "东亚",
+  "life_form": "多年生草本蕨类",
+  "key_features": "园艺品种叶片带银灰色，叶柄和中脉紫红色，呈三色；叶丛松散、拱垂",
+  "leaf": "二回羽状，三角状披针形",
+  "flower": "无花，孢子囊群长圆形或弯钩形",
+  "fruit": "无果实",
+  "confusables": "蹄盖蕨（叶全绿）；荚果蕨",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17055840-1"
+  ],
+  "notes": "园艺上常见的“日本彩绘蕨”是本种的银叶品种。"
+ },
+ {
+  "id": "P969",
+  "name_zh": "蹄盖蕨（欧洲蹄盖蕨）",
+  "name_sci": "Athyrium filix-femina",
+  "family": "铁角蕨科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲、非洲北部至亚洲温带",
+  "life_form": "多年生草本蕨类",
+  "key_features": "叶丛生成漏斗状，叶片薄而柔软、淡绿色，二回羽状，细裂；秋季枯萎",
+  "leaf": "二回羽状，披针形，两端渐窄",
+  "flower": "无花，孢子囊群弯钩形或马蹄形",
+  "fruit": "无果实",
+  "confusables": "欧洲鳞毛蕨（叶较厚、孢子囊群圆形）；日本蹄盖蕨",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30055316-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P970",
+  "name_zh": "圣诞耳蕨",
+  "name_sci": "Polystichum acrostichoides",
+  "family": "水龙骨科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "北美洲东部",
+  "life_form": "多年生常绿草本蕨类",
+  "key_features": "一回羽状叶簇生、冬季常绿；每片羽片基部上侧有一个小耳突，形似靴子或袜子",
+  "leaf": "一回羽状，羽片披针形，边缘有刺状细齿",
+  "flower": "无花，能育叶顶部羽片明显缩小，背面密生圆形孢子囊群",
+  "fruit": "无果实",
+  "confusables": "贯众（羽片镰刀形、较宽）；肾蕨（羽片无耳突）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17205300-1",
+   "https://plants.ces.ncsu.edu/plants/polystichum-acrostichoides/"
+  ],
+  "notes": "NCSU 指出本种常与贯众和肾蕨混淆。"
+ },
+ {
+  "id": "P971",
+  "name_zh": "西方剑蕨（剑叶耳蕨）",
+  "name_sci": "Polystichum munitum",
+  "family": "水龙骨科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "阿拉斯加至墨西哥下加利福尼亚",
+  "life_form": "多年生常绿草本蕨类",
+  "key_features": "大型叶丛生成冠，拱垂；每片羽片像剑，基部向前伸出一个小耳状突起",
+  "leaf": "一回羽状，羽片剑形，边缘有细齿",
+  "flower": "无花，圆形孢子囊群在羽片背面排成两行",
+  "fruit": "无果实",
+  "confusables": "圣诞耳蕨（较小）；穗乌毛蕨（Blechnum spicant）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17207740-1",
+   "https://plants.ces.ncsu.edu/plants/polystichum-munitum/"
+  ],
+  "notes": "NCSU 指出本种羽片像军刀，基部有向前伸的小裂片，并指出它常与穗乌毛蕨和肾蕨混淆。"
+ },
+ {
+  "id": "P972",
+  "name_zh": "贯众（全缘贯众）",
+  "name_sci": "Cyrtomium falcatum",
+  "family": "水龙骨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "东亚",
+  "life_form": "多年生常绿草本蕨类",
+  "key_features": "叶厚革质、深绿有光泽；一回羽状，羽片少、镰刀状卵形，像冬青叶",
+  "leaf": "一回羽状，羽片镰刀形，边缘全缘或波状",
+  "flower": "无花，圆形孢子囊群散生于羽片背面",
+  "fruit": "无果实",
+  "confusables": "圣诞耳蕨（羽片窄、有耳突）；铁线蕨",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17268360-1",
+   "https://plants.ces.ncsu.edu/plants/cyrtomium-falcatum/"
+  ],
+  "notes": "NCSU 指出本种原产东亚，叶形像冬青，并已在美国东南部部分地区逸生归化。"
+ },
+ {
+  "id": "P973",
+  "name_zh": "红盖鳞毛蕨",
+  "name_sci": "Dryopteris erythrosora",
+  "family": "水龙骨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国、朝鲜半岛和日本",
+  "life_form": "多年生常绿草本蕨类",
+  "key_features": "新叶展开时呈铜红色，之后转为绿色；幼时孢子囊群盖为鲜红色",
+  "leaf": "二回羽状，三角状卵形，革质",
+  "flower": "无花，孢子囊群圆形，囊群盖红色",
+  "fruit": "无果实",
+  "confusables": "欧洲鳞毛蕨（新叶不红）；日本蹄盖蕨",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17094660-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P974",
+  "name_zh": "桂皮紫萁（分株紫萁）",
+  "name_sci": "Osmundastrum cinnamomeum",
+  "family": "紫萁科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "亚洲"
+  ],
+  "distribution": "北美洲东部、热带美洲至东亚",
+  "life_form": "多年生草本蕨类",
+  "key_features": "叶二型：春季先长出直立的肉桂色能育叶，不长绿色叶片，很快枯萎；外围是大型绿色不育叶",
+  "leaf": "一回羽状，羽片深裂；羽片基部常有一簇锈色毛",
+  "flower": "无花，能育叶上密生孢子囊，呈肉桂色",
+  "fruit": "无果实",
+  "confusables": "紫萁（能育羽片生在同一叶上）；荚果蕨（能育叶褐色、念珠状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60447721-2",
+   "https://plants.ces.ncsu.edu/plants/osmundastrum-cinnamomeum/"
+  ],
+  "notes": "旧名 Osmunda cinnamomea。NCSU 指出本种分布于北美东部、美洲热带和东亚，并指出它常与日本蹄盖蕨和香蕨木（Comptonia peregrina）混淆。"
+ },
+ {
+  "id": "P975",
+  "name_zh": "紫萁",
+  "name_sci": "Osmunda japonica",
+  "family": "紫萁科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至东亚",
+  "life_form": "多年生草本蕨类",
+  "key_features": "根状茎粗短直立；春季先抽出能育叶，羽片缩成条形、密生孢子囊",
+  "leaf": "二回羽状，小羽片长圆形，基部圆形",
+  "flower": "无花，能育叶全部变成孢子囊穗",
+  "fruit": "无果实",
+  "confusables": "王紫萁（能育羽片在叶顶端）；桂皮紫萁",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77117634-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P976",
+  "name_zh": "球子蕨（敏感蕨）",
+  "name_sci": "Onoclea sensibilis",
+  "family": "铁角蕨科",
+  "continents": [
+   "北美洲",
+   "亚洲"
+  ],
+  "distribution": "北美洲东部和东亚",
+  "life_form": "多年生草本蕨类",
+  "key_features": "不育叶宽大，羽片对生、边缘波状浅裂，叶轴有窄翅；能育叶另生，羽片缩成一串串褐色小珠",
+  "leaf": "一回羽状深裂，叶轴具翅",
+  "flower": "无花，能育叶上的小羽片卷成念珠状包住孢子囊",
+  "fruit": "无果实",
+  "confusables": "狗脊蕨类（Woodwardia areolata，羽片边缘有齿）；荚果蕨",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:281589-2",
+   "https://plants.ces.ncsu.edu/plants/onoclea-sensibilis/"
+  ],
+  "notes": "NCSU 指出本种分布于北美东部和东亚，常与网脉狗脊（Woodwardia areolata）混淆。"
+ },
+ {
+  "id": "P977",
+  "name_zh": "狗脊（狗脊蕨）",
+  "name_sci": "Woodwardia japonica",
+  "family": "铁角蕨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国、日本至中南半岛",
+  "life_form": "多年生草本蕨类",
+  "key_features": "叶片大、二回羽裂，叶柄基部密被褐色大鳞片；孢子囊群长条形，沿中脉两侧排成链状",
+  "leaf": "二回羽裂，羽片披针形",
+  "flower": "无花，孢子囊群长条形，像链条沿主脉两侧排列",
+  "fruit": "无果实",
+  "confusables": "金毛狗（叶柄基部金黄色长毛）；乌毛蕨",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17235430-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P978",
+  "name_zh": "乌毛蕨",
+  "name_sci": "Blechnum orientale",
+  "family": "铁角蕨科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "亚洲热带和亚热带至太平洋岛屿",
+  "life_form": "多年生草本蕨类",
+  "key_features": "叶大而直立，一回羽状，羽片多数、条状披针形；新叶常带红色；孢子囊群在中脉两侧连续成条",
+  "leaf": "一回羽状，羽片条状披针形，全缘",
+  "flower": "无花，孢子囊群条形，紧贴羽片中脉两侧",
+  "fruit": "无果实",
+  "confusables": "狗脊（孢子囊群断续成链）；苏铁幼株（羽片坚硬尖刺）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17059900-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P979",
+  "name_zh": "海金沙",
+  "name_sci": "Lygodium japonicum",
+  "family": "海金沙科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "亚洲温带和热带至澳大利亚北部",
+  "life_form": "多年生攀援蕨类",
+  "key_features": "叶轴可无限延长，像藤一样缠绕攀爬到几米高；羽片三角形，能育羽片边缘有流苏状孢子穗",
+  "leaf": "二至三回羽状，小羽片掌状或戟形",
+  "flower": "无花，孢子囊穗排列于能育羽片边缘",
+  "fruit": "无果实",
+  "confusables": "小叶海金沙（Lygodium microphyllum，小羽片不裂）；凤尾蕨",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17143040-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P980",
+  "name_zh": "芒萁",
+  "name_sci": "Dicranopteris linearis",
+  "family": "里白科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "旧世界热带和亚热带至澳大利亚",
+  "life_form": "多年生草本蕨类",
+  "key_features": "叶轴多次二叉分枝，分叉处有休眠芽，成片覆盖酸性荒坡；叶柄坚硬",
+  "leaf": "二叉分枝，末回羽片篦齿状深裂",
+  "flower": "无花，圆形孢子囊群无盖，生于小脉上",
+  "fruit": "无果实",
+  "confusables": "里白（叶大、一回羽状）；铁芒萁",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17245530-1"
+  ],
+  "notes": "原计划收录 Dicranopteris pedata，因 POWO 无独立物种页改用本种。"
+ },
+ {
+  "id": "P981",
+  "name_zh": "骨碎补（大叶骨碎补）",
+  "name_sci": "Davallia canariensis",
+  "family": "水龙骨科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "伊比利亚半岛、马卡罗尼西亚和非洲西北部",
+  "life_form": "多年生附生蕨类",
+  "key_features": "根状茎粗壮、匍匐在树皮或岩石上，密被褐色鳞片，像兔脚或松鼠爪；叶革质、多回细裂",
+  "leaf": "三角形，三至四回羽状细裂",
+  "flower": "无花，孢子囊群杯状，靠近叶缘",
+  "fruit": "无果实",
+  "confusables": "兔脚蕨类（Davallia 其他种）；鹿角蕨",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17078300-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P982",
+  "name_zh": "铁皮蕨（爪哇蕨）",
+  "name_sci": "Microsorum pteropus",
+  "family": "水龙骨科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "亚洲热带和亚热带至新几内亚",
+  "life_form": "多年生附生或水生蕨类",
+  "key_features": "叶单叶、披针形，深绿色；根状茎绿色，附着在石头或沉木上生长，可完全沉在水中；常作水族箱水草",
+  "leaf": "单叶，披针形，有时三裂；叶脉网状",
+  "flower": "无花，孢子囊群圆形，散生于叶背",
+  "fruit": "无果实",
+  "confusables": "水蕨（叶细裂）；黑木蕨（Bolbitis）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17341240-1"
+  ],
+  "notes": "英文俗称 Java fern。Leptochilus pteropus 为异名。"
+ },
+ {
+  "id": "P983",
+  "name_zh": "金水龙骨（蓝星蕨）",
+  "name_sci": "Phlebodium aureum",
+  "family": "水龙骨科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美国佛罗里达、加勒比地区至热带南美洲",
+  "life_form": "多年生附生蕨类",
+  "key_features": "叶大、深羽裂，常带蓝绿色和蜡质；根状茎粗壮，密被金褐色鳞片，匍匐于树干或岩石上",
+  "leaf": "一回羽状深裂，裂片宽带状",
+  "flower": "无花，孢子囊群圆形，大而橙黄色，在中脉两侧排成行",
+  "fruit": "无果实",
+  "confusables": "欧亚水龙骨（叶较小、不带蓝色）；肾蕨",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17175390-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P984",
+  "name_zh": "槲蕨",
+  "name_sci": "Drynaria roosii",
+  "family": "水龙骨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至中南半岛",
+  "life_form": "多年生附生蕨类",
+  "key_features": "叶二型：基部是枯褐色、像橡树叶的“腐殖质收集叶”贴在树干上；另有绿色深羽裂的大型营养叶",
+  "leaf": "营养叶深羽裂；基生叶短而卵圆，后干枯变褐",
+  "flower": "无花，圆形孢子囊群在裂片中脉两侧排成行",
+  "fruit": "无果实",
+  "confusables": "鹿角蕨（叶呈鹿角状分叉）；崖姜（Aglaomorpha）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17560360-1"
+  ],
+  "notes": "旧名 Drynaria fortunei 为异名。"
+ },
+ {
+  "id": "P985",
+  "name_zh": "石韦",
+  "name_sci": "Pyrrosia lingua",
+  "family": "水龙骨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至日本和中南半岛",
+  "life_form": "多年生附生或石生蕨类",
+  "key_features": "单叶，披针形，厚革质；叶背密被锈色星状毛；根状茎长而横走，叶疏生",
+  "leaf": "单叶，披针形至长圆形，全缘",
+  "flower": "无花，孢子囊群密集排列在叶背，被星状毛覆盖",
+  "fruit": "无果实",
+  "confusables": "有柄石韦；瓦韦（叶背无星状毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60445932-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P986",
+  "name_zh": "瓦韦",
+  "name_sci": "Lepisorus thunbergianus",
+  "family": "水龙骨科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "亚洲东部和南部至夏威夷",
+  "life_form": "多年生附生蕨类",
+  "key_features": "单叶，条状披针形，常密集生于树干、屋瓦或石缝；圆形孢子囊群在叶片上半部中脉两侧各排一行",
+  "leaf": "单叶，条状披针形，近革质",
+  "flower": "无花，孢子囊群圆形，大而明显",
+  "fruit": "无果实",
+  "confusables": "石韦（叶背密被星状毛）；书带蕨（叶更窄）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17336830-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P987",
+  "name_zh": "金毛狗",
+  "name_sci": "Cibotium barometz",
+  "family": "桫椤科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中国南部至马来西亚西部",
+  "life_form": "大型多年生草本蕨类",
+  "key_features": "根状茎粗大，与叶柄基部一起密被金黄色长柔毛，像一只金毛小狗；叶大型，三回羽状",
+  "leaf": "三回羽状，长可达2米",
+  "flower": "无花，孢子囊群生于裂片边缘，囊群盖两瓣、像蚌壳",
+  "fruit": "无果实",
+  "confusables": "狗脊（叶柄基部为褐色鳞片而非金毛）；桫椤",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1160435-2"
+  ],
+  "notes": "POWO 将金毛狗属置于桫椤科（Cyatheaceae）。"
+ },
+ {
+  "id": "P988",
+  "name_zh": "澳洲桫椤（库珀树蕨）",
+  "name_sci": "Sphaeropteris cooperi",
+  "family": "桫椤科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部",
+  "life_form": "树蕨",
+  "key_features": "茎干直立高大，叶脱落后在茎干上留下椭圆形叶痕；叶柄基部有白色和褐色鳞片",
+  "leaf": "二至三回羽状，长可达数米",
+  "flower": "无花，圆形孢子囊群无盖",
+  "fruit": "无果实",
+  "confusables": "软树蕨（Dicksonia antarctica，茎干被褐色根毛、无明显叶痕）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17532470-1"
+  ],
+  "notes": "旧名 Cyathea cooperi 为异名。"
+ },
+ {
+  "id": "P989",
+  "name_zh": "水蕨",
+  "name_sci": "Ceratopteris thalictroides",
+  "family": "凤尾蕨科",
+  "continents": [
+   "亚洲",
+   "非洲",
+   "北美洲",
+   "南美洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带",
+  "life_form": "一年生或多年生水生蕨类",
+  "key_features": "生于水田、池塘；叶二型：不育叶肥厚、浅裂，漂浮或挺水；能育叶细裂，裂片线形、边缘反卷包住孢子囊",
+  "leaf": "不育叶二至三回羽裂，裂片宽；能育叶裂片细线形",
+  "flower": "无花，孢子囊沿能育裂片两侧着生",
+  "fruit": "无果实",
+  "confusables": "铁皮蕨（单叶）；扁叶水蕨（C. pteridoides）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17064190-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P990",
+  "name_zh": "球果苹（暂译）",
+  "name_sci": "Pilularia globulifera",
+  "family": "苹科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至哈萨克斯坦，以及埃塞俄比亚",
+  "life_form": "多年生水生蕨类",
+  "key_features": "根状茎在浅水或湿泥中匍匐，叶细线形、像一丛细草，幼叶顶端卷曲；叶基部生有圆球形孢子果",
+  "leaf": "线形，无叶片分化，幼时拳卷",
+  "flower": "无花，孢子果球形、有毛，生于叶基部",
+  "fruit": "无果实",
+  "confusables": "针蔺、灯芯草类幼苗（无拳卷幼叶、无孢子果）；水韭（叶基部膨大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:303200-2"
+  ],
+  "notes": "中文名为暂译。POWO 记载本种已在波罗的海国家、意大利和巴尔干西北部灭绝。"
+ },
+ {
+  "id": "P991",
+  "name_zh": "槐叶苹",
+  "name_sci": "Salvinia natans",
+  "family": "槐叶苹科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲中南部至日本和中南半岛、非洲北部",
+  "life_form": "一年生漂浮蕨类",
+  "key_features": "茎横卧水面，每节3片叶：两片浮水叶长圆形、上面有成排乳头状突起，第三片沉水叶细裂成须根状",
+  "leaf": "浮水叶长圆形，排成两列",
+  "flower": "无花，孢子果簇生于沉水叶基部",
+  "fruit": "无果实",
+  "confusables": "人厌槐叶苹（Salvinia molesta，浮水叶上有打蛋器状毛）；满江红",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17219920-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P992",
+  "name_zh": "羽叶满江红",
+  "name_sci": "Azolla pinnata",
+  "family": "槐叶苹科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚和新喀里多尼亚",
+  "life_form": "一年生漂浮蕨类",
+  "key_features": "植株很小，呈三角形或羽状分枝，浮在水面成片；秋冬或强光下由绿变红",
+  "leaf": "细小鳞片状，覆瓦状排列",
+  "flower": "无花，孢子果生于侧枝下面",
+  "fruit": "无果实",
+  "confusables": "细叶满江红（Azolla filiculoides，植株分枝不呈羽状）；浮萍（叶状体，无鳞片叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17057020-1"
+  ],
+  "notes": "POWO 记载的原生范围仅为澳大利亚和新喀里多尼亚。"
+ },
+ {
+  "id": "P993",
+  "name_zh": "欧亚水龙骨",
+  "name_sci": "Polypodium vulgare",
+  "family": "水龙骨科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲、非洲北部至亚洲温带",
+  "life_form": "多年生常绿草本蕨类",
+  "key_features": "叶一回羽状深裂，裂片钝圆；根状茎在岩石、墙头或树干上匍匐；圆形孢子囊群橙黄色、无盖",
+  "leaf": "一回羽状深裂，革质",
+  "flower": "无花，孢子囊群圆形、裸露，在中脉两侧排成一行",
+  "fruit": "无果实",
+  "confusables": "金水龙骨（叶带蓝色、更大）；鹿舌蕨",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:300720-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P994",
+  "name_zh": "肾蕨（块茎肾蕨）",
+  "name_sci": "Nephrolepis cordifolia",
+  "family": "水龙骨科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "非洲、亚洲热带至太平洋岛屿",
+  "life_form": "多年生草本蕨类",
+  "key_features": "叶直立、狭长，一回羽状，羽片多数、紧密排列；地下匍匐枝上长有圆形块茎（肉质小球）",
+  "leaf": "一回羽状，羽片长圆形、基部心形",
+  "flower": "无花，孢子囊群肾形，生于羽片边缘附近",
+  "fruit": "无果实",
+  "confusables": "波士顿蕨（Nephrolepis exaltata，叶拱垂、无块茎）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17160730-1",
+   "https://plants.ces.ncsu.edu/plants/nephrolepis-cordifolia/"
+  ],
+  "notes": "NCSU 指出本种常与波士顿蕨混淆。"
+ },
+ {
+  "id": "P995",
+  "name_zh": "翠云草",
+  "name_sci": "Selaginella uncinata",
+  "family": "卷柏科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部",
+  "life_form": "多年生草本",
+  "key_features": "主茎匍匐，叶细小、贴生；叶片在光线下呈蓝绿色金属光泽",
+  "leaf": "细小鳞片状，四列排列",
+  "flower": "无花，孢子叶穗四棱形，生于枝顶",
+  "fruit": "无果实",
+  "confusables": "卷柏（干旱时卷缩成球）；苔藓（无维管束）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60467456-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P996",
+  "name_zh": "扁枝石松",
+  "name_sci": "Lycopodium complanatum",
+  "family": "石松科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "北半球温带至亚北极",
+  "life_form": "多年生常绿草本",
+  "key_features": "地上茎直立，分枝扁平，像微型的扁柏或侧柏小枝；地下茎匍匐",
+  "leaf": "细小鳞片状，紧贴扁平枝条",
+  "flower": "无花，孢子叶穗圆柱形，生于直立长柄顶端",
+  "fruit": "无果实",
+  "confusables": "石松（枝条圆柱形、叶针状）；侧柏小苗",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:147262-2"
+  ],
+  "notes": "Diphasiastrum complanatum 为异名。"
+ },
+ {
+  "id": "P997",
+  "name_zh": "蕨萁（弗吉尼亚阴地蕨）",
+  "name_sci": "Botrychium virginianum",
+  "family": "瓶尔小草科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "美洲、欧洲至亚洲温带",
+  "life_form": "多年生草本蕨类",
+  "key_features": "每年只长一片叶：营养叶三角形、多回细裂，水平展开；从营养叶基部抽出一根直立的能育穗",
+  "leaf": "三角形，三至四回羽状细裂，薄而柔软",
+  "flower": "无花，能育穗上生两列球形孢子囊",
+  "fruit": "无果实",
+  "confusables": "瓶尔小草（营养叶为单叶）；蹄盖蕨",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1106719-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P998",
+  "name_zh": "刚毛耳蕨（软毛耳蕨）",
+  "name_sci": "Polystichum setiferum",
+  "family": "水龙骨科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲、非洲北部至伊朗",
+  "life_form": "多年生常绿草本蕨类",
+  "key_features": "叶柔软、二回羽状，小羽片有柄，边缘具刺状细齿；叶轴密被褐色鳞片",
+  "leaf": "二回羽状，披针形",
+  "flower": "无花，圆形孢子囊群",
+  "fruit": "无果实",
+  "confusables": "硬叶耳蕨（P. aculeatum，叶更硬、小羽片无柄）；欧洲鳞毛蕨",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17414550-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P999",
+  "name_zh": "沼泽蕨",
+  "name_sci": "Thelypteris palustris",
+  "family": "铁角蕨科",
+  "continents": [
+   "北美洲",
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "北美洲东部、欧洲、亚洲温带和非洲",
+  "life_form": "多年生草本蕨类",
+  "key_features": "生于沼泽和湿地；根状茎细长、匍匐，叶疏生；能育叶叶缘反卷，裂片看起来更窄",
+  "leaf": "一回羽状，羽片深裂，薄而柔软",
+  "flower": "无花，孢子囊群圆形，被反卷叶缘部分覆盖",
+  "fruit": "无果实",
+  "confusables": "纽约金星蕨（Thelypteris noveboracensis，叶两端都渐窄）；蹄盖蕨",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17226930-1"
+  ],
+  "notes": "POWO 采用广义科界定，将金星蕨类置于铁角蕨科（Aspleniaceae）。"
+ },
+ {
+  "id": "P1000",
+  "name_zh": "石松",
+  "name_sci": "Lycopodium clavatum",
+  "family": "石松科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "北美洲",
+   "南美洲",
+   "大洋洲"
+  ],
+  "distribution": "北半球温带至热带山地",
+  "life_form": "多年生常绿草本",
+  "key_features": "茎长而匍匐，分出许多直立小枝；叶针状，顶端有细长白毛尖；孢子叶穗常2–3个生在细长柄上",
+  "leaf": "针状条形，螺旋排列，顶端有白色长毛",
+  "flower": "无花，孢子叶穗圆柱形，生在细长柄顶",
+  "fruit": "无果实",
+  "confusables": "扁枝石松（枝扁平）；卷柏",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:304307-2",
+   "https://plants.ces.ncsu.edu/plants/lycopodium-clavatum/"
+  ],
+  "notes": "NCSU 称之为常见的蕨类状石松，并指出它不是真蕨。"
+ },
+ {
+  "id": "P1001",
+  "name_zh": "碗蕨（干草香碗蕨）",
+  "name_sci": "Dennstaedtia punctilobula",
+  "family": "碗蕨科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中北部和东部",
+  "life_form": "多年生草本蕨类",
+  "key_features": "根状茎长而横走，叶单生成大片群落；叶片黄绿色、柔软，揉碎后有干草香味",
+  "leaf": "二回羽状，披针形，被细腺毛",
+  "flower": "无花，孢子囊群杯状，生于裂片边缘",
+  "fruit": "无果实",
+  "confusables": "欧洲蕨（叶更大、更硬）；纽约金星蕨",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30045598-2",
+   "https://plants.ces.ncsu.edu/plants/dennstaedtia-punctilobula/"
+  ],
+  "notes": "NCSU 将本种描述为欧洲蕨所属科的落叶蕨类，原产加拿大东部至美国东半部。"
+ },
+ {
+  "id": "P1002",
+  "name_zh": "铁角蕨",
+  "name_sci": "Asplenium trichomanes",
+  "family": "铁角蕨科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "北美洲",
+   "大洋洲"
+  ],
+  "distribution": "北半球温带和亚热带，以及夏威夷群岛",
+  "life_form": "多年生常绿草本蕨类",
+  "key_features": "小型石生蕨类，叶簇生于岩缝或墙缝；叶轴黑褐色、发亮，两侧排列许多小圆形羽片",
+  "leaf": "一回羽状，羽片小、圆形至长圆形",
+  "flower": "无花，孢子囊群线形，斜生于羽片背面",
+  "fruit": "无果实",
+  "confusables": "铁线蕨（小羽片扇形、叶柄更长）；石生铁角蕨",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P25",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:310197-2"
+  ],
+  "notes": ""
  }
 ]
