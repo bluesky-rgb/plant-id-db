@@ -10987,5 +10987,1047 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77111328-1"
   ],
   "notes": "POWO 按杂交种处理，Dendranthema × grandiflorum 为其异名。"
+ },
+ {
+  "id": "P443",
+  "name_zh": "睡莲（矮睡莲）",
+  "name_sci": "Nymphaea tetragona",
+  "family": "睡莲科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "东北欧至朝鲜半岛和喜马拉雅、北美亚寒带至美国西北部",
+  "life_form": "多年生浮叶水生草本",
+  "key_features": "叶片浮于水面、基部深裂成马蹄形；白色小花午后开放",
+  "leaf": "浮水叶近圆形，基部有深缺口",
+  "flower": "白色花，单生，浮于水面",
+  "fruit": "浆果状，在水下成熟",
+  "confusables": "莲（叶片高出水面、无缺口）；萍蓬草（花黄色）",
+  "caution": "可作观赏",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:171226-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P444",
+  "name_zh": "白睡莲（欧洲白睡莲）",
+  "name_sci": "Nymphaea alba",
+  "family": "睡莲科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至西喜马拉雅、西北非",
+  "life_form": "多年生浮叶水生草本",
+  "key_features": "大型白色花浮于水面；叶圆形，基部深裂",
+  "leaf": "浮水叶圆形，直径可达30厘米",
+  "flower": "白色花，花瓣多数",
+  "fruit": "海绵质浆果",
+  "confusables": "萍蓬草（花黄色、较小）",
+  "caution": "可作观赏",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:171158-2"
+  ],
+  "notes": "POWO 把撒丁岛、西西里岛列为“已灭绝”。"
+ },
+ {
+  "id": "P445",
+  "name_zh": "凤眼莲（水葫芦）",
+  "name_sci": "Pontederia crassipes",
+  "family": "雨久花科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "南美洲热带",
+  "life_form": "多年生漂浮水生草本",
+  "key_features": "叶柄中部膨大成海绵质气囊；淡紫色花，上方花瓣有黄斑",
+  "leaf": "莲座状，叶片圆形有光泽",
+  "flower": "淡紫色花，组成穗状花序",
+  "fruit": "蒴果",
+  "confusables": "大薸（叶无气囊、密被绒毛）",
+  "caution": "POWO 列出遍布热带亚热带的大量引种地",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:310928-2"
+  ],
+  "notes": "旧名 Eichhornia crassipes，POWO 现归入梭鱼草属。"
+ },
+ {
+  "id": "P446",
+  "name_zh": "大薸（水白菜）",
+  "name_sci": "Pistia stratiotes",
+  "family": "天南星科",
+  "continents": [
+   "亚洲",
+   "非洲",
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "泛热带及亚热带",
+  "life_form": "多年生漂浮水生草本",
+  "key_features": "莲座状似浮在水面的小白菜；叶厚、密生绒毛、有平行纵脉",
+  "leaf": "莲座状，倒卵形，两面有毛",
+  "flower": "小佛焰苞藏于叶丛中，不显眼",
+  "fruit": "小浆果",
+  "confusables": "凤眼莲（叶柄有气囊）",
+  "caution": "NC State 评为中等毒性，含草酸钙针晶，误食致口舌灼痛肿胀",
+  "danger": "有毒",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:317684-2",
+   "https://plants.ces.ncsu.edu/plants/pistia-stratiotes/"
+  ],
+  "notes": "NC State 提到它可在水面形成密集草垫、降低水中氧气。"
+ },
+ {
+  "id": "P447",
+  "name_zh": "宽叶香蒲",
+  "name_sci": "Typha latifolia",
+  "family": "香蒲科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "北半球温带至哥伦比亚，南美西部至南部，尼日利亚至肯尼亚，印度南部",
+  "life_form": "多年生挺水草本",
+  "key_features": "圆柱形“蒲棒”花序；雌雄花序紧接、中间无间隔",
+  "leaf": "基生，宽线形，2列",
+  "flower": "上部雄花序、下部褐色雌花序，两者相连",
+  "fruit": "小坚果，带白色绒毛",
+  "confusables": "水烛（T. angustifolia，雌雄花序间有间隔、叶更窄）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:836870-1"
+  ],
+  "notes": "POWO 记载本种与水烛的杂交种 Typha × glauca。"
+ },
+ {
+  "id": "P448",
+  "name_zh": "东方香蒲",
+  "name_sci": "Typha orientalis",
+  "family": "香蒲科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "蒙古至日本和菲律宾、澳大拉西亚",
+  "life_form": "多年生挺水草本",
+  "key_features": "蒲棒花序；雌雄花序紧接；叶较宽叶香蒲窄",
+  "leaf": "基生，线形",
+  "flower": "上部雄花序、下部雌花序，相连",
+  "fruit": "小坚果，带绒毛",
+  "confusables": "宽叶香蒲（叶更宽）；水烛（雌雄花序分离）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:836892-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P449",
+  "name_zh": "菰（茭白）",
+  "name_sci": "Zizania latifolia",
+  "family": "禾本科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿萨姆至西伯利亚东南部和东亚温带",
+  "life_form": "多年生挺水草本",
+  "key_features": "植株高大似芦苇；茎基被黑粉菌寄生后膨大即为茭白",
+  "leaf": "互生，长条形，叶舌明显",
+  "flower": "大型圆锥花序，上部雌花、下部雄花",
+  "fruit": "颖果（菰米）",
+  "confusables": "芦苇（叶舌为一圈毛）",
+  "caution": "茭白可食",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:426967-1"
+  ],
+  "notes": "POWO 把欧洲多国和新西兰列为引种地。"
+ },
+ {
+  "id": "P450",
+  "name_zh": "荸荠（马蹄）",
+  "name_sci": "Eleocharis dulcis",
+  "family": "莎草科",
+  "continents": [
+   "亚洲",
+   "非洲",
+   "大洋洲"
+  ],
+  "distribution": "旧世界热带亚热带至澳大利亚",
+  "life_form": "多年生挺水草本",
+  "key_features": "秆圆柱形、中空有横隔，无叶片；地下球茎扁圆、紫黑色",
+  "leaf": "叶退化成秆基部的膜质鞘",
+  "flower": "秆顶单生圆柱形小穗",
+  "fruit": "小坚果",
+  "confusables": "灯芯草（秆实心有髓）；水葱",
+  "caution": "球茎可食",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:306797-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P451",
+  "name_zh": "慈姑（华夏慈姑）",
+  "name_sci": "Sagittaria trifolia",
+  "family": "泽泻科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "俄罗斯欧洲部分南部至日本和马来群岛",
+  "life_form": "多年生挺水草本",
+  "key_features": "叶箭形，具长柄；白色三瓣花；地下球茎可食",
+  "leaf": "基生，箭头形，基部两裂片长",
+  "flower": "白色三瓣花，轮生成总状",
+  "fruit": "聚合瘦果",
+  "confusables": "泽泻（叶卵形不呈箭形）；梭鱼草（花紫色）",
+  "caution": "球茎可食",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:58596-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P452",
+  "name_zh": "欧菱（菱角）",
+  "name_sci": "Trapa natans",
+  "family": "千屈菜科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "旧世界",
+  "life_form": "一年生浮叶水生草本",
+  "key_features": "叶聚生成莲座状浮于水面，叶柄膨大；果实坚硬带角",
+  "leaf": "浮水叶菱形，有锯齿，叶柄中部膨大",
+  "flower": "白色小花，生于叶腋",
+  "fruit": "坚果，有2–4个硬角",
+  "confusables": "水鳖；荇菜（叶心形）",
+  "caution": "果实可食；果角尖硬，踩踏易伤",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:614405-1"
+  ],
+  "notes": "POWO 下设二角（var. bispinosa）、四角（var. quadrispinosa）等变种。"
+ },
+ {
+  "id": "P453",
+  "name_zh": "芡（芡实）",
+  "name_sci": "Euryale ferox",
+  "family": "睡莲科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度北部至俄罗斯远东南部和台湾",
+  "life_form": "一年生浮叶水生草本",
+  "key_features": "巨大圆形浮叶表面皱褶、两面有刺；果实像带刺的鸡头",
+  "leaf": "浮水叶圆形，直径可达1米以上，叶脉和叶背有刺",
+  "flower": "紫色花，花萼有刺",
+  "fruit": "浆果，球形，密生硬刺",
+  "confusables": "王莲（叶缘翘起、无刺于上表面）；睡莲",
+  "caution": "全株多刺，采摘时注意；种子可食",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:605350-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P454",
+  "name_zh": "欧亚萍蓬草",
+  "name_sci": "Nuphar lutea",
+  "family": "睡莲科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至西伯利亚和新疆、阿尔及利亚北部",
+  "life_form": "多年生浮叶水生草本",
+  "key_features": "黄色球形小花挺出水面；浮叶卵形，基部深裂",
+  "leaf": "浮水叶卵形，基部箭形深裂",
+  "flower": "黄色碗状花，萼片肥厚",
+  "fruit": "瓶状浆果",
+  "confusables": "睡莲（花白或彩色、花瓣多）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30385379-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P455",
+  "name_zh": "荇菜（莕菜）",
+  "name_sci": "Nymphoides peltata",
+  "family": "睡菜科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧亚大陆温带、阿尔及利亚",
+  "life_form": "多年生浮叶水生草本",
+  "key_features": "小型圆心形浮叶；黄色五瓣花，花瓣边缘有睫毛状细齿",
+  "leaf": "浮水叶近圆形，基部心形",
+  "flower": "黄色花，5裂，边缘流苏状",
+  "fruit": "蒴果",
+  "confusables": "萍蓬草（花球形）；睡莲幼株",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:370207-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P456",
+  "name_zh": "小浮萍（浮萍）",
+  "name_sci": "Lemna minor",
+  "family": "天南星科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "北美洲"
+  ],
+  "distribution": "北美洲和中美洲、旧世界温带和亚热带",
+  "life_form": "一年生漂浮水生草本",
+  "key_features": "极小的绿色叶状体漂浮水面，每片下垂1条根",
+  "leaf": "无真正叶，叶状体卵圆形，长2–5毫米",
+  "flower": "极少开花",
+  "fruit": "极少结实",
+  "confusables": "紫萍（叶状体背面紫色、多根）；满江红",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:526194-1"
+  ],
+  "notes": "POWO 把浮萍属放在天南星科。"
+ },
+ {
+  "id": "P457",
+  "name_zh": "人厌槐叶苹（速生槐叶萍）",
+  "name_sci": "Salvinia molesta",
+  "family": "槐叶苹科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西南部和东南部至阿根廷（科连特斯）",
+  "life_form": "多年生漂浮水生蕨类",
+  "key_features": "浮叶表面有打蛋器状的毛，能拒水；成片覆盖水面",
+  "leaf": "3叶轮生：2片浮叶、1片沉水叶细裂似根",
+  "flower": "不开花（蕨类）",
+  "fruit": "孢子果（多不育）",
+  "confusables": "槐叶苹（S. natans，叶毛不呈打蛋器状）；大薸",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17453700-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P458",
+  "name_zh": "细叶满江红（蕨状满江红）",
+  "name_sci": "Azolla filiculoides",
+  "family": "槐叶苹科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美洲",
+  "life_form": "多年生漂浮水生蕨类",
+  "key_features": "植株极小、羽状分枝，秋冬常变红褐色；成片铺满水面",
+  "leaf": "叶细小，2列覆瓦状排列",
+  "flower": "不开花（蕨类）",
+  "fruit": "孢子果",
+  "confusables": "浮萍（叶状体不分枝）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17056950-1"
+  ],
+  "notes": "POWO 原产地为美洲（新世界），欧亚多地为引种。"
+ },
+ {
+  "id": "P459",
+  "name_zh": "金鱼藻",
+  "name_sci": "Ceratophyllum demersum",
+  "family": "金鱼藻科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "北美洲",
+   "南美洲",
+   "大洋洲"
+  ],
+  "distribution": "世界广布",
+  "life_form": "沉水草本",
+  "key_features": "无根，全株沉水；叶轮生、二叉分裂，边缘有细齿，手感粗糙",
+  "leaf": "轮生，1–2回二叉分裂成线形",
+  "flower": "花极小，单性，水下开放",
+  "fruit": "小坚果，有刺",
+  "confusables": "狐尾藻（叶羽状细裂）；黑藻",
+  "caution": "常用作水族植物",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30006047-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P460",
+  "name_zh": "黑藻（轮叶黑藻）",
+  "name_sci": "Hydrilla verticillata",
+  "family": "水鳖科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "大洋洲"
+  ],
+  "distribution": "波兰至亚洲、澳大利亚至西太平洋、乌干达至赞比亚北部",
+  "life_form": "沉水草本",
+  "key_features": "细茎上3–8片小叶轮生，叶缘有锯齿",
+  "leaf": "轮生，披针形，有细锯齿",
+  "flower": "小花浮出水面",
+  "fruit": "小果",
+  "confusables": "伊乐藻（叶常3片轮生、无明显锯齿）；金鱼藻",
+  "caution": "常用作水族植物",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:114224-3"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P461",
+  "name_zh": "苦草（螺旋苦草）",
+  "name_sci": "Vallisneria spiralis",
+  "family": "水鳖科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至中南半岛和南非",
+  "life_form": "多年生沉水草本",
+  "key_features": "叶全为基生长带状，随水流飘动；雌花梗螺旋状伸到水面",
+  "leaf": "基生，带状，长可达数十厘米",
+  "flower": "雌花单生，花梗螺旋状；雄花脱离后浮于水面",
+  "fruit": "圆柱形果，沉于水下",
+  "confusables": "眼子菜类（叶互生于茎上）",
+  "caution": "常用作水族植物",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:431996-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P462",
+  "name_zh": "伊乐藻（加拿大伊乐藻）",
+  "name_sci": "Elodea canadensis",
+  "family": "水鳖科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大南部至美国",
+  "life_form": "多年生沉水草本",
+  "key_features": "细茎上常3片小叶轮生，叶小而密",
+  "leaf": "轮生，长圆形，几乎全缘",
+  "flower": "白色小花浮于水面",
+  "fruit": "蒴果",
+  "confusables": "黑藻（叶缘锯齿明显）",
+  "caution": "常用作水族植物",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90075-2"
+  ],
+  "notes": "POWO 把欧洲多国、古巴、俄罗斯部分地区列为引种地。"
+ },
+ {
+  "id": "P463",
+  "name_zh": "穗状狐尾藻",
+  "name_sci": "Myriophyllum spicatum",
+  "family": "小二仙草科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "北美洲"
+  ],
+  "distribution": "旧世界温带至热带高山、阿留申群岛",
+  "life_form": "多年生沉水草本",
+  "key_features": "叶4片轮生、羽状细裂似羽毛；穗状花序挺出水面",
+  "leaf": "轮生，羽状深裂成丝",
+  "flower": "小花组成挺水穗状花序",
+  "fruit": "小坚果",
+  "confusables": "金鱼藻（叶二叉分裂、无花穗）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430465-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P464",
+  "name_zh": "菹草",
+  "name_sci": "Potamogeton crispus",
+  "family": "眼子菜科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "大洋洲"
+  ],
+  "distribution": "旧世界至澳大利亚",
+  "life_form": "多年生沉水草本",
+  "key_features": "叶缘明显波状皱褶；茎稍扁",
+  "leaf": "互生，带状长圆形，边缘波状有细齿",
+  "flower": "小穗状花序伸出水面",
+  "fruit": "小核果，有长喙",
+  "confusables": "其他眼子菜（叶缘平直）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323116-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P465",
+  "name_zh": "菖蒲（白菖蒲）",
+  "name_sci": "Acorus calamus",
+  "family": "菖蒲科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中亚（额尔齐斯河谷）",
+  "life_form": "多年生挺水草本",
+  "key_features": "叶剑形、中脉凸起，揉碎有香气；肉穗花序从叶状茎侧面斜伸",
+  "leaf": "基生，剑形，有明显中脉",
+  "flower": "黄绿色圆柱形肉穗花序",
+  "fruit": "浆果（多不结实）",
+  "confusables": "黄菖蒲（花大、黄色，叶无香气）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:84009-1"
+  ],
+  "notes": "POWO 记为杂交起源，原产地只列哈萨克斯坦，其他地区都是引种。"
+ },
+ {
+  "id": "P466",
+  "name_zh": "黄菖蒲（黄花鸢尾）",
+  "name_sci": "Iris pseudacorus",
+  "family": "鸢尾科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至高加索、地中海至伊朗",
+  "life_form": "多年生挺水草本（根状茎）",
+  "key_features": "水边成丛，剑形叶；鲜黄色鸢尾花",
+  "leaf": "基生，剑形，2列",
+  "flower": "黄色鸢尾花，外花被有褐色纹",
+  "fruit": "三棱形蒴果",
+  "confusables": "菖蒲（叶有香气、无大花）；玉蝉花（花紫色）",
+  "caution": "NC State 评为低毒，对猫、狗、马有害；在北卡列为入侵种",
+  "danger": "注意",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:438992-1",
+   "https://plants.ces.ncsu.edu/plants/iris-pseudacorus/"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P467",
+  "name_zh": "玉蝉花（花菖蒲）",
+  "name_sci": "Iris ensata",
+  "family": "鸢尾科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚东南部至日本",
+  "life_form": "多年生草本（根状茎）",
+  "key_features": "叶中脉明显隆起；紫色大花，外花被基部有黄斑",
+  "leaf": "基生，剑形，中脉明显",
+  "flower": "紫至红紫色花，外花被基部黄色",
+  "fruit": "长椭圆形蒴果",
+  "confusables": "黄菖蒲（花黄色）；燕子花",
+  "caution": "NC State（鸢尾属）评为低毒",
+  "danger": "注意",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:438572-1",
+   "https://plants.ces.ncsu.edu/plants/iris/"
+  ],
+  "notes": "毒性来源为属级资料。"
+ },
+ {
+  "id": "P468",
+  "name_zh": "驴蹄草（沼泽金盏花）",
+  "name_sci": "Caltha palustris",
+  "family": "毛茛科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "北半球温带和亚寒带",
+  "life_form": "多年生草本",
+  "key_features": "叶肾形有光泽；金黄色五瓣“花”（实为萼片）",
+  "leaf": "基生，圆肾形，有齿",
+  "flower": "黄色花，萼片花瓣状，5片",
+  "fruit": "蓇葖果",
+  "confusables": "榕叶毛茛（Ficaria verna，花瓣约8片、叶缘光滑）",
+  "caution": "NC State 评为低毒",
+  "danger": "注意",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:42867-2",
+   "https://plants.ces.ncsu.edu/plants/caltha-palustris/",
+   "https://plants.ces.ncsu.edu/plants/ranunculus-ficaria/"
+  ],
+  "notes": "与榕叶毛茛的区分（花瓣数、叶缘）取自 NC State 榕叶毛茛页面。"
+ },
+ {
+  "id": "P469",
+  "name_zh": "花蔺",
+  "name_sci": "Butomus umbellatus",
+  "family": "花蔺科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧亚温带至印度（旁遮普、比哈尔）、西北非",
+  "life_form": "多年生挺水草本",
+  "key_features": "叶细长三棱形；粉色小花组成伞形花序，顶于长花葶",
+  "leaf": "基生，线形，横切面三棱",
+  "flower": "粉红色花，6枚花被片，伞形花序",
+  "fruit": "蓇葖果",
+  "confusables": "泽泻（叶卵形、花序轮生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:58290-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P470",
+  "name_zh": "泽泻（车前叶泽泻）",
+  "name_sci": "Alisma plantago-aquatica",
+  "family": "泽泻科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧亚温带、北非至坦桑尼亚",
+  "life_form": "多年生挺水草本",
+  "key_features": "叶卵形似车前，具长柄；花序分枝轮生成大型圆锥状",
+  "leaf": "基生，卵形至椭圆形，有长柄",
+  "flower": "白或淡粉色小花，3瓣",
+  "fruit": "聚合瘦果",
+  "confusables": "慈姑（叶箭形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30019518-2"
+  ],
+  "notes": "Kew 物种简介称其在澳大利亚部分地区也被视为原生，POWO 分布未列。"
+ },
+ {
+  "id": "P471",
+  "name_zh": "梭鱼草",
+  "name_sci": "Pontederia cordata",
+  "family": "雨久花科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "加拿大东部至委内瑞拉北部、古巴、巴西至阿根廷北部",
+  "life_form": "多年生挺水草本",
+  "key_features": "叶心形至披针形，有光泽；蓝紫色穗状花序",
+  "leaf": "基生，心形至披针形",
+  "flower": "蓝紫色花，上方花瓣有黄斑",
+  "fruit": "胞果",
+  "confusables": "慈姑（叶箭形、花白）；凤眼莲（漂浮）",
+  "caution": "可作观赏",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:283610-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P472",
+  "name_zh": "再力花（水竹芋）",
+  "name_sci": "Thalia dealbata",
+  "family": "竹芋科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东南部",
+  "life_form": "多年生挺水草本",
+  "key_features": "植株高大，叶被白粉；紫色小花生于高出叶丛的细长花梗上",
+  "leaf": "基生，卵状披针形，有白粉",
+  "flower": "紫色小花，圆锥花序",
+  "fruit": "蒴果",
+  "confusables": "美人蕉（花大、色艳）",
+  "caution": "可作观赏",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:798247-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P473",
+  "name_zh": "千屈菜",
+  "name_sci": "Lythrum salicaria",
+  "family": "千屈菜科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "大洋洲"
+  ],
+  "distribution": "欧亚温带、西北非、埃塞俄比亚、澳大利亚",
+  "life_form": "多年生草本",
+  "key_features": "茎四棱；紫红色花组成长穗状花序",
+  "leaf": "对生或轮生，披针形，无柄",
+  "flower": "紫红色花，6瓣，穗状",
+  "fruit": "蒴果，种子细如沙",
+  "confusables": "柳兰（叶互生，花瓣4片）；戟叶马鞭草",
+  "caution": "NC State 列为北卡入侵种和有害杂草",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:147990-2",
+   "https://plants.ces.ncsu.edu/plants/lythrum-salicaria/",
+   "https://plants.ces.ncsu.edu/plants/epilobium-angustifolium/",
+   "https://plants.ces.ncsu.edu/plants/verbena-hastata/"
+  ],
+  "notes": "易混种取自 NC State 柳兰和马鞭草页面的“常混淆”列表。"
+ },
+ {
+  "id": "P474",
+  "name_zh": "灯芯草",
+  "name_sci": "Juncus effusus",
+  "family": "灯芯草科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "北半球温带至南美西部、卢旺达至南非、西印度洋",
+  "life_form": "多年生草本",
+  "key_features": "秆丛生、圆柱形、内有白色海绵状髓；无叶片",
+  "leaf": "叶退化为秆基部的鞘",
+  "flower": "淡绿褐色小花，聚伞花序从秆侧面伸出",
+  "fruit": "三角状蒴果",
+  "confusables": "荸荠（秆中空有横隔）；水葱",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:442917-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P475",
+  "name_zh": "美洲红树（大红树）",
+  "name_sci": "Rhizophora mangle",
+  "family": "红树科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "非洲"
+  ],
+  "distribution": "佛罗里达南部至热带美洲、西非热带至安哥拉",
+  "life_form": "常绿乔木或灌木",
+  "key_features": "大量弓形支柱根从树干伸入泥中；果实在树上发芽成长棒状胚轴",
+  "leaf": "对生，革质，椭圆形",
+  "flower": "淡黄色四瓣花",
+  "fruit": "胎生，胚轴长棒形",
+  "confusables": "白骨壤（有指状呼吸根）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30061148-2"
+  ],
+  "notes": "Kew 物种简介指出其水下支柱根丛是幼鱼等海洋生物的重要栖息地。"
+ },
+ {
+  "id": "P476",
+  "name_zh": "白骨壤（海榄雌）",
+  "name_sci": "Avicennia marina",
+  "family": "爵床科",
+  "continents": [
+   "亚洲",
+   "非洲",
+   "大洋洲"
+  ],
+  "distribution": "旧世界热带亚热带至澳大利亚",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "树下泥滩伸出大量铅笔状直立呼吸根；叶背灰白",
+  "leaf": "对生，椭圆形，背面灰白色",
+  "flower": "橙黄色小花",
+  "fruit": "扁卵形蒴果",
+  "confusables": "红树类（支柱根）；秋茄",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:861130-1"
+  ],
+  "notes": "POWO 把白骨壤属放在爵床科；新西兰北岛有亚种分布。"
+ },
+ {
+  "id": "P477",
+  "name_zh": "木榄",
+  "name_sci": "Bruguiera gymnorhiza",
+  "family": "红树科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "东北热带非洲和南部非洲至西太平洋、澳大利亚北部至新南威尔士东北部",
+  "life_form": "常绿乔木",
+  "key_features": "树基有屈膝状呼吸根；红色花萼宿存；胚轴在树上萌发",
+  "leaf": "对生，革质，椭圆形",
+  "flower": "花萼红色，裂片多",
+  "fruit": "胎生，胚轴纺锤形",
+  "confusables": "秋茄（花白色）；红树属（支柱根）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:719532-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P478",
+  "name_zh": "圆叶茅膏菜",
+  "name_sci": "Drosera rotundifolia",
+  "family": "茅膏菜科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲",
+   "大洋洲"
+  ],
+  "distribution": "北半球温带和亚寒带、菲律宾（棉兰老）、新几内亚西部",
+  "life_form": "多年生食虫草本",
+  "key_features": "莲座状小叶圆形，布满红色腺毛，顶端黏液闪亮可粘捕小虫",
+  "leaf": "基生，圆形，有长柄和红色腺毛",
+  "flower": "白色小花，生于细长花葶",
+  "fruit": "蒴果",
+  "confusables": "长叶茅膏菜（叶长条形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:319182-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P479",
+  "name_zh": "水芹",
+  "name_sci": "Oenanthe javanica",
+  "family": "伞形科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "西伯利亚东南部至热带亚热带亚洲（含新几内亚）",
+  "life_form": "多年生草本",
+  "key_features": "茎中空、匍匐生根；叶有芹菜样香气",
+  "leaf": "互生，一至二回羽状复叶",
+  "flower": "白色复伞形花序",
+  "fruit": "椭圆形双悬果",
+  "confusables": "毒芹属（茎基部中空且有横隔，剧毒）",
+  "caution": "同生于水边的毒芹属剧毒，采食野生水芹须准确识别",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:845307-1",
+   "https://plants.ces.ncsu.edu/plants/cicuta-maculata/"
+  ],
+  "notes": "毒芹属特征和毒性取自 NC State 斑点毒芹（Cicuta maculata）页面；本库另有毒芹（Cicuta virosa）条目。"
+ },
+ {
+  "id": "P480",
+  "name_zh": "蕹菜（空心菜）",
+  "name_sci": "Ipomoea aquatica",
+  "family": "旋花科",
+  "continents": [
+   "亚洲",
+   "非洲",
+   "大洋洲"
+  ],
+  "distribution": "旧世界热带亚热带至澳大利亚",
+  "life_form": "一年生或多年生草本",
+  "key_features": "茎中空、节上生根，匍匐或浮水；漏斗状花",
+  "leaf": "互生，箭形至披针形",
+  "flower": "白或淡紫色漏斗状花",
+  "fruit": "卵球形蒴果",
+  "confusables": "番薯（有块根、叶常心形）",
+  "caution": "茎叶可食",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:268410-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P481",
+  "name_zh": "豆瓣菜（西洋菜）",
+  "name_sci": "Nasturtium officinale",
+  "family": "十字花科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至中亚和阿拉伯半岛、马卡罗尼西亚、北非和东北热带非洲",
+  "life_form": "多年生水生草本",
+  "key_features": "茎中空，节上生根；奇数羽状叶，有辛辣味",
+  "leaf": "互生，奇数羽状复叶，小叶圆形",
+  "flower": "白色十字形小花",
+  "fruit": "长角果",
+  "confusables": "碎米荠（植株小、生于湿地）",
+  "caution": "茎叶可食",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:287534-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P482",
+  "name_zh": "睡菜",
+  "name_sci": "Menyanthes trifoliata",
+  "family": "睡菜科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "北半球亚寒带和温带",
+  "life_form": "多年生沼生草本",
+  "key_features": "三出复叶似大号三叶草；白色花瓣内面密生白色长毛",
+  "leaf": "基生，三出复叶，有长柄",
+  "flower": "白或粉白色花，花瓣有流苏状毛",
+  "fruit": "蒴果",
+  "confusables": "荇菜（单叶浮水、花黄色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P12",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:50970102-1"
+  ],
+  "notes": ""
  }
 ]
