@@ -15979,5 +15979,1043 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17275510-1"
   ],
   "notes": "常用旧名 Matteuccia struthiopteris，POWO 现归入 Onoclea 属；北美类群 POWO 另作 Onoclea pensylvanica。"
+ },
+ {
+  "id": "P643",
+  "name_zh": "红茄苳（尖叶红树）",
+  "name_sci": "Rhizophora mucronata",
+  "family": "红树科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "红海至印度洋沿岸，澳大利亚北部和东北部",
+  "life_form": "常绿乔木或灌木",
+  "key_features": "树干基部伸出大量弓形支柱根；胚轴在树上萌发，长棒状下垂",
+  "leaf": "对生，椭圆形，厚革质，顶端有短尖头",
+  "flower": "花4数，乳白色，腋生聚伞花序",
+  "fruit": "胎生，胚轴棒状，长可达数十厘米",
+  "confusables": "美洲红树（叶端钝无尖头）；木榄（花萼红色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:719830-1"
+  ],
+  "notes": "美洲红树（Rhizophora mangle）已在库中，可对照识别。"
+ },
+ {
+  "id": "P644",
+  "name_zh": "黑皮红树（美洲白骨壤）",
+  "name_sci": "Avicennia germinans",
+  "family": "爵床科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "非洲"
+  ],
+  "distribution": "美国东南部至南美洲，西非热带至安哥拉",
+  "life_form": "常绿乔木或灌木",
+  "key_features": "泥地上密生铅笔状直立呼吸根；叶背灰白，叶面常有盐结晶",
+  "leaf": "对生，长椭圆形，背面灰白有毛",
+  "flower": "白色小花，花冠4裂，中心黄色",
+  "fruit": "扁卵形蒴果，常在树上萌发",
+  "confusables": "海榄雌（亚洲种，叶较宽）；拉关木",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:861125-1"
+  ],
+  "notes": "海榄雌（Avicennia marina）已在库中，可对照识别。"
+ },
+ {
+  "id": "P645",
+  "name_zh": "杯萼海桑",
+  "name_sci": "Sonneratia alba",
+  "family": "千屈菜科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "索马里南部至莫桑比克，热带亚洲至太平洋，澳大利亚北部",
+  "life_form": "常绿乔木",
+  "key_features": "呼吸根呈粗大圆锥形笋状伸出泥面；花丝极多、白色，夜间开放",
+  "leaf": "对生，倒卵形，厚革质",
+  "flower": "白色花丝多数呈刷状，花瓣白色细小",
+  "fruit": "扁球形浆果，宿存萼片平展如星",
+  "confusables": "海桑（萼片反折、花瓣红色）；白骨壤",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554265-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P646",
+  "name_zh": "桐花树（蜡烛果）",
+  "name_sci": "Aegiceras corniculatum",
+  "family": "报春花科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中国东南部至热带亚洲，澳大利亚北部",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "果实弯曲如牛角或蜡烛；叶面常见排出的盐结晶",
+  "leaf": "互生，倒卵形，全缘，革质",
+  "flower": "白色小花，伞形花序，芳香",
+  "fruit": "圆柱形弯曲蒴果，胎生",
+  "confusables": "红树类（对生叶）；秋茄",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:586618-1"
+  ],
+  "notes": "POWO 将其归入报春花科（旧时多归紫金牛科）。"
+ },
+ {
+  "id": "P647",
+  "name_zh": "拉关木（白红树）",
+  "name_sci": "Laguncularia racemosa",
+  "family": "使君子科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "非洲"
+  ],
+  "distribution": "热带和亚热带美洲，西非热带至安哥拉",
+  "life_form": "常绿乔木或灌木",
+  "key_features": "叶柄红色，顶端有两枚明显的盐腺；有时生小型指状呼吸根",
+  "leaf": "对生，椭圆形，顶端圆",
+  "flower": "白色小花，穗状花序",
+  "fruit": "有棱的倒卵形核果",
+  "confusables": "黑皮红树（叶背灰白）；钮扣红树（互生叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:170672-1"
+  ],
+  "notes": "Kew 资料提到它常与美洲红树、黑皮红树和钮扣红树一同生长。"
+ },
+ {
+  "id": "P648",
+  "name_zh": "钮扣红树",
+  "name_sci": "Conocarpus erectus",
+  "family": "使君子科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "非洲"
+  ],
+  "distribution": "佛罗里达南部至秘鲁和巴西，西非热带至安哥拉北部",
+  "life_form": "常绿乔木或灌木",
+  "key_features": "果序球形，熟时褐色，像纽扣或小松果；多长在红树林靠陆一侧",
+  "leaf": "互生，披针形，叶柄有腺体",
+  "flower": "绿白色小花，密集成头状",
+  "fruit": "球状聚合果，褐色",
+  "confusables": "拉关木（对生叶）；美洲红树",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:319151-2",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:319151-2/general-information"
+  ],
+  "notes": "Kew 资料称它多见于红树林中偏内陆的半咸水处。"
+ },
+ {
+  "id": "P649",
+  "name_zh": "老鼠簕",
+  "name_sci": "Acanthus ilicifolius",
+  "family": "爵床科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带亚洲至西南太平洋",
+  "life_form": "常绿亚灌木或灌木",
+  "key_features": "叶缘波状，有硬刺齿，像冬青叶；生于红树林边缘",
+  "leaf": "对生，长圆形，边缘有刺齿",
+  "flower": "淡紫色或白色唇形花，穗状花序",
+  "fruit": "卵形蒴果",
+  "confusables": "冬青（互生叶、乔木）；小花老鼠簕",
+  "caution": "叶缘有硬刺",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:44873-1"
+  ],
+  "notes": "厦门老鼠簕（Acanthus xiamenensis）被 POWO 并入本种。"
+ },
+ {
+  "id": "P650",
+  "name_zh": "海漆",
+  "name_sci": "Excoecaria agallocha",
+  "family": "大戟科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带亚洲至西太平洋",
+  "life_form": "常绿乔木",
+  "key_features": "折断枝叶流出白色乳汁；落叶前叶片转红",
+  "leaf": "互生，椭圆形，全缘或微齿",
+  "flower": "雌雄异株，黄绿色柔荑状花序",
+  "fruit": "三瓣蒴果",
+  "confusables": "红树类（无乳汁）；乌桕",
+  "caution": "乳汁有毒，入眼可致暂时失明，触及皮肤可起疱",
+  "danger": "有毒",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:348815-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5214557/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11066562/"
+  ],
+  "notes": "英文俗称“瞎眼红树”。PMC 综述指出其乳汁有毒，可导致暂时性失明和皮肤起疱；无中毒分级，这里按有毒计。"
+ },
+ {
+  "id": "P651",
+  "name_zh": "角果木",
+  "name_sci": "Ceriops tagal",
+  "family": "红树科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "吉布提至夸祖鲁-纳塔尔，西印度洋至西太平洋，澳大利亚",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶黄绿色、顶端圆；胚轴有棱、上部膨大；基部有膝状根",
+  "leaf": "对生，倒卵形，簇生枝顶",
+  "flower": "白色小花，花瓣顶端有棒状附属物",
+  "fruit": "胎生，胚轴棒状有纵棱",
+  "confusables": "木榄（萼片红色）；秋茄（胚轴光滑）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:719711-1"
+  ],
+  "notes": "FTEA 记载其生于潮间带泥滩和河口。"
+ },
+ {
+  "id": "P652",
+  "name_zh": "木果楝",
+  "name_sci": "Xylocarpus granatum",
+  "family": "楝科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "索马里南部至夸祖鲁-纳塔尔，至西太平洋",
+  "life_form": "常绿乔木",
+  "key_features": "板根呈蛇形弯曲延伸；果实大而圆，像炮弹，内含不规则多角形种子",
+  "leaf": "互生，偶数羽状复叶，小叶2–4对",
+  "flower": "淡黄色小花，圆锥花序",
+  "fruit": "球形大蒴果，木质",
+  "confusables": "海杧果（单叶、果卵形）；炮弹树",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:579970-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P653",
+  "name_zh": "欧洲沙茅草（滨草）",
+  "name_sci": "Calamagrostis arenaria",
+  "family": "禾本科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "加那利群岛，欧洲至地中海",
+  "life_form": "多年生根茎草本",
+  "key_features": "在沙丘上形成大片灰绿色草丛；叶片内卷成针状；匍匐根茎被沙埋后能向上生长",
+  "leaf": "线形，内卷，坚硬",
+  "flower": "圆柱形紧密的淡黄色圆锥花序",
+  "fruit": "颖果",
+  "confusables": "美洲沙茅草（叶舌短）；赖草",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1159397-2",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1141132-2"
+  ],
+  "notes": "常用旧名 Ammophila arenaria，POWO 现归入拂子茅属。"
+ },
+ {
+  "id": "P654",
+  "name_zh": "美洲沙茅草",
+  "name_sci": "Calamagrostis breviligulata",
+  "family": "禾本科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大沿海至美国",
+  "life_form": "多年生根茎草本",
+  "key_features": "北美大西洋和五大湖沙丘上的主要固沙草；叶舌很短",
+  "leaf": "线形，内卷",
+  "flower": "密集的圆柱形圆锥花序",
+  "fruit": "颖果",
+  "confusables": "欧洲沙茅草（叶舌长）；海燕麦",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77165977-1",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:11361-2"
+  ],
+  "notes": "常用旧名 Ammophila breviligulata，POWO 现归入拂子茅属。"
+ },
+ {
+  "id": "P655",
+  "name_zh": "海燕麦",
+  "name_sci": "Uniola paniculata",
+  "family": "禾本科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部至中美洲和加勒比",
+  "life_form": "多年生根茎草本",
+  "key_features": "秋季金色的扁平小穗下垂成串，像燕麦；植株高大，生于前沿沙丘",
+  "leaf": "线形，长而内卷",
+  "flower": "下垂的圆锥花序，小穗扁平",
+  "fruit": "颖果",
+  "confusables": "美洲沙茅草（花序紧密直立）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:325380-2",
+   "https://plants.ces.ncsu.edu/plants/vitex-rotundifolia/"
+  ],
+  "notes": "NC State 将它列为可替代入侵种单叶蔓荆的本土植物之一。"
+ },
+ {
+  "id": "P656",
+  "name_zh": "互花米草",
+  "name_sci": "Sporobolus alterniflorus",
+  "family": "禾本科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "加拿大东部至墨西哥东部，小安的列斯群岛至阿根廷",
+  "life_form": "多年生根茎草本",
+  "key_features": "生于潮间带泥滩，成片高大草丛；叶片和茎秆能排出盐分",
+  "leaf": "线形，宽而扁平",
+  "flower": "穗状花序多枚互生于主轴",
+  "fruit": "颖果",
+  "confusables": "芦苇（不在潮间带）；大米草",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77144694-1",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:422425-1"
+  ],
+  "notes": "常用旧名 Spartina alterniflora，POWO 现归入鼠尾粟属。POWO 记录其已引入中国中北部和东南部。"
+ },
+ {
+  "id": "P657",
+  "name_zh": "欧洲海蓬子（盐角草）",
+  "name_sci": "Salicornia europaea",
+  "family": "苋科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "北欧和西欧",
+  "life_form": "一年生草本",
+  "key_features": "茎肉质多汁、节节相连，像绿色小珊瑚；秋季常转红；几乎看不到叶片",
+  "leaf": "退化成鳞片状，对生贴茎",
+  "flower": "微小，3朵一组嵌在肉质节内",
+  "fruit": "胞果",
+  "confusables": "碱蓬（有明显肉质线形叶）；多年生海蓬子",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:166520-1"
+  ],
+  "notes": "许多北美文献中的 S. europaea 在 POWO 里属于其他种（如 S. rubra、S. virginica）。"
+ },
+ {
+  "id": "P658",
+  "name_zh": "海茴香",
+  "name_sci": "Crithmum maritimum",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚，西欧至地中海和高加索西部",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "生于海边岩缝；叶肉质、多回分裂成圆柱形小裂片，揉碎有芹菜般香气",
+  "leaf": "2–3回羽状分裂，裂片肉质圆柱形",
+  "flower": "黄绿色小花，复伞形花序",
+  "fruit": "卵形双悬果，有棱",
+  "confusables": "海滨刺芹（叶有刺）；欧芹",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:840827-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P659",
+  "name_zh": "海滨刺芹",
+  "name_sci": "Eryngium maritimum",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲沿海，地中海至高加索西部",
+  "life_form": "多年生草本",
+  "key_features": "全株蓝灰色，叶坚硬有刺，像冬青；花序头状，蓝色",
+  "leaf": "基生叶圆形，3–5浅裂，边缘有硬刺",
+  "flower": "淡蓝色小花密集成球形头状花序，下有刺状苞片",
+  "fruit": "双悬果，有鳞片",
+  "confusables": "蓝刺头（菊科、叶羽裂）；扁叶刺芹",
+  "caution": "叶刺坚硬",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:841903-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P660",
+  "name_zh": "海凯菜（海芥）",
+  "name_sci": "Cakile maritima",
+  "family": "十字花科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚，欧洲和地中海沿岸，伊朗北部",
+  "life_form": "一年生草本",
+  "key_features": "生于高潮线附近的沙滩；叶肉质；淡紫色十字形花；果实分为上下两节",
+  "leaf": "互生，肉质，羽状分裂",
+  "flower": "淡紫色或白色，4枚花瓣",
+  "fruit": "两节的短角果，上节较大",
+  "confusables": "海甘蓝（植株高大、叶宽）；美洲海凯菜",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30179231-2"
+  ],
+  "notes": "POWO 记录其已引入北美、澳大利亚和新西兰等地沿海。"
+ },
+ {
+  "id": "P661",
+  "name_zh": "海滨莴苣（蚤缀）",
+  "name_sci": "Honckenya peploides",
+  "family": "石竹科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "欧洲，俄罗斯远东至朝鲜和日本，北美亚北极地区及加拿大中东部",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "在沙砾海滩上匍匐成垫状；叶肉质、四列紧密排列，像小绿塔",
+  "leaf": "对生，卵形，肉质，排成4列",
+  "flower": "白绿色小花，5数",
+  "fruit": "球形蒴果，像小豌豆",
+  "confusables": "海蓬子（无叶片）；滨繁缕",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:154821-1"
+  ],
+  "notes": "中文名用法不一，以学名为准。"
+ },
+ {
+  "id": "P662",
+  "name_zh": "海水仙",
+  "name_sci": "Pancratium maritimum",
+  "family": "石蒜科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "加那利群岛（富埃特文图拉岛），地中海至黑海沿岸",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "夏末在沙丘上开纯白色大花，有副花冠，极香；叶灰绿色带状",
+  "leaf": "基生，带状，灰绿色",
+  "flower": "白色漏斗状花，有齿状副花冠，伞形花序",
+  "fruit": "蒴果，种子黑色似炭",
+  "confusables": "水鬼蕉（叶宽绿、生于湿地）；水仙",
+  "caution": "鳞茎误食可致胃肠不适",
+  "danger": "注意",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:66466-1",
+   "https://plants.ces.ncsu.edu/plants/pancratium-maritimum/"
+  ],
+  "notes": "NC State 评为低毒，指出食用鳞茎可引起胃部不适。"
+ },
+ {
+  "id": "P663",
+  "name_zh": "海甘蓝",
+  "name_sci": "Crambe maritima",
+  "family": "十字花科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至高加索",
+  "life_form": "多年生草本",
+  "key_features": "叶大而厚、蓝灰色、边缘波状，像甘蓝；夏初开满白色小花",
+  "leaf": "基生叶大，卵形，蓝灰色，边缘波状",
+  "flower": "白色小花，大型圆锥花序，芳香",
+  "fruit": "球形单节短角果",
+  "confusables": "海凯菜（叶小、花淡紫）；甘蓝",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:281657-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P664",
+  "name_zh": "海石竹",
+  "name_sci": "Armeria maritima",
+  "family": "白花丹科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "北半球亚北极和温带",
+  "life_form": "常绿亚灌木",
+  "key_features": "叶细线形密集成垫；花葶细长，顶端一团粉红色头状花序",
+  "leaf": "基生，线形，密集成丛",
+  "flower": "粉红色小花组成球形头状花序，下有膜质苞片",
+  "fruit": "瘤状胞果",
+  "confusables": "补血草（花序分枝）；葱属植物（有葱味）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:19793-2"
+  ],
+  "notes": "也是常见的园林地被和岩石园植物。"
+ },
+ {
+  "id": "P665",
+  "name_zh": "欧洲补血草",
+  "name_sci": "Limonium vulgare",
+  "family": "白花丹科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "西欧至瑞典西南部",
+  "life_form": "多年生草本",
+  "key_features": "盐沼中夏末成片开紫色小花；花序多次分枝成平顶状",
+  "leaf": "基生，长椭圆形，有长柄",
+  "flower": "淡紫色小花，单侧排列于分枝上",
+  "fruit": "胞果，包在宿存花萼中",
+  "confusables": "海石竹（花序球形）；二色补血草",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:687035-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P666",
+  "name_zh": "黄花海罂粟",
+  "name_sci": "Glaucium flavum",
+  "family": "罂粟科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "加那利群岛，欧洲至地中海和伊朗",
+  "life_form": "二年生草本或亚灌木",
+  "key_features": "全株灰白色；花大，金黄色，4枚花瓣；蒴果极细长，可达30厘米",
+  "leaf": "基生叶羽状深裂，灰白色，皱缩",
+  "flower": "金黄色大花，4瓣，早落",
+  "fruit": "细长弯曲的角状蒴果",
+  "confusables": "罂粟（花红、果卵圆）；海甘蓝",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:673167-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P667",
+  "name_zh": "莫邪菊（食用日中花）",
+  "name_sci": "Carpobrotus edulis",
+  "family": "番杏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省",
+  "life_form": "多年生肉质亚灌木",
+  "key_features": "匍匐蔓延成大片；叶肉质，横切面三角形；花大，黄色或粉紫色",
+  "leaf": "对生，肉质三棱形，略弯",
+  "flower": "大型单花，黄色或淡紫粉色，花瓣多数",
+  "fruit": "肉质浆果，可食",
+  "confusables": "番杏（叶扁平）；露子花类",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1200427-2"
+  ],
+  "notes": "POWO 记录其原产南非开普省，已引入地中海沿岸、加利福尼亚、澳大利亚和新西兰等地。"
+ },
+ {
+  "id": "P668",
+  "name_zh": "沙棘",
+  "name_sci": "Hippophae rhamnoides",
+  "family": "胡颓子科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚南部和中国中南部",
+  "life_form": "落叶灌木",
+  "key_features": "枝有刺；叶狭长、背面银白有鳞片；秋季橙黄色小果密密贴在枝上",
+  "leaf": "互生，线状披针形，背面银白色",
+  "flower": "雌雄异株，花小不显眼，先叶开放",
+  "fruit": "橙黄色球形核果，密集着生",
+  "confusables": "沙枣（叶较宽、果大）；火棘（叶有齿、果红）",
+  "caution": "枝有刺",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323851-1"
+  ],
+  "notes": "常见于欧洲海滨沙丘，也广泛分布于亚洲内陆。"
+ },
+ {
+  "id": "P669",
+  "name_zh": "草海桐",
+  "name_sci": "Scaevola taccada",
+  "family": "草海桐科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "索马里南部至坦桑尼亚东部、夸祖鲁-纳塔尔，印度洋至太平洋",
+  "life_form": "常绿灌木",
+  "key_features": "花冠白色，5裂片只偏向一侧，像被切掉一半；果白色",
+  "leaf": "互生，倒卵形，肉质有光泽，簇生枝顶",
+  "flower": "白色或带紫纹的半边花",
+  "fruit": "白色球形核果",
+  "confusables": "普朗草海桐（果黑色）；海桐",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:384339-1"
+  ],
+  "notes": "Kew 资料提到它在英属维尔京群岛成为外来入侵种。"
+ },
+ {
+  "id": "P670",
+  "name_zh": "榄仁树",
+  "name_sci": "Terminalia catappa",
+  "family": "使君子科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "科摩罗、马达加斯加，热带和亚热带亚洲至太平洋，澳大利亚北部",
+  "life_form": "落叶乔木",
+  "key_features": "侧枝轮生、层层水平伸展成塔形；叶大，倒卵形，落叶前转红",
+  "leaf": "互生，大型倒卵形，簇生枝顶",
+  "flower": "白色小花，穗状花序",
+  "fruit": "扁椭圆形核果，两侧有棱",
+  "confusables": "大叶榄仁的园艺类型（叶小）；海杧果",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:171034-1"
+  ],
+  "notes": "Trees of New Guinea 记载其常生于河岸和海岸。"
+ },
+ {
+  "id": "P671",
+  "name_zh": "红厚壳（琼崖海棠）",
+  "name_sci": "Calophyllum inophyllum",
+  "family": "红厚壳科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "肯尼亚至莫桑比克，西印度洋，热带和亚热带亚洲至太平洋",
+  "life_form": "常绿乔木",
+  "key_features": "叶厚革质，侧脉极多且细密平行；花白色、花药金黄，芳香",
+  "leaf": "对生，椭圆形，侧脉细密平行",
+  "flower": "白色花，雄蕊多数，金黄色",
+  "fruit": "球形核果，熟时黄褐",
+  "confusables": "榄仁树（叶互生、侧脉疏）；福木",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:427190-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P672",
+  "name_zh": "滨玉蕊（棋盘脚）",
+  "name_sci": "Barringtonia asiatica",
+  "family": "玉蕊科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "坦桑尼亚东北部，印度洋至太平洋",
+  "life_form": "常绿乔木",
+  "key_features": "夜间开大花，雄蕊多如粉白色绒球；果实四棱，像方形灯笼，能漂浮海上传播",
+  "leaf": "互生，大型倒卵形，簇生枝顶",
+  "flower": "白色大花，雄蕊极多，顶端粉红",
+  "fruit": "四棱形大核果，纤维质",
+  "confusables": "玉蕊（总状花序下垂、花小）；榄仁树",
+  "caution": "种子含皂苷，勿食",
+  "danger": "注意",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:469061-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6049951/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12051592/"
+  ],
+  "notes": "PMC 文献称其种子含皂苷毒素，玉蕊属在婆罗洲传统上用作毒鱼剂；未见人体中毒分级，这里按注意计。POWO 玉蕊属页面称本种多生于海滩和沙质海岸。"
+ },
+ {
+  "id": "P673",
+  "name_zh": "桐棉（杨叶肖槿）",
+  "name_sci": "Thespesia populnea",
+  "family": "锦葵科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "苏丹东北部至印度洋，热带和亚热带亚洲至太平洋",
+  "life_form": "常绿乔木",
+  "key_features": "叶心形似杨叶；花黄色、中心暗红，傍晚变成粉紫色",
+  "leaf": "互生，心形，全缘，长柄",
+  "flower": "黄色钟形花，中心暗紫红",
+  "fruit": "扁球形蒴果，不开裂或迟裂",
+  "confusables": "黄槿（叶背有毛、花萼合生）；杨树",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:564713-1"
+  ],
+  "notes": "黄槿（Hibiscus tiliaceus）已在库中，两者常同生于海岸，可对照识别。"
+ },
+ {
+  "id": "P674",
+  "name_zh": "单叶蔓荆",
+  "name_sci": "Vitex rotundifolia",
+  "family": "唇形科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带亚洲至太平洋",
+  "life_form": "匍匐灌木",
+  "key_features": "在沙滩上匍匐蔓延；单叶圆形，背面灰白；揉碎有香气；夏季开蓝紫色花",
+  "leaf": "对生，单叶，倒卵形，背面灰白",
+  "flower": "蓝紫色唇形花，顶生圆锥花序",
+  "fruit": "球形核果，熟时紫黑",
+  "confusables": "蔓荆（三出复叶）；牡荆",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:865973-1",
+   "https://plants.ces.ncsu.edu/plants/vitex-rotundifolia/"
+  ],
+  "notes": "NC State 指出它在北卡罗来纳海岸是有问题的入侵植物，建议用海燕麦等本土植物替代。"
+ },
+ {
+  "id": "P675",
+  "name_zh": "海葡萄",
+  "name_sci": "Coccoloba uvifera",
+  "family": "蓼科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "佛罗里达至秘鲁，加勒比至南美洲北部",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶片近圆形、很大、革质，叶脉常带红色；果实成串如葡萄",
+  "leaf": "互生，圆形，革质，基部心形",
+  "flower": "白色小花，长总状花序",
+  "fruit": "紫色小核果成串下垂",
+  "confusables": "榄仁树（叶倒卵形）；葡萄（藤本）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:693918-1",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:693918-1/general-information"
+  ],
+  "notes": "《开曼群岛植物志》记载它常见于沙质海岸灌丛。"
+ },
+ {
+  "id": "P676",
+  "name_zh": "海马齿",
+  "name_sci": "Sesuvium portulacastrum",
+  "family": "番杏科",
+  "continents": [
+   "亚洲",
+   "非洲",
+   "北美洲",
+   "南美洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带",
+  "life_form": "多年生肉质草本",
+  "key_features": "茎红色、匍匐成片；叶肉质、对生、线形；花星形、粉紫色",
+  "leaf": "对生，肉质，线状披针形",
+  "flower": "粉紫色星状小花，单生叶腋",
+  "fruit": "盖裂蒴果",
+  "confusables": "马齿苋（叶倒卵、花黄）；海蓬子",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:235145-2"
+  ],
+  "notes": "《开曼群岛植物志》记载它主要生于沙质或岩石海岸及红树林附近的盐滩。"
+ },
+ {
+  "id": "P677",
+  "name_zh": "肉叶草（盐草）",
+  "name_sci": "Batis maritima",
+  "family": "肉叶草科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带和亚热带美洲沿海",
+  "life_form": "亚灌木或灌木",
+  "key_features": "茎匍匐、灰白色；叶肉质、圆柱形、略弯，像小香肠；生于盐沼",
+  "leaf": "对生，肉质圆柱形",
+  "flower": "雌雄异株，小穗状花序",
+  "fruit": "肉质聚合果",
+  "confusables": "海蓬子（无叶片）；海马齿（叶扁平）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:319368-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P678",
+  "name_zh": "珊瑚菜（北沙参）",
+  "name_sci": "Glehnia littoralis",
+  "family": "伞形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至东亚温带，越南北部",
+  "life_form": "多年生草本",
+  "key_features": "植株矮小贴近沙面；叶厚、有光泽；全株被白色柔毛；根细长深入沙中",
+  "leaf": "基生，1–2回三出式分裂，厚革质",
+  "flower": "白色小花，复伞形花序，密被毛",
+  "fruit": "双悬果，有木栓质翅棱",
+  "confusables": "防风（叶细裂）；滨防风",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:842779-1"
+  ],
+  "notes": "北美太平洋沿岸的亚种为 subsp. leiocarpa。"
+ },
+ {
+  "id": "P679",
+  "name_zh": "海杧果",
+  "name_sci": "Cerbera manghas",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "坦桑尼亚（奔巴岛）、西印度洋至太平洋",
+  "life_form": "常绿灌木或乔木",
+  "key_features": "折断有白色乳汁；花白色、喉部粉红；果实像青杧果，成熟变红",
+  "leaf": "互生，倒披针形，集生枝顶",
+  "flower": "白色漏斗状花，喉部红色",
+  "fruit": "卵形核果，似杧果，熟时红色",
+  "confusables": "杧果（无乳汁、花小）；海檬果（喉部黄色）",
+  "caution": "全株有毒，种子含强心苷，误食可致命",
+  "danger": "剧毒",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77906-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9428885/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC1950598/"
+  ],
+  "notes": "PMC 文献指出其种子含强心苷类毒素（海杧果苷），会扰乱心律、常致死；全球植物中毒死亡多与它及黄花夹竹桃有关。"
+ },
+ {
+  "id": "P680",
+  "name_zh": "海刀豆",
+  "name_sci": "Canavalia rosea",
+  "family": "豆科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "北美洲",
+   "南美洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带",
+  "life_form": "多年生蔓生草本或亚灌木",
+  "key_features": "茎匍匐于沙滩，长可达数米；三出复叶，小叶近圆形；花粉紫色",
+  "leaf": "三出复叶，小叶宽倒卵形",
+  "flower": "粉紫色蝶形花，总状花序",
+  "fruit": "扁平荚果，种子褐色",
+  "confusables": "厚藤（单叶、喇叭花）；刀豆（荚果大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30187778-2"
+  ],
+  "notes": "旧名 Canavalia maritima 等被 POWO 并入本种。"
+ },
+ {
+  "id": "P681",
+  "name_zh": "大叶藻（海草）",
+  "name_sci": "Zostera marina",
+  "family": "大叶藻科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲",
+   "非洲"
+  ],
+  "distribution": "北半球温带和亚热带海域",
+  "life_form": "多年生水生根茎草本",
+  "key_features": "生于浅海泥沙底，形成海底草甸；叶带状，长而柔软，退潮时可见",
+  "leaf": "互生，带状，全缘，基部有鞘",
+  "flower": "花极小，包在扁平的佛焰苞状叶鞘内",
+  "fruit": "小坚果状",
+  "confusables": "矮大叶藻（叶窄短）；波喜荡草（地中海）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:603618-1"
+  ],
+  "notes": "Kew 资料指出大叶藻科能在浅海形成大片海底草甸，帮助稳定海底沉积物。"
+ },
+ {
+  "id": "P682",
+  "name_zh": "波喜荡草（地中海海神草）",
+  "name_sci": "Posidonia oceanica",
+  "family": "波喜荡草科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "地中海",
+  "life_form": "多年生水生根茎草本",
+  "key_features": "地中海特有的海草，形成深绿色海底草场；叶带状较宽，基部叶鞘纤维宿存",
+  "leaf": "带状，宽约1厘米，基部有坚韧叶鞘",
+  "flower": "两性花，花序有苞片",
+  "fruit": "肉质果",
+  "confusables": "大叶藻（叶较窄薄）；丝粉藻",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P17",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:603103-1"
+  ],
+  "notes": ""
  }
 ]
