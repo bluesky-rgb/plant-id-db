@@ -20991,5 +20991,987 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:321796-1"
   ],
   "notes": ""
+ },
+ {
+  "id": "P843",
+  "name_zh": "蕨状苏铁（东格苏铁）",
+  "name_sci": "Stangeria eriopus",
+  "family": "泽米铁科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非东开普至夸祖鲁-纳塔尔",
+  "life_form": "苏铁类亚灌木",
+  "key_features": "茎多藏于地下，叶羽状、小羽片有明显中脉和侧脉，乍看像蕨类",
+  "leaf": "一回羽状，小羽片宽、具羽状侧脉",
+  "flower": "雌雄异株，球果",
+  "fruit": "种子红色",
+  "confusables": "蕨类（无球果）；苏铁（小羽片无侧脉）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:821923-1"
+  ],
+  "notes": "属内仅此一种（POWO）。POWO 引用的 IUCN 评级为易危（VU）。"
+ },
+ {
+  "id": "P844",
+  "name_zh": "鲍温苏铁（澳洲蕨苏铁）",
+  "name_sci": "Bowenia spectabilis",
+  "family": "泽米铁科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚昆士兰（约克角、北肯尼迪）",
+  "life_form": "苏铁类多年生植物",
+  "key_features": "地下块茎；叶为二回羽状，小羽片宽而有光泽，很像蕨类",
+  "leaf": "二回羽状，小羽片卵形、光亮",
+  "flower": "雌雄异株，球果",
+  "fruit": "种子",
+  "confusables": "蕨类；泽米铁（一回羽叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:296945-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P845",
+  "name_zh": "鳞木泽米（佩氏鳞木铁）",
+  "name_sci": "Lepidozamia peroffskyana",
+  "family": "泽米铁科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚昆士兰东南部至新南威尔士东北部",
+  "life_form": "苏铁类乔木",
+  "key_features": "树干高而直，被宿存叶基覆盖；羽状叶长而柔，小羽片亮绿色",
+  "leaf": "一回羽状，长而弯垂",
+  "flower": "雌雄异株，大型球果",
+  "fruit": "大种子，红色",
+  "confusables": "大泽米（叶基部有刺）；苏铁",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:297151-1"
+  ],
+  "notes": "POWO 将种加词拼作 peroffskyana。"
+ },
+ {
+  "id": "P846",
+  "name_zh": "伍德非洲铁（伍德苏铁）",
+  "name_sci": "Encephalartos woodii",
+  "family": "泽米铁科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非夸祖鲁-纳塔尔（恩戈耶森林）",
+  "life_form": "苏铁类乔木",
+  "key_features": "树干粗壮、丛生；叶长、亮绿色、弯垂",
+  "leaf": "一回羽状，小羽片有齿",
+  "flower": "仅存雄株",
+  "fruit": "野外无种子记录",
+  "confusables": "其他非洲铁（小羽片多刺）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:297146-1"
+  ],
+  "notes": "Kew 物种资料称其于1895年仅发现一丛，所有已知植株都是雄株，靠分株在植物园中保存。"
+ },
+ {
+  "id": "P847",
+  "name_zh": "墨西哥双子铁（可食大苏铁）",
+  "name_sci": "Dioon edule",
+  "family": "泽米铁科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥东北部（至韦拉克鲁斯）",
+  "life_form": "苏铁类灌木或乔木",
+  "key_features": "树干短粗；叶硬、蓝绿色、小羽片窄而尖",
+  "leaf": "一回羽状，小羽片硬、蓝绿",
+  "flower": "雌雄异株，球果密被毛",
+  "fruit": "大种子",
+  "confusables": "苏铁（叶深绿、边缘反卷）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30164992-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P848",
+  "name_zh": "鳞秕泽米铁（美叶苏铁）",
+  "name_sci": "Zamia furfuracea",
+  "family": "泽米铁科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（韦拉克鲁斯）",
+  "life_form": "苏铁类亚灌木",
+  "key_features": "小羽片宽厚、像硬纸板，两面被褐色鳞秕；茎矮",
+  "leaf": "一回羽状，小羽片厚革质",
+  "flower": "雌雄异株，球果",
+  "fruit": "红色种子",
+  "confusables": "苏铁（小羽片窄）；棕榈",
+  "caution": "种子有毒，勿食",
+  "danger": "有毒",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:270522-2",
+   "https://plants.ces.ncsu.edu/plants/zamia-furfuracea/"
+  ],
+  "notes": "NC State 将本种列为中毒（中等），种子中含苏铁苷。"
+ },
+ {
+  "id": "P849",
+  "name_zh": "大泽米（伯拉旺苏铁）",
+  "name_sci": "Macrozamia communis",
+  "family": "泽米铁科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚新南威尔士中东部和东南部",
+  "life_form": "苏铁类灌木",
+  "key_features": "茎多短于地面；叶长、亮绿，小羽片基部白色或带红色",
+  "leaf": "一回羽状，小羽片窄、硬",
+  "flower": "雌雄异株，大型球果",
+  "fruit": "种子，熟时红或橙",
+  "confusables": "鳞木泽米（树干高）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:871786-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P850",
+  "name_zh": "台湾杉（秃杉）",
+  "name_sci": "Taiwania cryptomerioides",
+  "family": "柏科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏东南部，中国云南西北部，缅甸东北部，越南北部，台湾",
+  "life_form": "常绿大乔木",
+  "key_features": "幼树叶为钻形、坚硬；老树叶鳞片状紧贴小枝；树形高大尖塔形",
+  "leaf": "钻形或鳞形，螺旋排列",
+  "flower": "雌雄同株",
+  "fruit": "小球果",
+  "confusables": "柳杉（叶弯曲）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263753-1"
+  ],
+  "notes": "属内仅此一种（POWO）。POWO 引用的 IUCN 评级为易危（VU）。"
+ },
+ {
+  "id": "P851",
+  "name_zh": "日本金松（伞松）",
+  "name_sci": "Sciadopitys verticillata",
+  "family": "金松科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中南部和南部",
+  "life_form": "常绿乔木",
+  "key_features": "两片叶合生成一根长“叶”，许多根在枝顶轮生，像撑开的雨伞骨架",
+  "leaf": "合生的双针叶，轮生",
+  "flower": "雌雄同株",
+  "fruit": "卵状球果",
+  "confusables": "红豆杉（叶扁平、不轮生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263735-1"
+  ],
+  "notes": "POWO 将其单列为金松科（Sciadopityaceae）。"
+ },
+ {
+  "id": "P852",
+  "name_zh": "杉木",
+  "name_sci": "Cunninghamia lanceolata",
+  "family": "柏科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部",
+  "life_form": "常绿乔木",
+  "key_features": "叶披针形、坚硬尖锐，两侧排列；树干通直",
+  "leaf": "线状披针形，有锐尖，背面有白色气孔带",
+  "flower": "雌雄同株",
+  "fruit": "卵圆形球果",
+  "confusables": "台湾杉（叶较短）；柳杉",
+  "caution": "叶尖锐，易扎手",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:676725-1"
+  ],
+  "notes": "POWO 显示已被引种到东南亚多国。"
+ },
+ {
+  "id": "P853",
+  "name_zh": "福建柏",
+  "name_sci": "Fokienia hodginsii",
+  "family": "柏科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至中南半岛北部",
+  "life_form": "常绿乔木",
+  "key_features": "小枝扁平排成一平面；鳞叶较大，背面有明显白色气孔带",
+  "leaf": "鳞片状，交互对生，背有白斑",
+  "flower": "雌雄同株",
+  "fruit": "球形球果",
+  "confusables": "侧柏（鳞叶无白斑）；扁柏",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262079-1"
+  ],
+  "notes": "POWO 引用的 IUCN 评级为易危（VU）。"
+ },
+ {
+  "id": "P854",
+  "name_zh": "白豆杉",
+  "name_sci": "Pseudotaxus chienii",
+  "family": "红豆杉科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部",
+  "life_form": "常绿灌木",
+  "key_features": "叶条形、两列，背面有两条白色气孔带；种子包在白色肉质假种皮中",
+  "leaf": "条形，背面白色气孔带",
+  "flower": "雌雄异株",
+  "fruit": "种子生于白色杯状假种皮内",
+  "confusables": "红豆杉（假种皮红色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828352-1"
+  ],
+  "notes": "POWO 引用的 IUCN 评级为易危（VU）。"
+ },
+ {
+  "id": "P855",
+  "name_zh": "三尖杉",
+  "name_sci": "Cephalotaxus fortunei",
+  "family": "三尖杉科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至缅甸北部",
+  "life_form": "常绿乔木",
+  "key_features": "枝条下垂；叶长条形、两列，长而尖；种子卵形如橄榄",
+  "leaf": "条形，长4–13厘米，背面两条白带",
+  "flower": "雌雄异株",
+  "fruit": "核果状种子，熟时紫色",
+  "confusables": "红豆杉（叶短）；榧树（叶尖刺手）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:261815-1"
+  ],
+  "notes": "POWO 归入三尖杉科（Cephalotaxaceae）。"
+ },
+ {
+  "id": "P856",
+  "name_zh": "榧树（香榧）",
+  "name_sci": "Torreya grandis",
+  "family": "红豆杉科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部",
+  "life_form": "常绿乔木",
+  "key_features": "叶条形、坚硬、顶端有刺尖，两列；种子大、外包绿色肉质假种皮",
+  "leaf": "条形，硬，先端刺尖",
+  "flower": "雌雄异株",
+  "fruit": "核果状种子，假种皮熟时淡紫褐",
+  "confusables": "三尖杉（叶不刺手）；红豆杉",
+  "caution": "叶尖刺手",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:20002256-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P857",
+  "name_zh": "穗花杉",
+  "name_sci": "Amentotaxus argotaenia",
+  "family": "红豆杉科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏东南部至中国中南部和中南半岛",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶条形、两列，背面有两条宽白色气孔带；雄球花排成穗状下垂",
+  "leaf": "条形，背面宽白带",
+  "flower": "雄球花穗状下垂",
+  "fruit": "种子包在红色假种皮内",
+  "confusables": "红豆杉（白带窄）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828260-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P858",
+  "name_zh": "塔斯马尼亚铅笔柏（王比利松）",
+  "name_sci": "Athrotaxis selaginoides",
+  "family": "柏科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "塔斯马尼亚西部和西南部",
+  "life_form": "常绿乔木",
+  "key_features": "鳞状叶较长、斜伸、螺旋排列，枝条像粗绳",
+  "leaf": "鳞状钻形，螺旋排列",
+  "flower": "雌雄同株",
+  "fruit": "小球果",
+  "confusables": "塔斯马尼亚铅笔松（叶紧贴）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60466127-2"
+  ],
+  "notes": "POWO 将属名拼作 Athrotaxis。"
+ },
+ {
+  "id": "P859",
+  "name_zh": "休恩松（富兰克林泪柏）",
+  "name_sci": "Lagarostrobos franklinii",
+  "family": "罗汉松科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "塔斯马尼亚西部和南部",
+  "life_form": "常绿乔木",
+  "key_features": "枝条细长下垂；叶小鳞片状、紧贴",
+  "leaf": "鳞片状，紧贴小枝",
+  "flower": "雌雄异株",
+  "fruit": "小坚果状种子",
+  "confusables": "陆均松（新西兰产）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:910807-1"
+  ],
+  "notes": "属内仅此一种（POWO）。"
+ },
+ {
+  "id": "P860",
+  "name_zh": "松叶蕨",
+  "name_sci": "Psilotum nudum",
+  "family": "松叶蕨科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带",
+  "life_form": "多年生蕨类",
+  "key_features": "没有真正的叶和根；绿色茎多次二叉分枝，枝上着生黄色球形孢子囊",
+  "leaf": "仅有微小鳞片状突起",
+  "flower": "无花",
+  "fruit": "三室球形孢子囊，黄色",
+  "confusables": "石松（有叶）；木贼（茎有节）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:212103-2"
+  ],
+  "notes": "POWO 记为多年生或附生植物。"
+ },
+ {
+  "id": "P861",
+  "name_zh": "小杉兰（高山石杉）",
+  "name_sci": "Huperzia selago",
+  "family": "石松科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲",
+   "非洲"
+  ],
+  "distribution": "北半球温带，西印度洋（马达加斯加）",
+  "life_form": "亚灌木状石松",
+  "key_features": "茎直立、成簇、多次二叉分枝；叶密生如小杉树；孢子囊生于叶腋",
+  "leaf": "披针形，密生",
+  "flower": "无花",
+  "fruit": "孢子囊生于叶腋",
+  "confusables": "多穗石松（Lycopodium annotinum，茎匍匐）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1140250-2"
+  ],
+  "notes": "多穗石松已在库中，可对照识别。"
+ },
+ {
+  "id": "P862",
+  "name_zh": "湖生水韭",
+  "name_sci": "Isoetes lacustris",
+  "family": "水韭科",
+  "continents": [
+   "北美洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "格陵兰，欧洲至西西伯利亚",
+  "life_form": "水生蕨类植物",
+  "key_features": "长在清澈湖底；叶深绿、圆柱形、丛生，像一把细葱",
+  "leaf": "圆柱状，基部膨大",
+  "flower": "无花",
+  "fruit": "孢子囊藏于叶基",
+  "confusables": "慈姑幼苗（叶扁）；水葱",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:310437-2"
+  ],
+  "notes": "POWO 显示其已在希腊和罗马尼亚灭绝。"
+ },
+ {
+  "id": "P863",
+  "name_zh": "木贼（笔头草）",
+  "name_sci": "Equisetum hyemale",
+  "family": "木贼科",
+  "continents": [
+   "北美洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "格陵兰东南部，欧亚温带",
+  "life_form": "常绿根状茎植物",
+  "key_features": "茎深绿色、粗糙、不分枝，节上有黑白相间的鞘；茎顶生孢子囊穗",
+  "leaf": "退化成鞘",
+  "flower": "无花",
+  "fruit": "孢子叶球生于茎顶",
+  "confusables": "问荆（有轮生分枝）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:92939-2"
+  ],
+  "notes": "问荆（Equisetum arvense）已在库中，可对照识别。"
+ },
+ {
+  "id": "P864",
+  "name_zh": "巨木贼",
+  "name_sci": "Equisetum giganteum",
+  "family": "木贼科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带和亚热带美洲",
+  "life_form": "根状茎草本",
+  "key_features": "茎可高达数米，节上轮生细长分枝，常靠周围植物支撑",
+  "leaf": "退化成鞘",
+  "flower": "无花",
+  "fruit": "孢子叶球生于茎顶",
+  "confusables": "木贼（茎不分枝）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:320302-2"
+  ],
+  "notes": "POWO 记为根状茎地下芽植物。"
+ },
+ {
+  "id": "P865",
+  "name_zh": "欧紫萁（王紫萁）",
+  "name_sci": "Osmunda regalis",
+  "family": "紫萁科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚，欧洲至地中海和伊朗，热带和南部非洲，马达加斯加",
+  "life_form": "根状茎蕨类",
+  "key_features": "大型丛生蕨；营养叶二回羽状，能育羽片集中在叶顶，变成锈褐色、像花穗",
+  "leaf": "二回羽状，羽片长圆形",
+  "flower": "无花",
+  "fruit": "孢子囊集中在叶顶能育羽片",
+  "confusables": "紫萁（能育叶独立）；肾蕨",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:305721-2"
+  ],
+  "notes": "POWO 列有“用作毒药”的用途标签，本库不据此评定毒性。"
+ },
+ {
+  "id": "P866",
+  "name_zh": "二回观音座莲（大观音座莲）",
+  "name_sci": "Angiopteris evecta",
+  "family": "合囊蕨科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新几内亚至太平洋岛屿",
+  "life_form": "大型蕨类",
+  "key_features": "叶柄基部有肉质托叶，形如莲座；叶极大、二回羽状",
+  "leaf": "二回羽状，可长达数米",
+  "flower": "无花",
+  "fruit": "孢子囊合生成聚合囊群",
+  "confusables": "桫椤（有直立树干）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17021890-1"
+  ],
+  "notes": "POWO 显示已在夏威夷、古巴等地归化。"
+ },
+ {
+  "id": "P867",
+  "name_zh": "瓶尔小草（一叶草）",
+  "name_sci": "Ophioglossum vulgatum",
+  "family": "瓶尔小草科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧亚温带，非洲西北部",
+  "life_form": "多年生蕨类",
+  "key_features": "每年只长一片卵形绿叶，叶腋伸出一根孢子囊穗，像小蛇的舌头",
+  "leaf": "单叶，卵形，全缘，网状脉",
+  "flower": "无花",
+  "fruit": "孢子囊排成两列，穗状",
+  "confusables": "车前（多叶、有花）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:304390-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P868",
+  "name_zh": "南非紫萁（托第蕨）",
+  "name_sci": "Todea barbara",
+  "family": "紫萁科",
+  "continents": [
+   "非洲",
+   "大洋洲"
+  ],
+  "distribution": "南部非洲，澳大利亚东部和东南部，新西兰",
+  "life_form": "大型蕨类",
+  "key_features": "粗壮直立的根状茎像短树干；叶厚、二回羽状、革质",
+  "leaf": "二回羽状，革质",
+  "flower": "无花",
+  "fruit": "孢子囊散生于羽片背面",
+  "confusables": "欧紫萁（叶顶有能育羽片）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17227030-1"
+  ],
+  "notes": "分布横跨非洲和大洋洲。"
+ },
+ {
+  "id": "P869",
+  "name_zh": "双扇蕨",
+  "name_sci": "Dipteris conjugata",
+  "family": "双扇蕨科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中南半岛至南西诸岛和太平洋",
+  "life_form": "根状茎蕨类",
+  "key_features": "叶柄长，叶片从中间分成两半，每半再掌状深裂，像两把扇子",
+  "leaf": "两半扇状，掌状深裂",
+  "flower": "无花",
+  "fruit": "孢子囊群小，散生叶背",
+  "confusables": "扇蕨（单扇）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17089530-1"
+  ],
+  "notes": "POWO 归入双扇蕨科（Dipteridaceae）。"
+ },
+ {
+  "id": "P870",
+  "name_zh": "田字草（四叶苹）",
+  "name_sci": "Marsilea quadrifolia",
+  "family": "苹科",
+  "continents": [
+   "非洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "加那利群岛，欧洲至日本和伊朗",
+  "life_form": "水生蕨类",
+  "key_features": "四片小叶排成“田”字，浮在水面或挺出水面；孢子果生在叶柄基部",
+  "leaf": "4片倒三角形小叶，十字排列",
+  "flower": "无花",
+  "fruit": "豆形孢子果",
+  "confusables": "酢浆草（三小叶、陆生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17145350-1"
+  ],
+  "notes": "POWO 显示其已在德国、波兰、西班牙等地灭绝。"
+ },
+ {
+  "id": "P871",
+  "name_zh": "软树蕨（澳洲树蕨）",
+  "name_sci": "Dicksonia antarctica",
+  "family": "桫椤科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚昆士兰东南部至东南部",
+  "life_form": "树蕨",
+  "key_features": "粗壮树干被褐色纤维根包裹；顶生大型羽状叶，形成伞状冠",
+  "leaf": "三回羽状，长可达数米",
+  "flower": "无花",
+  "fruit": "孢子囊群生于小羽片边缘，有盖",
+  "confusables": "银蕨（叶背银白）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17082540-1"
+  ],
+  "notes": "Kew 物种资料称它是澳大利亚最常见的树蕨，常在阴湿沟谷成片生长。POWO 将 Dicksonia 归入桫椤科。"
+ },
+ {
+  "id": "P872",
+  "name_zh": "水青树",
+  "name_sci": "Tetracentron sinense",
+  "family": "昆栏树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔东部至中国中部和南部",
+  "life_form": "落叶乔木",
+  "key_features": "叶心形、有细齿，单生于短枝顶；花小、成下垂穗状花序",
+  "leaf": "心形，掌状脉，边缘有细齿",
+  "flower": "黄绿色小花，下垂穗状",
+  "fruit": "蒴果",
+  "confusables": "连香树（叶对生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:555255-1"
+  ],
+  "notes": "POWO 归入昆栏树科（Trochodendraceae）。"
+ },
+ {
+  "id": "P873",
+  "name_zh": "木兰藤（奥氏藤）",
+  "name_sci": "Austrobaileya scandens",
+  "family": "木兰藤科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚昆士兰（约克角、北肯尼迪）",
+  "life_form": "木质藤本",
+  "key_features": "叶对生、革质；花单生、黄绿色带紫斑",
+  "leaf": "对生，椭圆形，革质",
+  "flower": "黄绿色带紫斑花，单生",
+  "fruit": "肉质浆果",
+  "confusables": "五味子（花小、成串）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554303-1"
+  ],
+  "notes": "POWO 将其单列为木兰藤科（Austrobaileyaceae）。"
+ },
+ {
+  "id": "P874",
+  "name_zh": "斐济木兰（德氏木）",
+  "name_sci": "Degeneria vitiensis",
+  "family": "单心木兰科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "斐济（维提岛）",
+  "life_form": "常绿乔木",
+  "key_features": "叶互生、全缘；花单生，雄蕊宽扁",
+  "leaf": "互生，椭圆形，全缘",
+  "flower": "乳白至淡红色花，单生",
+  "fruit": "大型蓇葖状果",
+  "confusables": "木兰（雄蕊细长）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:316106-1"
+  ],
+  "notes": "POWO 记录其仅分布于斐济维提岛。"
+ },
+ {
+  "id": "P875",
+  "name_zh": "林仙（冬木）",
+  "name_sci": "Drimys winteri",
+  "family": "林仙科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "智利南部至阿根廷西南部",
+  "life_form": "常绿乔木",
+  "key_features": "叶长椭圆、背面灰白；白色芳香花，花瓣多；树皮辛辣",
+  "leaf": "互生，长椭圆形，背面灰白",
+  "flower": "白色芳香花，伞形花序",
+  "fruit": "浆果",
+  "confusables": "月桂（叶背绿）；木兰",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:330748-2"
+  ],
+  "notes": "POWO 记录其用途包括药用和食用。"
+ },
+ {
+  "id": "P876",
+  "name_zh": "三白草",
+  "name_sci": "Saururus chinensis",
+  "family": "三白草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至日本中南部和菲律宾",
+  "life_form": "多年生草本",
+  "key_features": "花期时茎顶2–3片叶子变成白色；白色穗状花序弯曲",
+  "leaf": "互生，卵状心形",
+  "flower": "白色小花，穗状",
+  "fruit": "分果",
+  "confusables": "鱼腥草（花序下有白色苞片）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:684080-1"
+  ],
+  "notes": "鱼腥草（Houttuynia cordata）已在库中，同科可对照。"
+ },
+ {
+  "id": "P877",
+  "name_zh": "伯乐树（钟萼木）",
+  "name_sci": "Bretschneidera sinensis",
+  "family": "叠珠树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿鲁纳恰尔邦东南部至中国南部和中南半岛北部，台湾",
+  "life_form": "落叶乔木",
+  "key_features": "奇数羽状复叶；春季开粉红色钟形大花，排成总状花序",
+  "leaf": "奇数羽状复叶",
+  "flower": "粉红色钟形花，总状",
+  "fruit": "木质蒴果",
+  "confusables": "七叶树（掌状复叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:782165-1"
+  ],
+  "notes": "属内仅此一种（POWO）。"
+ },
+ {
+  "id": "P878",
+  "name_zh": "香果树",
+  "name_sci": "Emmenopterys henryi",
+  "family": "茜草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至越南",
+  "life_form": "落叶乔木",
+  "key_features": "夏季花序中部分萼片扩大成白色叶状，远看像白花；叶对生、宽大",
+  "leaf": "对生，宽椭圆形",
+  "flower": "黄白色漏斗状花，部分萼片变成白色大苞片",
+  "fruit": "长圆形蒴果",
+  "confusables": "珙桐（白色苞片两片、下垂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:748742-1"
+  ],
+  "notes": "珙桐（Davidia involucrata）已在库中，可对照识别。"
+ },
+ {
+  "id": "P879",
+  "name_zh": "美国蜡梅（卡罗来纳香灌）",
+  "name_sci": "Calycanthus floridus",
+  "family": "蜡梅科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东部",
+  "life_form": "落叶灌木",
+  "key_features": "花暗紫红色、单生、有果香；树皮揉碎有香气；果实像皮革质小瓶",
+  "leaf": "对生，椭圆形，背面有毛",
+  "flower": "暗紫红色花，花被片多",
+  "fruit": "坛状聚合果",
+  "confusables": "蜡梅（冬季开黄花）",
+  "caution": "种子有毒，勿食",
+  "danger": "注意",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:42922-2",
+   "https://plants.ces.ncsu.edu/plants/calycanthus-floridus/"
+  ],
+  "notes": "NC State 将本种列为低毒，有毒部位为种子，可引起抽搐。蜡梅（Chimonanthus praecox）已在库中。"
+ },
+ {
+  "id": "P880",
+  "name_zh": "澳洲蜡梅（怪果树）",
+  "name_sci": "Idiospermum australiense",
+  "family": "蜡梅科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚昆士兰东北部",
+  "life_form": "常绿乔木",
+  "key_features": "种子很大；花白色至红色",
+  "leaf": "对生，椭圆形，革质",
+  "flower": "花被片多，白色渐变红",
+  "fruit": "大型球形果",
+  "confusables": "其他雨林树（种子正常）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:434684-1"
+  ],
+  "notes": "属内仅此一种（POWO）。"
+ },
+ {
+  "id": "P881",
+  "name_zh": "领春木",
+  "name_sci": "Euptelea pleiosperma",
+  "family": "领春木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "不丹至中国中部和南部",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "早春先叶开花，花无花被、只有一簇红色雄蕊；果实有翅",
+  "leaf": "互生，卵形，边缘有锯齿",
+  "flower": "无花被，红色雄蕊簇生",
+  "fruit": "翅果",
+  "confusables": "连香树（叶心形、对生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554479-1"
+  ],
+  "notes": "POWO 将其单列为领春木科（Eupteleaceae）。"
+ },
+ {
+  "id": "P882",
+  "name_zh": "长苞铁杉",
+  "name_sci": "Nothotsuga longibracteata",
+  "family": "松科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部",
+  "life_form": "常绿乔木",
+  "key_features": "条形叶在小枝上螺旋排列、两面都有气孔线；球果直立，苞鳞伸出种鳞外",
+  "leaf": "条形，螺旋状着生",
+  "flower": "雌雄同株",
+  "fruit": "直立卵圆形球果，苞鳞外露",
+  "confusables": "铁杉（叶两列、球果下垂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P22",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:946480-1"
+  ],
+  "notes": "属内仅此一种（POWO）。"
  }
 ]
