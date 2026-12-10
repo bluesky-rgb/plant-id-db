@@ -25969,5 +25969,993 @@
    "https://plants.ces.ncsu.edu/plants/kalanchoe/"
   ],
   "notes": "毒性依据 NC State 对伽蓝菜属的整体评价（中），非本种专门记录。"
+ },
+ {
+  "id": "P1043",
+  "name_zh": "美丽蝴蝶兰（菲律宾白蝴蝶兰）",
+  "name_sci": "Phalaenopsis aphrodite",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "菲律宾",
+  "life_form": "附生草本",
+  "key_features": "无假鳞茎，叶肥厚、2–5片排成两列；花序弯垂，花白色，花瓣宽圆，唇瓣先端有两条卷须",
+  "leaf": "肥厚，长椭圆形",
+  "flower": "花白色，直径约7–9厘米，唇瓣带黄红色斑纹，先端两条须状附属物",
+  "fruit": "蒴果",
+  "confusables": "蝴蝶兰（Phalaenopsis amabilis，库中P179）；其他白花蝴蝶兰",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:650507-1"
+  ],
+  "notes": "与库中的蝴蝶兰（P. amabilis）外形非常接近。"
+ },
+ {
+  "id": "P1044",
+  "name_zh": "春兰",
+  "name_sci": "Cymbidium goeringii",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至朝鲜半岛和中南半岛北部，以及日本",
+  "life_form": "地生草本",
+  "key_features": "假鳞茎小、藏在叶基内；叶带状、狭长、边缘有细齿；早春开花，通常一葶一花，有清香",
+  "leaf": "带状，狭长，边缘有细锯齿",
+  "flower": "花单生，淡黄绿色，唇瓣白色带紫红斑点",
+  "fruit": "蒴果",
+  "confusables": "蕙兰（一葶多花）；建兰（夏秋开花、叶较宽）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:625026-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1045",
+  "name_zh": "建兰",
+  "name_sci": "Cymbidium ensifolium",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中南半岛至东亚温带和菲律宾（吕宋岛）",
+  "life_form": "地生草本",
+  "key_features": "叶带状、较宽而柔软、有光泽；夏秋开花，一葶数朵花，有浓香",
+  "leaf": "带状，较宽，全缘或近全缘",
+  "flower": "花淡黄绿色，有紫红色条纹，一葶3–9朵",
+  "fruit": "蒴果",
+  "confusables": "墨兰（冬春开花、花色深）；春兰（一葶一花）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:624992-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1046",
+  "name_zh": "墨兰",
+  "name_sci": "Cymbidium sinense",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度阿萨姆至日本（屋久岛）",
+  "life_form": "地生草本",
+  "key_features": "叶宽带状、深绿色、硬挺有光泽；秋末至早春开花，花葶高出叶丛，一葶多花",
+  "leaf": "宽带状，深绿",
+  "flower": "花多为紫褐色，也有淡色品种，一葶7–20余朵，有香气",
+  "fruit": "蒴果",
+  "confusables": "建兰（叶较窄、夏秋开花）；寒兰",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:625174-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1047",
+  "name_zh": "蕙兰",
+  "name_sci": "Cymbidium faberi",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中国中部和南部、缅甸，以及台湾",
+  "life_form": "地生草本",
+  "key_features": "叶狭带状、坚硬直立，边缘有粗锯齿、叶脉透明；春季开花，一葶6–12朵",
+  "leaf": "狭带状，叶缘具粗齿",
+  "flower": "花黄绿色，唇瓣有紫红斑，香气浓",
+  "fruit": "蒴果",
+  "confusables": "春兰（一葶一花）；建兰",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:625000-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1048",
+  "name_zh": "寒兰",
+  "name_sci": "Cymbidium kanran",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南西北部，以及日本中西部和南部",
+  "life_form": "地生草本",
+  "key_features": "叶细长带状、姿态潇洒；秋冬开花，花被片细长，一葶多花",
+  "leaf": "细带状，前端有细齿",
+  "flower": "花被片狭长，颜色多变（绿、黄、红紫等），有香气",
+  "fruit": "蒴果",
+  "confusables": "建兰（花被片较宽）；墨兰",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:625060-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1049",
+  "name_zh": "白及",
+  "name_sci": "Bletilla striata",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至日本中部和南部",
+  "life_form": "地生草本",
+  "key_features": "地下有扁球形假鳞茎（块茎）；叶3–6片、宽披针形、有纵褶；春季开紫红色花",
+  "leaf": "宽披针形，纵向褶皱",
+  "flower": "花紫红色，3–10朵组成总状花序，唇瓣有纵褶片",
+  "fruit": "蒴果",
+  "confusables": "杜鹃兰；竹叶兰（叶窄如竹叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:617803-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1050",
+  "name_zh": "铁皮石斛",
+  "name_sci": "Dendrobium officinale",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南北部，以及日本南部至台湾中东部",
+  "life_form": "附生草本",
+  "key_features": "茎圆柱形、丛生，表面有铁锈色斑点的叶鞘包裹；叶2列、矩圆状披针形",
+  "leaf": "互生，矩圆状披针形，边缘和中脉常带紫色",
+  "flower": "花黄绿色，唇瓣有紫红斑，生于老茎上部",
+  "fruit": "蒴果",
+  "confusables": "金钗石斛（茎扁、节明显，库中P823）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:628140-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1051",
+  "name_zh": "天麻",
+  "name_sci": "Gastrodia elata",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至俄罗斯远东和东亚温带",
+  "life_form": "无叶腐生草本",
+  "key_features": "无绿叶，靠与蜜环菌等真菌共生获取养分；地下块茎肥厚椭圆形；夏季抽出一根黄褐色或红褐色直立花茎",
+  "leaf": "无绿叶，仅有膜质鳞片",
+  "flower": "花黄褐色，筒状，排成总状花序",
+  "fruit": "蒴果",
+  "confusables": "鸟巢兰（植株褐色、花唇瓣二裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:635522-1"
+  ],
+  "notes": "POWO 将其生活型列为完全菌异养（holomycotrophic）。"
+ },
+ {
+  "id": "P1052",
+  "name_zh": "美丽兜兰",
+  "name_sci": "Paphiopedilum insigne",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度梅加拉亚至中国云南西北部和缅甸",
+  "life_form": "地生或石生草本",
+  "key_features": "无假鳞茎，叶带状、绿色无斑纹；单花，唇瓣成兜状，中萼片宽大、绿色带褐色斑点和白边",
+  "leaf": "带状，革质",
+  "flower": "花单生，中萼片绿黄色带紫褐斑点、上缘白色，唇瓣兜状",
+  "fruit": "蒴果",
+  "confusables": "杏黄兜兰（库中P787，花全黄）；硬叶兜兰（库中P788）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:649780-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1053",
+  "name_zh": "卡特兰（皱叶卡特兰）",
+  "name_sci": "Cattleya labiata",
+  "family": "兰科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西",
+  "life_form": "附生或石生草本",
+  "key_features": "假鳞茎棒状，顶端生一片厚革质叶；秋季开大型花，唇瓣宽大、边缘波状皱褶",
+  "leaf": "单叶，长圆形，厚革质",
+  "flower": "花大，粉紫色，唇瓣深紫红色、喉部黄色",
+  "fruit": "蒴果",
+  "confusables": "其他卡特兰属；危地马拉卡特兰（Guarianthe skinneri）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:622132-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1054",
+  "name_zh": "圣卡特兰（危地马拉卡特兰）",
+  "name_sci": "Guarianthe skinneri",
+  "family": "兰科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥南部至中美洲",
+  "life_form": "附生草本",
+  "key_features": "假鳞茎纺锤形，顶生2片叶；花序短，一次开多朵中型粉紫色花",
+  "leaf": "2片，长椭圆形，革质",
+  "flower": "花粉紫色，唇瓣喉部白色",
+  "fruit": "蒴果",
+  "confusables": "卡特兰（单叶、花更大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1119685-2"
+  ],
+  "notes": "旧名 Cattleya skinneri。"
+ },
+ {
+  "id": "P1055",
+  "name_zh": "大花万代兰（蓝花万代兰）",
+  "name_sci": "Vanda coerulea",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度阿鲁纳恰尔邦至中国云南南部和中南半岛",
+  "life_form": "附生亚灌木",
+  "key_features": "茎直立单轴生长，叶两列排列；有大量粗壮气生根；花大而扁平，淡蓝至蓝紫色，带格子状网纹",
+  "leaf": "带状，两列，先端不等二裂",
+  "flower": "花淡蓝紫色，有深色方格纹，花期长",
+  "fruit": "蒴果",
+  "confusables": "小蓝万代兰（V. coerulescens，花小）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:660987-1"
+  ],
+  "notes": "Kew 物种简介指出，栽培万代兰的蓝紫色主要源自本种。"
+ },
+ {
+  "id": "P1056",
+  "name_zh": "杓兰",
+  "name_sci": "Cypripedium calceolus",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至日本北部，以及阿尔及利亚（朱尔朱拉山）",
+  "life_form": "地生草本",
+  "key_features": "茎直立，有3–4片宽椭圆形叶；花通常1朵，唇瓣黄色、膨大成囊状，萼片和花瓣紫褐色、扭曲",
+  "leaf": "宽椭圆形，有褶，被短毛",
+  "flower": "花单生，唇瓣黄色囊状，其余花被片紫褐色",
+  "fruit": "蒴果",
+  "confusables": "大花杓兰（花全为紫红色）",
+  "caution": "避免误食",
+  "danger": "有毒",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:320700-2",
+   "https://plants.ces.ncsu.edu/plants/cypripedium/"
+  ],
+  "notes": "POWO 记载本种在比利时已灭绝。毒性依据 NC State 对杓兰属的整体评价（中），非本种专门记录。"
+ },
+ {
+  "id": "P1057",
+  "name_zh": "大花杓兰",
+  "name_sci": "Cypripedium macranthos",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "白俄罗斯东部至日本",
+  "life_form": "地生草本",
+  "key_features": "茎直立，叶3–4片、椭圆形；花大，紫红色，唇瓣囊状、几乎与其他花被片同色",
+  "leaf": "椭圆形，有纵脉褶",
+  "flower": "花紫红色，唇瓣大而膨大",
+  "fruit": "蒴果",
+  "confusables": "杓兰（唇瓣黄色）；其他杓兰属",
+  "caution": "避免误食",
+  "danger": "有毒",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:625835-1",
+   "https://plants.ces.ncsu.edu/plants/cypripedium/"
+  ],
+  "notes": "毒性依据 NC State 对杓兰属的整体评价（中），非本种专门记录。"
+ },
+ {
+  "id": "P1058",
+  "name_zh": "女王杓兰",
+  "name_sci": "Cypripedium reginae",
+  "family": "兰科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中北部和东部",
+  "life_form": "地生草本",
+  "key_features": "植株较高大、全株被毛；花白色，唇瓣粉红色、囊状，花被片白色宽展",
+  "leaf": "宽椭圆形，有纵褶，被毛",
+  "flower": "花1–3朵，萼片和花瓣白色，唇瓣粉红带白",
+  "fruit": "蒴果",
+  "confusables": "无茎杓兰（无叶茎、仅2片基生叶）",
+  "caution": "避免误食",
+  "danger": "有毒",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:75385-2",
+   "https://plants.ces.ncsu.edu/plants/cypripedium/"
+  ],
+  "notes": "POWO 指出本种是北美钙质沼泽的特征植物之一。毒性依据 NC State 对杓兰属的整体评价（中），非本种专门记录。"
+ },
+ {
+  "id": "P1059",
+  "name_zh": "蜂兰",
+  "name_sci": "Ophrys apifera",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至地中海地区和伊朗北部",
+  "life_form": "地生草本",
+  "key_features": "唇瓣圆鼓、褐色天鹅绒质地，带黄色花纹，形似一只趴在花上的蜜蜂；萼片粉红色",
+  "leaf": "基生叶莲座状，茎生叶较小",
+  "flower": "花2–10朵，萼片粉红，唇瓣似蜜蜂",
+  "fruit": "蒴果",
+  "confusables": "蝇兰（唇瓣狭长、似苍蝇）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:647746-1"
+  ],
+  "notes": "POWO 引用资料指出本种常最早定居裸露或受扰动的地面，如采石场和铁路路堤。"
+ },
+ {
+  "id": "P1060",
+  "name_zh": "雄红门兰（早紫兰）",
+  "name_sci": "Orchis mascula",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚，欧洲北部和中部至伊朗",
+  "life_form": "地生草本",
+  "key_features": "基生叶常有深色斑点；春季开紫红色穗状花序，花有向后伸出的长距",
+  "leaf": "长圆状披针形，常有紫黑色斑点",
+  "flower": "花紫红色，唇瓣三裂，距粗长、上翘",
+  "fruit": "蒴果",
+  "confusables": "斑点掌裂兰（叶斑更多、花色淡）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:648853-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1061",
+  "name_zh": "紫斑掌裂兰（富氏掌裂兰）",
+  "name_sci": "Dactylorhiza fuchsii",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至蒙古",
+  "life_form": "地生草本",
+  "key_features": "块根掌状分裂；叶上有明显紫黑色横向斑点；花序密集圆锥状，花淡粉至淡紫，唇瓣三深裂且中裂片明显",
+  "leaf": "披针形，有紫黑色斑点",
+  "flower": "花淡粉紫色，唇瓣有深色环线和点纹，三裂近等长",
+  "fruit": "蒴果",
+  "confusables": "斑点掌裂兰（唇瓣中裂片短小）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:626606-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1062",
+  "name_zh": "金字塔红门兰",
+  "name_sci": "Anacamptis pyramidalis",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲、地中海地区至伊朗北部",
+  "life_form": "地生草本",
+  "key_features": "花序初开时呈尖锥形（金字塔形），后变成圆柱形；花鲜粉红色，有细长的距",
+  "leaf": "狭披针形，无斑",
+  "flower": "花粉红至紫红色，唇瓣三裂，距细长",
+  "fruit": "蒴果",
+  "confusables": "雄红门兰（叶常有斑）；掌裂兰",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:615773-1"
+  ],
+  "notes": "POWO 引用资料指出，在英国它是南英格兰白垩丘陵的特征兰花。"
+ },
+ {
+  "id": "P1063",
+  "name_zh": "蜥蜴兰",
+  "name_sci": "Himantoglossum hircinum",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "欧洲西部至地中海西部和中部",
+  "life_form": "地生草本",
+  "key_features": "植株粗壮，花序长；唇瓣极长（可达数厘米）、带状扭曲，像蜥蜴尾巴",
+  "leaf": "长椭圆形，花期常已枯萎",
+  "flower": "花灰绿带紫斑，唇瓣长带状、螺旋扭曲",
+  "fruit": "蒴果",
+  "confusables": "其他舌唇兰属（唇瓣较短）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:638840-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1064",
+  "name_zh": "长叶头蕊兰",
+  "name_sci": "Cephalanthera longifolia",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲、地中海地区至中国中部、台湾和日本",
+  "life_form": "地生草本",
+  "key_features": "茎直立，叶狭长披针形、互生；花纯白色，半开半闭，唇瓣基部有橙黄色斑块",
+  "leaf": "狭披针形，互生",
+  "flower": "花白色，钟状半开",
+  "fruit": "蒴果",
+  "confusables": "金头蕊兰（C. falcata，花黄色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:622389-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1065",
+  "name_zh": "鸟巢兰",
+  "name_sci": "Neottia nidus-avis",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至西伯利亚中部和伊朗，以及非洲西北部",
+  "life_form": "无叶腐生草本",
+  "key_features": "全株淡褐色、无叶绿素；地下根状茎被大量短粗根包裹，像一个鸟巢；花唇瓣先端二裂",
+  "leaf": "无绿叶，仅有鞘状鳞片",
+  "flower": "花淡褐色，唇瓣分为两瓣",
+  "fruit": "蒴果",
+  "confusables": "天麻（花筒状、不二裂）；列当类寄生植物（非兰科）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:645356-1"
+  ],
+  "notes": "POWO 将其生活型列为完全菌异养。"
+ },
+ {
+  "id": "P1066",
+  "name_zh": "绶草（盘龙参）",
+  "name_sci": "Spiranthes sinensis",
+  "family": "兰科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "留尼汪，印度阿萨姆至日本中南部和新喀里多尼亚",
+  "life_form": "地生草本",
+  "key_features": "植株纤细；小花沿花序轴螺旋状排列，像拧了一圈的麻花或盘龙",
+  "leaf": "基生叶条状披针形",
+  "flower": "花小，粉红色，螺旋排列成穗状",
+  "fruit": "蒴果",
+  "confusables": "螺旋状排列是本属特征；其他绶草属种",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1208023-2"
+  ],
+  "notes": "POWO 采用狭义概念，广布的 Spiranthes australis 另立为种。"
+ },
+ {
+  "id": "P1067",
+  "name_zh": "二叶舌唇兰",
+  "name_sci": "Platanthera bifolia",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚，以及地中海至蒙古",
+  "life_form": "地生草本",
+  "key_features": "基部有两片近对生的大叶；花白色，有长距，夜间香气浓，唇瓣舌状不裂",
+  "leaf": "2片基生，椭圆形",
+  "flower": "花白色，唇瓣带状，距细长",
+  "fruit": "蒴果",
+  "confusables": "绿花舌唇兰（P. chlorantha，花药室分开）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:651671-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1068",
+  "name_zh": "小斑叶兰",
+  "name_sci": "Goodyera repens",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "北半球温带",
+  "life_form": "地生草本",
+  "key_features": "植株矮小，匍匐茎；叶小、卵形，表面有白色网状脉纹；花小、白色，排在一侧",
+  "leaf": "卵形，常有白色网纹",
+  "flower": "花小，白色，偏向一侧",
+  "fruit": "蒴果",
+  "confusables": "血叶兰（叶深紫红色）；其他斑叶兰",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1088707-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1069",
+  "name_zh": "血叶兰（金线兰）",
+  "name_sci": "Ludisia discolor",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至苏门答腊和菲律宾",
+  "life_form": "地生草本",
+  "key_features": "茎匍匐肉质，叶卵形、深紫红至近黑色，表面有金色或红色细脉，绒质有光泽；常作观叶兰",
+  "leaf": "卵形，深紫色，有金红色脉纹",
+  "flower": "花小，白色，唇瓣带黄色，排成直立总状花序",
+  "fruit": "蒴果",
+  "confusables": "斑叶兰类（叶绿色带白纹）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:641773-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1070",
+  "name_zh": "虾脊兰",
+  "name_sci": "Calanthe discolor",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部、韩国南部、日本至琉球群岛",
+  "life_form": "地生草本",
+  "key_features": "假鳞茎短小，叶宽大、有纵褶；春季抽出花葶，花萼片和花瓣紫褐色，唇瓣白色或淡粉色、三裂",
+  "leaf": "宽椭圆形，有纵褶",
+  "flower": "花萼片紫褐色，唇瓣白至淡粉",
+  "fruit": "蒴果",
+  "confusables": "其他虾脊兰属；白及（花紫红）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:620844-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1071",
+  "name_zh": "独蒜兰",
+  "name_sci": "Pleione bulbocodioides",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏东南部至中国中部和南部",
+  "life_form": "地生或附生草本",
+  "key_features": "每个假鳞茎像一颗小蒜头，顶生一片折扇状叶；春季先花后叶，花大、粉紫色",
+  "leaf": "单叶，椭圆状披针形，有纵褶，冬季脱落",
+  "flower": "花单生，粉红至淡紫色，唇瓣有流苏状褶片",
+  "fruit": "蒴果",
+  "confusables": "其他独蒜兰属（花色不同）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:652134-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1072",
+  "name_zh": "贝母兰（冠萼贝母兰）",
+  "name_sci": "Coelogyne cristata",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至孟加拉国",
+  "life_form": "石生草本",
+  "key_features": "假鳞茎卵圆形、光滑、密集生长，每个顶生2片叶；冬春开纯白色大花，花瓣波状",
+  "leaf": "2片，狭披针形",
+  "flower": "花白色，唇瓣有黄色褶片",
+  "fruit": "蒴果",
+  "confusables": "其他贝母兰属",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:623828-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1073",
+  "name_zh": "竹叶兰",
+  "name_sci": "Arundina graminifolia",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "亚洲热带和亚热带",
+  "life_form": "地生草本",
+  "key_features": "茎细长直立如竹竿，高可达1米以上；叶两列、禾叶状；花顶生，淡紫粉色，像卡特兰",
+  "leaf": "线状披针形，两列互生",
+  "flower": "花粉紫色，唇瓣深紫",
+  "fruit": "蒴果",
+  "confusables": "白及（植株矮、叶宽）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1003834-2"
+  ],
+  "notes": "POWO 记载本种已引入夏威夷、中美洲和太平洋多地。"
+ },
+ {
+  "id": "P1074",
+  "name_zh": "鹭兰（白鹭草）",
+  "name_sci": "Pecteilis radiata",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东南部至韩国南部、日本中南部和中国（河南西部）",
+  "life_form": "地生草本",
+  "key_features": "夏季开白花，唇瓣两侧裂片边缘深裂成细流苏，整朵花像展翅飞翔的白鹭",
+  "leaf": "狭条形，3–7片",
+  "flower": "花白色，唇瓣侧裂片流苏状",
+  "fruit": "蒴果",
+  "confusables": "其他舌唇兰类（唇瓣不呈流苏状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:649919-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1075",
+  "name_zh": "澳洲石斛（粉花石斛）",
+  "name_sci": "Dendrobium kingianum",
+  "family": "兰科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部",
+  "life_form": "附生或石生草本",
+  "key_features": "假鳞茎短粗、基部膨大呈圆锥状，顶生几片叶；花序直立，小花粉红至白色，有香气",
+  "leaf": "2–7片，生于假鳞茎顶端",
+  "flower": "花小，粉红、紫或白色",
+  "fruit": "蒴果",
+  "confusables": "澳洲大石斛（Dendrobium speciosum，库中P801，植株更大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:627765-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1076",
+  "name_zh": "维奇尾萼兰",
+  "name_sci": "Masdevallia veitchiana",
+  "family": "兰科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "秘鲁",
+  "life_form": "附生草本",
+  "key_features": "无假鳞茎，单叶丛生；花的萼片合生成三角形、橙红色，先端伸出细长尾尖，表面有紫色细毛",
+  "leaf": "单叶，倒披针形",
+  "flower": "花橙红色，三片萼片合生、带尾尖，花瓣和唇瓣很小",
+  "fruit": "蒴果",
+  "confusables": "德古拉兰（花常下垂、萼片尾更长）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:643195-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1077",
+  "name_zh": "吸血鬼德古拉兰",
+  "name_sci": "Dracula vampira",
+  "family": "兰科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "厄瓜多尔中北部",
+  "life_form": "附生草本",
+  "key_features": "花下垂，三片萼片合生成宽三角形、几近黑紫色，带深色脉纹，先端各有一根细长尾；唇瓣白色、像蘑菇",
+  "leaf": "单叶，龙骨状",
+  "flower": "花黑紫色带细脉，三尾，下垂",
+  "fruit": "蒴果",
+  "confusables": "其他德古拉兰（颜色不同）；尾萼兰",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:84027-2"
+  ],
+  "notes": "Kew 物种简介指出，本种只生长在厄瓜多尔一条山脉的云雾林中。"
+ },
+ {
+  "id": "P1078",
+  "name_zh": "鸽子兰（圣灵兰）",
+  "name_sci": "Peristeria elata",
+  "family": "兰科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "中美洲至委内瑞拉和厄瓜多尔",
+  "life_form": "附生或地生草本",
+  "key_features": "假鳞茎大而卵圆，顶生大型褶叶；花蜡质白色、杯状，花中央的蕊柱和唇瓣像一只张开翅膀的小白鸽",
+  "leaf": "大型，披针形，有纵褶",
+  "flower": "花白色，蜡质，杯状，有香气",
+  "fruit": "蒴果",
+  "confusables": "无明显易混种",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:650144-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1079",
+  "name_zh": "斑点轭瓣兰",
+  "name_sci": "Zygopetalum maculatum",
+  "family": "兰科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "秘鲁北部至巴西",
+  "life_form": "地生草本",
+  "key_features": "假鳞茎卵圆形，顶生数片带状叶；花萼片和花瓣绿色带浓密褐紫色斑块，唇瓣白色带紫色放射状条纹",
+  "leaf": "带状，有纵褶",
+  "flower": "花绿底紫褐斑，唇瓣白色有紫纹，有香气",
+  "fruit": "蒴果",
+  "confusables": "其他轭瓣兰杂交种",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:661743-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1080",
+  "name_zh": "无茎杓兰（粉红杓兰）",
+  "name_sci": "Cypripedium acaule",
+  "family": "兰科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中北部和东部",
+  "life_form": "地生草本",
+  "key_features": "无茎叶，只有两片贴地对生的基生叶；花葶单生一朵粉红色花，唇瓣囊状、正面有一条纵向裂缝",
+  "leaf": "2片基生，椭圆形，有纵褶",
+  "flower": "花单生，唇瓣粉红色带深色脉纹",
+  "fruit": "蒴果",
+  "confusables": "女王杓兰（有叶茎）；NC State 称本种常与绿藜芦混淆",
+  "caution": "避免误食",
+  "danger": "有毒",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:75333-2",
+   "https://plants.ces.ncsu.edu/plants/cypripedium-acaule/"
+  ],
+  "notes": "NC State 评为中毒，并指出本种需要强酸性土壤，常在松林中成片生长。"
+ },
+ {
+  "id": "P1081",
+  "name_zh": "蝇兰",
+  "name_sci": "Ophrys insectifera",
+  "family": "兰科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲",
+  "life_form": "地生草本",
+  "key_features": "花序稀疏，唇瓣狭长、深褐色带一块蓝色光泽斑，两侧短裂片像翅膀，整朵花像一只停着的苍蝇；花瓣细如触角",
+  "leaf": "狭长圆形",
+  "flower": "花2–20朵，唇瓣似苍蝇",
+  "fruit": "蒴果",
+  "confusables": "蜂兰（唇瓣圆鼓似蜜蜂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:647942-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1082",
+  "name_zh": "斑点掌裂兰",
+  "name_sci": "Dactylorhiza maculata",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "非洲西北部，欧洲至西伯利亚",
+  "life_form": "地生草本",
+  "key_features": "叶常有深色斑点；花序圆锥状，花淡粉至白色，唇瓣宽、三裂，中裂片小于侧裂片",
+  "leaf": "披针形，常有斑点",
+  "flower": "花淡粉紫至白色，唇瓣有深色点线",
+  "fruit": "蒴果",
+  "confusables": "紫斑掌裂兰（唇瓣中裂片突出）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P27",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:626641-1"
+  ],
+  "notes": ""
  }
 ]
