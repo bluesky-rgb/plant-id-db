@@ -24992,5 +24992,982 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:310197-2"
   ],
   "notes": ""
+ },
+ {
+  "id": "P1003",
+  "name_zh": "金手指",
+  "name_sci": "Mammillaria elongata",
+  "family": "仙人掌科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（瓜纳华托州至韦拉克鲁斯州）",
+  "life_form": "多肉亚灌木",
+  "key_features": "茎细长圆柱形、手指粗，常从基部大量丛生；表面密布小疣突，疣突顶端有一圈金黄色放射状短刺",
+  "leaf": "无叶，叶退化为刺",
+  "flower": "小型漏斗状花，淡黄色至白色，环生于茎顶附近",
+  "fruit": "小浆果",
+  "confusables": "乳突球属其他丛生种；仙人指（无刺、茎扁）",
+  "caution": "刺可扎伤皮肤",
+  "danger": "无",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:134532-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1004",
+  "name_zh": "绯牡丹（瑞云球）",
+  "name_sci": "Gymnocalycium mihanovichii",
+  "family": "仙人掌科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴拉圭至阿根廷（查科省、福尔摩沙省）",
+  "life_form": "多肉亚灌木",
+  "key_features": "扁球形小仙人球，棱上有横向突起，表皮灰绿至带紫褐色；园艺上常见红、黄色品种嫁接在其他仙人掌上",
+  "leaf": "无叶，刺短而弯",
+  "flower": "花漏斗状，粉白至淡绿色，花筒外光滑有鳞片",
+  "fruit": "纺锤形浆果",
+  "confusables": "星球（无刺、有白点）；其他裸萼球属",
+  "caution": "刺可扎伤皮肤",
+  "danger": "无",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:115434-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1005",
+  "name_zh": "星兜（星球）",
+  "name_sci": "Astrophytum asterias",
+  "family": "仙人掌科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国得克萨斯州南部至墨西哥（新莱昂州、塔毛利帕斯州）",
+  "life_form": "多肉亚灌木",
+  "key_features": "扁平半球形，像一块小海胆或馒头；通常8条浅棱，棱上有一排白色绒毛刺座，无刺，表皮散布白色小鳞点",
+  "leaf": "无叶，无刺",
+  "flower": "花黄色，基部带红心，生于顶部",
+  "fruit": "被毛的小果",
+  "confusables": "鸾凤玉（棱更高、呈星形）；乌羽玉（受管制植物，无白点）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:128907-1"
+  ],
+  "notes": "POWO 引用的 IUCN 评级为易危（VU）。"
+ },
+ {
+  "id": "P1006",
+  "name_zh": "鸾凤玉",
+  "name_sci": "Astrophytum myriostigma",
+  "family": "仙人掌科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥东北部",
+  "life_form": "多肉亚灌木",
+  "key_features": "球形至短柱形，通常5条（3–8条）高而锐利的棱，从上看像星形或主教帽；表皮密布白色小鳞点，无刺",
+  "leaf": "无叶，无刺",
+  "flower": "花淡黄色，生于顶部",
+  "fruit": "被鳞片的小果",
+  "confusables": "星兜（棱低、扁平）；兜类其他种",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30030274-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1007",
+  "name_zh": "吹雪柱",
+  "name_sci": "Cleistocactus strausii",
+  "family": "仙人掌科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "玻利维亚（塔里哈省）",
+  "life_form": "柱状多肉灌木",
+  "key_features": "细长柱状茎从基部丛生，可高达数米；全株密被白色细刺，远看像覆盖白霜或积雪",
+  "leaf": "无叶，刺白色细密",
+  "flower": "管状花暗红色，从茎侧水平伸出，花瓣几乎不张开",
+  "fruit": "红色球形浆果",
+  "confusables": "老乐柱（Espostoa，具白色长毛）；翁柱（白毛更长更乱）",
+  "caution": "刺可扎伤皮肤",
+  "danger": "无",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60254-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1008",
+  "name_zh": "翁柱（白头翁）",
+  "name_sci": "Cephalocereus senilis",
+  "family": "仙人掌科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥东北部（至韦拉克鲁斯州）",
+  "life_form": "柱状多肉灌木或乔木",
+  "key_features": "柱状茎全身被长而下垂的白色毛发状刺毛，像老人的白发；毛下藏有黄色硬刺",
+  "leaf": "无叶，具长白毛和硬刺",
+  "flower": "花粉红色，夜间开放，生于顶部侧边特化的毛状花座",
+  "fruit": "浆果",
+  "confusables": "吹雪柱（刺细短、不呈长发状）；老乐柱",
+  "caution": "白毛下有硬刺，勿徒手抓握",
+  "danger": "无",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:129903-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1009",
+  "name_zh": "量天尺（火龙果）",
+  "name_sci": "Selenicereus undatus",
+  "family": "仙人掌科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至洪都拉斯",
+  "life_form": "攀援或附生多肉植物",
+  "key_features": "茎三棱形、绿色，边缘波状，靠气生根攀附在树干、墙壁上；栽培为水果“火龙果”",
+  "leaf": "无叶，棱缘刺座有1–3根短刺",
+  "flower": "花极大，白色，夜间开放，有香气",
+  "fruit": "大型浆果，果皮红色有绿色鳞片，果肉白色或红色有黑色小种子",
+  "confusables": "昙花（茎扁平叶状）；三棱箭类砧木",
+  "caution": "刺可扎伤皮肤",
+  "danger": "无",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77163184-1"
+  ],
+  "notes": "旧名 Hylocereus undatus。"
+ },
+ {
+  "id": "P1010",
+  "name_zh": "三钩鹿角柱（红鹿角）",
+  "name_sci": "Echinocereus triglochidiatus",
+  "family": "仙人掌科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国科罗拉多州至新墨西哥州，以及墨西哥西北部",
+  "life_form": "多肉亚灌木",
+  "key_features": "短圆柱茎丛生成团，刺座刺少（常3根）；花鲜红色，蜡质，开花后数天不凋",
+  "leaf": "无叶，刺少而粗",
+  "flower": "花猩红色，杯状，花瓣厚，蜂鸟传粉",
+  "fruit": "带刺的红色浆果",
+  "confusables": "其他鹿角柱属（花多为粉紫色）",
+  "caution": "刺可扎伤皮肤",
+  "danger": "无",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30030656-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1011",
+  "name_zh": "黄毛掌（兔耳仙人掌）",
+  "name_sci": "Opuntia microdasys",
+  "family": "仙人掌科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥",
+  "life_form": "多肉亚灌木或灌木",
+  "key_features": "茎节扁平圆形、像兔耳朵，常成对生出；没有长刺，但满布金黄或白色的刺座小绒点（钩毛）",
+  "leaf": "无叶（幼茎有早落小叶）",
+  "flower": "花淡黄色，碗状",
+  "fruit": "红至紫红色浆果",
+  "confusables": "仙人掌（梨果仙人掌，茎节更大、有长刺）",
+  "caution": "钩毛极细带倒钩，一碰就脱落扎入皮肤，引起刺痒",
+  "danger": "注意",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:136806-1",
+   "https://plants.ces.ncsu.edu/plants/opuntia-microdasys/",
+   "https://plants.ces.ncsu.edu/plants/opuntia/"
+  ],
+  "notes": "NC State 未给出毒性评级，但指出本种刺座上的钩毛极细、有倒钩、一碰即脱落，属级页面也指出钩毛会刺激皮肤，故标为“注意”。"
+ },
+ {
+  "id": "P1012",
+  "name_zh": "老乐柱",
+  "name_sci": "Espostoa lanata",
+  "family": "仙人掌科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "厄瓜多尔至秘鲁",
+  "life_form": "柱状多肉灌木",
+  "key_features": "柱状茎全身裹着白色棉絮状长毛，像一层羊毛；成株一侧会形成毛更密的花座",
+  "leaf": "无叶，毛中藏有黄色硬刺",
+  "flower": "花白色，夜间开放，生于侧生花座",
+  "fruit": "浆果",
+  "confusables": "翁柱（毛更长、下垂）；吹雪柱",
+  "caution": "毛下有硬刺，勿徒手抓握",
+  "danger": "无",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:97828-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1013",
+  "name_zh": "武伦柱（墨西哥巨人柱）",
+  "name_sci": "Pachycereus pringlei",
+  "family": "仙人掌科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥西北部（至杜兰戈州）",
+  "life_form": "柱状多肉乔木",
+  "key_features": "巨型柱状仙人掌，主干粗短，上部分出多根粗大直立的分枝，整体像枝形烛台；可高达十余米",
+  "leaf": "无叶，刺座有灰色硬刺",
+  "flower": "花白色，钟形，生于茎顶附近",
+  "fruit": "被刺毛的球形果",
+  "confusables": "巨人柱（Carnegiea gigantea，分枝少、从主干中部伸出）",
+  "caution": "刺可扎伤皮肤",
+  "danger": "无",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:179828-2"
+  ],
+  "notes": "巨人柱已在库中（P011）。"
+ },
+ {
+  "id": "P1014",
+  "name_zh": "玉珠帘（玉缀）",
+  "name_sci": "Sedum morganianum",
+  "family": "景天科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（韦拉克鲁斯州、普埃布拉州、恰帕斯州）",
+  "life_form": "多肉亚灌木",
+  "key_features": "茎长而下垂，上面密密地覆瓦状排列着肥厚、纺锤形的蓝绿色叶，像一条条绳索或驴尾巴；叶片一碰就掉",
+  "leaf": "肉质，纺锤形，被白粉",
+  "flower": "花粉红至红色，生于茎端",
+  "fruit": "蓇葖果",
+  "confusables": "新玉缀（叶更短圆）；串珠类（Curio，叶球形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:231789-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1015",
+  "name_zh": "苔景天（锐叶景天）",
+  "name_sci": "Sedum acre",
+  "family": "景天科",
+  "continents": [
+   "北美洲",
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "格陵兰、欧洲至地中海地区和高加索",
+  "life_form": "多肉亚灌木",
+  "key_features": "低矮匍匐成垫，叶小而肥厚、卵形，覆瓦状密生在短茎上；初夏开满亮黄色星形小花",
+  "leaf": "肉质，卵形，长仅数毫米",
+  "flower": "花亮黄色，五瓣星形",
+  "fruit": "蓇葖果",
+  "confusables": "佛甲草（叶线形）；白景天（花白色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:274996-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1016",
+  "name_zh": "胧月",
+  "name_sci": "Graptopetalum paraguayense",
+  "family": "景天科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（塔毛利帕斯州）",
+  "life_form": "多肉亚灌木",
+  "key_features": "肥厚叶排成莲座状，灰白至淡粉紫色、被白粉；老株茎会伸长并下垂；叶片掉落后很容易生根长成新株",
+  "leaf": "肉质，倒卵形，先端尖",
+  "flower": "花白色，星形，花瓣有红色斑点",
+  "fruit": "蓇葖果",
+  "confusables": "石莲花类（Echeveria，花钟形不张开）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:113312-2"
+  ],
+  "notes": "种加词意为“巴拉圭的”，但 POWO 记载其原产墨西哥塔毛利帕斯州。"
+ },
+ {
+  "id": "P1017",
+  "name_zh": "大叶落地生根（不死鸟）",
+  "name_sci": "Kalanchoe daigremontiana",
+  "family": "景天科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马达加斯加西南部",
+  "life_form": "多肉亚灌木或灌木",
+  "key_features": "叶大而肥厚，三角状披针形，背面有紫褐色斑纹；叶缘锯齿处长出许多带根的小植株，落地即可生根",
+  "leaf": "对生，肉质，叶缘有不定芽",
+  "flower": "花钟形，粉灰至紫红色，下垂成簇",
+  "fruit": "蓇葖果",
+  "confusables": "棒叶落地生根（K. delagoensis，叶棒状）；落地生根（叶为羽状复叶）",
+  "caution": "全株有毒，勿误食；汁液可致皮炎",
+  "danger": "有毒",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:274315-1",
+   "https://plants.ces.ncsu.edu/plants/kalanchoe-daigremontiana/"
+  ],
+  "notes": "NC State 评为中毒：误食对人和宠物有毒，接触可能引起皮炎。"
+ },
+ {
+  "id": "P1018",
+  "name_zh": "月兔耳",
+  "name_sci": "Kalanchoe tomentosa",
+  "family": "景天科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马达加斯加中东部",
+  "life_form": "多肉亚灌木",
+  "key_features": "叶肥厚长椭圆形，全身密被银白色绒毛，叶尖和叶缘有褐色斑点，像兔耳朵",
+  "leaf": "肉质，被白色绒毛，叶缘有褐色斑",
+  "flower": "花小，管状，少见",
+  "fruit": "蓇葖果",
+  "confusables": "其他被毛的伽蓝菜",
+  "caution": "全株有毒，勿误食",
+  "danger": "有毒",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:274502-1",
+   "https://plants.ces.ncsu.edu/plants/kalanchoe-tomentosa/"
+  ],
+  "notes": "NC State 评为中毒，并指出误食有毒。"
+ },
+ {
+  "id": "P1019",
+  "name_zh": "星乙女",
+  "name_sci": "Crassula perforata",
+  "family": "景天科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省南部至夸祖鲁-纳塔尔省",
+  "life_form": "多肉亚灌木",
+  "key_features": "叶成对对生、基部合生，茎从叶中央穿过，看起来像一串叠起来的钱币；叶缘常带红色",
+  "leaf": "对生，三角状卵形，基部合生抱茎",
+  "flower": "花小，淡黄色，生于茎顶",
+  "fruit": "蓇葖果",
+  "confusables": "钱串景天类（C. rupestris）；玉树（Crassula ovata，叶不抱茎）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:273378-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1020",
+  "name_zh": "东云（龙舌兰石莲花）",
+  "name_sci": "Echeveria agavoides",
+  "family": "景天科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥东北部和西南部",
+  "life_form": "多肉亚灌木",
+  "key_features": "叶硬而肥厚，三角状卵形，先端尖、常带红边，排成紧密的莲座，外形像小龙舌兰",
+  "leaf": "肉质，三角状，叶尖锐",
+  "flower": "花钟形，红黄色，生于侧生花序",
+  "fruit": "蓇葖果",
+  "confusables": "龙舌兰幼株（叶缘有刺、纤维多）；其他石莲花",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:273738-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1021",
+  "name_zh": "轮回（圆叶银波锦）",
+  "name_sci": "Cotyledon orbiculata",
+  "family": "景天科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "安哥拉西南部至南非开普省",
+  "life_form": "多肉亚灌木",
+  "key_features": "叶肥厚扁平、圆形至倒卵形，表面被厚白粉，叶缘常带红边；长花梗顶端下垂一串橙红色管状花",
+  "leaf": "对生，肉质，被白粉",
+  "flower": "管状花，橙红色，下垂",
+  "fruit": "蓇葖果",
+  "confusables": "石莲花类（花不下垂）；伽蓝菜",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:272761-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1022",
+  "name_zh": "八宝景天（长药八宝）",
+  "name_sci": "Hylotelephium spectabile",
+  "family": "景天科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯滨海边疆区西南部、中国北部和中东部、朝鲜半岛",
+  "life_form": "多年生肉质草本",
+  "key_features": "茎直立成丛，冬季地上部分枯萎；叶肥厚、灰绿色，边缘有浅齿；夏秋顶生大型平顶花序",
+  "leaf": "对生或轮生，倒卵形，肉质",
+  "flower": "花小，粉红色，密集成伞房状聚伞花序，雄蕊长于花瓣",
+  "fruit": "蓇葖果",
+  "confusables": "景天三七（花黄色）；紫景天（H. telephium）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:274221-1"
+  ],
+  "notes": "旧名 Sedum spectabile。"
+ },
+ {
+  "id": "P1023",
+  "name_zh": "虎颚（四海波）",
+  "name_sci": "Faucaria tigrina",
+  "family": "番杏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省南部（格雷厄姆斯敦一带）",
+  "life_form": "多肉亚灌木",
+  "key_features": "叶对生成十字形，厚而呈三角形，叶缘有一排软刺状齿，张开时像老虎张嘴",
+  "leaf": "肉质，三角状，叶缘有软齿",
+  "flower": "花黄色，雏菊状，午后开放",
+  "fruit": "蒴果",
+  "confusables": "肉锥花类；生石花（无齿）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:361855-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1024",
+  "name_zh": "库珀露子花（冰花）",
+  "name_sci": "Delosperma cooperi",
+  "family": "番杏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非自由邦至莱索托",
+  "life_form": "多肉亚灌木",
+  "key_features": "匍匐成毯，叶圆柱形、肉质，表面有晶亮小点；夏季开满亮紫红色雏菊状小花",
+  "leaf": "圆柱形，肉质",
+  "flower": "花紫红色，花瓣多而细，有光泽",
+  "fruit": "蒴果",
+  "confusables": "松叶菊类（Lampranthus）；龙须海棠（Carpobrotus，叶三棱形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:361479-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1025",
+  "name_zh": "帝玉",
+  "name_sci": "Pleiospilos nelii",
+  "family": "番杏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省南部",
+  "life_form": "多肉草本",
+  "key_features": "每年只有一对极厚的半球形叶，灰绿色、布满深色小点，像一块裂开的石头",
+  "leaf": "一对，半球形，极肥厚",
+  "flower": "花大，橙色至粉色，雏菊状，从两叶之间开出",
+  "fruit": "蒴果",
+  "confusables": "生石花（叶更小、顶面有窗）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:364003-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1026",
+  "name_zh": "五十铃玉",
+  "name_sci": "Fenestraria rhopalophylla",
+  "family": "番杏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "纳米比亚",
+  "life_form": "多肉亚灌木",
+  "key_features": "叶棒状直立、簇生，顶端平截透明成“窗”，在原产地常埋在沙中只露出窗口透光",
+  "leaf": "棒状，顶端有透明窗",
+  "flower": "花白色或黄色，雏菊状",
+  "fruit": "蒴果",
+  "confusables": "玉露（Haworthia cooperi，叶在莲座中、非棒状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:361859-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1027",
+  "name_zh": "木立芦荟（鬼切芦荟）",
+  "name_sci": "Aloe arborescens",
+  "family": "阿福花科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "非洲南部热带至南非",
+  "life_form": "多肉灌木或小乔木",
+  "key_features": "多分枝的灌木状芦荟，叶长而弯、灰绿色，叶缘有浅色硬齿，聚生于枝顶成莲座；冬季开花",
+  "leaf": "剑形，肉质，叶缘有齿",
+  "flower": "总状花序锥形，管状花鲜红至橙红色",
+  "fruit": "蒴果",
+  "confusables": "芦荟（Aloe vera，无明显茎）；龙舌兰（叶纤维多、顶端硬刺）",
+  "caution": "叶汁可刺激皮肤，勿大量食用",
+  "danger": "注意",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:529214-1",
+   "https://plants.ces.ncsu.edu/plants/aloe/"
+  ],
+  "notes": "毒性依据 NC State 对芦荟属的整体评价（低），非本种专门记录。芦荟（Aloe vera）已在库中。"
+ },
+ {
+  "id": "P1028",
+  "name_zh": "玉露",
+  "name_sci": "Haworthia cooperi",
+  "family": "阿福花科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省南部",
+  "life_form": "多肉草本",
+  "key_features": "小型莲座，叶短而肥圆，顶端半透明成“窗”，透光呈玻璃状；常群生",
+  "leaf": "肉质，顶端有透明窗和细纹",
+  "flower": "花小，白色，生于细长花葶上",
+  "fruit": "蒴果",
+  "confusables": "寿（叶顶平截）；五十铃玉（叶棒状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:536029-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1029",
+  "name_zh": "螺旋芦荟",
+  "name_sci": "Aloe polyphylla",
+  "family": "阿福花科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "莱索托（马洛蒂山脉）",
+  "life_form": "多肉草本",
+  "key_features": "无茎莲座，叶多达上百片，成熟后呈非常规则的顺时针或逆时针螺旋排列",
+  "leaf": "宽卵形，灰绿色，叶缘有白色软齿",
+  "flower": "管状花，橙红或粉红色",
+  "fruit": "蒴果",
+  "confusables": "其他无茎芦荟（叶不呈螺旋）",
+  "caution": "叶汁可刺激皮肤",
+  "danger": "注意",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:529787-1",
+   "https://plants.ces.ncsu.edu/plants/aloe/"
+  ],
+  "notes": "毒性依据 NC State 对芦荟属的整体评价（低），非本种专门记录。"
+ },
+ {
+  "id": "P1030",
+  "name_zh": "笹之雪（鬼脚掌）",
+  "name_sci": "Agave victoriae-reginae",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥东北部",
+  "life_form": "多肉草本",
+  "key_features": "小型紧密的球形莲座，叶短而硬、三棱形，深绿色带清晰白色边线，叶尖有一根黑色短刺",
+  "leaf": "三棱形，硬，有白色线纹",
+  "flower": "一生只开一次花，花序高大穗状",
+  "fruit": "蒴果",
+  "confusables": "其他龙舌兰（叶无白线）；东云（叶肉质柔软、无刺）",
+  "caution": "叶尖刺锐利；汁液可刺激皮肤",
+  "danger": "注意",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:62342-1",
+   "https://plants.ces.ncsu.edu/plants/agave-americana/"
+  ],
+  "notes": "毒性依据 NC State 对同属龙舌兰（Agave americana）的记录（低，叶汁含草酸钙针晶，可致接触性皮炎），非本种专门记录。"
+ },
+ {
+  "id": "P1031",
+  "name_zh": "特基拉龙舌兰（蓝色龙舌兰）",
+  "name_sci": "Agave tequilana",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥西部和中部",
+  "life_form": "多肉草本",
+  "key_features": "大型莲座，叶狭长坚硬、蓝灰色，叶缘有小刺，叶尖有硬刺",
+  "leaf": "剑形，蓝灰色，叶缘有齿",
+  "flower": "一生开一次花，花序可高达数米",
+  "fruit": "蒴果",
+  "confusables": "龙舌兰（Agave americana，叶更宽）；剑麻",
+  "caution": "叶尖刺锐利；汁液可刺激皮肤",
+  "danger": "注意",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:6729-2",
+   "https://plants.ces.ncsu.edu/plants/agave-americana/"
+  ],
+  "notes": "毒性依据 NC State 对同属龙舌兰（Agave americana）的记录（低），非本种专门记录。龙舌兰（Agave americana）已在库中。"
+ },
+ {
+  "id": "P1032",
+  "name_zh": "卧牛（脊叶鲨鱼掌）",
+  "name_sci": "Gasteria carinata",
+  "family": "阿福花科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南偏南部",
+  "life_form": "多肉草本",
+  "key_features": "叶厚而硬，舌状，背面有龙骨状隆起，表面布满白色小疣点；叶常排成两列或螺旋状",
+  "leaf": "舌状，肉质，表面粗糙有疣点",
+  "flower": "花小，管状弯曲、基部膨大像胃，粉红带绿色",
+  "fruit": "蒴果",
+  "confusables": "芦荟幼株（叶缘有齿）；十二卷类",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:535752-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1033",
+  "name_zh": "布纹球（晃玉）",
+  "name_sci": "Euphorbia obesa",
+  "family": "大戟科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省中南部",
+  "life_form": "多肉亚灌木",
+  "key_features": "球形，像一个无刺的小篮球，有8条浅棱，表面有横向的紫褐色条纹；外形像仙人球，但折断后有白色乳汁",
+  "leaf": "无叶",
+  "flower": "雌雄异株，花小，生于顶部",
+  "fruit": "蒴果",
+  "confusables": "星兜（仙人掌科，有白色刺座、无乳汁）",
+  "caution": "乳汁可刺激皮肤和眼睛，勿误食",
+  "danger": "注意",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:347540-1",
+   "https://plants.ces.ncsu.edu/plants/euphorbia/"
+  ],
+  "notes": "毒性依据 NC State 对大戟属的整体评价（低，乳汁含二萜酯类），非本种专门记录。"
+ },
+ {
+  "id": "P1034",
+  "name_zh": "三角大戟（彩云阁）",
+  "name_sci": "Euphorbia trigona",
+  "family": "大戟科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "加蓬至马拉维",
+  "life_form": "多肉灌木或小乔木",
+  "key_features": "茎直立、三棱或四棱，分枝从主干平行向上；棱上有成对红褐色短刺，棱缘生有匙形小叶",
+  "leaf": "小叶匙形，生于棱上，易脱落",
+  "flower": "花少见",
+  "fruit": "蒴果",
+  "confusables": "仙人掌柱状种（有刺座、无乳汁）；霸王鞭（Euphorbia royleana）",
+  "caution": "乳汁有毒，可致皮炎、起疱和严重眼刺激，误食可致肠胃炎",
+  "danger": "有毒",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:348565-1",
+   "https://plants.ces.ncsu.edu/plants/euphorbia-trigona/"
+  ],
+  "notes": "NC State 评为中毒，毒性成分为二萜类大戟醇酯。"
+ },
+ {
+  "id": "P1035",
+  "name_zh": "大戟树（枝状大戟）",
+  "name_sci": "Euphorbia ingens",
+  "family": "大戟科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "厄立特里亚至南非",
+  "life_form": "多肉乔木",
+  "key_features": "大型树状大戟，主干短，上部分出许多直立、多棱的肉质枝，树冠像一个大烛台",
+  "leaf": "无明显叶",
+  "flower": "花小，黄绿色，生于棱上",
+  "fruit": "蒴果",
+  "confusables": "武伦柱等柱状仙人掌（有刺座、无乳汁）",
+  "caution": "乳汁可刺激皮肤和眼睛，勿误食",
+  "danger": "注意",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:346904-1",
+   "https://plants.ces.ncsu.edu/plants/euphorbia/"
+  ],
+  "notes": "毒性依据 NC State 对大戟属的整体评价（低），非本种专门记录。"
+ },
+ {
+  "id": "P1036",
+  "name_zh": "沙漠玫瑰",
+  "name_sci": "Adenium obesum",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "热带西非至阿拉伯半岛和坦桑尼亚",
+  "life_form": "半肉质灌木",
+  "key_features": "茎基部膨大成瓶状块根，树皮光滑灰色；叶聚生枝顶；花大而艳",
+  "leaf": "螺旋排列于枝顶，倒卵形，有光泽",
+  "flower": "花漏斗状，粉红至红色，喉部常色浅",
+  "fruit": "长角状蓇葖果，种子有毛",
+  "confusables": "夹竹桃（叶狭长、茎不膨大）；鸡蛋花（叶大）",
+  "caution": "乳汁有毒，勿误食",
+  "danger": "注意",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:76369-1",
+   "https://plants.ces.ncsu.edu/plants/adenium-obesum/"
+  ],
+  "notes": "NC State 评为低毒，并指出其乳汁有毒。"
+ },
+ {
+  "id": "P1037",
+  "name_zh": "大花犀角",
+  "name_sci": "Stapelia gigantea",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "非洲南部热带至南非",
+  "life_form": "多肉亚灌木",
+  "key_features": "茎四棱、直立丛生，无叶；花极大，五角星形，表面有横纹和细毛，散发腐肉气味吸引苍蝇",
+  "leaf": "无叶",
+  "flower": "花巨大，直径可超过20厘米，淡黄色带红色横纹",
+  "fruit": "长角状蓇葖果",
+  "confusables": "其他犀角属（花小）；大戟类（有乳汁）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:101594-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1038",
+  "name_zh": "非洲霸王树（吉氏棒槌树）",
+  "name_sci": "Pachypodium geayi",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马达加斯加西南部",
+  "life_form": "块茎灌木或乔木",
+  "key_features": "茎粗壮、柱状，密布成组的硬刺；狭长叶簇生于茎顶，叶背中脉常带红色",
+  "leaf": "狭条形，簇生枝顶",
+  "flower": "花白色，花冠管短",
+  "fruit": "蓇葖果",
+  "confusables": "马达加斯加棕榈（P. lamerei，叶较宽）",
+  "caution": "茎刺锐利",
+  "danger": "无",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:80699-1"
+  ],
+  "notes": "马达加斯加棕榈（Pachypodium lamerei）已在库中。"
+ },
+ {
+  "id": "P1039",
+  "name_zh": "十二之卷",
+  "name_sci": "Haworthiopsis fasciata",
+  "family": "阿福花科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省南部",
+  "life_form": "多肉亚灌木",
+  "key_features": "小型莲座，叶三角状、深绿色，叶背有成排横向的白色疣点条纹，叶面较光滑",
+  "leaf": "三角状披针形，背面有白色横纹",
+  "flower": "花小，白色，生于细长花葶上",
+  "fruit": "蒴果",
+  "confusables": "条纹十二卷（Haworthiopsis attenuata，叶两面都有疣点）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77138009-1"
+  ],
+  "notes": "同属的条纹十二卷（Haworthiopsis attenuata，P346）已在库中。"
+ },
+ {
+  "id": "P1040",
+  "name_zh": "金枝玉叶（小叶树马齿苋）",
+  "name_sci": "Portulacaria afra",
+  "family": "刺戟木科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "肯尼亚西北部、莫桑比克南部至南非",
+  "life_form": "多肉灌木",
+  "key_features": "茎红褐色、肉质，分枝多；叶小而圆、对生、肥厚翠绿；常作盆景",
+  "leaf": "对生，倒卵圆形，肉质",
+  "flower": "花很小，粉红色，少见开花",
+  "fruit": "小蒴果",
+  "confusables": "玉树（Crassula ovata，叶更大、茎灰绿）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:699417-1"
+  ],
+  "notes": "POWO 将本属置于刺戟木科（Didiereaceae）。"
+ },
+ {
+  "id": "P1041",
+  "name_zh": "大花马齿苋（太阳花）",
+  "name_sci": "Portulaca grandiflora",
+  "family": "马齿苋科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "秘鲁至巴西和阿根廷",
+  "life_form": "一年生肉质草本",
+  "key_features": "茎匍匐或斜升，红褐色；叶细圆柱形、肉质；花色艳丽多样，晴天开放、阴天和傍晚闭合",
+  "leaf": "圆柱状线形，叶腋有长柔毛",
+  "flower": "花大，红、粉、黄、白等色，有重瓣品种",
+  "fruit": "盖裂蒴果",
+  "confusables": "马齿苋（Portulaca oleracea，叶扁平倒卵形、花小而黄）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:208592-2"
+  ],
+  "notes": "马齿苋（Portulaca oleracea）已在库中。"
+ },
+ {
+  "id": "P1042",
+  "name_zh": "玉吊钟（蓝蝴蝶）",
+  "name_sci": "Kalanchoe fedtschenkoi",
+  "family": "景天科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马达加斯加中部和中南部",
+  "life_form": "多肉亚灌木",
+  "key_features": "叶倒卵形、灰蓝色被白粉，叶缘有圆钝齿，边缘常泛粉紫色；叶缘缺刻处也能长出小植株",
+  "leaf": "对生，倒卵形，肉质，被白粉",
+  "flower": "花钟形下垂，橙红至粉红色",
+  "fruit": "蓇葖果",
+  "confusables": "月兔耳（有绒毛）；大叶落地生根",
+  "caution": "全株有毒，勿误食",
+  "danger": "有毒",
+  "phase": "P26",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:274335-1",
+   "https://plants.ces.ncsu.edu/plants/kalanchoe/"
+  ],
+  "notes": "毒性依据 NC State 对伽蓝菜属的整体评价（中），非本种专门记录。"
  }
 ]
