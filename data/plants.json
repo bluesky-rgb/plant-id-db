@@ -33946,5 +33946,1006 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:328087-1"
   ],
   "notes": ""
+ },
+ {
+  "id": "P1363",
+  "name_zh": "木槿",
+  "name_sci": "Hibiscus syriacus",
+  "family": "锦葵科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部，台湾",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "枝直立；叶菱状卵形，常3浅裂，有不整齐齿；夏秋开大花，单生叶腋，花色白、粉、紫或蓝紫，常有深色花心",
+  "leaf": "单叶互生，菱状卵形，3浅裂，基部楔形",
+  "flower": "花单生叶腋，钟状，花瓣5，雄蕊合生成柱",
+  "fruit": "蒴果，卵圆形，密被毛",
+  "confusables": "木芙蓉（库中P070，叶大掌状、花色一日内变化）；黄槿（库中本阶段，叶圆心形、花黄）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:560890-1",
+   "https://plants.ces.ncsu.edu/plants/hibiscus-syriacus/"
+  ],
+  "notes": "NC State 将其标为对猫、狗、马无毒，并指出在弗吉尼亚和肯塔基等州有入侵报告。"
+ },
+ {
+  "id": "P1364",
+  "name_zh": "黄槿",
+  "name_sci": "Hibiscus tiliaceus",
+  "family": "锦葵科",
+  "continents": [
+   "亚洲",
+   "非洲",
+   "大洋洲",
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带和亚热带（多生于海岸）",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶革质，近圆心形，背面灰白有星状毛；花大，钟形，黄色带暗红心",
+  "leaf": "单叶互生，近圆形至宽心形，全缘或有细齿",
+  "flower": "花单生或数朵成总状，花冠钟形，黄色，中心暗紫红",
+  "fruit": "蒴果，卵形，有毛",
+  "confusables": "桐棉（库中P673，叶心形较尖、花心紫色、果不开裂）；木槿（库中本阶段，落叶、叶3裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30143354-2"
+  ],
+  "notes": "POWO 把 Talipariti tiliaceum 处理为本种异名。POWO 的锦葵科页面称其广泛分布于热带海岸。"
+ },
+ {
+  "id": "P1365",
+  "name_zh": "吊灯扶桑（裂瓣朱槿）",
+  "name_sci": "Hibiscus schizopetalus",
+  "family": "锦葵科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "肯尼亚东南部至坦桑尼亚东部",
+  "life_form": "常绿灌木",
+  "key_features": "枝细长下垂；叶椭圆形，有齿；花梗细长，花下垂如灯笼，花瓣红色，深细裂并反卷，雄蕊柱长伸出",
+  "leaf": "单叶互生，椭圆形至长卵形，有粗齿",
+  "flower": "花单生叶腋，下垂，花瓣深裂反卷，红色",
+  "fruit": "长圆柱形蒴果",
+  "confusables": "木槿（库中本阶段，花直立、花瓣不裂）；垂花悬铃花（库中本阶段，花瓣不展开）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:560792-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1366",
+  "name_zh": "野西瓜苗",
+  "name_sci": "Hibiscus trionum",
+  "family": "锦葵科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲中东部和东部至地中海和西喜马拉雅",
+  "life_form": "一年生草本",
+  "key_features": "茎有毛；叶3–5深裂，似西瓜叶；花淡黄色，中心紫黑；花萼膨大如灯笼，有紫色脉",
+  "leaf": "单叶互生，掌状3–5深裂",
+  "flower": "花单生叶腋，花瓣淡黄，基部紫黑",
+  "fruit": "蒴果，包于膨大花萼内",
+  "confusables": "苘麻（库中本阶段，叶心形不裂、花橙黄）；圆叶锦葵（库中本阶段，叶圆不深裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:122028-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1367",
+  "name_zh": "秋葵（咖啡黄葵）",
+  "name_sci": "Abelmoschus esculentus",
+  "family": "锦葵科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度北部至中西部",
+  "life_form": "一年生草本",
+  "key_features": "茎粗壮，有毛；叶掌状5–7裂；花大，黄色，中心暗红；嫩果长角状，有棱，切面呈星形，有黏液",
+  "leaf": "单叶互生，掌状5–7裂，有毛",
+  "flower": "花单生叶腋，黄色，中心紫红",
+  "fruit": "长角状蒴果，5棱，内有许多种子",
+  "confusables": "黄蜀葵（库中本阶段，叶裂片更窄、果不食用）；陆地棉（库中P401，果为棉铃）",
+  "caution": "果荚毛可刺激皮肤，采收时宜戴手套",
+  "danger": "注意",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:558006-1",
+   "https://plants.ces.ncsu.edu/plants/abelmoschus-esculentus/"
+  ],
+  "notes": "NC State 称其豆荚上的毛可刺激皮肤，处理时宜戴手套，毛易洗去；果、花和叶可食。未给毒性等级，故标为注意。"
+ },
+ {
+  "id": "P1368",
+  "name_zh": "黄蜀葵",
+  "name_sci": "Abelmoschus manihot",
+  "family": "锦葵科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "亚洲热带和亚热带至澳大利亚东北部",
+  "life_form": "一年生或多年生草本至亚灌木",
+  "key_features": "叶掌状5–9深裂，裂片狭长；花大，淡黄色，中心紫红，仅开一日",
+  "leaf": "单叶互生，掌状深裂，裂片披针形",
+  "flower": "花单生枝端叶腋，淡黄，中心暗紫",
+  "fruit": "卵状长圆形蒴果，有硬毛",
+  "confusables": "秋葵（库中本阶段，果可食、叶裂较浅）；黄葵（库中本阶段，种子有麝香味）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:558020-1",
+   "https://plants.ces.ncsu.edu/plants/abelmoschus-manihot/"
+  ],
+  "notes": "NC State 称其黄色大花只开一天，叶可食，但种荚不可食用。"
+ },
+ {
+  "id": "P1369",
+  "name_zh": "黄葵（麝香秋葵）",
+  "name_sci": "Abelmoschus moschatus",
+  "family": "锦葵科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "亚洲热带和亚热带",
+  "life_form": "一年生或二年生草本",
+  "key_features": "全株有粗毛；叶掌状3–5裂；花黄色，中心暗紫；种子肾形，有麝香气味",
+  "leaf": "单叶互生，掌状3–5裂",
+  "flower": "花单生叶腋，黄色，中心紫",
+  "fruit": "蒴果，长圆形，有毛",
+  "confusables": "黄蜀葵（库中本阶段，叶裂片更多更窄）；秋葵（库中本阶段，果长角状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:558023-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1370",
+  "name_zh": "蜀葵",
+  "name_sci": "Alcea rosea",
+  "family": "锦葵科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "作为栽培种起源于土耳其",
+  "life_form": "二年生或短命多年生草本",
+  "key_features": "茎直立高大，可达2米以上；叶近圆心形，有浅裂；大花沿茎上部排成长穗，红、粉、白、黄、紫等色",
+  "leaf": "单叶互生，近圆心形，5–7浅裂，粗糙有毛",
+  "flower": "花腋生，沿茎排成总状花序，花大，单瓣或重瓣",
+  "fruit": "扁圆形分果，分果爿多数",
+  "confusables": "药蜀葵（库中本阶段，花小而淡粉、全株密被绒毛）；树锦葵（库中本阶段，花较小、亚灌木）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:558713-1",
+   "https://plants.ces.ncsu.edu/plants/alcea-rosea/"
+  ],
+  "notes": "POWO 称其为源自土耳其的栽培种，可能是两种蜀葵属植物的杂交后代。NC State 标为对猫、狗、马无毒，花可作装饰性食材。"
+ },
+ {
+  "id": "P1371",
+  "name_zh": "药蜀葵",
+  "name_sci": "Althaea officinalis",
+  "family": "锦葵科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至西伯利亚中部和巴基斯坦西部，非洲西北部",
+  "life_form": "多年生草本",
+  "key_features": "全株密被柔软绒毛，灰绿；叶卵形，3浅裂；花淡粉或白色，簇生叶腋",
+  "leaf": "单叶互生，卵形至心形，3–5浅裂，两面有绒毛",
+  "flower": "花簇生叶腋，淡粉至白色",
+  "fruit": "扁圆形分果",
+  "confusables": "蜀葵（库中本阶段，植株更高、花大色艳）；麝香锦葵（库中本阶段，叶深裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:558872-1",
+   "https://plants.ces.ncsu.edu/plants/malva-neglecta/"
+  ],
+  "notes": "NC State 在圆叶锦葵页面提到，本种是棉花糖（marshmallow）最初的原料来源。"
+ },
+ {
+  "id": "P1372",
+  "name_zh": "欧锦葵（林锦葵）",
+  "name_sci": "Malva sylvestris",
+  "family": "锦葵科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚，欧洲至中亚和西喜马拉雅",
+  "life_form": "二年生或多年生草本",
+  "key_features": "茎直立或斜升；叶圆心形，5–7浅裂；花紫红色，花瓣有深色纵纹，先端凹缺",
+  "leaf": "单叶互生，圆心形，掌状浅裂，有长柄",
+  "flower": "花数朵簇生叶腋，紫红，有深紫脉纹",
+  "fruit": "扁圆形分果，分果爿背面有网纹",
+  "confusables": "圆叶锦葵（库中本阶段，匍匐、花小淡粉）；野葵（库中本阶段，花小、簇生更密）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:561932-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1373",
+  "name_zh": "圆叶锦葵",
+  "name_sci": "Malva neglecta",
+  "family": "锦葵科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "加那利群岛、摩洛哥，欧洲至中亚和西喜马拉雅",
+  "life_form": "一年生或多年生草本",
+  "key_features": "茎多分枝，常匍匐；叶圆肾形，边缘有浅裂和钝齿；花小，白至淡粉色",
+  "leaf": "单叶互生，圆肾形，有长柄",
+  "flower": "花数朵簇生叶腋，白至淡粉",
+  "fruit": "扁圆形分果，形似小饼",
+  "confusables": "欧活血丹（库中本阶段，唇形花、四棱茎）；欧锦葵（库中本阶段，花大紫红）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:561795-1",
+   "https://plants.ces.ncsu.edu/plants/malva-neglecta/"
+  ],
+  "notes": "NC State 称其常被误认为欧活血丹，也易与卡罗来纳老鹳草混淆，后者叶裂更深；在部分州被视为入侵杂草。"
+ },
+ {
+  "id": "P1374",
+  "name_zh": "麝香锦葵",
+  "name_sci": "Malva moschata",
+  "family": "锦葵科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至土耳其西部",
+  "life_form": "多年生草本",
+  "key_features": "茎生叶掌状深裂，裂片又细裂；花大，粉红或白色，单生或簇生于茎顶",
+  "leaf": "基生叶肾形浅裂，茎生叶掌状5–7深裂",
+  "flower": "花单生叶腋或簇生茎顶，粉红至白",
+  "fruit": "扁圆形分果，有毛",
+  "confusables": "欧锦葵（库中本阶段，叶浅裂、花有深纹）；药蜀葵（库中本阶段，全株绒毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:561790-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1375",
+  "name_zh": "野葵（冬葵）",
+  "name_sci": "Malva verticillata",
+  "family": "锦葵科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "东北热带非洲至亚洲温带和缅甸北部",
+  "life_form": "一年生或多年生草本",
+  "key_features": "茎直立；叶肾形或圆形，5–7浅裂；花小，淡紫或白色，密集簇生叶腋",
+  "leaf": "单叶互生，肾圆形，掌状浅裂",
+  "flower": "花数朵至十余朵簇生叶腋，近无梗",
+  "fruit": "扁圆形分果",
+  "confusables": "圆叶锦葵（库中本阶段，匍匐、花梗长）；欧锦葵（库中本阶段，花大紫红）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:561971-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1376",
+  "name_zh": "树锦葵（花葵）",
+  "name_sci": "Malva arborea",
+  "family": "锦葵科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲西北部至地中海",
+  "life_form": "二年生草本或亚灌木",
+  "key_features": "茎粗壮，基部木质，高可达2–3米；叶大，圆形，浅裂，被柔毛；花紫粉色，中心深紫",
+  "leaf": "单叶互生，圆形，5–7浅裂，有绒毛",
+  "flower": "花2–7朵簇生叶腋，紫粉色，基部深紫",
+  "fruit": "扁圆形分果",
+  "confusables": "蜀葵（库中本阶段，花更大、穗状排列）；欧锦葵（库中本阶段，草本、较矮）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:561541-1"
+  ],
+  "notes": "旧名 Lavatera arborea，POWO 已并入锦葵属。"
+ },
+ {
+  "id": "P1377",
+  "name_zh": "苘麻",
+  "name_sci": "Abutilon theophrasti",
+  "family": "锦葵科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中亚至中国",
+  "life_form": "一年生草本",
+  "key_features": "全株密被柔毛；叶大，圆心形，先端尖；花橙黄色；果由十余个分果爿组成",
+  "leaf": "单叶互生，圆心形，有柔毛",
+  "flower": "花单生叶腋，橙黄色",
+  "fruit": "半球形分果，分果爿顶端有长芒",
+  "confusables": "野西瓜苗（库中本阶段，叶深裂、花萼膨大）；圆叶锦葵（库中本阶段，匍匐、花淡粉）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1044174-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1378",
+  "name_zh": "垂花悬铃花",
+  "name_sci": "Malvaviscus arboreus",
+  "family": "锦葵科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至特立尼达和秘鲁，美国得克萨斯",
+  "life_form": "常绿灌木",
+  "key_features": "叶卵状心形；花红色，下垂，花瓣旋卷始终不完全展开，雄蕊柱长伸出",
+  "leaf": "单叶互生，卵形至心形，有齿",
+  "flower": "花单生叶腋，下垂，花瓣旋卷闭合，红色",
+  "fruit": "浆果状分果，熟时红色",
+  "confusables": "吊灯扶桑（库中本阶段，花瓣深裂反卷）；木槿（库中本阶段，花开展）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30041958-2",
+   "https://plants.ces.ncsu.edu/plants/malvaviscus-arboreus-var-drummondii/"
+  ],
+  "notes": "NC State 的变种 drummondii 页面称其花瓣旋卷、永不展开，雄蕊伸出，吸引蝴蝶和蜂鸟。"
+ },
+ {
+  "id": "P1379",
+  "name_zh": "白背黄花稔",
+  "name_sci": "Sida rhombifolia",
+  "family": "锦葵科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "旧世界热带和亚热带",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "茎枝有星状毛；叶菱形至长圆状披针形，背面灰白；花小，黄色，单生叶腋",
+  "leaf": "单叶互生，菱形，边缘有齿，背面灰白",
+  "flower": "花单生叶腋，黄色，花梗中部有节",
+  "fruit": "分果，分果爿8–10，顶端有短芒",
+  "confusables": "地桃花（库中本阶段，花粉红、果有钩刺）；苘麻（库中本阶段，叶大心形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:235798-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1380",
+  "name_zh": "海岛棉",
+  "name_sci": "Gossypium barbadense",
+  "family": "锦葵科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "哥伦比亚至秘鲁",
+  "life_form": "灌木，栽培时多作一年生",
+  "key_features": "叶掌状3–5深裂；花大，黄色，基部有紫斑；棉铃长卵形，种子上的纤维长",
+  "leaf": "单叶互生，掌状3–5深裂",
+  "flower": "花单生叶腋，花冠黄色，基部紫斑，苞片大而有齿",
+  "fruit": "蒴果（棉铃），长卵形，3–4室",
+  "confusables": "陆地棉（库中P401，叶浅裂、纤维较短）；草棉（库中本阶段，植株矮、铃小）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:559677-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1381",
+  "name_zh": "草棉（非洲棉）",
+  "name_sci": "Gossypium herbaceum",
+  "family": "锦葵科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "非洲南部热带和南部，叙利亚至阿富汗",
+  "life_form": "一年生草本至亚灌木",
+  "key_features": "植株较矮；叶掌状5裂，裂片宽；花黄色，基部紫斑；棉铃小而圆",
+  "leaf": "单叶互生，掌状浅裂",
+  "flower": "花单生，黄色，基部紫",
+  "fruit": "小圆形蒴果，3–4室",
+  "confusables": "树棉（库中本阶段，叶裂片窄、产印度）；海岛棉（库中本阶段，铃长）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:559730-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1382",
+  "name_zh": "树棉（亚洲棉）",
+  "name_sci": "Gossypium arboreum",
+  "family": "锦葵科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度，斯里兰卡",
+  "life_form": "灌木或小乔木",
+  "key_features": "叶掌状5–7深裂，裂片窄；花黄色或紫红色，基部紫斑；棉铃下垂，较小",
+  "leaf": "单叶互生，掌状深裂，裂片披针形",
+  "flower": "花单生，花冠黄或紫红",
+  "fruit": "小蒴果，下垂",
+  "confusables": "草棉（库中本阶段，叶裂片宽）；陆地棉（库中P401，铃大直立）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:559664-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1383",
+  "name_zh": "阔叶椴",
+  "name_sci": "Tilia platyphyllos",
+  "family": "锦葵科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至伊朗北部",
+  "life_form": "落叶大乔木",
+  "key_features": "树高可达35米；叶大，心形，背面有毛；花黄白色，芳香，3–6朵生于带舌状苞片的花序上；坚果有明显棱",
+  "leaf": "单叶互生，宽心形，边缘有锯齿，背面有毛",
+  "flower": "聚伞花序，花序梗与舌状苞片合生，花黄白",
+  "fruit": "球形小坚果，有3–5条棱，被毛",
+  "confusables": "心叶椴（库中P199，叶小、叶背脉腋有锈色毛簇）；银毛椴（库中本阶段，叶背银白）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:332109-2",
+   "https://plants.ces.ncsu.edu/plants/tilia-platyphyllos/"
+  ],
+  "notes": "Kew 物种简介称其可高达35米，是广泛栽培的欧洲椴（Tilia × europaea）的亲本之一，花芳香，吸引蜜蜂。"
+ },
+ {
+  "id": "P1384",
+  "name_zh": "银毛椴（银椴）",
+  "name_sci": "Tilia tomentosa",
+  "family": "锦葵科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲中东部和东南部至土耳其",
+  "life_form": "落叶乔木",
+  "key_features": "叶心形，基部歪斜，叶背密被银白色星状毛；花乳白，芳香",
+  "leaf": "单叶互生，心形，基部偏斜，背面银白",
+  "flower": "聚伞花序，7–10朵，带苞片，乳白色",
+  "fruit": "灰褐色小坚果，被毛",
+  "confusables": "阔叶椴（库中本阶段，叶背绿色有毛）；美洲椴（库中P606，叶大、背面绿）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:835608-1",
+   "https://plants.ces.ncsu.edu/plants/tilia-tomentosa/"
+  ],
+  "notes": "NC State 称其据报道较少受日本丽金龟危害。"
+ },
+ {
+  "id": "P1385",
+  "name_zh": "华东椴",
+  "name_sci": "Tilia japonica",
+  "family": "锦葵科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东部，日本",
+  "life_form": "落叶乔木",
+  "key_features": "叶较小，宽卵形至心形，有细锯齿，背面脉腋有毛簇；花小，淡黄白，芳香",
+  "leaf": "单叶互生，宽卵形，基部心形，边缘有细齿",
+  "flower": "聚伞花序，带舌状苞片，花淡黄白",
+  "fruit": "球形小坚果",
+  "confusables": "紫椴（库中本阶段，叶有粗齿、产东北）；心叶椴（库中P199，产欧洲）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:835380-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1386",
+  "name_zh": "椴树（椴）",
+  "name_sci": "Tilia tuan",
+  "family": "锦葵科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南",
+  "life_form": "落叶乔木",
+  "key_features": "叶卵圆形，先端渐尖，背面有灰色星状毛，边缘上部有疏齿；花多朵成大花序",
+  "leaf": "单叶互生，卵圆形，基部偏斜",
+  "flower": "聚伞花序较大，带长舌状苞片",
+  "fruit": "球形坚果，有小突起",
+  "confusables": "华东椴（库中本阶段，叶小、有细齿）；紫椴（库中本阶段，叶有粗齿、产北方）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:835616-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1387",
+  "name_zh": "紫椴",
+  "name_sci": "Tilia amurensis",
+  "family": "锦葵科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至朝鲜半岛",
+  "life_form": "落叶乔木",
+  "key_features": "叶宽卵形至卵圆形，边缘有粗锯齿，先端常有尾尖；花淡黄白，3–20朵成花序",
+  "leaf": "单叶互生，宽卵形，边缘有粗齿",
+  "flower": "聚伞花序，带舌状苞片，花淡黄",
+  "fruit": "卵球形小坚果，被毛",
+  "confusables": "华东椴（库中本阶段，产华东、叶齿细）；心叶椴（库中P199，产欧洲）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:20006416-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1388",
+  "name_zh": "长蒴黄麻（菜用黄麻）",
+  "name_sci": "Corchorus olitorius",
+  "family": "锦葵科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "旧世界热带和亚热带",
+  "life_form": "一年生草本",
+  "key_features": "茎直立，常带红；叶卵状披针形，有锯齿，基部两齿延成细尾；花小，黄色；蒴果长圆柱形，有纵棱",
+  "leaf": "单叶互生，卵状披针形，边缘有锯齿",
+  "flower": "花1–3朵腋生，黄色",
+  "fruit": "长圆柱形蒴果，有10条纵棱",
+  "confusables": "黄麻（库中本阶段，蒴果球形有皱纹）；白背黄花稔（库中本阶段，叶菱形、分果）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:320796-2"
+  ],
+  "notes": "POWO 的黄麻属页面（引开曼群岛植物志）称本种与黄麻是黄麻纤维的两种亚洲来源。"
+ },
+ {
+  "id": "P1389",
+  "name_zh": "黄麻",
+  "name_sci": "Corchorus capsularis",
+  "family": "锦葵科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中国中部和南部",
+  "life_form": "一年生草本",
+  "key_features": "茎直立，高可达2–3米；叶卵状披针形，有锯齿，基部两齿延成细尾；花小，黄色；蒴果球形，表面有皱纹和小突起",
+  "leaf": "单叶互生，卵状披针形",
+  "flower": "花腋生，黄色，小",
+  "fruit": "球形蒴果，有纵沟和瘤状突起",
+  "confusables": "长蒴黄麻（库中本阶段，果长圆柱形）；苘麻（库中本阶段，叶心形、全株有毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:833552-1"
+  ],
+  "notes": "POWO 的黄麻属页面称本种与长蒴黄麻是黄麻纤维的两种亚洲来源。"
+ },
+ {
+  "id": "P1390",
+  "name_zh": "白杨叶酒瓶树",
+  "name_sci": "Brachychiton populneus",
+  "family": "锦葵科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰东南部至维多利亚东部",
+  "life_form": "常绿乔木",
+  "key_features": "树干基部常膨大；叶形多变，似杨叶，卵形或3–5裂，有光泽；花钟状，乳白至淡绿，内有红紫斑点",
+  "leaf": "单叶互生，卵形至3–5裂，革质有光泽",
+  "flower": "腋生圆锥花序，花钟状，无花瓣，花萼乳白带斑点",
+  "fruit": "木质蓇葖果，船形，内有毛和种子",
+  "confusables": "槭叶酒瓶树（库中本阶段，花鲜红）；美丽异木棉（库中P282，树干有刺）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:822268-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1391",
+  "name_zh": "槭叶酒瓶树（澳洲火焰木）",
+  "name_sci": "Brachychiton acerifolius",
+  "family": "锦葵科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部",
+  "life_form": "落叶或半常绿乔木",
+  "key_features": "叶大，掌状5–7深裂，似槭叶；开花时常落叶，满树鲜红色钟状花",
+  "leaf": "单叶互生，掌状深裂，有光泽",
+  "flower": "腋生圆锥花序，花钟状，鲜红色（花萼）",
+  "fruit": "木质蓇葖果，黑褐色，船形",
+  "confusables": "白杨叶酒瓶树（库中本阶段，花乳白）；凤凰木（豆科，二回羽状复叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:822254-1"
+  ],
+  "notes": "POWO 列出的英文俗名有 Illawarra flame tree（伊拉瓦拉火焰树）。"
+ },
+ {
+  "id": "P1392",
+  "name_zh": "香苹婆（掌叶苹婆）",
+  "name_sci": "Sterculia foetida",
+  "family": "锦葵科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至马来西亚西部和中部",
+  "life_form": "落叶乔木",
+  "key_features": "树干高直；叶为掌状复叶，小叶7–9枚；花暗红至橙色，有强烈臭味；蓇葖果大，木质，红色，开裂露出黑色种子",
+  "leaf": "掌状复叶，小叶7–9，椭圆状披针形",
+  "flower": "圆锥花序，无花瓣，花萼暗红至橙",
+  "fruit": "木质蓇葖果，红色，成星状排列",
+  "confusables": "苹婆（库中本阶段，单叶、花无臭味）；瓜栗（库中P362，花大、雄蕊多）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:825227-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1393",
+  "name_zh": "苹婆（凤眼果）",
+  "name_sci": "Sterculia monosperma",
+  "family": "锦葵科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至马来半岛，台湾",
+  "life_form": "常绿乔木",
+  "key_features": "叶椭圆形，全缘，有光泽；花小，花萼淡红色，钟状；蓇葖果鲜红色，开裂后露出黑褐色种子",
+  "leaf": "单叶互生，椭圆形至长圆形，全缘",
+  "flower": "圆锥花序，下垂，花萼钟状，淡红",
+  "fruit": "蓇葖果，鲜红色，木质，常1–5个",
+  "confusables": "香苹婆（库中本阶段，掌状复叶、花臭）；梧桐（库中P056，叶掌状裂、果叶状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:825353-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1394",
+  "name_zh": "银叶树",
+  "name_sci": "Heritiera littoralis",
+  "family": "锦葵科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "肯尼亚东南部至莫桑比克和西太平洋",
+  "life_form": "常绿乔木",
+  "key_features": "红树林和海岸湿地树种，常有板根；叶革质，长椭圆形，背面银白色鳞片；果木质，有龙骨状突起",
+  "leaf": "单叶互生，革质，背面密被银白鳞片",
+  "flower": "圆锥花序，花小，无花瓣，花萼钟状",
+  "fruit": "木质坚果，近球形，有龙骨",
+  "confusables": "黄槿（库中本阶段，叶心形、花大黄色）；桐棉（库中P673，叶心形、花有紫心）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:823569-1"
+  ],
+  "notes": "POWO 引《新几内亚树木志》称本属主要见于沿海和低地森林，本种是常见且分布广的红树林及海岸沼泽树种。"
+ },
+ {
+  "id": "P1395",
+  "name_zh": "紫罂粟葵",
+  "name_sci": "Callirhoe involucrata",
+  "family": "锦葵科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中西部和中部至墨西哥东北部",
+  "life_form": "多年生草本",
+  "key_features": "茎匍匐或斜升；叶掌状深裂；花大，杯状，洋红色，中心白色，单生",
+  "leaf": "单叶互生，掌状5–7深裂",
+  "flower": "花单生叶腋，杯状，洋红，花瓣先端截形有细齿",
+  "fruit": "扁圆形分果",
+  "confusables": "麝香锦葵（库中本阶段，花粉白、直立）；野西瓜苗（库中本阶段，花淡黄紫心）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:559229-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1396",
+  "name_zh": "沙漠球葵",
+  "name_sci": "Sphaeralcea ambigua",
+  "family": "锦葵科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国西南部至墨西哥西北部",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "全株灰绿，密被星状毛；叶小，3浅裂；花杯状，杏橙色，多朵沿枝排列",
+  "leaf": "单叶互生，宽卵形，3浅裂，灰绿有毛",
+  "flower": "总状或圆锥花序，花杯状，杏橙色",
+  "fruit": "分果，分果爿多数",
+  "confusables": "紫罂粟葵（库中本阶段，花洋红、匍匐）；苘麻（库中本阶段，叶大、一年生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:241593-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1397",
+  "name_zh": "地桃花（肖梵天花）",
+  "name_sci": "Urena lobata",
+  "family": "锦葵科",
+  "continents": [
+   "亚洲",
+   "非洲",
+   "大洋洲",
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带和亚热带",
+  "life_form": "亚灌木或灌木",
+  "key_features": "全株有星状毛；下部叶近圆形，上部叶较窄，常浅裂；花淡红色，单生叶腋；果扁球形，有钩刺",
+  "leaf": "单叶互生，近圆形至长圆形，浅裂，背面有毛",
+  "flower": "花单生或数朵簇生叶腋，淡红",
+  "fruit": "扁球形分果，分果爿有钩状刺",
+  "confusables": "白背黄花稔（库中本阶段，花黄、果无钩刺）；苘麻（库中本阶段，花橙黄）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:564786-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1398",
+  "name_zh": "大花可可（古朴阿苏）",
+  "name_sci": "Theobroma grandiflorum",
+  "family": "锦葵科",
+  "continents": [
+   "南美洲",
+   "北美洲"
+  ],
+  "distribution": "委内瑞拉南部至玻利维亚北部，洪都拉斯",
+  "life_form": "常绿乔木",
+  "key_features": "叶大，长椭圆形，背面有锈色毛；花深红色，生于枝上；果大，椭圆形，褐色，果皮硬，果肉白色多汁",
+  "leaf": "单叶互生，长椭圆形，背面密被毛",
+  "flower": "花数朵生于小枝，深红色",
+  "fruit": "大型浆果状核果，椭圆形，褐色，果肉白色",
+  "confusables": "可可（库中P259，花果生于树干、果有纵棱）；可乐果（库中P562，果为蓇葖果）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:825580-1"
+  ],
+  "notes": "POWO 记载其可食用和药用。"
+ },
+ {
+  "id": "P1399",
+  "name_zh": "尖叶可乐果",
+  "name_sci": "Cola acuminata",
+  "family": "锦葵科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "多哥至安哥拉北部",
+  "life_form": "常绿乔木",
+  "key_features": "叶椭圆形，先端尾尖；花淡黄白带红纹，簇生于老枝；蓇葖果星状排列，种子红色或白色",
+  "leaf": "单叶互生，椭圆形至倒卵形，先端渐尖",
+  "flower": "花簇生老枝，花萼淡黄白，有红紫条纹",
+  "fruit": "木质蓇葖果，星状排列，内有数粒大种子",
+  "confusables": "可乐果（库中P562，种子子叶2枚、产西非西部）；香苹婆（库中本阶段，掌状复叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:822645-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1400",
+  "name_zh": "鹧鸪麻",
+  "name_sci": "Kleinhovia hospita",
+  "family": "锦葵科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "亚洲热带和亚热带至太平洋",
+  "life_form": "常绿乔木",
+  "key_features": "叶宽卵状心形，有长柄；花小，粉红色，排成大型顶生圆锥花序；蒴果膨大呈梨形，有5棱，薄如纸",
+  "leaf": "单叶互生，宽卵状心形，全缘，掌状脉",
+  "flower": "顶生圆锥花序，花小，粉红色",
+  "fruit": "膨大的梨形蒴果，5棱，膜质",
+  "confusables": "黄槿（库中本阶段，花大黄色）；梧桐（库中P056，叶掌状裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:824074-1"
+  ],
+  "notes": "本属仅此一种。"
+ },
+ {
+  "id": "P1401",
+  "name_zh": "火索麻",
+  "name_sci": "Helicteres isora",
+  "family": "锦葵科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国云南南部至亚洲热带",
+  "life_form": "灌木或小乔木",
+  "key_features": "叶宽卵形，有齿，被星状毛；花橙红色；蒴果由5个心皮螺旋扭转",
+  "leaf": "单叶互生，宽卵形至心形，有星状毛",
+  "flower": "花数朵簇生叶腋，橙红至砖红，两侧对称",
+  "fruit": "螺旋扭曲的圆柱形蒴果",
+  "confusables": "地桃花（库中本阶段，花淡红、果有钩刺）；黄麻（库中本阶段，草本、花小黄）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:321222-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1402",
+  "name_zh": "光瓜栗（光叶马拉巴栗）",
+  "name_sci": "Pachira glabra",
+  "family": "锦葵科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东南部和南部",
+  "life_form": "常绿乔木",
+  "key_features": "树干基部常膨大，绿色；掌状复叶，小叶5–9；花大，花瓣白至淡黄，细长，反卷，雄蕊多数如刷",
+  "leaf": "掌状复叶，小叶5–9，全缘无毛",
+  "flower": "花单生叶腋，花瓣狭长反卷，白色，雄蕊多数",
+  "fruit": "木质蒴果，卵形",
+  "confusables": "瓜栗（库中P362，花瓣更长、雄蕊红色）；美丽异木棉（库中P282，树干有刺）",
+  "caution": "种子或有潜在毒性，勿生食",
+  "danger": "注意",
+  "phase": "P35",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:562664-1",
+   "https://plants.ces.ncsu.edu/plants/pachira-aquatica/"
+  ],
+  "notes": "POWO 记载其可食用和药用。毒性评级借自同属瓜栗：NC State 评为低毒，称有资料指出种子可能含环丙烯类脂肪酸而有潜在毒性；无本种专页。"
  }
 ]
