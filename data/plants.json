@@ -31926,5 +31926,1028 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:723452-1"
   ],
   "notes": "旧名 Mespilus germanica，POWO 现归入 Crataegus。"
+ },
+ {
+  "id": "P1283",
+  "name_zh": "一串红",
+  "name_sci": "Salvia splendens",
+  "family": "唇形科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（里约热内卢）",
+  "life_form": "多年生草本，常作一年生栽培",
+  "key_features": "茎四棱；叶对生，卵形，有锯齿；花萼和花冠均鲜红色，花冠长筒状二唇形，花萼宿存",
+  "leaf": "单叶对生，卵形至三角状卵形，边缘有锯齿",
+  "flower": "顶生轮伞总状花序，每轮2–6朵；花萼二唇形，与花冠同色",
+  "fruit": "4枚小坚果，藏于宿存花萼内",
+  "confusables": "朱唇（库中本阶段，花萼绿色或带紫、仅花冠红）；蓝花鼠尾草（库中本阶段，花蓝紫）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60466516-2",
+   "https://plants.ces.ncsu.edu/plants/salvia-splendens/"
+  ],
+  "notes": "NC State 称其在北卡罗来纳作一年生栽培，花色除红色外还有粉、紫、白等栽培品种。"
+ },
+ {
+  "id": "P1284",
+  "name_zh": "蓝花鼠尾草（粉萼鼠尾草）",
+  "name_sci": "Salvia farinacea",
+  "family": "唇形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中南部至墨西哥东北部",
+  "life_form": "多年生草本，常作一年生栽培",
+  "key_features": "丛生直立；叶狭披针形，灰绿；花序细长，花萼和花序轴被白色粉状毛，花冠蓝紫色",
+  "leaf": "单叶对生，狭披针形至卵状披针形",
+  "flower": "细长顶生穗状轮伞花序，花冠蓝紫或白色",
+  "fruit": "小坚果",
+  "confusables": "一串红（库中本阶段，花萼鲜红）；狭叶薰衣草（库中P027，叶线形、全株有薰衣草香）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:456204-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1285",
+  "name_zh": "香紫苏（南欧丹参）",
+  "name_sci": "Salvia sclarea",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "地中海至中亚和西喜马拉雅",
+  "life_form": "二年生或短命多年生草本",
+  "key_features": "基部有大型莲座叶，叶皱、灰绿、有浓香；花茎高，苞片大而显著，粉、淡紫或白色",
+  "leaf": "基生叶大，宽卵形，表面皱缩有毛",
+  "flower": "长圆锥状花序，苞片宽大带粉紫色，花冠淡紫至白色",
+  "fruit": "小坚果",
+  "confusables": "药用鼠尾草（库中P407，叶较小、苞片不显著）；林荫鼠尾草（库中P569，花序紧密深紫、无大苞片）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:457210-1",
+   "https://plants.ces.ncsu.edu/plants/salvia-sclarea/"
+  ],
+  "notes": "NC State 称其以香料用途著称，旧名 Salvia turkestanica 已并入本种。"
+ },
+ {
+  "id": "P1286",
+  "name_zh": "墨西哥鼠尾草（紫绒鼠尾草）",
+  "name_sci": "Salvia leucantha",
+  "family": "唇形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至中美洲",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "茎和叶背密被白色绒毛；叶狭披针形；花萼紫色天鹅绒状，花冠白色或紫色伸出",
+  "leaf": "单叶对生，狭披针形，表面有皱纹",
+  "flower": "长穗状轮伞花序，花萼紫色密被绒毛",
+  "fruit": "小坚果",
+  "confusables": "蓝花鼠尾草（库中本阶段，花萼不呈绒毛状、植株较矮）；一串红（库中本阶段，花红）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:226705-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1287",
+  "name_zh": "芡欧鼠尾草（奇亚）",
+  "name_sci": "Salvia hispanica",
+  "family": "唇形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至危地马拉",
+  "life_form": "一年生草本",
+  "key_features": "茎四棱；叶卵形，有锯齿；花小，蓝紫或白色，排成顶生穗状花序；种子小，灰黑带斑纹，吸水后外有胶质",
+  "leaf": "单叶对生，卵形至卵状披针形",
+  "flower": "顶生穗状轮伞花序，花冠蓝紫",
+  "fruit": "小坚果（即“奇亚籽”），椭圆形，灰褐有斑",
+  "confusables": "紫苏（库中P413，叶宽大常带紫色、有特殊香气）；罗勒（库中P403，叶光滑有罗勒香）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:456385-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1288",
+  "name_zh": "草原鼠尾草",
+  "name_sci": "Salvia pratensis",
+  "family": "唇形科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲",
+  "life_form": "多年生草本",
+  "key_features": "基生叶莲座状，长卵形，叶面皱；花茎少叶，花冠大，蓝紫色，上唇弯镰状",
+  "leaf": "基生叶长卵形，有不整齐圆齿，叶面皱缩",
+  "flower": "疏松总状轮伞花序，花冠蓝紫，上唇明显弓曲",
+  "fruit": "小坚果",
+  "confusables": "林荫鼠尾草（库中P569，茎生叶多、花较小而密）；药用鼠尾草（库中P407，灌木状、叶灰白）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:457007-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1289",
+  "name_zh": "朱唇（红花鼠尾草）",
+  "name_sci": "Salvia coccinea",
+  "family": "唇形科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美国东南部至阿根廷北部",
+  "life_form": "一年生或短命多年生草本",
+  "key_features": "茎四棱有毛；叶心状卵形，有锯齿；花冠鲜红色，下唇较大，花萼绿色或带紫",
+  "leaf": "单叶对生，心状卵形至三角状卵形",
+  "flower": "疏松总状轮伞花序，花冠红色（栽培品种有粉、白）",
+  "fruit": "小坚果",
+  "confusables": "一串红（库中本阶段，花萼也鲜红）；美国薄荷（库中本阶段，花密集成头状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:455978-1",
+   "https://plants.ces.ncsu.edu/plants/salvia-coccinea/",
+   "https://plants.ces.ncsu.edu/plants/salvia-elegans/"
+  ],
+  "notes": "NC State 指出它易自播，常被与菠萝鼠尾草混淆，后者叶有果香。"
+ },
+ {
+  "id": "P1290",
+  "name_zh": "宽叶薰衣草",
+  "name_sci": "Lavandula latifolia",
+  "family": "唇形科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "西班牙至意大利中北部",
+  "life_form": "常绿亚灌木",
+  "key_features": "全株灰绿有香；叶比狭叶薰衣草宽，匙状披针形；花茎常分枝，花淡紫，苞片线形",
+  "leaf": "单叶对生，匙状披针形，灰绿有毛",
+  "flower": "穗状花序，常在花茎上部分枝，花冠淡紫",
+  "fruit": "小坚果",
+  "confusables": "狭叶薰衣草（库中P027，叶窄、花茎不分枝）；西班牙薰衣草（库中P595，花序顶端有紫色大苞片）",
+  "caution": "大量食用可能引起轻度不适",
+  "danger": "注意",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:449051-1",
+   "https://plants.ces.ncsu.edu/plants/lavandula-angustifolia/",
+   "https://plants.ces.ncsu.edu/plants/lavandula-x-intermedia/"
+  ],
+  "notes": "毒性评级借自同属：NC State 把狭叶薰衣草和杂交薰衣草（本种与狭叶薰衣草的杂交种）评为低毒，症状为大量食用后轻度恶心呕吐；无本种专页。"
+ },
+ {
+  "id": "P1291",
+  "name_zh": "齿叶薰衣草（法国薰衣草）",
+  "name_sci": "Lavandula dentata",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "地中海西部，东北热带非洲，约旦和阿拉伯半岛",
+  "life_form": "常绿灌木",
+  "key_features": "叶缘有整齐圆齿，是最易辨识的特征；花序顶端有少数淡紫色苞片",
+  "leaf": "单叶对生，线形至长圆形，边缘有规则圆齿",
+  "flower": "穗状花序，顶端有不明显的淡紫色苞片",
+  "fruit": "小坚果",
+  "confusables": "西班牙薰衣草（库中P595，叶全缘、顶苞片大而显著）；狭叶薰衣草（库中P027，叶全缘）",
+  "caution": "大量食用可能引起轻度不适",
+  "danger": "注意",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:449031-1",
+   "https://plants.ces.ncsu.edu/plants/lavandula-angustifolia/",
+   "https://plants.ces.ncsu.edu/plants/lavandula-x-intermedia/"
+  ],
+  "notes": "Kew 有本种的物种简介。毒性评级借自同属狭叶薰衣草和杂交薰衣草（NC State 低毒），无本种专页。"
+ },
+ {
+  "id": "P1292",
+  "name_zh": "水薄荷",
+  "name_sci": "Mentha aquatica",
+  "family": "唇形科",
+  "continents": [
+   "非洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "非洲，欧洲至西伯利亚中部和西亚",
+  "life_form": "多年生草本，生水边",
+  "key_features": "匍匐根茎；叶卵形，有锯齿和毛；花淡紫，在茎顶聚成头状或短穗状，下方还有数轮",
+  "leaf": "单叶对生，卵形，有柄，边缘有锯齿",
+  "flower": "茎顶球形轮伞花序，花冠淡紫",
+  "fruit": "小坚果",
+  "confusables": "辣薄荷（库中P405，花序较长、穗状）；留兰香（库中P404，叶近无柄、花序细长）",
+  "caution": "大量食用可能引起轻度不适",
+  "danger": "注意",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:450192-1",
+   "https://plants.ces.ncsu.edu/plants/mentha-spicata/",
+   "https://plants.ces.ncsu.edu/plants/mentha-x-piperita/"
+  ],
+  "notes": "POWO 记载辣薄荷是本种与留兰香的杂交种。毒性评级借自同属：NC State 把留兰香和辣薄荷评为低毒，无本种专页。"
+ },
+ {
+  "id": "P1293",
+  "name_zh": "薄荷（东亚薄荷）",
+  "name_sci": "Mentha canadensis",
+  "family": "唇形科",
+  "continents": [
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "西伯利亚中部和东部至中国、日本，北美洲",
+  "life_form": "多年生草本",
+  "key_features": "有根茎；叶长圆状披针形，有锯齿；花小，淡紫或白，轮伞花序腋生，彼此分离",
+  "leaf": "单叶对生，长圆状披针形至卵状披针形",
+  "flower": "腋生轮伞花序，节间分开，花冠淡紫或白",
+  "fruit": "小坚果",
+  "confusables": "留兰香（库中P404，花序顶生成穗）；水薄荷（库中本阶段，花序在茎顶成球）",
+  "caution": "大量食用可能引起轻度不适",
+  "danger": "注意",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:450311-1",
+   "https://plants.ces.ncsu.edu/plants/mentha-spicata/"
+  ],
+  "notes": "国内常用名 Mentha haplocalyx 在 POWO 中归入本种。毒性评级借自同属留兰香（NC State 低毒），无本种专页。"
+ },
+ {
+  "id": "P1294",
+  "name_zh": "普列薄荷（唇萼薄荷）",
+  "name_sci": "Mentha pulegium",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚、欧洲、地中海至伊朗北部和埃塞俄比亚北部",
+  "life_form": "多年生草本",
+  "key_features": "茎常匍匐；叶小，椭圆形，近全缘；花淡紫，多轮紧密腋生，花萼喉部有毛",
+  "leaf": "单叶对生，小而椭圆形，近全缘",
+  "flower": "腋生密集轮伞花序，多轮，花冠淡紫",
+  "fruit": "小坚果",
+  "confusables": "薄荷（库中本阶段，叶较大、有明显锯齿）；铺地百里香（库中本阶段，叶更小、木质）",
+  "caution": "精油含胡薄荷酮，有肝毒性，不可内服精油；孕妇尤需避免",
+  "danger": "有毒",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:451022-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10192026/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11430949/"
+  ],
+  "notes": "PMC 综述把普列薄荷列为有显著风险的草药堕胎剂，主要毒性为胡薄荷酮引起的肝损伤；病例显示摄入约10毫升精油即可出现中至重度肝毒性，更大量可致死。风险主要来自精油。"
+ },
+ {
+  "id": "P1295",
+  "name_zh": "圆叶薄荷（苹果薄荷）",
+  "name_sci": "Mentha suaveolens",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚，欧洲至地中海",
+  "life_form": "多年生草本",
+  "key_features": "全株有毛；叶近圆形或宽椭圆形，无柄，表面皱、背面有白绒毛；花白或淡粉，穗状",
+  "leaf": "单叶对生，宽椭圆形至近圆形，无柄，叶面皱缩",
+  "flower": "顶生穗状花序，花冠白至淡粉",
+  "fruit": "小坚果",
+  "confusables": "留兰香（库中P404，叶较窄、无毛或少毛）；香蜂花（库中P411，叶有柠檬香、有柄）",
+  "caution": "大量食用可能引起轻度不适",
+  "danger": "注意",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:451188-1",
+   "https://plants.ces.ncsu.edu/plants/mentha-spicata/"
+  ],
+  "notes": "毒性评级借自同属留兰香（NC State 低毒），无本种专页。"
+ },
+ {
+  "id": "P1296",
+  "name_zh": "荆芥（猫薄荷）",
+  "name_sci": "Nepeta cataria",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "南欧至日本，摩洛哥西北部",
+  "life_form": "多年生草本",
+  "key_features": "全株灰绿有毛和强烈气味；叶心形，有粗齿；花白色带淡紫斑点，在茎顶密集成穗",
+  "leaf": "单叶对生，心状卵形，边缘有粗锯齿，有柄",
+  "flower": "顶生密集穗状花序，花冠白色有紫斑",
+  "fruit": "小坚果",
+  "confusables": "法森荆芥（花蓝紫、叶小、观赏用）；香蜂花（库中P411，叶有柠檬香、花小在叶腋）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:452333-1",
+   "https://plants.ces.ncsu.edu/plants/nepeta-cataria/"
+  ],
+  "notes": "NC State 称其气味对猫有吸引力，故名猫薄荷；花5–9月开放。"
+ },
+ {
+  "id": "P1297",
+  "name_zh": "藿香",
+  "name_sci": "Agastache rugosa",
+  "family": "唇形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至东亚温带",
+  "life_form": "多年生草本",
+  "key_features": "茎四棱，直立；叶心状卵形，有粗齿，揉之有茴香样香气；花淡紫蓝，密集成圆柱形穗",
+  "leaf": "单叶对生，心状卵形至长圆状披针形",
+  "flower": "顶生密集圆柱形穗状花序，花冠淡紫蓝",
+  "fruit": "小坚果",
+  "confusables": "茴藿香（库中本阶段，叶背白色、产北美）；广藿香（库中本阶段，叶有毛、花少见）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:444504-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1298",
+  "name_zh": "茴藿香",
+  "name_sci": "Agastache foeniculum",
+  "family": "唇形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大至美国西北部和中北部",
+  "life_form": "多年生草本",
+  "key_features": "茎四棱；叶卵形，背面灰白色；揉之有茴香味；花蓝紫，密集成穗",
+  "leaf": "单叶对生，卵形，叶背灰白有毛",
+  "flower": "顶生圆柱形穗状花序，花冠和花萼蓝紫",
+  "fruit": "小坚果",
+  "confusables": "藿香（库中本阶段，叶背绿色、产东亚）；荆芥（库中本阶段，花白有紫斑）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:6304-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1299",
+  "name_zh": "广藿香",
+  "name_sci": "Pogostemon cablin",
+  "family": "唇形科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "斯里兰卡，马来西亚西部和中部，巴布亚新几内亚",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "全株密被柔毛，有浓烈香气；叶宽卵形，边缘有不规则齿；栽培植株很少开花",
+  "leaf": "单叶对生，宽卵形至近圆形，有柄",
+  "flower": "穗状花序，花小，淡紫或白",
+  "fruit": "小坚果",
+  "confusables": "藿香（库中本阶段，叶较光滑、常开花）；彩叶草（库中本阶段，叶色斑斓）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:454827-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1300",
+  "name_zh": "彩叶草",
+  "name_sci": "Coleus scutellarioides",
+  "family": "唇形科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中南半岛至南西诸岛和澳大利亚北部",
+  "life_form": "多年生草本，常作一年生栽培",
+  "key_features": "茎四棱；叶色极丰富，红、紫、黄、绿多色斑驳，叶缘有圆齿或深裂；花小，蓝紫，成细长总状花序",
+  "leaf": "单叶对生，卵形，色彩多变，边缘有齿",
+  "flower": "顶生细长总状轮伞花序，花冠蓝紫",
+  "fruit": "小坚果",
+  "confusables": "锦绣苋（叶也彩色但为互生、非四棱茎）；紫苏（库中P413，叶紫或绿、有浓烈香气）",
+  "caution": "可能有轻微毒性，勿误食",
+  "danger": "注意",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:446165-1",
+   "https://plants.ces.ncsu.edu/plants/coleus-scutellarioides/"
+  ],
+  "notes": "旧名 Solenostemon scutellarioides、Plectranthus scutellarioides。NC State 评为低毒。"
+ },
+ {
+  "id": "P1301",
+  "name_zh": "到手香（左手香）",
+  "name_sci": "Coleus amboinicus",
+  "family": "唇形科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "肯尼亚至南非，阿拉伯半岛，印度",
+  "life_form": "多年生肉质草本",
+  "key_features": "茎和叶厚而多汁，密被柔毛；叶宽卵形，有圆齿，揉之有浓烈牛至样香气",
+  "leaf": "单叶对生，宽卵形，肉质，有圆齿",
+  "flower": "总状花序，花小，淡紫",
+  "fruit": "小坚果",
+  "confusables": "彩叶草（库中本阶段，叶薄而彩色）；牛至（库中P406，叶小、不肉质）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:445902-1",
+   "https://plants.ces.ncsu.edu/plants/plectranthus-amboinicus/"
+  ],
+  "notes": "旧名 Plectranthus amboinicus。NC State 称其揉之有强烈牛至香气，故又名古巴牛至，叶可作调味。"
+ },
+ {
+  "id": "P1302",
+  "name_zh": "匍匐筋骨草",
+  "name_sci": "Ajuga reptans",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至伊朗北部，非洲西北部",
+  "life_form": "多年生常绿草本",
+  "key_features": "有匍匐茎，形成地毯状莲座叶丛；叶深绿或紫铜色，有光泽；春季抽出直立蓝紫色花穗",
+  "leaf": "基生叶莲座状，倒卵形，有光泽",
+  "flower": "直立穗状轮伞花序，花冠蓝紫，上唇极短",
+  "fruit": "小坚果",
+  "confusables": "欧活血丹（库中本阶段，叶肾形、花腋生）；夏枯草（库中P073，花序短粗、有宽苞片）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:444664-1",
+   "https://plants.ces.ncsu.edu/plants/ajuga-reptans/"
+  ],
+  "notes": "NC State 称其耐各种光照，适合作阴湿处地被。"
+ },
+ {
+  "id": "P1303",
+  "name_zh": "欧活血丹（金钱薄荷）",
+  "name_sci": "Glechoma hederacea",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚和新疆",
+  "life_form": "多年生匍匐草本",
+  "key_features": "茎匍匐，节上生根；叶肾形或圆心形，有圆齿，揉之有香气；花蓝紫，2–3朵生于叶腋",
+  "leaf": "单叶对生，肾形至圆心形，边缘有圆齿，有长柄",
+  "flower": "叶腋生轮伞花序，花冠蓝紫",
+  "fruit": "小坚果",
+  "confusables": "宝盖草（库中P074，上部叶抱茎、花粉紫）；匍匐筋骨草（库中本阶段，花成直立穗）",
+  "caution": "对马有毒",
+  "danger": "注意",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:447338-1",
+   "https://plants.ces.ncsu.edu/plants/glechoma-hederacea/"
+  ],
+  "notes": "NC State 注明对马有毒、叶可供人食用，但未给出毒性等级，故标为注意。"
+ },
+ {
+  "id": "P1304",
+  "name_zh": "紫花野芝麻",
+  "name_sci": "Lamium purpureum",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚、地中海、欧洲至西伯利亚西部",
+  "life_form": "一年生草本",
+  "key_features": "茎四棱，基部分枝；上部叶常带紫色，叶面皱、全部有柄；花粉紫色，生于上部叶腋",
+  "leaf": "单叶对生，心形至三角状卵形，有柄，有圆齿",
+  "flower": "上部叶腋轮伞花序，花冠粉紫",
+  "fruit": "小坚果",
+  "confusables": "宝盖草（库中P074，中上部叶无柄抱茎）；白花野芝麻（库中本阶段，花白、多年生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:448939-1",
+   "https://plants.ces.ncsu.edu/plants/lamium-purpureum/"
+  ],
+  "notes": "NC State 指出它与宝盖草易混：本种叶一直到顶都有柄，宝盖草中上部叶无柄。"
+ },
+ {
+  "id": "P1305",
+  "name_zh": "白花野芝麻",
+  "name_sci": "Lamium album",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧亚大陆温带",
+  "life_form": "多年生草本",
+  "key_features": "茎四棱，直立；叶似荨麻但无刺毛，心状卵形，有锯齿；花白色，较大，成轮生于叶腋",
+  "leaf": "单叶对生，心状卵形，边缘有锯齿",
+  "flower": "叶腋轮伞花序，花冠白色，上唇盔状",
+  "fruit": "小坚果",
+  "confusables": "异株荨麻（荨麻科，有螫毛、花小而绿）；紫花野芝麻（库中本阶段，花粉紫、一年生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:448792-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1306",
+  "name_zh": "绵毛水苏（羊耳朵）",
+  "name_sci": "Stachys byzantina",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "克里米亚、土耳其北部至高加索和伊朗北部",
+  "life_form": "多年生草本",
+  "key_features": "全株密被银白色厚绒毛；叶厚软如绒，长椭圆形；花茎直立，花小，紫粉色，藏于绒毛中",
+  "leaf": "基生叶长椭圆形，厚而柔软，密被银白绒毛",
+  "flower": "穗状轮伞花序，花冠紫粉，花萼被绒毛",
+  "fruit": "小坚果",
+  "confusables": "毛蕊花（玄参科，叶互生、花黄色）；香紫苏（库中本阶段，叶皱但少绒毛、苞片大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:459393-1",
+   "https://plants.ces.ncsu.edu/plants/stachys-byzantina/"
+  ],
+  "notes": "NC State 称其原产土耳其、高加索和伊朗的岩石山坡，常与毛蕊花混淆。"
+ },
+ {
+  "id": "P1307",
+  "name_zh": "甘露子（草石蚕、宝塔菜）",
+  "name_sci": "Stachys affinis",
+  "family": "唇形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至缅甸北部",
+  "life_form": "多年生草本",
+  "key_features": "地下根茎顶端膨大成白色念珠状块茎；茎四棱有毛；叶卵形，有锯齿；花粉紫",
+  "leaf": "单叶对生，卵形至长椭圆状卵形，有圆齿",
+  "flower": "轮伞花序组成顶生穗状花序，花冠粉紫",
+  "fruit": "小坚果；块茎白色，节间膨大呈螺旋念珠状",
+  "confusables": "紫花野芝麻（库中本阶段，无块茎）；益母草（库中P075，叶深裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:459268-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1308",
+  "name_zh": "欧益母草",
+  "name_sci": "Leonurus cardiaca",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至伊朗",
+  "life_form": "多年生草本",
+  "key_features": "茎四棱，直立；中部叶掌状3–5裂；花粉白，密集轮生于叶腋，花萼齿尖硬",
+  "leaf": "下部叶掌状3–5深裂，上部叶3裂或不裂",
+  "flower": "叶腋密集轮伞花序，花冠粉白，上唇有毛",
+  "fruit": "小坚果",
+  "confusables": "益母草（库中P075，叶裂片更细、二年生）；紫花野芝麻（库中本阶段，叶不分裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:449168-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1309",
+  "name_zh": "欧夏至草（白苦薄荷）",
+  "name_sci": "Marrubium vulgare",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚、欧洲、地中海至喜马拉雅中部",
+  "life_form": "多年生草本",
+  "key_features": "全株灰绿，密被绵毛；叶圆卵形，叶面皱缩；白色小花密集轮生于上部叶腋",
+  "leaf": "单叶对生，圆卵形，有圆齿，叶面皱",
+  "flower": "上部叶腋密集轮伞花序，花冠白色",
+  "fruit": "小坚果",
+  "confusables": "绵毛水苏（库中本阶段，绒毛银白、花紫粉）；白花野芝麻（库中本阶段，叶绿、花大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:449990-1",
+   "https://plants.ces.ncsu.edu/plants/marrubium-vulgare/"
+  ],
+  "notes": "NC State 称其花期6–11月，家畜通常不吃，因而在过度放牧地常扩散为杂草。"
+ },
+ {
+  "id": "P1310",
+  "name_zh": "神香草（海索草）",
+  "name_sci": "Dracocephalum officinale",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲、地中海至伊朗",
+  "life_form": "常绿亚灌木",
+  "key_features": "基部木质，茎直立丛生；叶线形至披针形，近无柄，有香气；花蓝紫，偏向一侧成穗",
+  "leaf": "单叶对生，线形至披针形，全缘",
+  "flower": "顶生偏向一侧的穗状轮伞花序，花冠蓝紫",
+  "fruit": "小坚果",
+  "confusables": "狭叶薰衣草（库中P027，叶灰白、花序有长梗）；迷迭香（库中P214，叶针状、背面白）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77333318-1"
+  ],
+  "notes": "原学名 Hyssopus officinalis，POWO 现归入青兰属作 Dracocephalum officinale。"
+ },
+ {
+  "id": "P1311",
+  "name_zh": "夏香薄荷",
+  "name_sci": "Satureja hortensis",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲东南部至哈萨克斯坦和伊朗西北部",
+  "life_form": "一年生草本",
+  "key_features": "茎细，多分枝，有短毛；叶线形，近无柄，有辛香气；花小，白色至淡紫，生于叶腋",
+  "leaf": "单叶对生，线形至狭披针形",
+  "flower": "叶腋轮伞花序，花冠白至淡紫",
+  "fruit": "小坚果",
+  "confusables": "百里香（库中P222，多年生木质、叶更小）；铺地百里香（库中本阶段，匍匐）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:457680-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1312",
+  "name_zh": "甜马郁兰（墨角兰）",
+  "name_sci": "Origanum majorana",
+  "family": "唇形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其南部，塞浦路斯",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "全株灰绿，有柔毛和甜香；叶小，椭圆形，全缘；花小，白或淡粉，藏于球形苞片穗中",
+  "leaf": "单叶对生，椭圆形至卵形，全缘，灰绿有毛",
+  "flower": "小球形穗状花序，苞片覆瓦状，花冠白至淡粉",
+  "fruit": "小坚果",
+  "confusables": "牛至（库中P406，苞片紫红、花序较疏）；百里香（库中P222，叶更小、木质）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:453303-1",
+   "https://plants.ces.ncsu.edu/plants/origanum/"
+  ],
+  "notes": "NC State 把本种描述为开粉或白色小花的常绿亚灌木状烹调香草，常与牛至混淆。"
+ },
+ {
+  "id": "P1313",
+  "name_zh": "狮耳花",
+  "name_sci": "Leonotis leonurus",
+  "family": "唇形科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非",
+  "life_form": "常绿灌木",
+  "key_features": "茎四棱，直立；叶狭披针形；橙红色管状花密集成数层球形轮生于茎节，花冠外被绒毛",
+  "leaf": "单叶对生，狭披针形，边缘有齿",
+  "flower": "茎节上多层球状轮伞花序，花冠橙红，弯管状",
+  "fruit": "小坚果",
+  "confusables": "朱唇（库中本阶段，花红但疏松、草本）；马缨丹（库中P138，花小而成平顶头状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:449133-1",
+   "https://plants.ces.ncsu.edu/plants/leonotis-leonurus/"
+  ],
+  "notes": "NC State 称属名意为“狮耳”，指花冠形状；原产南非，耐高温、干旱和干燥土壤，在非洲传统医药中有使用。"
+ },
+ {
+  "id": "P1314",
+  "name_zh": "铺地百里香（欧洲百里香）",
+  "name_sci": "Thymus serpyllum",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚西部",
+  "life_form": "常绿匍匐矮亚灌木",
+  "key_features": "植株贴地蔓生，高仅数厘米；叶极小，有香气；夏季开粉紫色小花，成片如地毯",
+  "leaf": "单叶对生，极小，椭圆形",
+  "flower": "枝端头状或短穗状轮伞花序，花冠粉紫",
+  "fruit": "小坚果",
+  "confusables": "百里香（库中P222，直立丛生、叶背卷）；甜马郁兰（库中本阶段，直立、叶灰绿）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30066276-2",
+   "https://plants.ces.ncsu.edu/plants/thymus-serpyllum/"
+  ],
+  "notes": "NC State 称其主要作观赏地被，叶虽芳香但不常用于烹饪，株高约5–8厘米。"
+ },
+ {
+  "id": "P1315",
+  "name_zh": "美国薄荷（马薄荷）",
+  "name_sci": "Monarda didyma",
+  "family": "唇形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国东部",
+  "life_form": "多年生草本",
+  "key_features": "茎四棱；叶卵状披针形，揉之有香；花冠鲜红色，细长，排成顶生头状花序，下有红色苞片",
+  "leaf": "单叶对生，卵状披针形，边缘有锯齿",
+  "flower": "顶生头状轮伞花序，花冠鲜红，管状二唇形",
+  "fruit": "小坚果",
+  "confusables": "拟美国薄荷（库中P586，花淡紫、苞片绿）；朱唇（库中本阶段，花疏生成穗）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:452034-1",
+   "https://plants.ces.ncsu.edu/plants/monarda-didyma/"
+  ],
+  "notes": "NC State 称其花可食用，能吸引熊蜂、凤蝶和红喉北蜂鸟。"
+ },
+ {
+  "id": "P1316",
+  "name_zh": "美洲紫珠",
+  "name_sci": "Callicarpa americana",
+  "family": "唇形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东南部，百慕大至古巴",
+  "life_form": "落叶灌木",
+  "key_features": "枝条拱形；叶大，卵状椭圆形，有锯齿；秋季叶腋生密集紫红色小浆果状核果，环绕茎节",
+  "leaf": "单叶对生，卵形至椭圆形，边缘有锯齿",
+  "flower": "叶腋聚伞花序，花小，粉紫或白",
+  "fruit": "小核果，紫红色（栽培品种有白、粉），成簇环绕茎节",
+  "confusables": "日本紫珠（库中本阶段，叶较小、果序较疏）；平枝栒子（库中P922，蔷薇科、果红）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:319128-2",
+   "https://plants.ces.ncsu.edu/plants/callicarpa-americana/"
+  ],
+  "notes": "NC State 称其叶揉碎后产生的化合物可驱避蚊、蜱和火蚁。"
+ },
+ {
+  "id": "P1317",
+  "name_zh": "日本紫珠",
+  "name_sci": "Callicarpa japonica",
+  "family": "唇形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至东亚温带",
+  "life_form": "落叶灌木",
+  "key_features": "枝条细长弯垂；叶倒卵形或椭圆形，有细锯齿；秋季叶腋生紫色有光泽的小球果",
+  "leaf": "单叶对生，倒卵形至椭圆形，有细锯齿",
+  "flower": "叶腋聚伞花序，花小，粉白色",
+  "fruit": "小核果，亮紫色",
+  "confusables": "美洲紫珠（库中本阶段，果簇更密、紧贴茎节）；海州常山（库中本阶段，果蓝、有红色宿萼）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927277-1",
+   "https://plants.ces.ncsu.edu/plants/callicarpa-japonica/beauty-berry/"
+  ],
+  "notes": "NC State 将其列为易与美洲紫珠混淆，并推荐美洲紫珠作北卡罗来纳本土替代种。"
+ },
+ {
+  "id": "P1318",
+  "name_zh": "穗花牡荆（贞洁树）",
+  "name_sci": "Vitex agnus-castus",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "地中海东部，克里米亚",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "叶掌状复叶，小叶5–7枚，披针形，背面灰白；夏季开蓝紫色小花，成长圆锥状花序",
+  "leaf": "掌状复叶，对生，小叶5–7枚，狭披针形，背面银灰",
+  "flower": "顶生圆锥花序，花冠淡紫至蓝紫（也有粉、白）",
+  "fruit": "小核果，干燥",
+  "confusables": "单叶蔓荆（库中P674，单叶、匍匐海边）；醉鱼草（玄参科，单叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:865568-1",
+   "https://plants.ces.ncsu.edu/plants/vitex-agnus-castus/"
+  ],
+  "notes": "NC State 称它能自播并可能变得杂草化，在美国南部有入侵潜力。"
+ },
+ {
+  "id": "P1319",
+  "name_zh": "海州常山（臭梧桐）",
+  "name_sci": "Clerodendrum trichotomum",
+  "family": "唇形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至东亚温带和菲律宾北部",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "叶大，卵形，揉碎有特殊气味；夏末开白色芳香花，花萼紫红；果蓝色，托于星状红色宿萼之上",
+  "leaf": "单叶对生，宽卵形，有长柄",
+  "flower": "顶生或腋生伞房状聚伞花序，花冠白色，花萼紫红",
+  "fruit": "球形核果，亮蓝色，宿萼星状红色",
+  "confusables": "日本紫珠（库中本阶段，果紫、无红萼）；龙吐珠（库中本阶段，藤本、花萼白）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927405-1",
+   "https://plants.ces.ncsu.edu/plants/clerodendrum-trichotomum/"
+  ],
+  "notes": "NC State 称其叶揉碎有花生酱气味，故英文俗名“花生酱树”，并提到可能杂草化。"
+ },
+ {
+  "id": "P1320",
+  "name_zh": "龙吐珠",
+  "name_sci": "Clerodendrum thomsoniae",
+  "family": "唇形科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "西非热带至喀麦隆",
+  "life_form": "常绿木质藤本",
+  "key_features": "叶卵形，深绿；花萼白色膨大如灯笼，红色花冠从中伸出，雄蕊细长外露",
+  "leaf": "单叶对生，卵形至长圆形，全缘",
+  "flower": "腋生聚伞花序，花萼白色，花冠深红",
+  "fruit": "核果，熟时黑色，有宿萼",
+  "confusables": "海州常山（库中本阶段，直立灌木、花白萼红）；倒挂金钟（柳叶菜科，花下垂、萼红）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:862437-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1321",
+  "name_zh": "橙花糙苏（耶路撒冷鼠尾草）",
+  "name_sci": "Phlomis fruticosa",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "撒丁岛至外高加索",
+  "life_form": "常绿灌木",
+  "key_features": "全株灰绿，密被绒毛；叶长圆形，叶面皱；花鲜黄色，大而成多层球形轮生于茎节",
+  "leaf": "单叶对生，长圆形至卵状披针形，灰绿有绒毛",
+  "flower": "茎节上球形轮伞花序，花冠鲜黄色，上唇盔状",
+  "fruit": "小坚果",
+  "confusables": "药用鼠尾草（库中P407，花蓝紫）；狮耳花（库中本阶段，花橙红）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:453897-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1322",
+  "name_zh": "香薷",
+  "name_sci": "Elsholtzia ciliata",
+  "family": "唇形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "亚洲温带至马来半岛",
+  "life_form": "一年生草本",
+  "key_features": "茎四棱，带紫；叶卵形，有锯齿，有强烈香气；花淡紫，排成偏向一侧的穗状花序",
+  "leaf": "单叶对生，卵形至椭圆状披针形",
+  "flower": "顶生偏向一侧的穗状花序，花冠淡紫",
+  "fruit": "小坚果",
+  "confusables": "紫苏（库中P413，叶更宽大、花序不偏向一侧）；薄荷（库中本阶段，花序腋生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P33",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90101-2"
+  ],
+  "notes": ""
  }
 ]
