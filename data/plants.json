@@ -32949,5 +32949,1002 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90101-2"
   ],
   "notes": ""
+ },
+ {
+  "id": "P1323",
+  "name_zh": "黑海杜鹃（彭土杜鹃）",
+  "name_sci": "Rhododendron ponticum",
+  "family": "杜鹃花科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "保加利亚东南部至高加索和黎巴嫩，伊比利亚半岛",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶厚革质，长椭圆形，深绿有光泽；花冠宽漏斗状，淡紫至紫红色，上方裂片有斑点，十余朵组成顶生花序",
+  "leaf": "单叶互生，革质，长椭圆形至倒披针形，全缘",
+  "flower": "顶生总状伞形花序，花冠漏斗状，紫红至淡紫",
+  "fruit": "蒴果，木质，长圆柱形",
+  "confusables": "卡托巴杜鹃（库中本阶段，叶背常带白粉、产北美）；北美大叶杜鹃（库中本阶段，花白至淡粉）",
+  "caution": "全株含木藜芦毒素，花蜜酿的蜜可致中毒",
+  "danger": "有毒",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:333114-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3404272/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6074137/"
+  ],
+  "notes": "PMC 综述指出本种的叶、花及其花蜜酿成的“疯蜂蜜”含木藜芦毒素，土耳其黑海东部多有中毒病例，症状包括头晕、低血压和房室传导阻滞。"
+ },
+ {
+  "id": "P1324",
+  "name_zh": "羊踯躅（闹羊花）",
+  "name_sci": "Rhododendron molle",
+  "family": "杜鹃花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部",
+  "life_form": "落叶灌木",
+  "key_features": "嫩枝和叶有柔毛；叶长圆形；早春先叶或与叶同放，花大，金黄色，上方裂片有绿斑，多朵簇生枝顶",
+  "leaf": "单叶互生，长圆形至长圆状披针形，有毛",
+  "flower": "顶生伞形总状花序，花冠宽钟状，金黄色",
+  "fruit": "蒴果，圆柱状长圆形",
+  "confusables": "映山红（库中P067，花红色）；欧洲黄杜鹃（库中本阶段，花黄而有香气、产欧洲至高加索）",
+  "caution": "全株剧毒，不可入口",
+  "danger": "剧毒",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:332902-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13202484/"
+  ],
+  "notes": "PMC 综述称本种是有价值但毒性很强的药用植物，具神经毒性、心脏毒性和肝毒性，毒性主要来自其二萜类成分（如闹羊花毒素）。"
+ },
+ {
+  "id": "P1325",
+  "name_zh": "欧洲黄杜鹃（黄花杜鹃）",
+  "name_sci": "Rhododendron luteum",
+  "family": "杜鹃花科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "波兰至高加索和土耳其",
+  "life_form": "落叶灌木",
+  "key_features": "嫩枝有腺毛；叶长圆形，秋季变红橙；春季开亮黄色漏斗状花，有浓香，花丝伸出",
+  "leaf": "单叶互生，长圆状披针形，有毛",
+  "flower": "顶生伞形花序，花冠漏斗状，亮黄色，芳香",
+  "fruit": "蒴果，圆柱形",
+  "confusables": "羊踯躅（库中本阶段，花金黄带绿斑、产中国）；火焰杜鹃（库中本阶段，花橙红、产北美）",
+  "caution": "全株含木藜芦毒素，花蜜酿的蜜可致中毒",
+  "danger": "有毒",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:332817-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12221553/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6074137/"
+  ],
+  "notes": "PMC 文献把本种与黑海杜鹃一起列为“疯蜂蜜”的来源植物，所含木藜芦毒素可引起心血管和神经症状。"
+ },
+ {
+  "id": "P1326",
+  "name_zh": "树形杜鹃（树杜鹃）",
+  "name_sci": "Rhododendron arboreum",
+  "family": "杜鹃花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至西藏南部和缅甸北部",
+  "life_form": "常绿乔木",
+  "key_features": "可长成高大乔木；叶厚革质，长圆状披针形，背面有灰白或锈色毛；花深红色，钟状，密集成球形花序",
+  "leaf": "单叶互生，革质，长圆状披针形，背面有毛",
+  "flower": "顶生密集伞形花序，花冠钟状，深红（也有粉、白）",
+  "fruit": "蒴果，圆柱形，有毛",
+  "confusables": "黑海杜鹃（库中本阶段，灌木、花紫）；锈叶杜鹃（库中P229，矮小、叶背锈色鳞片）",
+  "caution": "含木藜芦毒素",
+  "danger": "注意",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:331945-1",
+   "https://plants.ces.ncsu.edu/plants/rhododendron/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9101929/"
+  ],
+  "notes": "毒性评级借自 NC State 杜鹃花属总页（低毒，有毒成分为木藜芦毒素）；无本种专页。PMC 病例报告提到本种是尼泊尔国花。"
+ },
+ {
+  "id": "P1327",
+  "name_zh": "卡托巴杜鹃",
+  "name_sci": "Rhododendron catawbiense",
+  "family": "杜鹃花科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "西弗吉尼亚至美国东南部",
+  "life_form": "常绿灌木",
+  "key_features": "常形成密丛；叶厚革质，椭圆形，深绿有光泽；花淡紫至玫红色，钟状漏斗形，十余朵成大花序",
+  "leaf": "单叶互生，革质，椭圆形至长圆形，全缘",
+  "flower": "顶生总状伞形花序，花冠淡紫至玫红",
+  "fruit": "蒴果，有锈色毛",
+  "confusables": "北美大叶杜鹃（库中本阶段，叶更长、花白粉、花期晚）；黑海杜鹃（库中本阶段，产欧亚）",
+  "caution": "含木藜芦毒素",
+  "danger": "注意",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:332124-1",
+   "https://plants.ces.ncsu.edu/plants/rhododendron-catawbiense/"
+  ],
+  "notes": "NC State 评为低毒，并标注对猫、狗、马有害。"
+ },
+ {
+  "id": "P1328",
+  "name_zh": "北美大叶杜鹃（玫瑰湾杜鹃）",
+  "name_sci": "Rhododendron maximum",
+  "family": "杜鹃花科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东部",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "高可达数米；叶大，长圆形，革质，叶缘略反卷；初夏开白至淡粉色花，上方裂片有黄绿斑",
+  "leaf": "单叶互生，大而革质，长圆形至倒披针形",
+  "flower": "顶生伞形花序，花冠钟状，白至淡粉",
+  "fruit": "蒴果，有腺毛",
+  "confusables": "卡托巴杜鹃（库中本阶段，叶较短、花紫红）；山月桂（库中P254，花碟形、有雄蕊囊）",
+  "caution": "含木藜芦毒素",
+  "danger": "注意",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:219492-2",
+   "https://plants.ces.ncsu.edu/plants/rhododendron-maximum/"
+  ],
+  "notes": "NC State 评为低毒，称适量摄入花蜜或叶的危害不大；本种在阿巴拉契亚山脉南部尤为集中。"
+ },
+ {
+  "id": "P1329",
+  "name_zh": "迎红杜鹃",
+  "name_sci": "Rhododendron mucronulatum",
+  "family": "杜鹃花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国北部和东部、朝鲜半岛，日本中西部和南部",
+  "life_form": "落叶灌木",
+  "key_features": "枝细；早春先叶开花，花淡紫红色，宽漏斗状，生于枝顶；叶薄，椭圆形，有鳞片",
+  "leaf": "单叶互生，长圆状披针形，有疏鳞片",
+  "flower": "花1–3朵生于枝顶，先叶开放，花冠淡紫红",
+  "fruit": "蒴果，长圆形",
+  "confusables": "兴安杜鹃（库中本阶段，半常绿、叶背鳞片密）；映山红（库中P067，花红、叶有糙伏毛）",
+  "caution": "含木藜芦毒素",
+  "danger": "注意",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:332920-1",
+   "https://plants.ces.ncsu.edu/plants/rhododendron/"
+  ],
+  "notes": "毒性评级借自 NC State 杜鹃花属总页（低毒，有毒成分为木藜芦毒素）；无本种专页。"
+ },
+ {
+  "id": "P1330",
+  "name_zh": "兴安杜鹃（满山红）",
+  "name_sci": "Rhododendron dauricum",
+  "family": "杜鹃花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚至中国北部和朝鲜半岛，日本北部",
+  "life_form": "半常绿灌木",
+  "key_features": "多分枝；叶小，椭圆形，背面密生褐色鳞片，揉之有香气；早春开紫红色花",
+  "leaf": "单叶互生，近革质，椭圆形，背面有鳞片",
+  "flower": "花1–4朵生于枝顶，先叶或与叶同放，花冠宽漏斗状，紫红",
+  "fruit": "蒴果，有鳞片",
+  "confusables": "迎红杜鹃（库中本阶段，落叶、叶薄）；杜香（库中P699，花白、叶线形）",
+  "caution": "含木藜芦毒素",
+  "danger": "注意",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:326359-2",
+   "https://plants.ces.ncsu.edu/plants/rhododendron/"
+  ],
+  "notes": "毒性评级借自 NC State 杜鹃花属总页（低毒，有毒成分为木藜芦毒素）；无本种专页。"
+ },
+ {
+  "id": "P1331",
+  "name_zh": "皋月杜鹃",
+  "name_sci": "Rhododendron indicum",
+  "family": "杜鹃花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本（本州中西部、九州）",
+  "life_form": "常绿或半常绿小灌木",
+  "key_features": "枝密而低矮；叶小，狭披针形，有糙伏毛；花期较晚，花红色至玫红色，单生或2朵",
+  "leaf": "单叶互生，狭披针形至倒披针形，有毛",
+  "flower": "花1–2朵生于枝顶，花冠宽漏斗状，红至玫红",
+  "fruit": "蒴果，卵球形，有毛",
+  "confusables": "映山红（库中P067，叶较宽、花多朵）；日本山杜鹃（库中本阶段，落叶性强、花橙红）",
+  "caution": "含木藜芦毒素",
+  "danger": "注意",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1137397-2",
+   "https://plants.ces.ncsu.edu/plants/rhododendron/"
+  ],
+  "notes": "毒性评级借自 NC State 杜鹃花属总页（低毒，有毒成分为木藜芦毒素）；无本种专页。"
+ },
+ {
+  "id": "P1332",
+  "name_zh": "火焰杜鹃",
+  "name_sci": "Rhododendron calendulaceum",
+  "family": "杜鹃花科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "俄亥俄至美国东南部",
+  "life_form": "落叶灌木",
+  "key_features": "春末开花，花色从黄、橙到红，花丝长而伸出；叶椭圆形，有毛，秋叶变色",
+  "leaf": "单叶互生，椭圆形至倒卵形，有柔毛",
+  "flower": "顶生伞形花序，花冠漏斗状，橙黄至橙红",
+  "fruit": "蒴果，有毛",
+  "confusables": "欧洲黄杜鹃（库中本阶段，花纯黄、产欧洲）；西方杜鹃（库中本阶段，花白带黄斑、产美国西部）",
+  "caution": "含木藜芦毒素",
+  "danger": "注意",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30159718-2",
+   "https://plants.ces.ncsu.edu/plants/rhododendron-calendulaceum/",
+   "https://plants.ces.ncsu.edu/plants/rhododendron/"
+  ],
+  "notes": "NC State 有本种专页，但毒性等级取自杜鹃花属总页（低毒）。该页称其常与 Rhododendron flammeum 及多种杂交杜鹃混淆。"
+ },
+ {
+  "id": "P1333",
+  "name_zh": "日本山杜鹃",
+  "name_sci": "Rhododendron kaempferi",
+  "family": "杜鹃花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本",
+  "life_form": "半落叶灌木",
+  "key_features": "枝有糙伏毛；叶椭圆形，春叶脱落、夏叶较小可越冬；花橙红至砖红色，漏斗状",
+  "leaf": "单叶互生，椭圆形至卵状披针形，有糙伏毛",
+  "flower": "花2–4朵生于枝顶，花冠漏斗状，橙红",
+  "fruit": "蒴果，卵形，有毛",
+  "confusables": "皋月杜鹃（库中本阶段，花期晚、叶更窄）；映山红（库中P067，花鲜红、产中国）",
+  "caution": "含木藜芦毒素",
+  "danger": "注意",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:332661-1",
+   "https://plants.ces.ncsu.edu/plants/rhododendron/"
+  ],
+  "notes": "毒性评级借自 NC State 杜鹃花属总页（低毒，有毒成分为木藜芦毒素）；无本种专页。"
+ },
+ {
+  "id": "P1334",
+  "name_zh": "大字杜鹃（皇家杜鹃）",
+  "name_sci": "Rhododendron schlippenbachii",
+  "family": "杜鹃花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东南部至中国北部和日本",
+  "life_form": "落叶灌木",
+  "key_features": "叶倒卵形，常5枚轮生状聚生枝顶；春季与叶同放大朵淡粉色花，上方裂片有红褐斑",
+  "leaf": "单叶，倒卵形，常5枚集生枝端",
+  "flower": "花3–6朵生于枝顶，花冠宽漏斗状，淡粉",
+  "fruit": "蒴果，长圆形，有腺毛",
+  "confusables": "迎红杜鹃（库中本阶段，花紫红、叶不集生）；映山红（库中P067，花红）",
+  "caution": "含木藜芦毒素，误食花可中毒",
+  "danger": "注意",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:333307-1",
+   "https://plants.ces.ncsu.edu/plants/rhododendron-schlippenbachii/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3404272/"
+  ],
+  "notes": "NC State 评为低毒。PMC 综述记载韩国一名9岁男孩吃下约10朵本种花后出现木藜芦毒素中毒症状及意识障碍。"
+ },
+ {
+  "id": "P1335",
+  "name_zh": "西方杜鹃",
+  "name_sci": "Rhododendron occidentale",
+  "family": "杜鹃花科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "俄勒冈至加利福尼亚",
+  "life_form": "落叶灌木",
+  "key_features": "叶椭圆形，薄；春夏开白或淡粉色花，上方裂片有黄斑，芳香",
+  "leaf": "单叶互生，椭圆形至倒卵形",
+  "flower": "顶生伞形花序，花冠漏斗状，白至淡粉带黄斑",
+  "fruit": "蒴果，有毛",
+  "confusables": "火焰杜鹃（库中本阶段，花橙红、产美国东部）；北美大叶杜鹃（库中本阶段，常绿）",
+  "caution": "含木藜芦毒素",
+  "danger": "注意",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:332991-1",
+   "https://plants.ces.ncsu.edu/plants/rhododendron/"
+  ],
+  "notes": "毒性评级借自 NC State 杜鹃花属总页（低毒，有毒成分为木藜芦毒素）；无本种专页。"
+ },
+ {
+  "id": "P1336",
+  "name_zh": "高加索杜鹃",
+  "name_sci": "Rhododendron caucasicum",
+  "family": "杜鹃花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其东北部至高加索",
+  "life_form": "常绿矮灌木",
+  "key_features": "植株低矮铺散；叶革质，长圆形，背面有锈色绒毛；花淡黄白至淡粉，钟状",
+  "leaf": "单叶互生，革质，长圆形，背面有毛",
+  "flower": "顶生伞形花序，花冠宽钟状，淡黄白",
+  "fruit": "蒴果",
+  "confusables": "黑海杜鹃（库中本阶段，植株高大、花紫）；牛皮杜鹃（库中本阶段，花黄、产东亚）",
+  "caution": "含木藜芦毒素",
+  "danger": "注意",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:332128-1",
+   "https://plants.ces.ncsu.edu/plants/rhododendron/"
+  ],
+  "notes": "毒性评级借自 NC State 杜鹃花属总页（低毒，有毒成分为木藜芦毒素）；无本种专页。"
+ },
+ {
+  "id": "P1337",
+  "name_zh": "牛皮杜鹃",
+  "name_sci": "Rhododendron aureum",
+  "family": "杜鹃花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚至俄罗斯远东、朝鲜半岛和日本北部及中部",
+  "life_form": "常绿矮灌木",
+  "key_features": "茎匍匐或斜生；叶革质，倒卵形，叶缘反卷；花淡黄色，钟状",
+  "leaf": "单叶互生，革质，倒卵形至椭圆形",
+  "flower": "顶生伞形花序，花冠钟状，淡黄",
+  "fruit": "蒴果",
+  "confusables": "高加索杜鹃（库中本阶段，花淡黄白、产高加索）；锈叶杜鹃（库中P229，花红、叶背锈色）",
+  "caution": "含木藜芦毒素",
+  "danger": "注意",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:331982-1",
+   "https://plants.ces.ncsu.edu/plants/rhododendron/"
+  ],
+  "notes": "毒性评级借自 NC State 杜鹃花属总页（低毒，有毒成分为木藜芦毒素）；无本种专页。"
+ },
+ {
+  "id": "P1338",
+  "name_zh": "高丛蓝莓",
+  "name_sci": "Vaccinium corymbosum",
+  "family": "杜鹃花科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中北部和东部",
+  "life_form": "落叶灌木",
+  "key_features": "枝绿色或带红；叶椭圆形；春季开白色坛状小花，成串下垂；浆果蓝黑色，被白粉，顶端有宿萼环",
+  "leaf": "单叶互生，椭圆形至卵形，全缘或有细齿",
+  "flower": "短总状花序，花冠坛状，白或淡粉",
+  "fruit": "球形浆果，蓝黑色被白粉",
+  "confusables": "矮丛蓝莓（库中本阶段，植株矮小）；欧洲越橘（库中P232，浆果单生、果肉深紫）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:261823-2"
+  ],
+  "notes": "Kew 物种简介称本种在北美和西欧、中欧栽培，果实用于制作馅饼、松饼、果酱和糖浆。"
+ },
+ {
+  "id": "P1339",
+  "name_zh": "矮丛蓝莓",
+  "name_sci": "Vaccinium angustifolium",
+  "family": "杜鹃花科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中北部和东部",
+  "life_form": "落叶矮灌木",
+  "key_features": "植株高不及膝；叶小，狭椭圆形，有细齿；花白色坛状；浆果蓝色被白粉",
+  "leaf": "单叶互生，狭椭圆形，边缘有细齿",
+  "flower": "短总状花序，花冠坛状，白色",
+  "fruit": "小球形浆果，蓝色被白粉",
+  "confusables": "高丛蓝莓（库中本阶段，植株高大）；笃斯越橘（库中P702，叶全缘、果较大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:858831-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1340",
+  "name_zh": "红莓苔子（小果蔓越莓）",
+  "name_sci": "Vaccinium oxycoccos",
+  "family": "杜鹃花科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "北半球亚寒带和温带",
+  "life_form": "常绿匍匐矮灌木",
+  "key_features": "茎细如线，匍匐于泥炭藓中；叶极小，卵形，背面白色；花粉红，花冠4深裂反卷；浆果红色",
+  "leaf": "单叶互生，极小，卵形，叶缘反卷",
+  "flower": "花1–4朵生于细长花梗顶端，花冠粉红，裂片反折",
+  "fruit": "球形浆果，红色",
+  "confusables": "大果越橘（库中P256，叶较大、果大）；越橘（库中P701，直立、花钟状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:261956-2"
+  ],
+  "notes": "旧名 Oxycoccus palustris 等在 POWO 中归入本种。"
+ },
+ {
+  "id": "P1341",
+  "name_zh": "南烛（乌饭树）",
+  "name_sci": "Vaccinium bracteatum",
+  "family": "杜鹃花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至日本中南部和马来西亚西部",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "嫩叶常带红色；叶革质，椭圆形，有细齿；花白色坛状，成总状花序，苞片宿存；浆果熟时紫黑",
+  "leaf": "单叶互生，革质，椭圆形至披针形，边缘有细齿",
+  "flower": "腋生总状花序，有显著苞片，花冠坛状，白色",
+  "fruit": "球形浆果，紫黑色，被短毛",
+  "confusables": "马醉木（库中本阶段，果为蒴果、花序下垂成串）；高丛蓝莓（库中本阶段，落叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:858854-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1342",
+  "name_zh": "常绿越橘（加州越橘）",
+  "name_sci": "Vaccinium ovatum",
+  "family": "杜鹃花科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至加利福尼亚",
+  "life_form": "常绿灌木",
+  "key_features": "枝密；叶小，卵形，革质有光泽，有细齿；花白至粉红色，钟状；浆果黑色",
+  "leaf": "单叶互生，革质，卵形至长圆形，有细齿",
+  "flower": "腋生短总状花序，花冠钟状，白至粉红",
+  "fruit": "小球形浆果，黑色或蓝黑",
+  "confusables": "沙龙白珠（库中本阶段，叶更大、果为假浆果）；红果越橘（库中本阶段，落叶、果红）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:317276-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1343",
+  "name_zh": "红果越橘",
+  "name_sci": "Vaccinium parvifolium",
+  "family": "杜鹃花科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "阿拉斯加至加利福尼亚",
+  "life_form": "落叶灌木",
+  "key_features": "绿色枝条明显有棱；叶小，卵形，全缘；花单生，坛状，黄绿至粉色；浆果鲜红色",
+  "leaf": "单叶互生，小，卵形至椭圆形",
+  "flower": "花单生叶腋，花冠坛状，黄绿带粉",
+  "fruit": "球形浆果，鲜红色",
+  "confusables": "常绿越橘（库中本阶段，常绿、果黑）；越橘（库中P701，常绿矮小、果红）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:317275-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1344",
+  "name_zh": "鹿越橘",
+  "name_sci": "Vaccinium stamineum",
+  "family": "杜鹃花科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至墨西哥",
+  "life_form": "落叶灌木",
+  "key_features": "叶椭圆形，背面苍白；花白色，宽钟状，雄蕊明显伸出花冠外；浆果绿白至蓝黑",
+  "leaf": "单叶互生，椭圆形至卵形，背面灰白",
+  "flower": "具叶状苞片的总状花序，花冠宽钟状，白色，雄蕊外露",
+  "fruit": "球形浆果，绿白至带紫",
+  "confusables": "高丛蓝莓（库中本阶段，花冠坛状、雄蕊内藏）；黑果佳露果（库中本阶段，叶有金色腺点）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:317270-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1345",
+  "name_zh": "春石南（冬石南）",
+  "name_sci": "Erica carnea",
+  "family": "杜鹃花科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲中部和中东部",
+  "life_form": "常绿矮亚灌木",
+  "key_features": "植株低矮铺散；叶针状，4枚轮生；冬末早春开粉红至白色小坛状花，花药暗色伸出",
+  "leaf": "叶针状，4枚轮生",
+  "flower": "偏向一侧的总状花序，花冠坛状，粉红至白",
+  "fruit": "小蒴果",
+  "confusables": "帚石楠（库中P225，叶鳞片状交互对生、夏秋开花）；树石南（库中P598，植株高大、花白）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:332092-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1346",
+  "name_zh": "灰石南（钟形石南）",
+  "name_sci": "Erica cinerea",
+  "family": "杜鹃花科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲北部和西部",
+  "life_form": "常绿矮亚灌木",
+  "key_features": "叶针状，3枚轮生，深绿；夏季开紫红色坛状小花，多朵密集",
+  "leaf": "叶针状，3枚轮生",
+  "flower": "顶生总状或伞形花序，花冠坛状，紫红",
+  "fruit": "小蒴果",
+  "confusables": "十字叶石南（库中本阶段，叶4枚轮生有毛、花淡粉）；帚石楠（库中P225，花小、萼大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:328424-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1347",
+  "name_zh": "十字叶石南（沼石南）",
+  "name_sci": "Erica tetralix",
+  "family": "杜鹃花科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲北部和西部",
+  "life_form": "常绿矮亚灌木",
+  "key_features": "全株灰绿有毛；叶4枚轮生成十字形；花淡粉色，坛状，在枝顶聚成头状下垂",
+  "leaf": "叶线形，4枚轮生成十字，有腺毛",
+  "flower": "枝顶头状花序，花冠坛状，淡粉",
+  "fruit": "小蒴果，有毛",
+  "confusables": "灰石南（库中本阶段，叶3枚轮生、花紫红）；沼迷迭香（库中P707，叶互生、蓝灰）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:329737-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1348",
+  "name_zh": "南方石南",
+  "name_sci": "Erica australis",
+  "family": "杜鹃花科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "伊比利亚半岛，摩洛哥北部",
+  "life_form": "常绿灌木",
+  "key_features": "直立，可高达1–2米；叶针状，4枚轮生；春季开粉紫色管状钟形花，多朵聚生枝端",
+  "leaf": "叶针状，4枚轮生",
+  "flower": "枝端伞形花序，花冠管状钟形，粉紫",
+  "fruit": "小蒴果",
+  "confusables": "树石南（库中P598，花白、有蜜香）；春石南（库中本阶段，矮小铺地）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:328245-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1349",
+  "name_zh": "平铺白珠（冬青白珠树）",
+  "name_sci": "Gaultheria procumbens",
+  "family": "杜鹃花科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中北部和东部",
+  "life_form": "常绿匍匐亚灌木",
+  "key_features": "茎匍匐，直立枝很短；叶革质，椭圆形，有光泽，揉之有冬青油香；花白色坛状下垂；果鲜红色",
+  "leaf": "单叶互生，集生枝顶，革质，椭圆形",
+  "flower": "花单生叶腋，下垂，花冠坛状，白或淡粉",
+  "fruit": "鲜红色假浆果（肉质花萼包被蒴果）",
+  "confusables": "越橘（库中P701，叶无冬青油香、果为浆果）；熊果（库中P704，叶匙形、果为核果）",
+  "caution": "属页面标注有毒；冬青油不可内服",
+  "danger": "注意",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:330655-1",
+   "https://plants.ces.ncsu.edu/plants/gaultheria-procumbens/",
+   "https://plants.ces.ncsu.edu/plants/gaultheria/"
+  ],
+  "notes": "NC State 本种页面称叶和果可提取冬青油，用于口香糖、糖果和牙膏，果可生食；该站白珠属总页打了“有毒”标签但未给等级，故标为注意。"
+ },
+ {
+  "id": "P1350",
+  "name_zh": "沙龙白珠",
+  "name_sci": "Gaultheria shallon",
+  "family": "杜鹃花科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "阿拉斯加至美国西部",
+  "life_form": "常绿灌木",
+  "key_features": "茂密成丛；叶大，卵形，革质有细齿；花白至粉红色，坛状，排成一侧下垂的总状花序；果紫黑色",
+  "leaf": "单叶互生，革质，宽卵形，边缘有细齿",
+  "flower": "顶生或腋生总状花序，花冠坛状，白至粉红，花序轴有腺毛",
+  "fruit": "紫黑色假浆果",
+  "confusables": "常绿越橘（库中本阶段，叶小、果为真浆果）；平铺白珠（库中本阶段，匍匐、果红）",
+  "caution": "属页面标注有毒",
+  "danger": "注意",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:317388-2",
+   "https://plants.ces.ncsu.edu/plants/gaultheria/"
+  ],
+  "notes": "POWO 记载其可作食物、动物饲料和药用。毒性借自 NC State 白珠属总页（标注有毒但未给等级），无本种专页。"
+ },
+ {
+  "id": "P1351",
+  "name_zh": "马醉木",
+  "name_sci": "Pieris japonica",
+  "family": "杜鹃花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部（至湖北），日本中部和南部，台湾",
+  "life_form": "常绿灌木",
+  "key_features": "叶革质，倒披针形，簇生枝顶，新叶铜红色；冬季可见成串花蕾，早春开白或粉色坛状花，下垂成串",
+  "leaf": "单叶互生，簇生枝顶，革质，倒披针形，有细齿",
+  "flower": "顶生下垂圆锥状总状花序，花冠坛状，白或粉",
+  "fruit": "蒴果，近球形",
+  "confusables": "多花马醉木（库中本阶段，花序直立）；垂枝木藜芦（库中本阶段，花序腋生、枝拱垂）",
+  "caution": "全株剧毒，叶、花和汁液含木藜芦毒素",
+  "danger": "剧毒",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:331662-1",
+   "https://plants.ces.ncsu.edu/plants/pieris-japonica/"
+  ],
+  "notes": "NC State 评为高毒，有毒部位为花、叶和汁液，毒素为梫木毒素（木藜芦毒素）。旧名 Andromeda japonica。"
+ },
+ {
+  "id": "P1352",
+  "name_zh": "多花马醉木（山地马醉木）",
+  "name_sci": "Pieris floribunda",
+  "family": "杜鹃花科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中东部",
+  "life_form": "常绿灌木",
+  "key_features": "株形紧凑；叶革质，椭圆形，深绿；秋季形成花蕾，春季开白色坛状花，花序直立",
+  "leaf": "单叶互生，革质，椭圆形至长圆形",
+  "flower": "顶生直立圆锥花序，花冠坛状，白色",
+  "fruit": "蒴果",
+  "confusables": "马醉木（库中本阶段，花序下垂、新叶铜红）；山月桂（库中P254，花碟形）",
+  "caution": "全株剧毒",
+  "danger": "剧毒",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:331653-1",
+   "https://plants.ces.ncsu.edu/plants/pieris-floribunda/"
+  ],
+  "notes": "NC State 评为高毒，摄入可引起刺痛感、流涎、流泪流涕、恶心呕吐、出汗、腹痛、头痛、无力和抽搐。"
+ },
+ {
+  "id": "P1353",
+  "name_zh": "垂枝木藜芦（山地木藜芦）",
+  "name_sci": "Leucothoe fontanesiana",
+  "family": "杜鹃花科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部",
+  "life_form": "常绿灌木",
+  "key_features": "枝条拱形下垂；叶革质，长卵状披针形，有细齿，冬季常变紫红；白色坛状花成串悬于叶腋",
+  "leaf": "单叶互生，革质，长卵状披针形，边缘有细齿",
+  "flower": "腋生下垂总状花序，花冠坛状，白色",
+  "fruit": "蒴果",
+  "confusables": "马醉木（库中本阶段，叶簇生枝顶、花序顶生）；北美大叶杜鹃（库中本阶段，花大、钟状）",
+  "caution": "全株剧毒，误食少量叶片即可严重中毒",
+  "danger": "剧毒",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:139255-2",
+   "https://plants.ces.ncsu.edu/plants/leucothoe-fontanesiana/"
+  ],
+  "notes": "NC State 评为高毒，有毒部位为花和叶，摄入几片叶即可引起严重问题，症状可至昏迷、低血压甚至死亡。"
+ },
+ {
+  "id": "P1354",
+  "name_zh": "狭叶山月桂（羊月桂）",
+  "name_sci": "Kalmia angustifolia",
+  "family": "杜鹃花科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国东部",
+  "life_form": "常绿小灌木",
+  "key_features": "叶狭长圆形，常3枚轮生；初夏在叶下方的茎上环生玫红至深红色碟形小花，雄蕊嵌入花冠小囊",
+  "leaf": "叶3枚轮生或对生，革质，狭长圆形",
+  "flower": "腋生伞房花序，环绕茎生于叶下，花冠碟形，玫红",
+  "fruit": "蒴果，扁球形",
+  "confusables": "沼泽山月桂（库中P713，叶背白、花顶生）；沼迷迭香（库中P707，叶互生、花坛状）",
+  "caution": "全株剧毒，对放牧家畜危害大",
+  "danger": "剧毒",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:133210-2",
+   "https://plants.ces.ncsu.edu/plants/kalmia-angustifolia/"
+  ],
+  "notes": "NC State 评为高毒，称它在田野中对放牧动物有害，并可能变得杂草化。"
+ },
+ {
+  "id": "P1355",
+  "name_zh": "太平洋草莓树（马德隆）",
+  "name_sci": "Arbutus menziesii",
+  "family": "杜鹃花科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至墨西哥（下加利福尼亚北部）",
+  "life_form": "常绿乔木",
+  "key_features": "树皮红褐色，薄片状剥落后露出光滑绿黄色内皮；叶大，椭圆形，革质有光泽；白色坛状花成大圆锥花序；果橙红",
+  "leaf": "单叶互生，革质，椭圆形，背面灰白",
+  "flower": "顶生圆锥花序，花冠坛状，白色",
+  "fruit": "球形浆果，橙红，表面有颗粒",
+  "confusables": "草莓树（库中P216，灌木、叶有齿、产地中海）；酸木（库中P890，落叶、花序一侧）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:326479-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1356",
+  "name_zh": "黑果佳露果",
+  "name_sci": "Gaylussacia baccata",
+  "family": "杜鹃花科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中北部和东部",
+  "life_form": "落叶灌木",
+  "key_features": "叶椭圆形，两面有金黄色树脂腺点；花红至橙红色，坛状；浆果黑色",
+  "leaf": "单叶互生，椭圆形，全缘，有腺点",
+  "flower": "短总状花序，下垂，花冠坛状，红至橙",
+  "fruit": "球形浆果，黑色，有光泽",
+  "confusables": "高丛蓝莓（库中本阶段，果蓝有白粉、叶无腺点）；鹿越橘（库中本阶段，花白、雄蕊外露）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:858401-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1357",
+  "name_zh": "匍匐岩梨（五月花）",
+  "name_sci": "Epigaea repens",
+  "family": "杜鹃花科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中北部和东部",
+  "life_form": "常绿匍匐亚灌木",
+  "key_features": "茎匍匐，有锈色硬毛；叶革质，卵形；早春开白至粉色管状小花，芳香",
+  "leaf": "单叶互生，革质，卵形至长圆形，有毛",
+  "flower": "枝端或叶腋短穗状花序，花冠管状，白至粉",
+  "fruit": "肉质蒴果",
+  "confusables": "平铺白珠（库中本阶段，叶光滑有冬青油香）；熊果（库中P704，叶匙形、果红）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:276605-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1358",
+  "name_zh": "伞形喜冬草",
+  "name_sci": "Chimaphila umbellata",
+  "family": "杜鹃花科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "北半球亚寒带和温带，南至危地马拉",
+  "life_form": "常绿亚灌木",
+  "key_features": "植株低矮；叶革质，倒披针形，有锯齿，近轮生；花白或淡粉色，下垂，数朵成伞形",
+  "leaf": "叶近轮生，革质，倒披针形，有锐齿",
+  "flower": "顶生伞房状花序，花下垂，花瓣5，白至淡粉",
+  "fruit": "蒴果，扁球形，直立",
+  "confusables": "圆叶鹿蹄草（库中本阶段，叶基生近圆形）；平铺白珠（库中本阶段，果红）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60442655-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1359",
+  "name_zh": "圆叶鹿蹄草",
+  "name_sci": "Pyrola rotundifolia",
+  "family": "杜鹃花科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧亚大陆温带至中南半岛北部",
+  "life_form": "常绿多年生草本",
+  "key_features": "叶基生，近圆形，革质有光泽；花葶直立，白色花数朵，下垂，花柱弯曲伸出",
+  "leaf": "叶基生，近圆形，有长柄",
+  "flower": "总状花序，花白色，宽钟状，花柱弯曲外露",
+  "fruit": "扁球形蒴果",
+  "confusables": "伞形喜冬草（库中本阶段，茎生叶倒披针形）；水晶兰（库中P810，全株白色无叶绿素）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:331846-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1360",
+  "name_zh": "大宝石南（爱尔兰石南）",
+  "name_sci": "Daboecia cantabrica",
+  "family": "杜鹃花科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "法国西部至葡萄牙西北部",
+  "life_form": "常绿矮灌木",
+  "key_features": "叶小，椭圆形，背面白色；夏秋开紫红色大坛状花，排成疏松总状花序",
+  "leaf": "单叶互生，小，椭圆形，背面白色有毛",
+  "flower": "顶生总状花序，花冠坛状，紫红（也有白）",
+  "fruit": "小蒴果",
+  "confusables": "灰石南（库中本阶段，叶针状轮生）；帚石楠（库中P225，叶鳞片状、花小）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:327713-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1361",
+  "name_zh": "松毛翠",
+  "name_sci": "Phyllodoce caerulea",
+  "family": "杜鹃花科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "比利牛斯山中北部、北欧至朝鲜半岛北部和日本，亚寒带美洲至美国东北部",
+  "life_form": "常绿矮小灌木",
+  "key_features": "茎密生线形叶，似松针；花紫红色，坛状，下垂，生于枝顶",
+  "leaf": "叶线形，密生，叶缘有细齿",
+  "flower": "枝顶伞形花序，花冠坛状，紫红，花梗有腺毛",
+  "fruit": "蒴果，近球形",
+  "confusables": "四棱岩须（库中P706，叶鳞片状紧贴成四棱、花白）；岩高兰（库中P703，果黑、花不显）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1024147-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1362",
+  "name_zh": "台湾吊钟花",
+  "name_sci": "Enkianthus perulatus",
+  "family": "杜鹃花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部，日本中南部和南部，台湾北部和中部",
+  "life_form": "落叶灌木",
+  "key_features": "叶集生枝顶，倒卵形，有细齿，秋季变红；春季开白色坛状小花，下垂，花梗细长",
+  "leaf": "单叶互生，集生枝顶，倒卵形，边缘有细齿",
+  "flower": "伞形花序，花冠坛状，白色，下垂",
+  "fruit": "蒴果，直立",
+  "confusables": "吊钟花（库中P904，花较大、带红脉）；马醉木（库中本阶段，常绿、花序成串）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P34",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:328087-1"
+  ],
+  "notes": ""
  }
 ]
