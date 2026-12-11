@@ -34947,5 +34947,1032 @@
    "https://plants.ces.ncsu.edu/plants/pachira-aquatica/"
   ],
   "notes": "POWO 记载其可食用和药用。毒性评级借自同属瓜栗：NC State 评为低毒，称有资料指出种子可能含环丙烯类脂肪酸而有潜在毒性；无本种专页。"
+ },
+ {
+  "id": "P1403",
+  "name_zh": "欧乌头（舟形乌头）",
+  "name_sci": "Aconitum napellus",
+  "family": "毛茛科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲西部和中部",
+  "life_form": "多年生块根草本",
+  "key_features": "茎直立；叶掌状深裂，裂片再细裂；夏季开深蓝紫色花，上萼片呈盔状，排成顶生总状花序",
+  "leaf": "叶互生，掌状5–7深裂，裂片线状",
+  "flower": "总状花序顶生，花两侧对称，上萼片盔形，蓝紫色",
+  "fruit": "蓇葖果，常3个",
+  "confusables": "乌头（库中P123，产中国、叶裂片较宽）；北乌头（库中本阶段，产东亚）；高翠雀花（库中本阶段，花有距而非盔状）",
+  "caution": "全株含乌头碱等生物碱，不可入口；处理时宜戴手套",
+  "danger": "剧毒",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:707615-1",
+   "https://plants.ces.ncsu.edu/plants/aconitum/"
+  ],
+  "notes": "毒性依据 NC State 乌头属页面（高毒，页面列出本种），属级评级。NC State 称该属多数种极毒，叶和根含麻醉性汁液，建议戴手套操作。"
+ },
+ {
+  "id": "P1404",
+  "name_zh": "狼毒乌头（北欧乌头）",
+  "name_sci": "Aconitum lycoctonum",
+  "family": "毛茛科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲中东部和东部",
+  "life_form": "多年生草本",
+  "key_features": "茎高大；叶掌状深裂；花淡黄色，上萼片呈高圆筒状盔形，排成总状花序",
+  "leaf": "叶互生，掌状3–7深裂",
+  "flower": "总状花序，花淡黄色，上萼片高筒状",
+  "fruit": "蓇葖果，常3个",
+  "confusables": "欧乌头（库中本阶段，花蓝紫、盔较矮）",
+  "caution": "全株含乌头属生物碱，不可入口",
+  "danger": "剧毒",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:707564-1",
+   "https://plants.ces.ncsu.edu/plants/aconitum/"
+  ],
+  "notes": "毒性借用 NC State 乌头属页面的高毒评级（属级），NC State 未单列本种。"
+ },
+ {
+  "id": "P1405",
+  "name_zh": "北乌头（草乌）",
+  "name_sci": "Aconitum kusnezoffii",
+  "family": "毛茛科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚至朝鲜和中国北部",
+  "life_form": "多年生块根草本",
+  "key_features": "茎直立无毛；叶3全裂，裂片再羽状深裂；秋季开紫蓝色盔状花，排成顶生总状或圆锥花序",
+  "leaf": "叶互生，3全裂，中裂片菱形",
+  "flower": "顶生总状花序，花紫蓝色，上萼片盔形",
+  "fruit": "蓇葖果，常5个",
+  "confusables": "乌头（库中P123，叶裂较浅）；欧乌头（库中本阶段，产欧洲）",
+  "caution": "全株含乌头属生物碱，不可入口",
+  "danger": "剧毒",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:707505-1",
+   "https://plants.ces.ncsu.edu/plants/aconitum/"
+  ],
+  "notes": "毒性借用 NC State 乌头属页面的高毒评级（属级）。"
+ },
+ {
+  "id": "P1406",
+  "name_zh": "高毛茛（草地毛茛）",
+  "name_sci": "Ranunculus acris",
+  "family": "毛茛科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "格陵兰、欧洲至俄罗斯远东和阿留申群岛",
+  "life_form": "多年生草本",
+  "key_features": "茎直立多分枝，有毛；基生叶掌状3–5深裂；春夏开亮黄色有光泽的花，花瓣5",
+  "leaf": "基生叶掌状深裂，茎生叶较小、裂片线形",
+  "flower": "花黄色，花瓣5，表面有蜡质光泽",
+  "fruit": "聚合瘦果，近球形",
+  "confusables": "匍枝毛茛（库中本阶段，有匍匐茎）；球根毛茛（库中本阶段，萼片反折、茎基膨大）",
+  "caution": "汁液可刺激皮肤；不可入口",
+  "danger": "有毒",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:712125-1",
+   "https://plants.ces.ncsu.edu/plants/ranunculus-acris/"
+  ],
+  "notes": "NC State 评为中毒，标注可致接触性皮炎，对猫、狗、马有害。NC State 称其原产欧亚、现已归化于美国和加拿大大部分地区。"
+ },
+ {
+  "id": "P1407",
+  "name_zh": "匍枝毛茛",
+  "name_sci": "Ranunculus repens",
+  "family": "毛茛科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚、非洲西北部和温带欧亚",
+  "life_form": "多年生草本",
+  "key_features": "有长匍匐茎，节上生根；叶3出复叶，小叶有柄并3裂；花亮黄色，花瓣5",
+  "leaf": "3出复叶，中央小叶有柄",
+  "flower": "花单生，黄色，有光泽",
+  "fruit": "聚合瘦果",
+  "confusables": "高毛茛（库中本阶段，无匍匐茎）",
+  "caution": "不可入口",
+  "danger": "有毒",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:713678-1",
+   "https://plants.ces.ncsu.edu/plants/ranunculus/"
+  ],
+  "notes": "毒性借用 NC State 毛茛属页面的中毒评级（属级），NC State 指出该属毒性成分为由毛茛苷释放的原白头翁素。"
+ },
+ {
+  "id": "P1408",
+  "name_zh": "球根毛茛",
+  "name_sci": "Ranunculus bulbosus",
+  "family": "毛茛科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "摩洛哥、欧洲至土耳其和中亚",
+  "life_form": "多年生草本（具球茎）",
+  "key_features": "茎基膨大成球茎；叶3出深裂；花黄色，开花时萼片向下反折贴向花梗",
+  "leaf": "基生叶3出，小叶再深裂",
+  "flower": "花黄色，萼片反折",
+  "fruit": "聚合瘦果",
+  "confusables": "高毛茛（库中本阶段，萼片不反折、无球茎）",
+  "caution": "不可入口",
+  "danger": "有毒",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:712367-1",
+   "https://plants.ces.ncsu.edu/plants/ranunculus/"
+  ],
+  "notes": "毒性借用 NC State 毛茛属页面的中毒评级（属级）。"
+ },
+ {
+  "id": "P1409",
+  "name_zh": "石龙芮",
+  "name_sci": "Ranunculus sceleratus",
+  "family": "毛茛科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "北美洲"
+  ],
+  "distribution": "温带欧亚、北非、埃塞俄比亚至卢旺达、加拿大中东部至美国中东部",
+  "life_form": "一年生或二年生草本",
+  "key_features": "茎中空，多分枝，近无毛；基生叶肾圆形3深裂；花小，淡黄色；聚合果长圆柱形",
+  "leaf": "基生叶3深裂，茎上部叶裂片线形",
+  "flower": "花小，花瓣淡黄，与萼片近等长",
+  "fruit": "聚合瘦果，长圆柱形",
+  "confusables": "高毛茛（库中本阶段，花大、聚合果球形）",
+  "caution": "不可入口",
+  "danger": "有毒",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:713776-1",
+   "https://plants.ces.ncsu.edu/plants/ranunculus/"
+  ],
+  "notes": "毒性借用 NC State 毛茛属页面的中毒评级（属级）。"
+ },
+ {
+  "id": "P1410",
+  "name_zh": "榕毛茛（小白屈菜）",
+  "name_sci": "Ranunculus ficaria",
+  "family": "毛茛科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "加那利群岛、欧洲至地中海和哈萨克斯坦",
+  "life_form": "多年生草本（具块根）",
+  "key_features": "早春萌发，植株矮；叶心形，有光泽；花亮黄色，花瓣8–12，星形",
+  "leaf": "基生叶心形至肾形，全缘或波状，有光泽",
+  "flower": "花单生，黄色，花瓣多",
+  "fruit": "聚合瘦果",
+  "confusables": "冬菟葵（库中本阶段，花下有一轮叶状总苞）；驴蹄草（库中P468，植株大、花无花瓣）",
+  "caution": "可致接触性皮炎；不可入口",
+  "danger": "注意",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:712703-1",
+   "https://plants.ces.ncsu.edu/plants/ranunculus-ficaria/common-name/fig-buttercup/"
+  ],
+  "notes": "POWO 接受名为 Ranunculus ficaria，Ficaria verna 不作为本库所用名。NC State 评为低毒，标注可致接触性皮炎，对猫、狗、马有害；在北美多州已归化。"
+ },
+ {
+  "id": "P1411",
+  "name_zh": "花毛茛（洋牡丹）",
+  "name_sci": "Ranunculus asiaticus",
+  "family": "毛茛科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "爱琴海南部岛屿至伊朗西部和西南部",
+  "life_form": "多年生草本（具块根）",
+  "key_features": "块根爪状；叶3出深裂；花大，单生，野生型花瓣5，栽培品种多重瓣，红、黄、白、粉等色",
+  "leaf": "基生叶3出深裂",
+  "flower": "花单生茎顶，重瓣或单瓣",
+  "fruit": "聚合瘦果",
+  "confusables": "欧洲银莲花（库中本阶段，花下有叶状总苞）",
+  "caution": "可致接触性皮炎",
+  "danger": "注意",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:712245-1",
+   "https://plants.ces.ncsu.edu/plants/ranunculus-asiaticus/"
+  ],
+  "notes": "NC State 评为低毒，毒性成分为原白头翁素，标注可致接触性皮炎。"
+ },
+ {
+  "id": "P1412",
+  "name_zh": "欧洲铁线莲（葡萄叶铁线莲）",
+  "name_sci": "Clematis vitalba",
+  "family": "毛茛科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至阿富汗（含非洲西北部）",
+  "life_form": "落叶木质藤本",
+  "key_features": "以叶柄缠绕攀援；羽状复叶，小叶5；夏季开小白花，成大圆锥花序；果期瘦果有长羽毛状宿存花柱",
+  "leaf": "羽状复叶，小叶5，卵形",
+  "flower": "圆锥花序，花小，白色，萼片4",
+  "fruit": "瘦果，有羽毛状长尾",
+  "confusables": "弗吉尼亚铁线莲（库中本阶段，3出复叶、产北美）；圆锥铁线莲（库中本阶段，产东亚）",
+  "caution": "全株含原白头翁素，汁液可刺激皮肤；不可入口",
+  "danger": "剧毒",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:319145-2",
+   "https://plants.ces.ncsu.edu/plants/clematis/"
+  ],
+  "notes": "毒性借用 NC State 铁线莲属页面的高毒评级（属级）。POWO 记录其已引入新西兰、北美和澳大利亚。"
+ },
+ {
+  "id": "P1413",
+  "name_zh": "弗吉尼亚铁线莲",
+  "name_sci": "Clematis virginiana",
+  "family": "毛茛科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中东部至美国中东部",
+  "life_form": "落叶木质藤本",
+  "key_features": "3出复叶，小叶有粗齿；夏末开白色小花，成腋生圆锥花序；雌雄异株；果有羽毛状长尾",
+  "leaf": "3出复叶，小叶卵形，有粗齿",
+  "flower": "腋生圆锥花序，花白色，萼片4",
+  "fruit": "瘦果，有羽毛状长尾",
+  "confusables": "圆锥铁线莲（库中本阶段，小叶全缘、多为5枚）；欧洲铁线莲（库中本阶段，产欧洲）",
+  "caution": "可致口腔疼痛和溃疡；汁液可致皮炎",
+  "danger": "有毒",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:710188-1",
+   "https://plants.ces.ncsu.edu/plants/clematis-virginiana/"
+  ],
+  "notes": "NC State 评为中毒，毒性成分为原白头翁素，标注可致接触性皮炎，对猫、狗、马有害。"
+ },
+ {
+  "id": "P1414",
+  "name_zh": "圆锥铁线莲（甜秋铁线莲）",
+  "name_sci": "Clematis terniflora",
+  "family": "毛茛科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至俄罗斯远东和温带东亚",
+  "life_form": "木质藤本",
+  "key_features": "羽状复叶，小叶常5，全缘；夏末秋初开大量白色芳香小花，成圆锥花序",
+  "leaf": "羽状复叶，小叶卵形，全缘",
+  "flower": "圆锥花序，花白色，萼片4，芳香",
+  "fruit": "瘦果，有羽毛状尾",
+  "confusables": "弗吉尼亚铁线莲（库中本阶段，小叶有齿）",
+  "caution": "全株有毒，不可入口",
+  "danger": "剧毒",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:710123-1",
+   "https://plants.ces.ncsu.edu/plants/clematis-terniflora/"
+  ],
+  "notes": "NC State 评为高毒，并指出本种在美国东部多州被视为入侵种。"
+ },
+ {
+  "id": "P1415",
+  "name_zh": "小木通（阿曼铁线莲）",
+  "name_sci": "Clematis armandi",
+  "family": "毛茛科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至缅甸北部",
+  "life_form": "常绿木质藤本",
+  "key_features": "3出复叶，小叶革质，长椭圆形，全缘；早春开白色或淡粉色花，簇生叶腋",
+  "leaf": "3出复叶，小叶革质，有3条主脉",
+  "flower": "腋生聚伞花序，花白色，萼片4–5",
+  "fruit": "瘦果，有羽毛状尾",
+  "confusables": "绣球藤（库中本阶段，落叶、小叶有齿）",
+  "caution": "全株有毒，不可入口",
+  "danger": "剧毒",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:709497-1",
+   "https://plants.ces.ncsu.edu/plants/clematis-armandi/"
+  ],
+  "notes": "POWO 接受的拼写为 Clematis armandi（常见拼写 armandii）。NC State 评为高毒。"
+ },
+ {
+  "id": "P1416",
+  "name_zh": "绣球藤（山铁线莲）",
+  "name_sci": "Clematis montana",
+  "family": "毛茛科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿富汗至中国和台湾",
+  "life_form": "落叶木质藤本",
+  "key_features": "3出复叶，小叶有粗齿；春季开花，花白色或粉红色，萼片4，数朵簇生老枝叶腋",
+  "leaf": "3出复叶，小叶卵形，有齿",
+  "flower": "花簇生，萼片4，白至粉红",
+  "fruit": "瘦果，有羽毛状尾",
+  "confusables": "小木通（库中本阶段，常绿、小叶全缘）",
+  "caution": "全株有毒，不可入口",
+  "danger": "剧毒",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:709900-1",
+   "https://plants.ces.ncsu.edu/plants/clematis-montana/"
+  ],
+  "notes": "NC State 评为高毒。"
+ },
+ {
+  "id": "P1417",
+  "name_zh": "意大利铁线莲",
+  "name_sci": "Clematis viticella",
+  "family": "毛茛科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲东南部至叙利亚西部和伊朗北部",
+  "life_form": "落叶木质藤本",
+  "key_features": "羽状复叶；夏季开花，花下垂或半开展，紫色、蓝紫或红紫色，萼片4",
+  "leaf": "羽状复叶，小叶卵形至披针形",
+  "flower": "花单生或数朵，萼片4，紫色",
+  "fruit": "瘦果，花柱尾短",
+  "confusables": "全缘叶铁线莲（库中本阶段，直立草本状、单叶）；高山铁线莲（库中本阶段，花钟状、春季开）",
+  "caution": "可致接触性皮炎；不可入口",
+  "danger": "剧毒",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:710196-1",
+   "https://plants.ces.ncsu.edu/plants/clematis-viticella/"
+  ],
+  "notes": "NC State 评为高毒，标注可致接触性皮炎。"
+ },
+ {
+  "id": "P1418",
+  "name_zh": "甘青铁线莲",
+  "name_sci": "Clematis tangutica",
+  "family": "毛茛科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中亚至中国",
+  "life_form": "落叶木质藤本",
+  "key_features": "羽状复叶，小叶有齿；夏秋开黄色钟形下垂花，萼片4；果有银白色羽毛状长尾",
+  "leaf": "羽状复叶，小叶披针形",
+  "flower": "花单生，钟状，黄色",
+  "fruit": "瘦果，有羽毛状长尾",
+  "confusables": "高山铁线莲（库中本阶段，花蓝紫）",
+  "caution": "全株含原白头翁素，不可入口",
+  "danger": "剧毒",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:710111-1",
+   "https://plants.ces.ncsu.edu/plants/clematis/"
+  ],
+  "notes": "毒性借用 NC State 铁线莲属页面的高毒评级（属级）。"
+ },
+ {
+  "id": "P1419",
+  "name_zh": "高山铁线莲",
+  "name_sci": "Clematis alpina",
+  "family": "毛茛科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至温带东亚和巴基斯坦北部",
+  "life_form": "落叶木质藤本",
+  "key_features": "2回3出复叶，小叶有齿；春季开下垂钟形花，萼片4，蓝紫色，内有白色花瓣状退化雄蕊",
+  "leaf": "2回3出复叶，小叶卵状披针形",
+  "flower": "花单生，钟状，蓝紫色",
+  "fruit": "瘦果，有羽毛状尾",
+  "confusables": "甘青铁线莲（库中本阶段，花黄色）；意大利铁线莲（库中本阶段，夏季开、无退化雄蕊）",
+  "caution": "全株含原白头翁素，不可入口",
+  "danger": "剧毒",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:709469-1",
+   "https://plants.ces.ncsu.edu/plants/clematis/"
+  ],
+  "notes": "毒性借用 NC State 铁线莲属页面的高毒评级（属级）。"
+ },
+ {
+  "id": "P1420",
+  "name_zh": "全缘叶铁线莲",
+  "name_sci": "Clematis integrifolia",
+  "family": "毛茛科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲中部和东南部至新疆",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "茎直立不攀援；单叶对生，无柄，全缘；夏季开下垂钟形蓝紫色花，萼片4，反卷",
+  "leaf": "单叶对生，卵形至长圆形，全缘，无柄",
+  "flower": "花单生茎顶，下垂，蓝紫色",
+  "fruit": "瘦果，有羽毛状尾",
+  "confusables": "直立铁线莲（库中本阶段，羽状复叶、花白色）",
+  "caution": "可致接触性皮炎；不可入口",
+  "danger": "剧毒",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60366-2",
+   "https://plants.ces.ncsu.edu/plants/clematis-integrifolia/common-name/bush-clematis/"
+  ],
+  "notes": "NC State 评为高毒，毒性成分为原白头翁素，标注可致接触性皮炎。"
+ },
+ {
+  "id": "P1421",
+  "name_zh": "直立铁线莲",
+  "name_sci": "Clematis recta",
+  "family": "毛茛科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至高加索",
+  "life_form": "多年生草本",
+  "key_features": "茎直立，不攀援或稍倚靠；羽状复叶；夏季开大量白色芳香小花，成顶生圆锥花序",
+  "leaf": "羽状复叶，小叶卵形，全缘",
+  "flower": "顶生圆锥花序，花白色，萼片4",
+  "fruit": "瘦果，有羽毛状尾",
+  "confusables": "全缘叶铁线莲（库中本阶段，单叶、花蓝紫）；圆锥铁线莲（库中本阶段，攀援藤本）",
+  "caution": "全株有毒，不可入口",
+  "danger": "剧毒",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:710023-1",
+   "https://plants.ces.ncsu.edu/plants/clematis-recta/"
+  ],
+  "notes": "NC State 评为高毒。"
+ },
+ {
+  "id": "P1422",
+  "name_zh": "打破碗花花（湖北秋牡丹）",
+  "name_sci": "Eriocapitella hupehensis",
+  "family": "毛茛科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至台湾",
+  "life_form": "多年生草本",
+  "key_features": "基生叶3出，小叶有齿；秋季抽出高花葶，开粉紫色或白色花，萼片5–6，中央黄色雄蕊多",
+  "leaf": "基生叶为3出复叶，小叶卵形，有齿",
+  "flower": "聚伞花序，花萼片花瓣状，粉紫或白",
+  "fruit": "聚合瘦果，有绵毛",
+  "confusables": "林地银莲花（库中P629，春季开、植株矮）；欧洲银莲花（库中本阶段，春季开、花色艳）",
+  "caution": "可刺激皮肤，操作时宜戴手套",
+  "danger": "注意",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77184471-1",
+   "https://plants.ces.ncsu.edu/plants/eriocapitella-hupehensis/"
+  ],
+  "notes": "POWO 接受名为 Eriocapitella hupehensis，异名 Anemone hupehensis。NC State 评为低毒，指出可致皮肤刺激。"
+ },
+ {
+  "id": "P1423",
+  "name_zh": "欧洲银莲花（罂粟秋牡丹）",
+  "name_sci": "Anemone coronaria",
+  "family": "毛茛科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "地中海至伊朗西部和西南部",
+  "life_form": "多年生草本（具块茎）",
+  "key_features": "基生叶细裂；花葶上有一轮细裂叶状总苞；春季开大花，红、紫、蓝、白等色，中心深色",
+  "leaf": "基生叶3出，多回细裂",
+  "flower": "花单生，萼片花瓣状，5–8，花心黑紫",
+  "fruit": "聚合瘦果，有绵毛",
+  "confusables": "花毛茛（库中本阶段，无总苞、多重瓣）；打破碗花花（库中本阶段，秋季开）",
+  "caution": "不可入口",
+  "danger": "有毒",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:708314-1",
+   "https://plants.ces.ncsu.edu/plants/anemone-coronaria/"
+  ],
+  "notes": "NC State 评为中毒。"
+ },
+ {
+  "id": "P1424",
+  "name_zh": "欧耧斗菜",
+  "name_sci": "Aquilegia vulgaris",
+  "family": "毛茛科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲",
+  "life_form": "多年生草本",
+  "key_features": "基生叶2回3出；春末开下垂花，蓝紫色（栽培有多色），花瓣基部有向后弯钩的短距",
+  "leaf": "2回3出复叶，小叶浅裂",
+  "flower": "花下垂，萼片5，花瓣5，距末端弯钩",
+  "fruit": "蓇葖果，5个",
+  "confusables": "加拿大耧斗菜（库中本阶段，花红黄）；唐松草（库中本阶段，花无距）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:306409-2"
+  ],
+  "notes": "未查到对本种的明确毒性评级来源。"
+ },
+ {
+  "id": "P1425",
+  "name_zh": "加拿大耧斗菜",
+  "name_sci": "Aquilegia canadensis",
+  "family": "毛茛科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中东部至墨西哥东北部",
+  "life_form": "多年生草本",
+  "key_features": "2回3出复叶；春季开下垂花，萼片红色，花瓣黄色，距红色直而长",
+  "leaf": "2回3出复叶，小叶3浅裂",
+  "flower": "花下垂，红黄两色，距直",
+  "fruit": "蓇葖果",
+  "confusables": "欧耧斗菜（库中本阶段，花蓝紫、距弯钩）；蓝花耧斗菜（库中本阶段，花蓝白、直立）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30028287-2",
+   "https://plants.ces.ncsu.edu/plants/aquilegia-canadensis/"
+  ],
+  "notes": "NC State 页面未给出毒性评级；NC State 指出本种常与唐松草类混淆。"
+ },
+ {
+  "id": "P1426",
+  "name_zh": "蓝花耧斗菜（科罗拉多耧斗菜）",
+  "name_sci": "Aquilegia coerulea",
+  "family": "毛茛科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "怀俄明州南部至新墨西哥州北部",
+  "life_form": "多年生草本",
+  "key_features": "2回3出复叶；花大，向上开，萼片蓝紫，花瓣白色，距细长而直",
+  "leaf": "2回3出复叶",
+  "flower": "花直立，萼片蓝，花瓣白，长距",
+  "fruit": "蓇葖果",
+  "confusables": "加拿大耧斗菜（库中本阶段，花红黄、下垂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60438279-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1427",
+  "name_zh": "扇叶耧斗菜",
+  "name_sci": "Aquilegia flabellata",
+  "family": "毛茛科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚南部至朝鲜北部和日本北部、中部",
+  "life_form": "多年生草本",
+  "key_features": "植株较矮；叶蓝绿色，扇形小叶；花蓝紫色，花瓣先端白，距弯曲",
+  "leaf": "2回3出复叶，小叶扇形，蓝绿色",
+  "flower": "花下垂，蓝紫与白色，距内弯",
+  "fruit": "蓇葖果",
+  "confusables": "欧耧斗菜（库中本阶段，植株高、叶绿色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:708885-1"
+  ],
+  "notes": "POWO 把 Aquilegia amurensis 处理为本种异名。"
+ },
+ {
+  "id": "P1428",
+  "name_zh": "高翠雀花（大花飞燕草）",
+  "name_sci": "Delphinium elatum",
+  "family": "毛茛科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲山地至蒙古",
+  "life_form": "多年生草本",
+  "key_features": "茎高；叶掌状深裂；夏季开蓝色花，成长总状花序，上萼片延成长距",
+  "leaf": "叶互生，掌状5–7深裂",
+  "flower": "总状花序，花蓝色，萼片有距",
+  "fruit": "蓇葖果，3个",
+  "confusables": "欧乌头（库中本阶段，花盔状无距）；翠雀（库中本阶段，植株矮、花疏）",
+  "caution": "不可入口",
+  "danger": "有毒",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:710585-1",
+   "https://plants.ces.ncsu.edu/plants/delphinium-elatum/"
+  ],
+  "notes": "NC State 评为中毒，标注误食有毒。NC State 翠雀属页面对整个属给出高毒评级。"
+ },
+ {
+  "id": "P1429",
+  "name_zh": "翠雀（大花翠雀）",
+  "name_sci": "Delphinium grandiflorum",
+  "family": "毛茛科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚至朝鲜北部和中国",
+  "life_form": "多年生草本",
+  "key_features": "茎较矮，分枝；叶掌状细裂成线形；花蓝色或紫蓝色，较疏，有长距",
+  "leaf": "叶掌状3全裂，裂片细线形",
+  "flower": "总状花序，花疏，蓝紫色，有距",
+  "fruit": "蓇葖果，3个",
+  "confusables": "高翠雀花（库中本阶段，植株高、花序密）；飞燕草（库中本阶段，一年生、蓇葖果1个）",
+  "caution": "不可入口",
+  "danger": "有毒",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:710650-1",
+   "https://plants.ces.ncsu.edu/plants/delphinium-grandiflorum/"
+  ],
+  "notes": "NC State 评为中毒，症状为消化道问题。"
+ },
+ {
+  "id": "P1430",
+  "name_zh": "飞燕草",
+  "name_sci": "Delphinium ajacis",
+  "family": "毛茛科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "南欧至中亚和西喜马拉雅",
+  "life_form": "一年生草本",
+  "key_features": "茎直立；叶多回细裂成丝状；花蓝、紫、粉或白色，有长距，成总状花序",
+  "leaf": "叶互生，掌状多回细裂，裂片丝状",
+  "flower": "总状花序，花有长距",
+  "fruit": "蓇葖果，单个",
+  "confusables": "翠雀（库中本阶段，多年生、蓇葖果3个）；黑种草（库中本阶段，花无距、有细裂总苞）",
+  "caution": "全株有毒，不可入口",
+  "danger": "剧毒",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77254-2",
+   "https://plants.ces.ncsu.edu/plants/delphinium/"
+  ],
+  "notes": "POWO 接受名为 Delphinium ajacis（旧名 Consolida ajacis）。毒性借用 NC State 翠雀属页面的高毒评级（属级）。"
+ },
+ {
+  "id": "P1431",
+  "name_zh": "黑嚏根草（圣诞玫瑰）",
+  "name_sci": "Helleborus niger",
+  "family": "毛茛科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "阿尔卑斯山和亚平宁山",
+  "life_form": "常绿多年生草本",
+  "key_features": "基生叶鸟足状分裂，革质；冬末春初开白色大花，后渐转粉，萼片花瓣状",
+  "leaf": "基生叶鸟足状5–9裂，革质",
+  "flower": "花单生或2–3朵，萼片5，白色",
+  "fruit": "蓇葖果",
+  "confusables": "东方铁筷子（库中本阶段，花多下垂、紫粉）；臭嚏根草（库中本阶段，花小绿色成簇）",
+  "caution": "全株有毒；可致接触性皮炎",
+  "danger": "有毒",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:711348-1",
+   "https://plants.ces.ncsu.edu/plants/helleborus-niger/"
+  ],
+  "notes": "NC State 评为中毒，毒性成分为强心苷、皂苷和原白头翁素，标注可致接触性皮炎。"
+ },
+ {
+  "id": "P1432",
+  "name_zh": "臭嚏根草",
+  "name_sci": "Helleborus foetidus",
+  "family": "毛茛科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "欧洲西部至德国中部和意大利南部，摩洛哥北部",
+  "life_form": "常绿多年生草本或亚灌木",
+  "key_features": "有地上茎；叶深绿，掌状细裂成狭裂片；冬末开钟形下垂淡绿色花，边缘常带紫红，多朵成簇；揉碎有异味",
+  "leaf": "叶掌状深裂，裂片狭长",
+  "flower": "聚伞花序，花钟形，淡绿带紫边",
+  "fruit": "蓇葖果",
+  "confusables": "黑嚏根草（库中本阶段，花白色大）",
+  "caution": "误食有毒；可刺激皮肤",
+  "danger": "有毒",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:711317-1",
+   "https://plants.ces.ncsu.edu/plants/helleborus-foetidus/"
+  ],
+  "notes": "NC State 评为中毒，并指出揉碎后的花叶有难闻气味。"
+ },
+ {
+  "id": "P1433",
+  "name_zh": "东方铁筷子（东方嚏根草）",
+  "name_sci": "Helleborus orientalis",
+  "family": "毛茛科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "希腊东北部至高加索",
+  "life_form": "常绿多年生草本",
+  "key_features": "基生叶鸟足状，革质，有齿；冬末春初开碗状下垂花，白色、粉色至紫红",
+  "leaf": "基生叶鸟足状7–9裂",
+  "flower": "花1–4朵，下垂，萼片花瓣状",
+  "fruit": "蓇葖果",
+  "confusables": "黑嚏根草（库中本阶段，花白色朝外）",
+  "caution": "误食有毒；可致接触性皮炎",
+  "danger": "注意",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:711354-1",
+   "https://plants.ces.ncsu.edu/plants/helleborus-orientalis/"
+  ],
+  "notes": "NC State 评为低毒，但指出对猫、狗、马和人误食有毒，并可致接触性皮炎。"
+ },
+ {
+  "id": "P1434",
+  "name_zh": "黑种草（爱在迷雾中）",
+  "name_sci": "Nigella damascena",
+  "family": "毛茛科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚、地中海至伊朗西北部",
+  "life_form": "一年生草本",
+  "key_features": "叶多回羽状细裂成丝状；花淡蓝或白色，下有一轮丝状细裂总苞；果为膨大的蒴果",
+  "leaf": "叶互生，多回羽状丝裂",
+  "flower": "花单生，萼片花瓣状，淡蓝，下有丝状总苞",
+  "fruit": "膨大的蒴果，有角",
+  "confusables": "家黑种草（库中本阶段，无总苞、果不膨大）；飞燕草（库中本阶段，花有距）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:711645-1",
+   "https://plants.ces.ncsu.edu/plants/nigella-damascena/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P1435",
+  "name_zh": "家黑种草（黑籽草）",
+  "name_sci": "Nigella sativa",
+  "family": "毛茛科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "罗马尼亚至伊朗西部和西南部",
+  "life_form": "一年生草本",
+  "key_features": "叶羽状细裂；花淡蓝或白色，无总苞；蒴果合生，种子黑色有棱",
+  "leaf": "叶互生，2–3回羽状细裂",
+  "flower": "花单生，淡蓝白色，无总苞",
+  "fruit": "蒴果，种子黑色",
+  "confusables": "黑种草（库中本阶段，花下有丝状总苞）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:711687-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1436",
+  "name_zh": "唐松草（耧斗菜叶唐松草）",
+  "name_sci": "Thalictrum aquilegiifolium",
+  "family": "毛茛科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至日本",
+  "life_form": "多年生草本",
+  "key_features": "茎高；叶3–4回3出，小叶似耧斗菜叶；花无花瓣，雄蕊多数，花丝粉紫色，成蓬松伞房状花序",
+  "leaf": "3–4回3出复叶，小叶倒卵形，浅裂",
+  "flower": "伞房状圆锥花序，花丝粉紫或白，蓬松",
+  "fruit": "瘦果，有3翅",
+  "confusables": "欧耧斗菜（库中本阶段，花有距）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:714234-1",
+   "https://plants.ces.ncsu.edu/plants/thalictrum-aquilegiifolium/"
+  ],
+  "notes": "NC State 页面未给出毒性评级；NC State 指出本种常与耧斗菜或铁线蕨混淆。"
+ },
+ {
+  "id": "P1437",
+  "name_zh": "总状升麻（黑升麻）",
+  "name_sci": "Actaea racemosa",
+  "family": "毛茛科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中北部和东部",
+  "life_form": "多年生草本",
+  "key_features": "茎高大；叶大，2–3回3出；夏季开白色小花，成细长总状花序，无花瓣，雄蕊多数；花有异味",
+  "leaf": "2–3回3出复叶，小叶有齿",
+  "flower": "长总状花序，花小，白色",
+  "fruit": "蓇葖果",
+  "confusables": "类叶升麻（库中本阶段，花序短、果为浆果）",
+  "caution": "全株有毒，不可入口",
+  "danger": "剧毒",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:316204-2",
+   "https://plants.ces.ncsu.edu/plants/actaea/",
+   "https://plants.ces.ncsu.edu/plants/actaea-racemosa/"
+  ],
+  "notes": "POWO 把 Cimicifuga racemosa 处理为本种异名。毒性借用 NC State 类叶升麻属页面的高毒评级（属级）；NC State 本种页面指出其根曾被用作草药，但未经广泛研究。"
+ },
+ {
+  "id": "P1438",
+  "name_zh": "类叶升麻（欧类叶升麻）",
+  "name_sci": "Actaea spicata",
+  "family": "毛茛科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西西伯利亚和伊朗北部",
+  "life_form": "多年生草本",
+  "key_features": "叶2–3回3出；春末开白色小花，成短总状花序；果为黑色浆果",
+  "leaf": "2–3回3出复叶，小叶有齿",
+  "flower": "短总状花序，花小，白色",
+  "fruit": "浆果，球形，黑色",
+  "confusables": "总状升麻（库中本阶段，花序长、果为蓇葖果）",
+  "caution": "浆果和根毒性最强，不可入口",
+  "danger": "剧毒",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:303913-2",
+   "https://plants.ces.ncsu.edu/plants/actaea/"
+  ],
+  "notes": "毒性借用 NC State 类叶升麻属页面的高毒评级（属级）；NC State 指出该属全株有毒，以浆果和根为甚。"
+ },
+ {
+  "id": "P1439",
+  "name_zh": "欧洲金莲花",
+  "name_sci": "Trollius europaeus",
+  "family": "毛茛科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西西伯利亚",
+  "life_form": "多年生草本",
+  "key_features": "基生叶掌状5深裂；夏初开球形柠檬黄色花，萼片多数向内合拢",
+  "leaf": "基生叶掌状5深裂，有齿",
+  "flower": "花单生，球形，萼片黄色内曲",
+  "fruit": "聚合蓇葖果",
+  "confusables": "金莲花（库中本阶段，花开展、产东亚）；驴蹄草（库中P468，叶圆心形不裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:306789-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1440",
+  "name_zh": "金莲花",
+  "name_sci": "Trollius chinensis",
+  "family": "毛茛科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚南部至俄罗斯远东南部和中国北部",
+  "life_form": "多年生草本",
+  "key_features": "基生叶掌状5全裂；夏季开金黄色花，萼片开展，花瓣狭线形，比萼片长或近等长",
+  "leaf": "基生叶掌状5全裂",
+  "flower": "花单生，金黄色，萼片开展",
+  "fruit": "聚合蓇葖果",
+  "confusables": "欧洲金莲花（库中本阶段，花球形合拢）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:715085-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1441",
+  "name_zh": "冬菟葵（冬乌头）",
+  "name_sci": "Eranthis hyemalis",
+  "family": "毛茛科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "法国东南部至保加利亚，叙利亚",
+  "life_form": "多年生草本（具块茎）",
+  "key_features": "植株矮；冬末早春先开花，花亮黄色杯状，下有一轮深裂叶状总苞；基生叶花后长出",
+  "leaf": "基生叶掌状深裂",
+  "flower": "花单生，黄色，下托一轮叶状总苞",
+  "fruit": "蓇葖果",
+  "confusables": "榕毛茛（库中本阶段，无总苞、叶心形）",
+  "caution": "植株和块茎误食有毒，不可入口",
+  "danger": "剧毒",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:711189-1",
+   "https://plants.ces.ncsu.edu/plants/eranthis-hyemalis/"
+  ],
+  "notes": "NC State 评为高毒，指出植株和块茎误食有毒，有宠物或幼儿时需注意。"
+ },
+ {
+  "id": "P1442",
+  "name_zh": "白毛茛（北美黄连）",
+  "name_sci": "Hydrastis canadensis",
+  "family": "毛茛科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中北部和东部",
+  "life_form": "多年生草本",
+  "key_features": "根状茎粗，黄色；茎顶生2枚掌状3–7裂叶；花单生，无花瓣，雄蕊多数；果为红色浆果状聚合果",
+  "leaf": "掌状3–7裂，有齿",
+  "flower": "花单生，无花瓣，雄蕊绿白色",
+  "fruit": "聚合浆果，红色",
+  "confusables": "总状升麻（库中本阶段，花序长）",
+  "caution": "无",
+  "danger": "注意",
+  "phase": "P36",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:305699-2",
+   "https://plants.ces.ncsu.edu/plants/hydrastis-canadensis/"
+  ],
+  "notes": "NC State 评为低毒，指出其红色浆果状果实不可食，并称本种在北卡罗来纳列为濒危或需特别关注。"
  }
 ]
