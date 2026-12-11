@@ -29919,5 +29919,1011 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1127257-2"
   ],
   "notes": "POWO 将长豇豆作为亚种 subsp. sesquipedalis 处理，其栽培起源于东北非和东非热带。"
+ },
+ {
+  "id": "P1203",
+  "name_zh": "百日菊",
+  "name_sci": "Zinnia elegans",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至尼加拉瓜",
+  "life_form": "一年生草本",
+  "key_features": "茎直立，被糙毛；叶对生、无柄、卵形，基部抱茎；头状花序单生枝顶，舌状花色彩丰富，管状花黄或橙色",
+  "leaf": "单叶对生，卵形至椭圆形，全缘，粗糙",
+  "flower": "头状花序大，舌状花红、粉、橙、黄、白等",
+  "fruit": "瘦果扁平",
+  "confusables": "万寿菊（库中P258，叶羽状深裂、有浓烈气味）；非洲菊（库中本阶段，叶全部基生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:261331-1",
+   "https://plants.ces.ncsu.edu/plants/zinnia-elegans/"
+  ],
+  "notes": "NC State 页面未给出毒性评级；该页提到花可用来制作黄色染料。"
+ },
+ {
+  "id": "P1204",
+  "name_zh": "秋英（波斯菊）",
+  "name_sci": "Cosmos bipinnatus",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥",
+  "life_form": "一年生草本",
+  "key_features": "茎细长多分枝；叶二回羽状深裂，裂片细如丝线；头状花序大，舌状花粉、白或紫红，先端有浅齿；花梗细长",
+  "leaf": "二回羽状深裂，裂片线形",
+  "flower": "舌状花粉、白、紫红，盘心黄色",
+  "fruit": "瘦果细长，顶端有喙",
+  "confusables": "硫华菊（库中本阶段，花橙黄、叶裂片较宽）；鬼针草（库中P089，舌状花少、果有倒刺）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:198320-1",
+   "https://plants.ces.ncsu.edu/plants/cosmos-bipinnatus/"
+  ],
+  "notes": "NC State 页面未给出毒性评级，指出本种很容易自播繁衍。"
+ },
+ {
+  "id": "P1205",
+  "name_zh": "硫华菊（黄秋英）",
+  "name_sci": "Cosmos sulphureus",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至中美洲",
+  "life_form": "一年生草本",
+  "key_features": "叶二回羽状分裂，裂片比秋英宽；头状花序舌状花橙黄至橙红，单瓣或半重瓣",
+  "leaf": "二回羽状分裂，裂片披针形",
+  "flower": "舌状花橙黄、橙红或黄色",
+  "fruit": "瘦果细长有喙",
+  "confusables": "秋英（库中本阶段，花粉白紫、叶裂片丝状）；大花金鸡菊（库中本阶段，叶不深裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:198368-1"
+  ],
+  "notes": "POWO 原生范围为墨西哥至中美洲。"
+ },
+ {
+  "id": "P1206",
+  "name_zh": "非洲菊（扶郎花）",
+  "name_sci": "Gerbera jamesonii",
+  "family": "菊科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非北部省至埃斯瓦蒂尼",
+  "life_form": "多年生草本",
+  "key_features": "叶全部基生成莲座状，羽状浅裂，背面有毛；花葶长而无叶，顶生单个大头状花序，舌状花红、橙、粉、黄等",
+  "leaf": "基生叶长圆形，羽状浅裂",
+  "flower": "单生大头状花序，色彩多样",
+  "fruit": "瘦果有冠毛",
+  "confusables": "百日菊（库中本阶段，叶对生于茎上）；蒲公英（库中P032，花黄、有白色乳汁）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:208893-1",
+   "https://plants.ces.ncsu.edu/plants/gerbera-jamesonii/"
+  ],
+  "notes": "NC State 页面未给出毒性评级，指出本种是许多杂交非洲菊品种的亲本。"
+ },
+ {
+  "id": "P1207",
+  "name_zh": "大丽花（大理花）",
+  "name_sci": "Dahlia pinnata",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "源自墨西哥的栽培种",
+  "life_form": "多年生草本",
+  "key_features": "地下有纺锤状块根；叶对生，一至二回羽状分裂；头状花序大，花型多样，重瓣品种常见",
+  "leaf": "一至二回羽状复叶，小叶卵形有齿",
+  "flower": "头状花序大，红、紫、粉、黄、白等",
+  "fruit": "瘦果长圆形",
+  "confusables": "菊花（库中P442，叶互生、有菊香）；百日菊（库中本阶段，单叶不分裂）",
+  "caution": "汁液可能刺激皮肤",
+  "danger": "注意",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30027297-2",
+   "https://plants.ces.ncsu.edu/plants/dahlia/"
+  ],
+  "notes": "毒性评级取自 NC State 大丽花属页面（低毒，列有接触性皮炎），不是本种专页；POWO 将本种记为源自墨西哥的栽培种。"
+ },
+ {
+  "id": "P1208",
+  "name_zh": "滨菊（牛眼菊）",
+  "name_sci": "Leucanthemum vulgare",
+  "family": "菊科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚和伊朗",
+  "life_form": "多年生草本",
+  "key_features": "基生叶匙形有齿，茎生叶无柄、半抱茎；头状花序单生茎顶，白色舌状花围绕黄色盘心",
+  "leaf": "基生叶匙形，茎生叶长圆形有齿",
+  "flower": "白色舌状花，黄色盘心",
+  "fruit": "瘦果无冠毛",
+  "confusables": "雏菊（库中本阶段，植株矮、叶全部基生）；母菊（库中P434，叶细裂、有苹果香）；小白菊（库中P441，头状花序小而多）",
+  "caution": "叶和花可致接触性皮炎；猫狗误食有害",
+  "danger": "注意",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30296198-2",
+   "https://plants.ces.ncsu.edu/plants/leucanthemum-vulgare/"
+  ],
+  "notes": "NC State 评为低毒，指出叶和花可引起人的接触性皮炎，猫狗误食会流涎、呕吐、腹泻；该页称本种在原产地以外常被视为入侵杂草。旧名 Chrysanthemum leucanthemum。"
+ },
+ {
+  "id": "P1209",
+  "name_zh": "大花金鸡菊（剑叶金鸡菊）",
+  "name_sci": "Coreopsis lanceolata",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "叶多基生，匙形至披针形，全缘；花葶长；舌状花金黄色，先端有4–5个齿裂；盘心黄色",
+  "leaf": "匙形至披针形，全缘或基部有小裂片",
+  "flower": "金黄色舌状花，先端齿裂",
+  "fruit": "瘦果圆形，边缘有翅",
+  "confusables": "硫华菊（库中本阶段，叶二回羽裂）；黑心金光菊（库中P251，盘心深褐、全株粗毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:319152-2"
+  ],
+  "notes": "POWO 原生范围为加拿大东南部至美国中部和东部。"
+ },
+ {
+  "id": "P1210",
+  "name_zh": "天人菊（矢车天人菊）",
+  "name_sci": "Gaillardia pulchella",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部至墨西哥北部",
+  "life_form": "一年生草本",
+  "key_features": "全株被柔毛；叶披针形或匙形；舌状花基部红色、端部黄色，先端3齿裂；盘心紫红色",
+  "leaf": "披针形至匙形，全缘或疏齿",
+  "flower": "舌状花红黄二色，盘心紫红",
+  "fruit": "瘦果有长毛和芒状冠毛",
+  "confusables": "草原松果菊（库中P580，盘心柱状突起）；黑心金光菊（库中P251，舌状花纯黄）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:329185-2",
+   "https://plants.ces.ncsu.edu/plants/gaillardia-pulchella/"
+  ],
+  "notes": "NC State 页面未给出毒性评级，指出本种在海岛上大量生长，能长在海滩步道旁的松软沙地中。"
+ },
+ {
+  "id": "P1211",
+  "name_zh": "勋章菊（光亮勋章花）",
+  "name_sci": "Gazania rigens",
+  "family": "菊科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非北部省至夸祖鲁-纳塔尔，原生分布也包括开普省和莫桑比克",
+  "life_form": "多年生草本",
+  "key_features": "叶基生，狭长，表面深绿、背面密被白色绵毛；头状花序单生，舌状花橙、黄、红等，基部常有深色眼斑",
+  "leaf": "基生叶狭长，背面白绵毛",
+  "flower": "舌状花橙黄红色，基部有眼斑",
+  "fruit": "瘦果有毛",
+  "confusables": "非洲菊（库中本阶段，叶背无白绵毛、花无眼斑）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:208720-1"
+  ],
+  "notes": "POWO 原生范围为南非北部省至夸祖鲁-纳塔尔。"
+ },
+ {
+  "id": "P1212",
+  "name_zh": "熊耳草（紫花藿香蓟）",
+  "name_sci": "Ageratum houstonianum",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至中美洲",
+  "life_form": "一年生草本",
+  "key_features": "叶对生，卵形至心形，有钝齿；头状花序小，全为管状花，密集成伞房状；花柱伸出，整体呈蓬松绒球状，蓝紫、粉或白色",
+  "leaf": "单叶对生，卵形至心形",
+  "flower": "蓝紫色绒球状小头状花序",
+  "fruit": "瘦果有冠毛",
+  "confusables": "紫茎泽兰（库中本阶段，花白色、茎紫色）；飞机草（库中本阶段，灌木状、花淡紫白）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:175500-1",
+   "https://plants.ces.ncsu.edu/plants/ageratum-houstonianum/"
+  ],
+  "notes": "NC State 页面未给出毒性评级，标注其不易被鹿和兔啃食。"
+ },
+ {
+  "id": "P1213",
+  "name_zh": "麦秆菊（蜡菊）",
+  "name_sci": "Xerochrysum bracteatum",
+  "family": "菊科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚新南威尔士中部和东南部至维多利亚东部",
+  "life_form": "一年生或二年生草本",
+  "key_features": "头状花序外围为多层干膜质、有光泽的彩色总苞片，常被当成花瓣，质地干硬似纸；叶互生，长披针形",
+  "leaf": "单叶互生，长披针形",
+  "flower": "总苞片黄、橙、红、粉、白等，盘心黄色",
+  "fruit": "瘦果有冠毛",
+  "confusables": "百日菊（库中本阶段，舌状花柔软、叶对生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:962307-1"
+  ],
+  "notes": "旧名 Helichrysum bracteatum、Bracteantha bracteata，POWO 现归入 Xerochrysum。"
+ },
+ {
+  "id": "P1214",
+  "name_zh": "翠菊",
+  "name_sci": "Callistephus chinensis",
+  "family": "菊科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东南部至中国",
+  "life_form": "一年生草本",
+  "key_features": "茎有白色糙毛；叶卵形，有粗锯齿；头状花序大，单生枝顶，外层总苞片叶状；舌状花紫、蓝、粉、白",
+  "leaf": "单叶互生，卵形，有粗齿",
+  "flower": "头状花序大，舌状花多色",
+  "fruit": "瘦果有冠毛",
+  "confusables": "紫菀（库中本阶段，多年生、头状花序小而多）；新英格兰紫菀（库中本阶段，叶基部抱茎）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:188023-1"
+  ],
+  "notes": "POWO 记载原生于中国东北、华北、华中、华东、内蒙古、新疆和俄罗斯滨海边疆区。"
+ },
+ {
+  "id": "P1215",
+  "name_zh": "肿柄菊（墨西哥向日葵）",
+  "name_sci": "Tithonia diversifolia",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至中美洲",
+  "life_form": "亚灌木或灌木",
+  "key_features": "植株高大；叶互生，常3–5深裂；头状花序大，舌状花金黄色；花序梗上部膨大",
+  "leaf": "单叶互生，3–5裂，有齿",
+  "flower": "金黄色舌状花，盘心黄色",
+  "fruit": "瘦果",
+  "confusables": "向日葵（库中P253，一年生、叶不裂、花盘大）；菊芋（库中本阶段，叶不裂、有块茎）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:255747-1"
+  ],
+  "notes": "POWO 记载已归化于中国华中和华南、非洲和亚洲多处热带地区。"
+ },
+ {
+  "id": "P1216",
+  "name_zh": "新英格兰紫菀",
+  "name_sci": "Symphyotrichum novae-angliae",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国",
+  "life_form": "多年生草本",
+  "key_features": "茎粗壮多毛；叶披针形，基部耳状抱茎；秋季开花，舌状花多而细，紫蓝至粉紫，盘心黄色",
+  "leaf": "披针形，全缘，基部抱茎",
+  "flower": "紫色细长舌状花，黄色盘心",
+  "fruit": "瘦果有冠毛",
+  "confusables": "紫菀（库中本阶段，叶基部不抱茎）；翠菊（库中本阶段，一年生、总苞片叶状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:981863-1"
+  ],
+  "notes": "旧名 Aster novae-angliae，POWO 现归入 Symphyotrichum。"
+ },
+ {
+  "id": "P1217",
+  "name_zh": "蛇鞭菊",
+  "name_sci": "Liatris spicata",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中北部和东部",
+  "life_form": "多年生草本",
+  "key_features": "地下有球状块茎；叶线形，密集互生；紫红色小头状花序排成长穗状，整体如一根紫色长鞭",
+  "leaf": "线形，全缘",
+  "flower": "紫红色小头状花序组成长穗",
+  "fruit": "瘦果有冠毛",
+  "confusables": "紫泽兰（库中本阶段，花序圆顶状、叶轮生）；熊耳草（库中本阶段，花序伞房状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:230634-1"
+  ],
+  "notes": "POWO 记为块茎地下芽植物。"
+ },
+ {
+  "id": "P1218",
+  "name_zh": "雏菊",
+  "name_sci": "Bellis perennis",
+  "family": "菊科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马德拉、欧洲至地中海和中亚",
+  "life_form": "多年生草本",
+  "key_features": "植株矮小；叶全部基生，匙形；花葶无叶，顶生单个小头状花序，舌状花白色或带粉红，盘心黄色",
+  "leaf": "基生叶匙形，边缘有浅齿",
+  "flower": "白色或粉色舌状花，黄色盘心",
+  "fruit": "瘦果扁平",
+  "confusables": "滨菊（库中本阶段，植株高、有茎生叶）；蒲公英（库中P032，花黄、有乳汁）",
+  "caution": "可致接触性皮炎；误食可能引起胃肠不适",
+  "danger": "有毒",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:184409-1",
+   "https://plants.ces.ncsu.edu/plants/bellis-perennis/"
+  ],
+  "notes": "NC State 评为中毒，列出食用后可能便秘、腹泻、呕吐和嗜睡，并可引起接触性皮炎。"
+ },
+ {
+  "id": "P1219",
+  "name_zh": "菊蒿（艾菊）",
+  "name_sci": "Tanacetum vulgare",
+  "family": "菊科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "温带欧亚大陆",
+  "life_form": "多年生草本",
+  "key_features": "叶一至二回羽状深裂，形似蕨叶，有强烈气味；头状花序扁球形似纽扣，金黄色，无舌状花，多数排成伞房状",
+  "leaf": "一至二回羽状深裂",
+  "flower": "金黄色纽扣状头状花序",
+  "fruit": "瘦果",
+  "confusables": "小白菊（库中P441，有白色舌状花）；欧蓍（库中P439，花白色细小）；新疆千里光（库中本阶段，有黄色舌状花）",
+  "caution": "全株有毒，含侧柏酮，过量摄入危险",
+  "danger": "剧毒",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:252568-1",
+   "https://plants.ces.ncsu.edu/plants/tanacetum-vulgare/"
+  ],
+  "notes": "NC State 评为高毒，指出所含侧柏酮过量摄入可致抽搐甚至死亡，对马、牛和人均有毒；该页称其在美国多地被列为有害杂草。"
+ },
+ {
+  "id": "P1220",
+  "name_zh": "牛蒡",
+  "name_sci": "Arctium lappa",
+  "family": "菊科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "温带欧亚大陆",
+  "life_form": "二年生草本",
+  "key_features": "第一年为大型莲座叶；基生叶极大，心形，背面有灰白色绒毛；头状花序球形，紫红色，总苞片顶端成钩刺，成熟后易粘附衣物",
+  "leaf": "基生叶宽心形，背面灰白",
+  "flower": "紫红色球形头状花序",
+  "fruit": "瘦果藏于钩刺状总苞内",
+  "confusables": "刺儿菜（库中P113，叶有刺、无钩刺）；飞廉（库中本阶段，叶有硬刺）",
+  "caution": "总苞钩刺易粘附；可致接触性皮炎",
+  "danger": "注意",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:178385-1",
+   "https://plants.ces.ncsu.edu/plants/arctium-lappa/"
+  ],
+  "notes": "NC State 页面未给出毒性评级，但标注可致接触性皮炎、对马和狗有问题，据此列为注意；该页指出根是主要食用部位，嫩叶和未开花的花茎也可食。"
+ },
+ {
+  "id": "P1221",
+  "name_zh": "菊苣",
+  "name_sci": "Cichorium intybus",
+  "family": "菊科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至中亚和西喜马拉雅，马卡罗尼西亚至非洲西北部",
+  "life_form": "多年生草本",
+  "key_features": "有白色乳汁和粗肉质主根；基生叶倒向羽状分裂，似蒲公英叶；茎硬、多分枝；花天蓝色，舌状花先端齿裂",
+  "leaf": "基生叶倒向羽裂，茎生叶小而抱茎",
+  "flower": "天蓝色舌状花，单生或簇生叶腋",
+  "fruit": "瘦果无冠毛",
+  "confusables": "蒲公英（库中P032，花黄、花葶不分枝）；矢车菊（库中P224，有管状花、无乳汁）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:194533-1",
+   "https://plants.ces.ncsu.edu/plants/cichorium-intybus/"
+  ],
+  "notes": "NC State 页面未给出毒性评级，指出根可烘干磨粉作咖啡代用品，花通常在中午前闭合。"
+ },
+ {
+  "id": "P1222",
+  "name_zh": "野莴苣（刺莴苣）",
+  "name_sci": "Lactuca serriola",
+  "family": "菊科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至西伯利亚西南部和西喜马拉雅，北非至索马里",
+  "life_form": "一年生或二年生草本",
+  "key_features": "有白色乳汁；茎生叶羽状分裂或不裂，基部箭形抱茎，叶背中脉有一行硬刺；头状花序小，淡黄色，排成大型圆锥花序",
+  "leaf": "倒向羽裂或不裂，叶背中脉有刺",
+  "flower": "淡黄色舌状花",
+  "fruit": "瘦果有喙和白色冠毛",
+  "confusables": "苦苣菜（库中P084，叶背中脉无刺）；黄鹌菜（库中P109，植株矮小）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:228255-1"
+  ],
+  "notes": "旧名 Lactuca scariola，POWO 视为本种异名。"
+ },
+ {
+  "id": "P1223",
+  "name_zh": "牛膝菊（辣子草）",
+  "name_sci": "Galinsoga parviflora",
+  "family": "菊科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美国亚利桑那至得克萨斯，以及热带美洲",
+  "life_form": "一年生草本",
+  "key_features": "叶对生，卵形，有浅齿；头状花序极小，舌状花通常5枚，白色、先端3齿裂，盘心黄色",
+  "leaf": "单叶对生，卵形",
+  "flower": "白色舌状花5枚，黄色盘心",
+  "fruit": "瘦果黑色",
+  "confusables": "鬼针草（库中P089，叶分裂、果有倒刺）；鳢肠（库中P094，舌状花多而细）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:208554-1"
+  ],
+  "notes": "POWO 原生范围为美国亚利桑那至得克萨斯及热带美洲。"
+ },
+ {
+  "id": "P1224",
+  "name_zh": "紫茎泽兰（破坏草）",
+  "name_sci": "Ageratina adenophora",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥",
+  "life_form": "亚灌木",
+  "key_features": "茎紫褐色，被腺毛；叶对生，三角状卵形，有粗齿，基出三脉；头状花序白色，排成伞房状",
+  "leaf": "单叶对生，三角状卵形",
+  "flower": "白色管状花组成的头状花序",
+  "fruit": "瘦果有冠毛",
+  "confusables": "飞机草（库中本阶段，茎不紫）；熊耳草（库中本阶段，花蓝紫色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:6811-2"
+  ],
+  "notes": "POWO 记载已归化于中国华中和华南、印度、夏威夷等地。"
+ },
+ {
+  "id": "P1225",
+  "name_zh": "飞机草",
+  "name_sci": "Chromolaena odorata",
+  "family": "菊科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带和亚热带美洲",
+  "life_form": "多年生亚灌木",
+  "key_features": "丛生，茎多分枝；叶对生，三角状卵形，基出三脉明显；头状花序淡紫白色，排成伞房状",
+  "leaf": "单叶对生，三角状卵形，有粗齿",
+  "flower": "淡紫至白色管状花",
+  "fruit": "瘦果有冠毛",
+  "confusables": "紫茎泽兰（库中本阶段，茎紫褐、有腺毛）；马缨丹（库中P138，花冠彩色、茎有倒钩刺）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:57443-2"
+  ],
+  "notes": "POWO 原生范围为热带和亚热带美洲。"
+ },
+ {
+  "id": "P1226",
+  "name_zh": "薇甘菊",
+  "name_sci": "Mikania micrantha",
+  "family": "菊科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带和亚热带美洲",
+  "life_form": "蔓生亚灌木（藤本）",
+  "key_features": "茎细长缠绕攀援；叶对生，心形，有长柄；头状花序小，白色，密集成伞房状",
+  "leaf": "单叶对生，心形",
+  "flower": "白色小头状花序",
+  "fruit": "瘦果有冠毛",
+  "confusables": "旋花科藤本（叶互生、花漏斗状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:161051-2"
+  ],
+  "notes": "POWO 记为蔓生亚灌木，主要生长在湿润热带。"
+ },
+ {
+  "id": "P1227",
+  "name_zh": "银胶菊",
+  "name_sci": "Parthenium hysterophorus",
+  "family": "菊科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带和亚热带美洲",
+  "life_form": "一年生草本",
+  "key_features": "叶一至二回羽状深裂，似胡萝卜叶；头状花序很小，白色，排成疏散伞房状，每个头状花序有5枚极短的舌状花",
+  "leaf": "一至二回羽状深裂",
+  "flower": "白色小头状花序",
+  "fruit": "瘦果黑色",
+  "confusables": "豚草（库中P117，无白色头状花序）；欧蓍（库中P439，叶更细裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:236510-1"
+  ],
+  "notes": "POWO 原生范围为热带和亚热带美洲。"
+ },
+ {
+  "id": "P1228",
+  "name_zh": "款冬",
+  "name_sci": "Tussilago farfara",
+  "family": "菊科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "温带欧亚大陆至北非和喜马拉雅",
+  "life_form": "多年生草本",
+  "key_features": "早春先开花后长叶；花葶有鳞片状苞叶，顶生单个金黄色头状花序；花后长出大型心形至圆形基生叶，边缘有齿，背面有白绒毛",
+  "leaf": "基生叶圆心形，背面白绒毛",
+  "flower": "金黄色头状花序，单生",
+  "fruit": "瘦果有白色冠毛",
+  "confusables": "蒲公英（库中P032，有乳汁、叶羽裂）；蜂斗菜（库中本阶段，花序白绿色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:256904-1"
+  ],
+  "notes": "POWO 原生范围为温带欧亚大陆至北非和喜马拉雅。"
+ },
+ {
+  "id": "P1229",
+  "name_zh": "欧洲千里光",
+  "name_sci": "Senecio vulgaris",
+  "family": "菊科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚、欧洲至中国和阿拉伯半岛",
+  "life_form": "一年生草本",
+  "key_features": "叶羽状浅裂至深裂；头状花序圆筒形，黄色，通常没有舌状花；总苞片尖端黑色",
+  "leaf": "羽状分裂，裂片有齿",
+  "flower": "黄色管状花组成的圆筒形头状花序",
+  "fruit": "瘦果有白色冠毛",
+  "confusables": "新疆千里光（库中本阶段，有黄色舌状花）；苦苣菜（库中P084，有乳汁）",
+  "caution": "全株有毒，含吡咯里西啶生物碱",
+  "danger": "有毒",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:248251-1",
+   "https://plants.ces.ncsu.edu/plants/senecio-vulgaris/",
+   "https://plants.ces.ncsu.edu/plants/senecio/"
+  ],
+  "notes": "NC State 评为中毒；其千里光属页面列出症状为肝毒性，毒性成分为吡咯里西啶生物碱。"
+ },
+ {
+  "id": "P1230",
+  "name_zh": "新疆千里光",
+  "name_sci": "Jacobaea vulgaris",
+  "family": "菊科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至蒙古和高加索，原生分布也包括摩洛哥",
+  "life_form": "多年生草本",
+  "key_features": "叶羽状深裂，裂片有齿；头状花序多数，排成伞房状，有黄色舌状花，盘心黄色",
+  "leaf": "羽状深裂",
+  "flower": "黄色头状花序，伞房状排列",
+  "fruit": "瘦果有冠毛",
+  "confusables": "欧洲千里光（库中本阶段，无舌状花）；菊蒿（库中本阶段，无舌状花、纽扣状）",
+  "caution": "全株对牲畜有毒，可致无法治疗的肝损伤",
+  "danger": "有毒",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:226649-1",
+   "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/69296/pb7190-harmful-weed-control.pdf"
+  ],
+  "notes": "英国环境、食品与农村事务部（DEFRA）将其列为《1959年杂草法》规定的有害杂草，指出对牲畜有毒，食后可致无法治疗的肝损伤，牛和马尤其易感；该文件使用旧名 Senecio jacobaea。"
+ },
+ {
+  "id": "P1231",
+  "name_zh": "橙黄山柳菊",
+  "name_sci": "Pilosella aurantiaca",
+  "family": "菊科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲",
+  "life_form": "多年生草本",
+  "key_features": "全株有毛，有白色乳汁；叶基生，长椭圆形；花葶有黑色腺毛，顶端簇生数个橙红色头状花序",
+  "leaf": "基生叶长椭圆形，有毛",
+  "flower": "橙红色舌状花",
+  "fruit": "瘦果有冠毛",
+  "confusables": "蒲公英（库中P032，花黄、单生）；款冬（库中本阶段，先花后叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:238000-1"
+  ],
+  "notes": "旧名 Hieracium aurantiacum；POWO 记载已引入北美、日本等地。"
+ },
+ {
+  "id": "P1232",
+  "name_zh": "飞廉（垂头飞廉）",
+  "name_sci": "Carduus nutans",
+  "family": "菊科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚和新疆",
+  "life_form": "二年生草本",
+  "key_features": "茎有带刺的翅；叶羽状深裂，裂片边缘有硬刺；头状花序大，常下垂，紫红色；总苞片宽，向外反折",
+  "leaf": "羽状深裂，有硬刺",
+  "flower": "紫红色大头状花序，常下垂",
+  "fruit": "瘦果有冠毛",
+  "confusables": "刺儿菜（库中P113，头状花序小、直立）；大翅蓟（库中本阶段，全株灰白绵毛）；水飞蓟（库中P438，叶有白色脉纹）",
+  "caution": "茎叶有硬刺",
+  "danger": "无",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:188890-1"
+  ],
+  "notes": "POWO 原生范围为欧洲至西伯利亚和新疆。"
+ },
+ {
+  "id": "P1233",
+  "name_zh": "大翅蓟（棉毛蓟）",
+  "name_sci": "Onopordum acanthium",
+  "family": "菊科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至新疆和西喜马拉雅，非洲西北部",
+  "life_form": "二年生草本",
+  "key_features": "全株被灰白色蛛丝状绵毛；茎有宽阔带刺的翅；叶大，边缘有刺齿；头状花序球形，紫红色",
+  "leaf": "大型，有刺齿，灰白绵毛",
+  "flower": "紫红色球形头状花序",
+  "fruit": "瘦果",
+  "confusables": "飞廉（库中本阶段，花序下垂、绿色）；水飞蓟（库中P438，叶有白色脉纹）",
+  "caution": "茎叶有硬刺",
+  "danger": "无",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:235234-1"
+  ],
+  "notes": "POWO 原生范围为欧洲至新疆和西喜马拉雅、非洲西北部。"
+ },
+ {
+  "id": "P1234",
+  "name_zh": "刺菜蓟（朝鲜蓟）",
+  "name_sci": "Cynara cardunculus",
+  "family": "菊科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚、地中海",
+  "life_form": "多年生草本",
+  "key_features": "植株高大；叶大型，羽状深裂，银灰色，背面有白绒毛；头状花序极大，总苞片厚而肉质；花蓝紫色",
+  "leaf": "大型羽状深裂，银灰色",
+  "flower": "蓝紫色大头状花序",
+  "fruit": "瘦果有冠毛",
+  "confusables": "水飞蓟（库中P438，叶有白色脉纹）；大翅蓟（库中本阶段，茎有刺翅）",
+  "caution": "野生类型叶有刺",
+  "danger": "无",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:200876-1"
+  ],
+  "notes": "POWO 将朝鲜蓟 Cynara scolymus 并入本种（subsp. cardunculus）。"
+ },
+ {
+  "id": "P1235",
+  "name_zh": "菊芋（洋姜）",
+  "name_sci": "Helianthus tuberosus",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国",
+  "life_form": "多年生草本",
+  "key_features": "地下有不规则块茎；茎粗糙有毛；叶卵形，下部对生、上部互生，表面粗糙；头状花序黄色，比向日葵小得多",
+  "leaf": "卵形，粗糙，有锯齿",
+  "flower": "黄色头状花序",
+  "fruit": "瘦果",
+  "confusables": "向日葵（库中P253，一年生、花盘巨大）；肿柄菊（库中本阶段，叶3–5裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:329252-2",
+   "https://plants.ces.ncsu.edu/plants/helianthus-tuberosus/"
+  ],
+  "notes": "NC State 页面未给出毒性评级，指出块茎不含淀粉而含菊粉，并提醒其靠根茎扩散、自播成片，种下后难以清除。"
+ },
+ {
+  "id": "P1236",
+  "name_zh": "甜叶菊",
+  "name_sci": "Stevia rebaudiana",
+  "family": "菊科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（米纳斯吉拉斯、南马托格罗索）至巴拉圭",
+  "life_form": "多年生草本",
+  "key_features": "叶对生，倒卵形至披针形，上半部有锯齿，嚼之极甜；头状花序小，白色",
+  "leaf": "单叶对生，上半部有齿",
+  "flower": "白色小头状花序",
+  "fruit": "瘦果有冠毛",
+  "confusables": "紫茎泽兰（库中本阶段，茎紫、植株较大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:245468-2"
+  ],
+  "notes": "POWO 记载用作食物和药物，原生于巴西东南部、中西部和巴拉圭。"
+ },
+ {
+  "id": "P1237",
+  "name_zh": "土木香",
+  "name_sci": "Inula helenium",
+  "family": "菊科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲东南部至西西伯利亚和伊朗",
+  "life_form": "多年生草本",
+  "key_features": "植株高大；基生叶极大，长椭圆形，背面密被绒毛；头状花序大，舌状花多而细长，黄色",
+  "leaf": "基生叶大型，长椭圆形",
+  "flower": "黄色细长舌状花",
+  "fruit": "瘦果有冠毛",
+  "confusables": "肿柄菊（库中本阶段，叶分裂）；菊芋（库中本阶段，叶较小、有块茎）",
+  "caution": "可致接触性皮炎",
+  "danger": "注意",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:225914-1",
+   "https://plants.ces.ncsu.edu/plants/inula-helenium/"
+  ],
+  "notes": "NC State 页面未给出毒性评级，但标注可致接触性皮炎，据此列为注意；该页称其为北美新近引入的杂草。"
+ },
+ {
+  "id": "P1238",
+  "name_zh": "蜂斗菜",
+  "name_sci": "Petasites japonicus",
+  "family": "菊科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至库页岛和南西诸岛",
+  "life_form": "多年生草本",
+  "key_features": "有根状茎；早春先抽花茎，头状花序密集，白色至黄白色，外有淡绿色苞片；花后长出极大的圆肾形基生叶，叶柄长",
+  "leaf": "基生叶圆肾形，有长柄",
+  "flower": "白至黄白色头状花序，簇生",
+  "fruit": "瘦果有冠毛",
+  "confusables": "款冬（库中本阶段，花金黄色）；牛蒡（库中本阶段，花紫红、有钩刺）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1067586-2"
+  ],
+  "notes": "POWO 原生范围为中国至库页岛和南西诸岛。"
+ },
+ {
+  "id": "P1239",
+  "name_zh": "野菊",
+  "name_sci": "Chrysanthemum indicum",
+  "family": "菊科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国和中南半岛北部、朝鲜、日本",
+  "life_form": "多年生草本",
+  "key_features": "茎铺散或直立；叶卵形，羽状半裂，有菊香；头状花序小，舌状花黄色，多数排成伞房状",
+  "leaf": "卵形，羽状半裂",
+  "flower": "黄色小头状花序",
+  "fruit": "瘦果",
+  "confusables": "菊花（库中P442，头状花序大、栽培品种多）；菊蒿（库中本阶段，无舌状花）",
+  "caution": "菊属植物低毒",
+  "danger": "注意",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:193510-1",
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77111328-1",
+   "https://plants.ces.ncsu.edu/plants/chrysanthemum/"
+  ],
+  "notes": "毒性评级取自 NC State 菊属页面（低毒），不是本种专页；POWO 记载栽培菊花（库中P442）的杂交来源包括本种。"
+ },
+ {
+  "id": "P1240",
+  "name_zh": "紫菀",
+  "name_sci": "Aster tataricus",
+  "family": "菊科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚南部至日本",
+  "life_form": "多年生草本",
+  "key_features": "基生叶大，长圆状匙形，有长柄；茎生叶渐小；秋季开花，头状花序多数排成伞房状，舌状花蓝紫色，盘心黄色",
+  "leaf": "基生叶长圆状匙形",
+  "flower": "蓝紫色舌状花",
+  "fruit": "瘦果有冠毛",
+  "confusables": "新英格兰紫菀（库中本阶段，叶基部抱茎）；翠菊（库中本阶段，一年生、头状花序大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:182425-1"
+  ],
+  "notes": "POWO 原生范围为西伯利亚南部至日本。"
+ },
+ {
+  "id": "P1241",
+  "name_zh": "中亚苦蒿（洋艾）",
+  "name_sci": "Artemisia absinthium",
+  "family": "菊科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至西伯利亚和西喜马拉雅，北非",
+  "life_form": "多年生草本",
+  "key_features": "全株被银灰色绢毛，有强烈苦香气；叶二至三回羽状深裂；头状花序小，球形，淡黄色，下垂，排成圆锥状",
+  "leaf": "二至三回羽状深裂，银灰色",
+  "flower": "淡黄色球形小头状花序",
+  "fruit": "瘦果",
+  "confusables": "艾（库中P110，叶上面绿色）；黄花蒿（库中P433，一年生、绿色）；冷蒿（库中P572，植株矮小）",
+  "caution": "大量摄入有毒",
+  "danger": "注意",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:300106-2",
+   "https://plants.ces.ncsu.edu/plants/artemisia-absinthium/"
+  ],
+  "notes": "NC State 评为低毒；该页称其为同名苦艾酒的调味草本，在美国中西部为有害杂草。"
+ },
+ {
+  "id": "P1242",
+  "name_zh": "紫泽兰（乔派草）",
+  "name_sci": "Eutrochium purpureum",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中北部和东部",
+  "life_form": "多年生草本",
+  "key_features": "植株高大；叶3–5枚轮生，椭圆状披针形；头状花序粉紫色，密集成大型圆顶状伞房花序，有香气",
+  "leaf": "3–5枚轮生，椭圆状披针形",
+  "flower": "粉紫色管状花，圆顶状花序",
+  "fruit": "瘦果有冠毛",
+  "confusables": "紫茎泽兰（库中本阶段，叶对生、花白）；蛇鞭菊（库中本阶段，花序穗状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P31",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60437842-2",
+   "https://plants.ces.ncsu.edu/plants/eutrochium-purpureum/"
+  ],
+  "notes": "NC State 页面未给出毒性评级，指出属名意为“轮状”，指其轮生叶。旧名 Eupatorium purpureum。"
  }
 ]
