@@ -27925,5 +27925,1005 @@
    "https://plants.ces.ncsu.edu/plants/chamaedorea-seifrizii/"
   ],
   "notes": "NC State 评为低毒：敏感者徒手接触果肉可引起皮肤刺激。"
+ },
+ {
+  "id": "P1123",
+  "name_zh": "斑点疆南星（领主与夫人）",
+  "name_sci": "Arum maculatum",
+  "family": "天南星科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至土耳其北部和高加索西部",
+  "life_form": "多年生草本",
+  "key_features": "箭形叶常带紫黑色斑点；春季抽出淡绿色佛焰苞，包着紫色或淡黄色的棒状肉穗花序；夏秋只剩一串橙红色浆果",
+  "leaf": "箭形，有光泽，常有深色斑点",
+  "flower": "佛焰苞淡绿色，肉穗花序紫褐至淡黄，有气味",
+  "fruit": "圆柱状果序上密生橙红色浆果",
+  "confusables": "意大利疆南星（叶脉白色、秋季出叶）；龙木芋（库中本阶段，叶鸟足状）",
+  "caution": "全株有毒，汁液刺激皮肤，误食可致喉舌肿胀",
+  "danger": "剧毒",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:86067-1",
+   "https://plants.ces.ncsu.edu/plants/arum-maculatum/"
+  ],
+  "notes": "NC State 评为高毒：含草酸钙，误食可致咽喉和舌头肿胀、呼吸困难，甚至死亡；浆果对鸟类无害。"
+ },
+ {
+  "id": "P1124",
+  "name_zh": "水芋",
+  "name_sci": "Calla palustris",
+  "family": "天南星科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "欧洲至日本；北美亚北极地区至美国北部和东部",
+  "life_form": "水生多年生草本",
+  "key_features": "生于沼泽浅水，根茎匍匐；叶心形、有长柄；佛焰苞白色、平展不卷，中间立着短粗的黄绿色肉穗花序",
+  "leaf": "心形，深绿色，叶柄长",
+  "flower": "佛焰苞白色、宽卵形、敞开",
+  "fruit": "红色浆果密集成团",
+  "confusables": "马蹄莲（库中P287，佛焰苞漏斗状卷起）；白鹤芋（库中P325，室内盆栽）",
+  "caution": "叶含草酸钙，误食刺激口腔和肠胃",
+  "danger": "有毒",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:86508-1",
+   "https://plants.ces.ncsu.edu/plants/calla-palustris/"
+  ],
+  "notes": "NC State 评为中毒：叶含草酸钙，刺激胃肠道。"
+ },
+ {
+  "id": "P1125",
+  "name_zh": "臭菘（东方臭菘）",
+  "name_sci": "Symplocarpus foetidus",
+  "family": "天南星科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中北部和东部",
+  "life_form": "多年生草本",
+  "key_features": "早春最先从湿地冒出：紫褐色带斑纹的贝壳状佛焰苞贴地包住球形肉穗花序，有腐臭味；随后长出大型心形叶",
+  "leaf": "大型，心形至卵形，叶脉明显",
+  "flower": "佛焰苞贝壳状、紫褐带黄绿斑，肉穗花序球形",
+  "fruit": "聚合果，埋于地表附近",
+  "confusables": "美洲沼芋（库中本阶段，佛焰苞黄色、分布北美西部）；藜芦幼苗（叶有平行褶）",
+  "caution": "全株有毒，有异臭",
+  "danger": "有毒",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1149384-2",
+   "https://plants.ces.ncsu.edu/plants/symplocarpus-foetidus/"
+  ],
+  "notes": "NC State 评为中毒；种加词 foetidus 指其难闻的气味，花的腐肉味可吸引传粉昆虫。"
+ },
+ {
+  "id": "P1126",
+  "name_zh": "美洲沼芋（西部臭菘）",
+  "name_sci": "Lysichiton americanus",
+  "family": "天南星科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "阿拉斯加至美国西部",
+  "life_form": "多年生草本",
+  "key_features": "生于湿地；早春先抽出鲜黄色大型佛焰苞，包着绿色肉穗花序；随后长出极大的长椭圆形叶，可达1米以上",
+  "leaf": "长椭圆形，极大，丛生",
+  "flower": "佛焰苞鲜黄色，肉穗花序绿色",
+  "fruit": "浆果埋于肉质果序中",
+  "confusables": "臭菘（库中本阶段，佛焰苞紫褐、分布北美东部）；水芋（库中本阶段，佛焰苞白色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:147962-2"
+  ],
+  "notes": "POWO 记载本种已引入英国、德国、北欧等地。"
+ },
+ {
+  "id": "P1127",
+  "name_zh": "金棒芋（金棒花）",
+  "name_sci": "Orontium aquaticum",
+  "family": "天南星科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东部至得克萨斯",
+  "life_form": "水生多年生草本",
+  "key_features": "生于浅水；肉穗花序细长，上段金黄色、下段白色，像一根小火炬伸出水面；无明显佛焰苞；叶面蓝绿色、不沾水",
+  "leaf": "椭圆形，蓝绿色，有蜡质，浮水或挺水",
+  "flower": "肉穗花序金黄色，基部白色",
+  "fruit": "绿色浆果",
+  "confusables": "水芋（库中本阶段，有白色佛焰苞）；绿箭芋（库中本阶段，叶箭形）",
+  "caution": "含草酸钙，生食刺激口腔",
+  "danger": "注意",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:87585-1",
+   "https://plants.ces.ncsu.edu/plants/orontium-aquaticum/"
+  ],
+  "notes": "NC State 评为低毒：富含草酸钙，可刺激口腔和消化道，彻底煮熟或干燥后可破坏。"
+ },
+ {
+  "id": "P1128",
+  "name_zh": "绿箭芋",
+  "name_sci": "Peltandra virginica",
+  "family": "天南星科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中部和东部、古巴",
+  "life_form": "水生多年生草本",
+  "key_features": "生于湿地浅水；叶大，箭形，有明显平行侧脉和边脉；佛焰苞绿色、细长，边缘波状",
+  "leaf": "箭形，长可达60厘米",
+  "flower": "佛焰苞绿色、狭长，肉穗花序白至黄色",
+  "fruit": "绿色浆果，熟时紫黑",
+  "confusables": "慈姑（叶脉不同、花白色三瓣）；梭鱼草（花紫色）",
+  "caution": "全株生食有毒",
+  "danger": "有毒",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:87608-1",
+   "https://plants.ces.ncsu.edu/plants/peltandra-virginica/"
+  ],
+  "notes": "NC State 评为中毒：毒性成分为草酸钙，煮熟可去除毒性。"
+ },
+ {
+  "id": "P1129",
+  "name_zh": "半夏",
+  "name_sci": "Pinellia ternata",
+  "family": "天南星科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至东亚温带",
+  "life_form": "多年生草本",
+  "key_features": "植株小；具球形块茎；叶柄上常有珠芽；幼叶为单叶，成年叶三全裂；佛焰苞绿色，肉穗花序顶端有细长鼠尾状附属物伸出",
+  "leaf": "三出复叶，小叶椭圆形",
+  "flower": "佛焰苞绿色，附属物细长",
+  "fruit": "绿色小浆果",
+  "confusables": "虎掌（叶鸟足状）；天南星属幼株（无珠芽）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:972483-1"
+  ],
+  "notes": "POWO 记载本种已引入美国东部、加利福尼亚、奥地利和德国。"
+ },
+ {
+  "id": "P1130",
+  "name_zh": "龙木芋（龙海芋）",
+  "name_sci": "Dracunculus vulgaris",
+  "family": "天南星科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "中南欧至土耳其西部和西南部、阿尔及利亚东北部",
+  "life_form": "多年生草本",
+  "key_features": "叶柄合成带斑纹的假茎；叶鸟足状深裂；初夏开巨大的深紫红色佛焰苞，中间伸出黑紫色肉穗，散发腐肉气味",
+  "leaf": "鸟足状分裂，叶柄有紫斑",
+  "flower": "佛焰苞紫红色，大而波状；肉穗黑紫色",
+  "fruit": "橙红色浆果",
+  "confusables": "斑点疆南星（库中本阶段）；斑龙芋（库中本阶段，花先叶开）",
+  "caution": "对猫狗有害；花有恶臭",
+  "danger": "注意",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:86985-1",
+   "https://plants.ces.ncsu.edu/plants/dracunculus-vulgaris/"
+  ],
+  "notes": "NC State 将本种列为“对猫狗有害”，但未给出毒性等级，故标“注意”；该页指出本种常与意大利疆南星混淆。"
+ },
+ {
+  "id": "P1131",
+  "name_zh": "魔芋（花魔芋）",
+  "name_sci": "Amorphophallus konjac",
+  "family": "天南星科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国云南",
+  "life_form": "多年生草本",
+  "key_features": "地下有扁球形大块茎；每年只长一片叶，叶柄粗壮、布满暗色斑纹，叶片三裂后再羽状分裂；花期单独抽出紫褐色佛焰苞，有腐臭味",
+  "leaf": "单叶，三裂后多回羽裂，像一把伞",
+  "flower": "佛焰苞紫褐色，肉穗花序长",
+  "fruit": "浆果，熟时蓝紫色",
+  "confusables": "巨魔芋（库中P019，体型巨大）；疣柄魔芋（叶柄有疣）",
+  "caution": "生块茎含草酸钙，生食有毒",
+  "danger": "注意",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:84377-1",
+   "https://plants.ces.ncsu.edu/plants/amorphophallus-konjac/"
+  ],
+  "notes": "NC State 评为低毒：块茎含草酸钙，生吃有毒，煮熟后可食，常加工成魔芋粉、魔芋豆腐。POWO 记载的原生范围仅为云南。"
+ },
+ {
+  "id": "P1132",
+  "name_zh": "热亚海芋（巨叶海芋）",
+  "name_sci": "Alocasia macrorrhizos",
+  "family": "天南星科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "马来群岛中部至昆士兰（默里群岛）",
+  "life_form": "多年生草本",
+  "key_features": "植株高大，有粗壮直立的地上茎；叶巨大、盾状箭形，叶尖朝上翘或平展，叶柄极长",
+  "leaf": "盾状箭形，长可超1米，亮绿色",
+  "flower": "佛焰苞黄绿色，下部管状",
+  "fruit": "红色浆果",
+  "confusables": "海芋（库中P136）；芋（库中P137，叶面不沾水、叶尖下垂）",
+  "caution": "全株生食有毒，汁液刺激皮肤",
+  "danger": "有毒",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60444565-2",
+   "https://plants.ces.ncsu.edu/plants/alocasia/"
+  ],
+  "notes": "毒性依据 NC State 海芋属页面（中毒、含草酸钙，可致皮炎和眼伤），属级评级。POWO 记载本种已广泛引入热带地区。"
+ },
+ {
+  "id": "P1133",
+  "name_zh": "斑马海芋（虎斑观音莲）",
+  "name_sci": "Alocasia zebrina",
+  "family": "天南星科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "菲律宾",
+  "life_form": "多年生草本",
+  "key_features": "叶柄淡黄绿色、布满黑褐色斑马纹，是最好认的特征；叶片箭形、绿色、较薄",
+  "leaf": "箭形，亮绿色",
+  "flower": "佛焰苞淡绿色",
+  "fruit": "红色浆果",
+  "confusables": "热亚海芋（库中本阶段，叶柄无斑纹）；海芋",
+  "caution": "全株有毒，汁液刺激皮肤",
+  "danger": "有毒",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77177187-1",
+   "https://plants.ces.ncsu.edu/plants/alocasia/"
+  ],
+  "notes": "毒性依据 NC State 海芋属页面（中毒），属级评级。POWO 记载本种仅原产菲律宾。"
+ },
+ {
+  "id": "P1134",
+  "name_zh": "千年芋（黄肉芋）",
+  "name_sci": "Xanthosoma sagittifolium",
+  "family": "天南星科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "哥斯达黎加至南美热带",
+  "life_form": "多年生草本",
+  "key_features": "叶大型、箭形，叶柄从叶片基部缺口处着生（不是盾状），叶脉在叶缘内连成一圈边脉；地下有可食的块茎",
+  "leaf": "箭形，有明显的集合边脉",
+  "flower": "佛焰苞淡绿色，少见开花",
+  "fruit": "浆果",
+  "confusables": "芋（库中P137，叶盾状着生）；热亚海芋（库中本阶段，有地上茎）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:89373-1"
+  ],
+  "notes": "POWO 记载本种已在热带地区广泛引入；CATE Araceae 指出它是湿润热带重要的自给粮食作物。"
+ },
+ {
+  "id": "P1135",
+  "name_zh": "五彩芋（花叶芋）",
+  "name_sci": "Caladium bicolor",
+  "family": "天南星科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "中美洲至阿根廷（萨尔塔）",
+  "life_form": "多年生草本",
+  "key_features": "叶盾状箭形，薄而有纸质感，叶面有红、粉、白、绿等斑块和彩色叶脉，品种极多；冬季地上部分枯萎，块茎休眠",
+  "leaf": "盾状箭形，彩色斑纹",
+  "flower": "佛焰苞绿白色，少见",
+  "fruit": "浆果",
+  "confusables": "芋（库中P137，叶全绿、大）；彩叶草（唇形科，方茎对生叶）",
+  "caution": "全株有毒，汁液刺激皮肤",
+  "danger": "有毒",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30010088-2",
+   "https://plants.ces.ncsu.edu/plants/caladium-bicolor/"
+  ],
+  "notes": "NC State 评为中毒；该属页面提及咀嚼后可致口唇和舌头灼痛肿胀，毒性成分包括草酸钙。"
+ },
+ {
+  "id": "P1136",
+  "name_zh": "火鹤（席氏花烛）",
+  "name_sci": "Anthurium scherzerianum",
+  "family": "天南星科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "哥斯达黎加",
+  "life_form": "多年生草本",
+  "key_features": "叶披针形、暗绿色、无光泽；佛焰苞红色、卵形，肉穗花序橙红色并明显卷曲成螺旋状，像火烈鸟的脖子",
+  "leaf": "披针形至长椭圆形，革质",
+  "flower": "佛焰苞鲜红色，肉穗花序卷曲",
+  "fruit": "浆果",
+  "confusables": "红掌（库中P329，叶心形、肉穗直立）",
+  "caution": "误食刺激口腔",
+  "danger": "注意",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:85334-1",
+   "https://plants.ces.ncsu.edu/plants/anthurium-scherzerianum/"
+  ],
+  "notes": "NC State 评为低毒。Kew 物种简介指出其“火烈鸟花”之名来自花序形似火烈鸟的身体和弯曲的脖子。"
+ },
+ {
+  "id": "P1137",
+  "name_zh": "春羽（羽裂喜林芋）",
+  "name_sci": "Philodendron bipinnatifidum",
+  "family": "天南星科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "玻利维亚东部至巴西东南部和南部、阿根廷东北部",
+  "life_form": "灌木状多年生草本",
+  "key_features": "茎粗短、可直立或匍匐，上有大叶痕和气生根；叶大型，深羽状裂，裂片边缘再波状浅裂，叶柄长",
+  "leaf": "二回羽状深裂，亮绿色",
+  "flower": "佛焰苞外绿内白，少见",
+  "fruit": "浆果",
+  "confusables": "龟背竹（库中P323，叶有孔洞）；仙羽蔓绿绒（植株矮小、叶较窄）",
+  "caution": "误食刺激口腔，可致皮炎",
+  "danger": "注意",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77306988-1",
+   "https://plants.ces.ncsu.edu/plants/philodendron-bipinnatifidum/"
+  ],
+  "notes": "NC State 评为低毒。曾被移入 Thaumatophyllum 属，POWO 现接受名为 Philodendron bipinnatifidum。"
+ },
+ {
+  "id": "P1138",
+  "name_zh": "仙洞龟背竹（窗孔龟背竹）",
+  "name_sci": "Monstera adansonii",
+  "family": "天南星科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带美洲（尼加拉瓜至南美热带及小安的列斯群岛）",
+  "life_form": "攀援藤本",
+  "key_features": "茎细长攀援；叶卵形，叶面上散布许多椭圆形孔洞，但叶缘通常完整不裂开",
+  "leaf": "卵形，有多个孔洞",
+  "flower": "佛焰苞白色",
+  "fruit": "浆果",
+  "confusables": "龟背竹（库中P323，叶大、边缘深裂）；迷你龟背竹（库中本阶段，叶羽裂到边缘）",
+  "caution": "误食刺激口腔",
+  "danger": "注意",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:87464-1",
+   "https://plants.ces.ncsu.edu/plants/monstera-adansonii/"
+  ],
+  "notes": "NC State 评为低毒，指出误食对人和宠物有毒。"
+ },
+ {
+  "id": "P1139",
+  "name_zh": "迷你龟背竹（四子针房藤）",
+  "name_sci": "Rhaphidophora tetrasperma",
+  "family": "天南星科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "泰国半岛至马来半岛",
+  "life_form": "攀援藤本",
+  "key_features": "叶较小，羽状深裂直达中脉附近，裂片间常有小窗孔；茎细，节上有气生根",
+  "leaf": "羽状深裂，长约15–30厘米",
+  "flower": "佛焰苞淡绿至乳黄",
+  "fruit": "浆果，每果约4粒种子",
+  "confusables": "龟背竹（库中P323，叶大、厚）；仙洞龟背竹（库中本阶段，叶缘完整）",
+  "caution": "误食有毒，接触可刺激皮肤",
+  "danger": "注意",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:88594-1",
+   "https://plants.ces.ncsu.edu/plants/rhaphidophora-tetrasperma/"
+  ],
+  "notes": "NC State 评为低毒；种加词意为“四粒种子”，指其浆果。"
+ },
+ {
+  "id": "P1140",
+  "name_zh": "银斑葛（星点藤）",
+  "name_sci": "Scindapsus pictus",
+  "family": "天南星科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "孟加拉国东南部至马来群岛西部和中部",
+  "life_form": "攀援藤本",
+  "key_features": "叶心形偏斜、略厚，暗绿色叶面散布银灰色斑点或斑块，略有缎面光泽",
+  "leaf": "心形，不对称，有银斑",
+  "flower": "佛焰苞小，室内少见",
+  "fruit": "小浆果",
+  "confusables": "绿萝（库中P324，叶有黄白斑、较薄）；心叶蔓绿绒（库中P327）",
+  "caution": "对猫狗马有害",
+  "danger": "注意",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:88905-1",
+   "https://plants.ces.ncsu.edu/plants/scindapsus-pictus/"
+  ],
+  "notes": "NC State 将本种列为有毒、对猫狗马有害，但页面未显示具体等级，故标“注意”。"
+ },
+ {
+  "id": "P1141",
+  "name_zh": "温蒂椒草（温蒂隐棒花）",
+  "name_sci": "Cryptocoryne wendtii",
+  "family": "天南星科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "斯里兰卡西部和中部",
+  "life_form": "水生多年生草本",
+  "key_features": "常见水族缸水草；叶丛生，披针形至长卵形，叶缘波状，颜色从绿到红褐；佛焰苞细长，顶端扭曲",
+  "leaf": "披针形，边缘波状，绿至红褐",
+  "flower": "佛焰苞细长管状，顶端扭曲",
+  "fruit": "少见",
+  "confusables": "大水榕（库中本阶段，叶厚硬、根茎粗）；皇冠草（泽泻科）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:86750-1"
+  ],
+  "notes": "POWO 记载本种原产仅限斯里兰卡西部和中部。"
+ },
+ {
+  "id": "P1142",
+  "name_zh": "大水榕（巴特榕）",
+  "name_sci": "Anubias barteri",
+  "family": "天南星科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲西部和中西部",
+  "life_form": "水生或湿生多年生草本",
+  "key_features": "根茎粗、横走，常附着在石头或沉木上；叶厚、革质、深绿色，卵形至箭形，叶柄较长",
+  "leaf": "卵形至箭形，革质，深绿",
+  "flower": "佛焰苞白绿色",
+  "fruit": "浆果",
+  "confusables": "温蒂椒草（库中本阶段，叶薄、波状）；榕属植物（桑科木本）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:85520-1"
+  ],
+  "notes": "POWO 记载本种原产几内亚、利比里亚、科特迪瓦、尼日利亚、喀麦隆、加蓬、刚果等地。"
+ },
+ {
+  "id": "P1143",
+  "name_zh": "修士帽芋（暂译）",
+  "name_sci": "Arisarum vulgare",
+  "family": "天南星科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "地中海地区至外高加索西部",
+  "life_form": "多年生草本",
+  "key_features": "植株低矮；叶戟形或箭形，叶面有时带斑；佛焰苞管状、有紫褐色纵条纹，顶端弯成兜帽状，伸出细长肉穗",
+  "leaf": "戟形至箭形，有长柄",
+  "flower": "佛焰苞紫褐条纹，顶部兜帽状",
+  "fruit": "绿色浆果",
+  "confusables": "斑点疆南星（库中本阶段，体型大、佛焰苞淡绿）；捕蝇芋（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:85902-1"
+  ],
+  "notes": "POWO 将北非种群作为亚种 subsp. hastatum 处理，原亚种分布于南欧至外高加索西部和东地中海。"
+ },
+ {
+  "id": "P1144",
+  "name_zh": "捕蝇芋（死马芋）",
+  "name_sci": "Helicodiceros muscivorus",
+  "family": "天南星科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "巴利阿里群岛、科西嘉岛、撒丁岛",
+  "life_form": "多年生草本",
+  "key_features": "叶鸟足状分裂，裂片扭曲；佛焰苞大，内面红褐色、布满毛，开花时散发腐肉气味吸引苍蝇",
+  "leaf": "鸟足状分裂，裂片常扭转",
+  "flower": "佛焰苞大，内面红褐多毛",
+  "fruit": "浆果",
+  "confusables": "龙木芋（库中本阶段，佛焰苞光滑、深紫红）",
+  "caution": "有恶臭",
+  "danger": "无",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:87091-1"
+  ],
+  "notes": "POWO 记载本属仅此一种，原产地仅限巴利阿里群岛、科西嘉岛和撒丁岛。"
+ },
+ {
+  "id": "P1145",
+  "name_zh": "斑龙芋（巫毒百合）",
+  "name_sci": "Sauromatum venosum",
+  "family": "天南星科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "热带非洲、阿拉伯半岛西南部、印度次大陆至云南和缅甸北部",
+  "life_form": "多年生草本",
+  "key_features": "花先叶开：先抽出细长的紫斑佛焰苞，有腐臭味；花后长出一片鸟足状叶，叶柄有斑点",
+  "leaf": "鸟足状分裂，叶柄有斑",
+  "flower": "佛焰苞长，内面黄绿带紫斑",
+  "fruit": "红色浆果",
+  "confusables": "魔芋（库中本阶段，叶三裂后羽裂）；龙木芋（库中本阶段）",
+  "caution": "全株有毒",
+  "danger": "有毒",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:88690-1",
+   "https://plants.ces.ncsu.edu/plants/sauromatum/"
+  ],
+  "notes": "毒性依据 NC State 斑龙芋属页面（中毒），属级评级；该页指出本种是该属最常见的市售种。"
+ },
+ {
+  "id": "P1146",
+  "name_zh": "紫萍",
+  "name_sci": "Spirodela polyrhiza",
+  "family": "天南星科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "北美洲",
+   "南美洲",
+   "大洋洲"
+  ],
+  "distribution": "世界广布",
+  "life_form": "漂浮水生草本",
+  "key_features": "漂在静水水面的小叶状体，圆形至宽倒卵形，长约0.5–1厘米；叶状体背面紫红色，下面有一束多条细根",
+  "leaf": "叶状体，正面绿、背面紫",
+  "flower": "极少开花",
+  "fruit": "少见",
+  "confusables": "浮萍（库中P456，背面绿色、仅1条根）；无根萍（库中本阶段，无根、更小）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:526250-1"
+  ],
+  "notes": "POWO 记载本种原生范围为世界广布。"
+ },
+ {
+  "id": "P1147",
+  "name_zh": "无根萍（芜萍）",
+  "name_sci": "Wolffia arrhiza",
+  "family": "天南星科",
+  "continents": [
+   "非洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "非洲、欧洲至印度北部、韩国南部至菲律宾",
+  "life_form": "漂浮水生草本",
+  "key_features": "叶状体呈椭圆形小颗粒，长不到1.5毫米，无根，像绿色的沙粒漂在水面",
+  "leaf": "叶状体颗粒状，无根",
+  "flower": "极少开花",
+  "fruit": "少见",
+  "confusables": "浮萍（库中P456，有根）；紫萍（库中本阶段，背面紫色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1044795-2"
+  ],
+  "notes": "POWO 记载本种原生范围包括非洲、欧洲至印度北部，以及韩国南部至菲律宾。"
+ },
+ {
+  "id": "P1148",
+  "name_zh": "普陀南星",
+  "name_sci": "Arisaema ringens",
+  "family": "天南星科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东部（舟山群岛）、韩国南部、日本中部至台湾",
+  "life_form": "多年生草本",
+  "key_features": "叶2片，各为三出复叶，小叶宽大、有光泽；佛焰苞绿色或紫色带白色纵纹，顶部向前弯成头盔状，像张开的眼镜蛇头",
+  "leaf": "三出复叶，小叶宽卵形",
+  "flower": "佛焰苞头盔状，有纵条纹",
+  "fruit": "红色浆果组成果序",
+  "confusables": "一把伞南星（库中本阶段，叶放射状多裂）；库中P635（北美天南星属种）",
+  "caution": "块茎有毒",
+  "danger": "注意",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:85782-1",
+   "https://plants.ces.ncsu.edu/plants/arisaema-ringens/"
+  ],
+  "notes": "NC State 评为低毒；种加词意为“张口的”，指佛焰苞的开口。CATE Araceae 记载中文名为普陀南星。"
+ },
+ {
+  "id": "P1149",
+  "name_zh": "一把伞南星",
+  "name_sci": "Arisaema consanguineum",
+  "family": "天南星科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国、中南半岛、台湾",
+  "life_form": "多年生草本",
+  "key_features": "通常只有一片叶，小叶多枚呈放射状排列成一圈，像一把撑开的伞；佛焰苞绿色或紫色带白条纹，顶端常有细长尾尖",
+  "leaf": "放射状复叶，小叶披针形",
+  "flower": "佛焰苞有尾尖，绿至紫色",
+  "fruit": "红色浆果",
+  "confusables": "普陀南星（库中本阶段，三出复叶）；半夏（库中本阶段，植株小）",
+  "caution": "块茎有毒",
+  "danger": "注意",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:85609-1",
+   "https://plants.ces.ncsu.edu/plants/arisaema/"
+  ],
+  "notes": "毒性依据 NC State 天南星属页面（低毒，块茎误食有毒），属级评级。POWO 接受名为 A. consanguineum，中国文献（Ma & Li 2017）常作 A. erubescens 处理。"
+ },
+ {
+  "id": "P1150",
+  "name_zh": "小精灵（紫花铁兰）",
+  "name_sci": "Tillandsia ionantha",
+  "family": "凤梨科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至中美洲",
+  "life_form": "附生草本（空气凤梨）",
+  "key_features": "植株小，常不足10厘米，叶密集成团、披银灰色鳞片；开花前内层叶转为鲜红色，中间伸出紫色管状花",
+  "leaf": "细三角形，厚，被白色鳞片",
+  "flower": "花紫色、管状，雄蕊伸出",
+  "fruit": "蒴果",
+  "confusables": "松萝凤梨（库中P534，垂挂成丝）；霸王空气凤梨（库中本阶段，体型大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:125266-1"
+  ],
+  "notes": "POWO 记载本种已引入美国佛罗里达。"
+ },
+ {
+  "id": "P1151",
+  "name_zh": "霸王空气凤梨（法官头）",
+  "name_sci": "Tillandsia xerographica",
+  "family": "凤梨科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥南部至中美洲",
+  "life_form": "附生草本（空气凤梨）",
+  "key_features": "植株大，银白色宽叶向外卷曲盘绕成球状莲座；花序分枝，苞片粉红至红色，花紫色",
+  "leaf": "宽带状，银白色，先端卷曲",
+  "flower": "花紫色，苞片红粉色",
+  "fruit": "蒴果",
+  "confusables": "小精灵（库中本阶段，植株小）；果子蔓（库中P533，叶全绿、花序挺立）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:254442-2"
+  ],
+  "notes": "POWO 记载本种原产萨尔瓦多、危地马拉和墨西哥东南部、西南部。"
+ },
+ {
+  "id": "P1152",
+  "name_zh": "彩叶凤梨（五彩凤梨）",
+  "name_sci": "Neoregelia carolinae",
+  "family": "凤梨科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（圣埃斯皮里图至里约热内卢）",
+  "life_form": "附生草本",
+  "key_features": "叶宽带状、边缘有细齿，排成扁平莲座；开花时莲座中心一圈叶变成鲜红色，小花藏在中央积水杯里",
+  "leaf": "带状，有光泽，边缘细齿",
+  "flower": "花小，淡紫色，藏于叶杯中",
+  "fruit": "浆果",
+  "confusables": "光萼荷（库中P826，花序高出叶丛）；果子蔓（库中P533，花序挺立）",
+  "caution": "叶缘细齿可划手",
+  "danger": "无",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:169003-2"
+  ],
+  "notes": "POWO 记载本种原产巴西东南部（圣埃斯皮里图至里约热内卢）。"
+ },
+ {
+  "id": "P1153",
+  "name_zh": "垂花水塔花（狭叶水塔花）",
+  "name_sci": "Billbergia nutans",
+  "family": "凤梨科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东南部和南部至阿根廷北部",
+  "life_form": "附生或地生草本",
+  "key_features": "叶狭长、形成管状莲座；花序下垂，有鲜粉红色苞片，花萼粉红，花瓣绿色带蓝紫色边",
+  "leaf": "狭带状，边缘细齿",
+  "flower": "花序下垂，苞片粉红，花瓣绿带蓝边",
+  "fruit": "浆果",
+  "confusables": "水塔花（花序直立）；光萼荷（库中P826）",
+  "caution": "叶缘细齿",
+  "danger": "无",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:122153-1"
+  ],
+  "notes": "POWO 记载本种原产阿根廷北部、巴西东南部和南部、巴拉圭及乌拉圭。"
+ },
+ {
+  "id": "P1154",
+  "name_zh": "姬凤梨（双带姬凤梨）",
+  "name_sci": "Cryptanthus bivittatus",
+  "family": "凤梨科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（伯南布哥）",
+  "life_form": "地生草本",
+  "key_features": "植株矮小、贴地，叶排成扁平星形莲座；叶缘波状有细齿，叶面有两条淡色纵带，颜色常偏粉红或铜色",
+  "leaf": "狭披针形，波状，有两条纵带",
+  "flower": "小白花藏在莲座中央",
+  "fruit": "少见",
+  "confusables": "虎尾兰（天门冬科，叶直立）；彩叶凤梨（库中本阶段，附生、体型大）",
+  "caution": "叶缘细齿",
+  "danger": "无",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:122611-1"
+  ],
+  "notes": "种加词 bivittatus 意为“两条带”，指叶面的纵带。POWO 记载原产仅限巴西伯南布哥州。"
+ },
+ {
+  "id": "P1155",
+  "name_zh": "刺凤梨",
+  "name_sci": "Bromelia pinguin",
+  "family": "凤梨科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带美洲（含加勒比、哥伦比亚、委内瑞拉、圭亚那）",
+  "life_form": "地生草本",
+  "key_features": "叶长而坚硬、边缘有密集的钩状粗刺，常成片生长形成刺篱；开花时中心叶变成鲜红色，花序粉红；果实黄色、成簇",
+  "leaf": "带状，长可达1.5米以上，边缘钩刺",
+  "flower": "花序被粉红色绒毛",
+  "fruit": "卵形浆果，黄色，成簇",
+  "confusables": "菠萝（库中P265，果实聚合成一个大果）；龙舌兰（无红色中心叶）",
+  "caution": "叶缘钩刺锐利",
+  "danger": "无",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:319113-2"
+  ],
+  "notes": "POWO 记载本种用作药用和食用，已引入美国佛罗里达。"
+ },
+ {
+  "id": "P1156",
+  "name_zh": "智利普亚凤梨",
+  "name_sci": "Puya chilensis",
+  "family": "凤梨科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "智利中部",
+  "life_form": "大型地生草本",
+  "key_features": "叶形成大型密集莲座，叶缘有向外和向内弯的钩刺；花序巨大、高达数米，花黄绿色",
+  "leaf": "带状，坚硬，边缘双向钩刺",
+  "flower": "花黄绿色，花序高大",
+  "fruit": "蒴果",
+  "confusables": "普亚凤梨（库中P278，花序更高、分布安第斯高原）；龙舌兰",
+  "caution": "叶缘钩刺锐利",
+  "danger": "无",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:124406-1"
+  ],
+  "notes": "POWO 记载本种原产仅限智利中部。"
+ },
+ {
+  "id": "P1157",
+  "name_zh": "帝王凤梨",
+  "name_sci": "Alcantarea imperialis",
+  "family": "凤梨科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（米纳斯吉拉斯、里约热内卢）",
+  "life_form": "大型石生草本",
+  "key_features": "生于花岗岩峭壁上；叶宽大，莲座可宽达1米以上，叶背常带紫红色；花序粗壮、高大，分枝，花白色至黄色",
+  "leaf": "宽带状，叶背紫红",
+  "flower": "花序高大分枝，花淡黄",
+  "fruit": "蒴果",
+  "confusables": "果子蔓（库中P533，植株小）；彩叶凤梨（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:8048-2"
+  ],
+  "notes": "POWO 记载本种为石生植物，原产巴西东南部。"
+ },
+ {
+  "id": "P1158",
+  "name_zh": "贝氏卡托凤梨（暂译）",
+  "name_sci": "Catopsis berteroniana",
+  "family": "凤梨科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美国佛罗里达南部、墨西哥东南部至热带美洲",
+  "life_form": "附生草本",
+  "key_features": "叶黄绿色、直立，组成细长的管状莲座，叶面覆有一层白色蜡粉，看起来像撒了粉笔灰",
+  "leaf": "带状，黄绿色，被白粉",
+  "flower": "小花白色，花序细长",
+  "fruit": "蒴果",
+  "confusables": "小精灵（库中本阶段，叶灰白有鳞片）；松萝凤梨（库中P534）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:50112-2"
+  ],
+  "notes": "POWO 记载本种原产美国佛罗里达南部和墨西哥东南部至热带美洲。"
+ },
+ {
+  "id": "P1159",
+  "name_zh": "斑马光萼荷（亚马逊斑马凤梨）",
+  "name_sci": "Aechmea chantinii",
+  "family": "凤梨科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "南美洲热带（巴西北部、哥伦比亚、厄瓜多尔、秘鲁、委内瑞拉）",
+  "life_form": "附生草本",
+  "key_features": "叶硬、暗绿色，横向布满银白色斑马纹；花序分枝，苞片鲜红色，花黄色",
+  "leaf": "带状，有银白色横带",
+  "flower": "苞片红色，花黄色",
+  "fruit": "浆果",
+  "confusables": "光萼荷（库中P826，叶灰绿、无横纹）；虎纹凤梨（花序扁平剑状）",
+  "caution": "叶缘有刺",
+  "danger": "无",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:5385-2"
+  ],
+  "notes": "POWO 记载本种原产巴西北部、哥伦比亚、厄瓜多尔、秘鲁和委内瑞拉。"
+ },
+ {
+  "id": "P1160",
+  "name_zh": "球基铁兰（球茎空气凤梨）",
+  "name_sci": "Tillandsia bulbosa",
+  "family": "凤梨科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带美洲",
+  "life_form": "附生草本（空气凤梨）",
+  "key_features": "叶基膨大成中空的球茎状，上部叶细长弯曲像触须；开花时内叶转红，花紫色",
+  "leaf": "叶基膨大，上部细管状",
+  "flower": "花紫色，苞片红色",
+  "fruit": "蒴果",
+  "confusables": "美杜莎空气凤梨（叶更粗、灰白）；小精灵（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:286128-2"
+  ],
+  "notes": "POWO 记载本种原产热带美洲，从墨西哥湾地区、加勒比到巴西。"
+ },
+ {
+  "id": "P1161",
+  "name_zh": "短叶硬叶凤梨",
+  "name_sci": "Dyckia brevifolia",
+  "family": "凤梨科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（巴拉那至圣卡塔琳娜）",
+  "life_form": "石生草本",
+  "key_features": "叶厚肉质、硬、深绿色，叶背有白色纵线，叶缘有细刺；花序从叶丛侧面伸出，花橙黄色",
+  "leaf": "厚肉质，短三角形，边缘有刺",
+  "flower": "花橙黄色，花序侧生",
+  "fruit": "蒴果",
+  "confusables": "芦荟（阿福花科，叶较软多汁）；姬凤梨（库中本阶段，贴地、不肉质）",
+  "caution": "叶缘刺",
+  "danger": "无",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:122693-1"
+  ],
+  "notes": "POWO 记载本种为石生植物，原产巴西南部。"
+ },
+ {
+  "id": "P1162",
+  "name_zh": "气花铁兰（紫罗兰空气凤梨）",
+  "name_sci": "Tillandsia aeranthos",
+  "family": "凤梨科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（圣保罗）至阿根廷北部",
+  "life_form": "附生或石生草本（空气凤梨）",
+  "key_features": "叶硬、三角形，灰绿色，螺旋排列在短茎上；花序有粉红色苞片，花深蓝紫色",
+  "leaf": "三角形，硬，灰绿",
+  "flower": "苞片粉红，花深蓝紫",
+  "fruit": "蒴果",
+  "confusables": "小精灵（库中本阶段，植株更小、开花时叶变红）；球基铁兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P29",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:124804-1"
+  ],
+  "notes": "POWO 记载本种原产巴西（圣保罗）至阿根廷北部。"
  }
 ]
