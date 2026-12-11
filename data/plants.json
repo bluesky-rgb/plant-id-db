@@ -28925,5 +28925,999 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:124804-1"
   ],
   "notes": "POWO 记载本种原产巴西（圣保罗）至阿根廷北部。"
+ },
+ {
+  "id": "P1163",
+  "name_zh": "美国皂荚（三刺皂荚）",
+  "name_sci": "Gleditsia triacanthos",
+  "family": "豆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中西部和东部至墨西哥东北部",
+  "life_form": "乔木",
+  "key_features": "树干和枝上常有粗大的分叉枝刺（三叉状）；一回或二回羽状复叶，小叶细小；荚果长而扁、扭曲，深褐色",
+  "leaf": "一回或二回羽状复叶，小叶椭圆形",
+  "flower": "花小，黄绿色，总状花序，有香气",
+  "fruit": "长扁带状荚果，扭曲，熟时紫褐色",
+  "confusables": "北美肥皂荚（库中本阶段，无刺、小叶大）；刺槐（库中P035，托叶刺成对、小叶大）",
+  "caution": "枝干长刺锐利",
+  "danger": "无",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:110723-2",
+   "https://plants.ces.ncsu.edu/plants/gleditsia-triacanthos/"
+  ],
+  "notes": "NC State 页面未给毒性评级，标注对猫狗马无毒；该页提醒其枝干有长 5–8 厘米的三叉粗刺，园林栽培多用无刺类型。"
+ },
+ {
+  "id": "P1164",
+  "name_zh": "北美肥皂荚（肯塔基咖啡树）",
+  "name_sci": "Gymnocladus dioicus",
+  "family": "豆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中部和东部",
+  "life_form": "落叶乔木",
+  "key_features": "二回羽状复叶极大，长可达近1米；冬季枝条粗钝、几乎无细枝；荚果厚而短、木质，深褐色，内有坚硬大种子",
+  "leaf": "二回羽状复叶，小叶卵形",
+  "flower": "雌雄异株，花白绿色，有香气",
+  "fruit": "厚革质荚果，内有黏质果肉和硬种子",
+  "confusables": "美国皂荚（库中本阶段，有枝刺、荚果长）；臭椿（苦木科，一回羽状复叶）",
+  "caution": "叶、种子和果肉有毒",
+  "danger": "注意",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1195073-2",
+   "https://plants.ces.ncsu.edu/plants/gymnocladus-dioicus/"
+  ],
+  "notes": "NC State 评为低毒，指出叶、种子和果肉对家畜、人和宠物有毒。"
+ },
+ {
+  "id": "P1165",
+  "name_zh": "毒豆（金链花）",
+  "name_sci": "Laburnum anagyroides",
+  "family": "豆科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲中南部和东南部",
+  "life_form": "小乔木或灌木",
+  "key_features": "春末开花，金黄色蝶形花组成长长的下垂总状花序，像一串串金链；三出复叶，小叶背面有毛",
+  "leaf": "三出复叶，小叶椭圆形",
+  "flower": "鲜黄色蝶形花，下垂总状花序",
+  "fruit": "扁平荚果，内有多粒黑色种子",
+  "confusables": "栾树（无患子科，花序直立、羽状叶）；紫藤（库中P069，花紫色、羽状叶）",
+  "caution": "全株剧毒，尤其是种子",
+  "danger": "剧毒",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:501428-1",
+   "https://plants.ces.ncsu.edu/plants/laburnum-anagyroides/"
+  ],
+  "notes": "NC State 评为高毒：种子含金雀花碱，对人和山羊、马都极毒，未成熟时尤甚，误食可致死。"
+ },
+ {
+  "id": "P1166",
+  "name_zh": "金雀儿（欧洲金雀花）",
+  "name_sci": "Cytisus scoparius",
+  "family": "豆科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲",
+  "life_form": "灌木",
+  "key_features": "枝条绿色、细长有棱，像扫帚；叶很少，下部为三出复叶、上部常只有一片小叶；春季满枝开亮黄色蝶形花",
+  "leaf": "三出或单叶，细小，早落",
+  "flower": "亮黄色蝶形花，单生或成对生于叶腋",
+  "fruit": "扁平荚果，熟时黑色、边缘有毛",
+  "confusables": "荆豆（库中P226，全株有刺）；鹰爪豆（库中P597，枝条圆、几乎无叶）",
+  "caution": "全株剧毒",
+  "danger": "剧毒",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:489963-1",
+   "https://plants.ces.ncsu.edu/plants/cytisus-scoparius/"
+  ],
+  "notes": "NC State 评为高毒，误食可致呕吐、肌无力、抽搐，可能致死；该页指出本种在北卡罗来纳州为入侵种。"
+ },
+ {
+  "id": "P1167",
+  "name_zh": "多叶羽扇豆（鲁冰花）",
+  "name_sci": "Lupinus polyphyllus",
+  "family": "豆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至美国西部，以及加拿大东部至美国中北部和东北部",
+  "life_form": "多年生草本",
+  "key_features": "掌状复叶，小叶9–17片辐射排列，像车轮；开花时抽出高大的塔形总状花序，花色多为蓝紫色",
+  "leaf": "掌状复叶，小叶披针形",
+  "flower": "蓝紫色蝶形花，密集总状花序",
+  "fruit": "有毛荚果",
+  "confusables": "多年生羽扇豆（库中本阶段，小叶少、植株矮）；蓝花赝靛（库中P581，三出复叶）",
+  "caution": "种子有毒",
+  "danger": "注意",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:504939-1",
+   "https://plants.ces.ncsu.edu/plants/lupinus/"
+  ],
+  "notes": "毒性依据 NC State 羽扇豆属页面（低毒，大量误食才有毒），属级评级。Kew 物种简介指出本种是园艺“罗素羽扇豆”的亲本之一。"
+ },
+ {
+  "id": "P1168",
+  "name_zh": "多花紫藤（日本紫藤）",
+  "name_sci": "Wisteria floribunda",
+  "family": "豆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中南部和南部",
+  "life_form": "木质藤本",
+  "key_features": "茎顺时针缠绕；羽状复叶小叶13–19片；花序极长，可超过50厘米，花从基部向顶端逐渐开放",
+  "leaf": "奇数羽状复叶，小叶多",
+  "flower": "紫色或白色蝶形花，长总状花序",
+  "fruit": "有绒毛的荚果",
+  "confusables": "紫藤（库中P069，逆时针缠绕、小叶较少、花几乎同时开放）；美国紫藤（库中本阶段）",
+  "caution": "种子有毒",
+  "danger": "注意",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:525791-1",
+   "https://plants.ces.ncsu.edu/plants/wisteria-floribunda/"
+  ],
+  "notes": "NC State 评为低毒，指出生种子有毒；该页将本种列为北卡罗来纳州入侵种。"
+ },
+ {
+  "id": "P1169",
+  "name_zh": "美国紫藤",
+  "name_sci": "Wisteria frutescens",
+  "family": "豆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "木质藤本",
+  "key_features": "藤势较弱；在长出叶后才开花，花序较短而密；荚果光滑无毛",
+  "leaf": "奇数羽状复叶，小叶9–15片",
+  "flower": "淡紫色蝶形花，短而密的总状花序",
+  "fruit": "光滑无毛荚果",
+  "confusables": "紫藤（库中P069，先花后叶、荚果有绒毛）；多花紫藤（库中本阶段）",
+  "caution": "种子和荚果有毒",
+  "danger": "有毒",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1175869-2",
+   "https://plants.ces.ncsu.edu/plants/wisteria-frutescens/"
+  ],
+  "notes": "NC State 评为中毒：吃1–2个荚果即可引起恶心、呕吐、腹痛和腹泻；该属页面指出美洲紫藤荚果光滑而亚洲紫藤荚果有绒毛。"
+ },
+ {
+  "id": "P1170",
+  "name_zh": "紫花苜蓿",
+  "name_sci": "Medicago sativa",
+  "family": "豆科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "地中海地区至中亚和伊朗",
+  "life_form": "多年生草本",
+  "key_features": "三出复叶，小叶倒卵形、仅顶端有细齿；花紫色，组成短总状花序；荚果螺旋状卷曲1–3圈",
+  "leaf": "三出复叶，小叶上部有齿",
+  "flower": "紫色或淡紫色蝶形花，短总状花序",
+  "fruit": "螺旋形荚果",
+  "confusables": "黄花苜蓿（库中P574，花黄色、荚果镰形）；红车轴草（库中P121，花头球形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30234961-2"
+  ],
+  "notes": "POWO 记载本种原产地中海地区至中亚和伊朗，现已在世界各地广泛引入。"
+ },
+ {
+  "id": "P1171",
+  "name_zh": "黄香草木樨",
+  "name_sci": "Melilotus officinalis",
+  "family": "豆科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西喜马拉雅和阿拉伯半岛",
+  "life_form": "一年生或二年生草本",
+  "key_features": "植株高大、多分枝；三出复叶，小叶有细齿；细长的总状花序上排满小黄花，干燥后有香豆素香味",
+  "leaf": "三出复叶，小叶长圆形、有齿",
+  "flower": "小黄花，细长总状花序",
+  "fruit": "小卵形荚果，有横纹",
+  "confusables": "白香草木樨（花白色）；紫花苜蓿（库中本阶段，花紫色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30429323-2"
+  ],
+  "notes": "NC State 指出本种已作为农业植物广泛引入并在温带地区归化。"
+ },
+ {
+  "id": "P1172",
+  "name_zh": "百脉根（鸟足三叶草）",
+  "name_sci": "Lotus corniculatus",
+  "family": "豆科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "温带欧亚大陆、马卡罗尼西亚至东非和阿拉伯半岛西南",
+  "life_form": "多年生草本",
+  "key_features": "茎铺散；叶有5片小叶（3片在顶端、2片在基部像托叶）；黄色蝶形花3–8朵排成伞形；荚果细长，成熟时散开像鸟爪",
+  "leaf": "5小叶复叶",
+  "flower": "黄色蝶形花，常带橙红色，伞形花序",
+  "fruit": "细长荚果，放射状排列",
+  "confusables": "黄花苜蓿（库中P574，3小叶、总状花序）；白车轴草（库中P086）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30179739-2"
+  ],
+  "notes": "POWO 记载本种原产温带欧亚大陆、马卡罗尼西亚至东非热带和阿拉伯半岛西南。"
+ },
+ {
+  "id": "P1173",
+  "name_zh": "葛（野葛）",
+  "name_sci": "Pueraria montana",
+  "family": "豆科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "亚洲至澳大利亚北部",
+  "life_form": "藤本",
+  "key_features": "大型缠绕藤本，生长极快可覆盖整片树林；三出复叶，小叶宽大、常有浅裂；茎和叶柄被粗毛；根肥厚",
+  "leaf": "三出复叶，小叶宽卵形，常3浅裂",
+  "flower": "紫红色蝶形花，有香气，总状花序",
+  "fruit": "扁平荚果，密被黄褐色毛",
+  "confusables": "紫藤（库中P069，羽状复叶）；扁豆（库中本阶段，小叶不裂、花白或紫）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:516708-1"
+  ],
+  "notes": "NC State 将其变种葛（var. lobata）列为北卡罗来纳州入侵种。POWO 记载本种已引入美国东南部、非洲多地。"
+ },
+ {
+  "id": "P1174",
+  "name_zh": "胡枝子",
+  "name_sci": "Lespedeza bicolor",
+  "family": "豆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚东南部至日本",
+  "life_form": "灌木",
+  "key_features": "多分枝灌木，枝条细长；三出复叶，小叶椭圆形、先端常凹；夏秋叶腋生出紫红色小花组成的总状花序",
+  "leaf": "三出复叶，小叶椭圆，先端微凹",
+  "flower": "紫红色蝶形花，总状花序",
+  "fruit": "小卵形荚果，含1粒种子",
+  "confusables": "美丽胡枝子（花序更长）；灰毛紫穗槐（库中P582，穗状花序）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:502415-1"
+  ],
+  "notes": "POWO 记载本种已引入美国东部和中东部多个州。"
+ },
+ {
+  "id": "P1175",
+  "name_zh": "番泻（亚历山大番泻）",
+  "name_sci": "Senna alexandrina",
+  "family": "豆科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "撒哈拉和萨赫勒地区至印度次大陆",
+  "life_form": "灌木",
+  "key_features": "矮灌木；偶数羽状复叶，小叶披针形、灰绿色；黄色花5瓣，近于辐射对称（不是蝶形）；荚果扁平、宽而短",
+  "leaf": "偶数羽状复叶，小叶披针形",
+  "flower": "黄色花，5瓣，总状花序",
+  "fruit": "扁平宽荚果，稍弯",
+  "confusables": "望江南（库中本阶段，小叶较宽、荚果细长）；决明",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:518323-1"
+  ],
+  "notes": "POWO 记载本种用作药用和食用。"
+ },
+ {
+  "id": "P1176",
+  "name_zh": "望江南",
+  "name_sci": "Senna occidentalis",
+  "family": "豆科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带和亚热带美洲",
+  "life_form": "一年生或多年生草本至亚灌木",
+  "key_features": "偶数羽状复叶，小叶4–6对、卵状披针形，揉碎有难闻气味；叶柄基部有一个腺体；荚果细长、扁平",
+  "leaf": "偶数羽状复叶，小叶卵状披针形",
+  "flower": "黄色花，5瓣",
+  "fruit": "细长扁平荚果",
+  "confusables": "番泻（库中本阶段）；决明（荚果呈四棱柱形）",
+  "caution": "大量误食有毒",
+  "danger": "注意",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1117728-2",
+   "https://plants.ces.ncsu.edu/plants/senna-occidentalis/"
+  ],
+  "notes": "NC State 评为低毒，大量误食才有毒，对牛有毒；该页指出揉碎后有强烈难闻气味。"
+ },
+ {
+  "id": "P1177",
+  "name_zh": "洋紫荆（宫粉羊蹄甲）",
+  "name_sci": "Bauhinia variegata",
+  "family": "豆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中国（云南南部）",
+  "life_form": "乔木",
+  "key_features": "叶片宽大，顶端裂成两半，形似羊蹄；花大，5片花瓣，粉紫色或白色，其中一片花瓣颜色较深、有脉纹，形似兰花",
+  "leaf": "单叶，近圆形，顶端2裂",
+  "flower": "花大，粉紫或白色，5瓣",
+  "fruit": "扁平长荚果",
+  "confusables": "红花羊蹄甲（花紫红、不结果）；紫荆（库中P901，叶心形不裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:481756-1"
+  ],
+  "notes": "POWO 记载本种已广泛引入热带和亚热带地区。"
+ },
+ {
+  "id": "P1178",
+  "name_zh": "腊肠树（阿勃勒）",
+  "name_sci": "Cassia fistula",
+  "family": "豆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度西部和南部、斯里兰卡",
+  "life_form": "乔木",
+  "key_features": "偶数羽状复叶；花期满树下垂的金黄色长花序，如串串金链；荚果圆柱形、黑褐色，长可达60厘米，像腊肠",
+  "leaf": "偶数羽状复叶，小叶卵形",
+  "flower": "金黄色花，下垂总状花序",
+  "fruit": "圆柱形长荚果，黑褐色",
+  "confusables": "毒豆（库中本阶段，三出复叶、温带）；黄槐决明（花序直立）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:484507-1"
+  ],
+  "notes": "POWO 记载本种原产仅限印度西部和南部及斯里兰卡，已引入热带各地。"
+ },
+ {
+  "id": "P1179",
+  "name_zh": "酸豆（罗望子）",
+  "name_sci": "Tamarindus indica",
+  "family": "豆科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "科摩罗、马达加斯加",
+  "life_form": "乔木",
+  "key_features": "大型常绿乔木；偶数羽状复叶，小叶小而多；花淡黄色带红色条纹；荚果肥厚、弯曲、褐色，内有酸甜的褐色果肉",
+  "leaf": "偶数羽状复叶，小叶长圆形",
+  "flower": "淡黄色花带红纹",
+  "fruit": "肥厚褐色荚果，有酸甜果肉",
+  "confusables": "牛蹄豆（库中本阶段，荚果卷曲、有刺）；雨树（库中本阶段，二回羽状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:520167-1"
+  ],
+  "notes": "POWO 记载本种原产科摩罗和马达加斯加；Kew 物种简介指出其属名来自阿拉伯语“印度椰枣”之意。"
+ },
+ {
+  "id": "P1180",
+  "name_zh": "檀香紫檀（小叶紫檀）",
+  "name_sci": "Pterocarpus santalinus",
+  "family": "豆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度南部",
+  "life_form": "乔木",
+  "key_features": "中型落叶乔木；奇数羽状复叶，常仅3片小叶；心材深紫红色，极坚硬；荚果圆形、周围有宽翅",
+  "leaf": "奇数羽状复叶，小叶3–5片",
+  "flower": "黄色蝶形花",
+  "fruit": "圆形翅果状荚果",
+  "confusables": "印度紫檀（小叶较多）；降香黄檀",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:516570-1"
+  ],
+  "notes": "POWO 记载本种原产仅限印度南部，已引入孟加拉、缅甸和斯里兰卡。"
+ },
+ {
+  "id": "P1181",
+  "name_zh": "刺桐",
+  "name_sci": "Erythrina variegata",
+  "family": "豆科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "坦桑尼亚至太平洋岛屿",
+  "life_form": "落叶乔木",
+  "key_features": "树干和枝条有黑色圆锥形皮刺；三出复叶，小叶宽菱形；冬春先叶开花，鲜红色花密集成总状花序",
+  "leaf": "三出复叶，小叶菱状卵形",
+  "flower": "鲜红色蝶形花，旗瓣大",
+  "fruit": "荚果，种子红色或暗红",
+  "confusables": "鸡冠刺桐（库中P280，花旗瓣小、叶在花期存在）；火焰树（库中本阶段紫矿）",
+  "caution": "种子有毒，枝有皮刺",
+  "danger": "注意",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:494614-1",
+   "https://plants.ces.ncsu.edu/plants/erythrina-herbacea/"
+  ],
+  "notes": "NC State 未收录本种；“注意”参照同属近缘种草本刺桐（E. herbacea）的低毒评级——其种子误食有毒，对儿童尤需警惕。"
+ },
+ {
+  "id": "P1182",
+  "name_zh": "紫矿（火焰树）",
+  "name_sci": "Butea monosperma",
+  "family": "豆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中国（广西西南、云南）和中南半岛",
+  "life_form": "落叶乔木",
+  "key_features": "旱季落叶后开花，满树橙红色花，花萼黑绿色天鹅绒状，花形像鹦鹉嘴；三出复叶，小叶大而厚",
+  "leaf": "三出复叶，小叶宽大革质",
+  "flower": "橙红色蝶形花，龙骨瓣弯如鸟喙",
+  "fruit": "扁平荚果，仅顶部有1粒种子",
+  "confusables": "刺桐（库中本阶段，枝有刺、花鲜红）；凤凰木（库中P289，二回羽状复叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:482566-1"
+  ],
+  "notes": "种加词 monosperma 意为“单种子”，指荚果仅含一粒种子。POWO 记载本种原产印度次大陆至中国西南和中南半岛。"
+ },
+ {
+  "id": "P1183",
+  "name_zh": "无忧树（无忧花）",
+  "name_sci": "Saraca asoca",
+  "family": "豆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "巴基斯坦东部至缅甸和斯里兰卡",
+  "life_form": "常绿乔木",
+  "key_features": "偶数羽状复叶，嫩叶下垂、粉红至紫红色；花无花瓣，花萼管细长，由橙黄转红，密集成团生于枝干上",
+  "leaf": "偶数羽状复叶，嫩叶下垂",
+  "flower": "花萼橙红色，无花瓣，雄蕊长伸出",
+  "fruit": "扁平荚果",
+  "confusables": "中国无忧花（叶更大）；龙眼（无患子科）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:517883-1"
+  ],
+  "notes": "POWO 记载本种原产巴基斯坦东部至缅甸和斯里兰卡。"
+ },
+ {
+  "id": "P1184",
+  "name_zh": "银合欢",
+  "name_sci": "Leucaena leucocephala",
+  "family": "豆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至中美洲",
+  "life_form": "灌木或小乔木",
+  "key_features": "二回羽状复叶，小叶细小；白色花组成圆球形头状花序；荚果扁平带状，成簇下垂",
+  "leaf": "二回羽状复叶，小叶线形",
+  "flower": "白色绒球状头状花序",
+  "fruit": "扁平带状荚果，成簇",
+  "confusables": "合欢（库中P043，花粉红丝状）；金合欢（库中本阶段，花黄色、有刺）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:138955-2"
+  ],
+  "notes": "POWO 记载本种原产墨西哥至中美洲，已在世界热带地区广泛引入。"
+ },
+ {
+  "id": "P1185",
+  "name_zh": "雨树",
+  "name_sci": "Samanea saman",
+  "family": "豆科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "中美洲至委内瑞拉和厄瓜多尔",
+  "life_form": "乔木",
+  "key_features": "树冠极宽阔、呈伞状；二回羽状复叶，小叶在阴天和夜晚会闭合；粉红色丝状雄蕊组成粉扑状花",
+  "leaf": "二回羽状复叶，小叶菱形",
+  "flower": "粉红色粉扑状头状花序",
+  "fruit": "扁平荚果，有甜果肉",
+  "confusables": "合欢（库中P043，树冠较小、小叶细）；凤凰木（库中P289，花红色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:227126-2"
+  ],
+  "notes": "POWO 记载本种原产中美洲至委内瑞拉和厄瓜多尔，已在热带地区广泛引入。"
+ },
+ {
+  "id": "P1186",
+  "name_zh": "黑木相思",
+  "name_sci": "Acacia melanoxylon",
+  "family": "豆科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部和东南部",
+  "life_form": "乔木",
+  "key_features": "成年树的“叶”是由叶柄变成的扁平叶状柄，镰刀状；幼苗则有二回羽状复叶；淡黄色小球状花序",
+  "leaf": "叶状柄，镰刀形，有3–7条纵脉",
+  "flower": "淡黄色球形头状花序",
+  "fruit": "扭曲荚果，种子有红色珠柄",
+  "confusables": "金色金合欢（库中本阶段，叶状柄宽、花金黄）；银荆（库中P304，羽状复叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:470873-1"
+  ],
+  "notes": "POWO 记载本种原产澳大利亚东部和东南部，已引入非洲、美洲、欧洲等地。"
+ },
+ {
+  "id": "P1187",
+  "name_zh": "金色金合欢",
+  "name_sci": "Acacia pycnantha",
+  "family": "豆科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东南部",
+  "life_form": "灌木或小乔木",
+  "key_features": "叶状柄宽镰刀形、亮绿色，有一条明显中脉；春季开出大量金黄色小球状花序，香气浓郁",
+  "leaf": "叶状柄，宽镰形，革质",
+  "flower": "金黄色球形头状花序，密集成总状",
+  "fruit": "扁平长荚果",
+  "confusables": "黑木相思（库中本阶段，叶状柄多纵脉、花淡黄）；银荆（库中P304）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:471275-1"
+  ],
+  "notes": "POWO 记载本种原产新南威尔士、南澳大利亚和维多利亚。"
+ },
+ {
+  "id": "P1188",
+  "name_zh": "金合欢（鸭皂树）",
+  "name_sci": "Vachellia farnesiana",
+  "family": "豆科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带和亚热带美洲",
+  "life_form": "灌木或小乔木",
+  "key_features": "枝上有成对的白色托叶刺；二回羽状复叶，小叶细小；花金黄色绒球状，香气浓郁",
+  "leaf": "二回羽状复叶，小叶线形",
+  "flower": "金黄色球形头状花序，芳香",
+  "fruit": "圆柱形荚果，黑褐色",
+  "confusables": "伞刺金合欢（库中P292，树冠伞形）；银合欢（库中本阶段，无刺、花白色）",
+  "caution": "托叶刺锐利",
+  "danger": "无",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1099713-2"
+  ],
+  "notes": "旧名 Acacia farnesiana；POWO 现置于 Vachellia 属。POWO 记载本种原产热带和亚热带美洲。"
+ },
+ {
+  "id": "P1189",
+  "name_zh": "阿拉伯胶树（塞内加尔金合欢）",
+  "name_sci": "Senegalia senegal",
+  "family": "豆科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "非洲热带和南部至印度",
+  "life_form": "灌木或小乔木",
+  "key_features": "枝上节处有3枚钩状皮刺（中间1枚向下弯）；二回羽状复叶；白色至淡黄色花组成穗状花序；树干伤口会流出树胶",
+  "leaf": "二回羽状复叶，小叶细小",
+  "flower": "白色至淡黄色穗状花序",
+  "fruit": "扁平荚果",
+  "confusables": "伞刺金合欢（库中P292，直刺成对、花球状）；金合欢（库中本阶段）",
+  "caution": "枝有钩刺",
+  "danger": "无",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:518304-1"
+  ],
+  "notes": "旧名 Acacia senegal；POWO 现置于 Senegalia 属。Kew 物种简介列出本种分布于非洲多国以及阿曼、巴基斯坦和印度。"
+ },
+ {
+  "id": "P1190",
+  "name_zh": "蚕豆",
+  "name_sci": "Vicia faba",
+  "family": "豆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "东地中海（栽培起源）",
+  "life_form": "一年生草本",
+  "key_features": "茎方形、中空、直立；偶数羽状复叶，小叶1–3对，无卷须；白色花，翼瓣上有一块明显黑斑；荚果大而肥厚",
+  "leaf": "偶数羽状复叶，小叶椭圆形",
+  "flower": "白色蝶形花，翼瓣有黑斑",
+  "fruit": "肥厚大荚果，内有扁大种子",
+  "confusables": "豌豆（库中P375，有卷须）；救荒野豌豆（库中P120，植株细小、有卷须）",
+  "caution": "少数人食用或吸入花粉会引发蚕豆病",
+  "danger": "注意",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:524737-1",
+   "https://plants.ces.ncsu.edu/plants/vicia-faba/"
+  ],
+  "notes": "NC State 评为低毒：对部分个体有毒，吸入花粉或食用种子可引发蚕豆病（一种严重的溶血性贫血），多见于有遗传易感性的人。"
+ },
+ {
+  "id": "P1191",
+  "name_zh": "蝶豆（蓝蝴蝶）",
+  "name_sci": "Clitoria ternatea",
+  "family": "豆科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "佛得角、非洲热带和南部、阿拉伯半岛，以及中国南部和台湾",
+  "life_form": "草质藤本",
+  "key_features": "缠绕藤本；奇数羽状复叶，小叶5–7片；花大，单生，深蓝色带白色或黄色花心，旗瓣宽大",
+  "leaf": "奇数羽状复叶，小叶椭圆形",
+  "flower": "深蓝色大花，单生",
+  "fruit": "扁平长荚果",
+  "confusables": "扁豆（库中本阶段，花小成串）；牵牛（旋花科，喇叭形花）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:486606-1"
+  ],
+  "notes": "NC State 指出其花对 pH 敏感，在酸性溶液中会变成粉红色。"
+ },
+ {
+  "id": "P1192",
+  "name_zh": "刺毛黧豆（猫豆）",
+  "name_sci": "Mucuna pruriens",
+  "family": "豆科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "旧世界热带和亚热带",
+  "life_form": "草质藤本",
+  "key_features": "大型缠绕藤本；三出复叶；深紫色花组成下垂花序；荚果S形弯曲，密被橙褐色刺毛，触碰会引起剧烈瘙痒",
+  "leaf": "三出复叶，小叶宽卵形",
+  "flower": "深紫色蝶形花，下垂总状花序",
+  "fruit": "S形荚果，密被刺毛",
+  "confusables": "葛（库中本阶段，荚果无刺毛）；扁豆（库中本阶段）",
+  "caution": "荚果刺毛引起剧痒",
+  "danger": "注意",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:509275-1",
+   "https://plants.ces.ncsu.edu/plants/mucuna-pruriens/"
+  ],
+  "notes": "NC State 未给毒性评级，但指出种加词意为“刺痒的”，指果实上的刺激性毛，建议在开花期收割以避开刺毛，故标“注意”。"
+ },
+ {
+  "id": "P1193",
+  "name_zh": "金凤花（洋金凤）",
+  "name_sci": "Caesalpinia pulcherrima",
+  "family": "豆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥东南部至中美洲",
+  "life_form": "灌木",
+  "key_features": "枝上有稀疏皮刺；二回羽状复叶；花橙红色带黄边，雄蕊极长、红色，远伸出花外，像孔雀尾羽",
+  "leaf": "二回羽状复叶，小叶长圆形",
+  "flower": "橙红或黄色花，雄蕊长伸出",
+  "fruit": "扁平荚果，熟时开裂",
+  "confusables": "凤凰木（库中P289，大乔木）；黄蝴蝶（花黄色）",
+  "caution": "种子有毒",
+  "danger": "注意",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1164658-2",
+   "https://plants.ces.ncsu.edu/plants/caesalpinia-pulcherrima/"
+  ],
+  "notes": "NC State 评为低毒：种子含单宁酸，误食可引起肠胃不适。"
+ },
+ {
+  "id": "P1194",
+  "name_zh": "扁轴木（耶路撒冷棘）",
+  "name_sci": "Parkinsonia aculeata",
+  "family": "豆科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至阿根廷北部、加勒比地区",
+  "life_form": "灌木或小乔木",
+  "key_features": "枝条绿色、有刺；二回羽状复叶，叶轴扁平细长，小叶极小且易脱落，远看像一根根绿色带子；黄色花，一片花瓣有红斑",
+  "leaf": "二回羽状复叶，羽片轴扁平",
+  "flower": "黄色花，5瓣，1瓣有红点",
+  "fruit": "念珠状荚果",
+  "confusables": "腺牧豆树（库中P494，羽片不扁）；金合欢（库中本阶段）",
+  "caution": "枝有刺",
+  "danger": "无",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:512242-1"
+  ],
+  "notes": "POWO 记载本种原产墨西哥至阿根廷北部和加勒比地区。"
+ },
+ {
+  "id": "P1195",
+  "name_zh": "木蓝（印度蓝）",
+  "name_sci": "Indigofera tinctoria",
+  "family": "豆科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "西非热带、坦桑尼亚至南非、印度次大陆至中南半岛",
+  "life_form": "亚灌木或灌木",
+  "key_features": "奇数羽状复叶，小叶4–7对、倒卵形；叶腋生出短总状花序，花粉红至紫色；荚果细圆柱形",
+  "leaf": "奇数羽状复叶，小叶倒卵形",
+  "flower": "粉红色小蝶形花",
+  "fruit": "细长圆柱形荚果",
+  "confusables": "马棘（花序较长）；胡枝子（库中本阶段，三出复叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:500111-1"
+  ],
+  "notes": "NC State 指出蓝色染料由浸泡和发酵其叶片取得。"
+ },
+ {
+  "id": "P1196",
+  "name_zh": "苦参",
+  "name_sci": "Sophora flavescens",
+  "family": "豆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚至东亚温带",
+  "life_form": "亚灌木",
+  "key_features": "奇数羽状复叶，小叶多达25片、狭长；淡黄白色花组成顶生总状花序；荚果呈念珠状；根黄色、味极苦",
+  "leaf": "奇数羽状复叶，小叶披针形",
+  "flower": "淡黄白色蝶形花",
+  "fruit": "念珠状荚果",
+  "confusables": "国槐（库中P034，乔木）；白刺花",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:518831-1"
+  ],
+  "notes": "POWO 记载本种原产西伯利亚至东亚温带，已引入英国。"
+ },
+ {
+  "id": "P1197",
+  "name_zh": "紫珊瑚豆（暂译）",
+  "name_sci": "Hardenbergia violacea",
+  "family": "豆科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部和东南部",
+  "life_form": "攀援灌木",
+  "key_features": "缠绕藤本；单叶（只有1片小叶），长卵形、革质；早春开大量紫色小花组成总状花序，旗瓣基部有黄绿色斑",
+  "leaf": "单叶，长卵形，革质",
+  "flower": "紫色小蝶形花，旗瓣有黄绿斑",
+  "fruit": "圆柱形荚果",
+  "confusables": "紫藤（库中P069，羽状复叶）；蝶豆（库中本阶段，花大单生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:497362-1"
+  ],
+  "notes": "POWO 记载本种原产新南威尔士、昆士兰、南澳大利亚、塔斯马尼亚和维多利亚。"
+ },
+ {
+  "id": "P1198",
+  "name_zh": "耀花豆（斯特尔特沙漠豌豆）",
+  "name_sci": "Swainsona formosa",
+  "family": "豆科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚",
+  "life_form": "多年生草本",
+  "key_features": "茎匍匐、全株被灰白色毛；奇数羽状复叶；花鲜红色，旗瓣基部有一个光亮的黑色凸起“眼斑”",
+  "leaf": "奇数羽状复叶，小叶灰绿被毛",
+  "flower": "鲜红色蝶形花，旗瓣基部有黑色瘤",
+  "fruit": "膨大荚果",
+  "confusables": "鸡冠刺桐（库中P280，乔木）；红花苕子",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:948198-1"
+  ],
+  "notes": "POWO 记载本种原产澳大利亚，生长于荒漠或干旱灌丛。"
+ },
+ {
+  "id": "P1199",
+  "name_zh": "多年生羽扇豆（野羽扇豆）",
+  "name_sci": "Lupinus perennis",
+  "family": "豆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中北部和东部",
+  "life_form": "多年生草本",
+  "key_features": "掌状复叶，小叶7–11片；春季抽出蓝紫色花序；生于砂质土的开阔地",
+  "leaf": "掌状复叶，小叶倒披针形",
+  "flower": "蓝紫色蝶形花，总状花序",
+  "fruit": "有毛荚果",
+  "confusables": "多叶羽扇豆（库中本阶段，小叶多、植株高）；蓝花赝靛（库中P581）",
+  "caution": "对人和宠物有毒",
+  "danger": "注意",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:504907-1",
+   "https://plants.ces.ncsu.edu/plants/lupinus-perennis/"
+  ],
+  "notes": "NC State 评为低毒，指出对人和宠物有毒。"
+ },
+ {
+  "id": "P1200",
+  "name_zh": "扁豆",
+  "name_sci": "Lablab purpureus",
+  "family": "豆科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "佛得角、非洲热带和南部、马达加斯加、印度",
+  "life_form": "草质藤本",
+  "key_features": "缠绕藤本；三出复叶，小叶宽三角状卵形；白色或紫色花组成长总状花序；荚果扁平宽大、弯月形，边缘常带紫色",
+  "leaf": "三出复叶，小叶宽卵形",
+  "flower": "白色或紫色蝶形花，长总状花序",
+  "fruit": "扁平镰形荚果",
+  "confusables": "菜豆（库中P372，荚果细长）；蝶豆（库中本阶段）",
+  "caution": "成熟干种子大量食用有毒",
+  "danger": "注意",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:501411-1",
+   "https://plants.ces.ncsu.edu/plants/lablab-purpureus/"
+  ],
+  "notes": "NC State 评为低毒：主要是成熟的干种子大量食用才有毒，毒性成分为氰苷。"
+ },
+ {
+  "id": "P1201",
+  "name_zh": "牛蹄豆（金龟树）",
+  "name_sci": "Pithecellobium dulce",
+  "family": "豆科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至圭亚那和秘鲁",
+  "life_form": "乔木或灌木",
+  "key_features": "枝上有成对托叶刺；二回羽状复叶，每羽片仅2片小叶，形似牛蹄；荚果卷曲成环状，红褐色，开裂后露出白色或粉色假种皮",
+  "leaf": "二回羽状复叶，每羽片1对小叶",
+  "flower": "白色小球状花序",
+  "fruit": "卷曲荚果，种子有白色假种皮",
+  "confusables": "酸豆（库中本阶段，荚果直、肥厚）；银合欢（库中本阶段）",
+  "caution": "托叶刺锐利",
+  "danger": "无",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1003508-2"
+  ],
+  "notes": "POWO 记载本种原产墨西哥至圭亚那和秘鲁，已在热带地区广泛引入。"
+ },
+ {
+  "id": "P1202",
+  "name_zh": "豇豆",
+  "name_sci": "Vigna unguiculata",
+  "family": "豆科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "佛得角、非洲热带和南部",
+  "life_form": "一年生草本",
+  "key_features": "缠绕或半直立；三出复叶，小叶卵状菱形；花淡紫或白色，成对生于长花梗顶端；荚果细长下垂，长豇豆品种可达1米",
+  "leaf": "三出复叶，小叶卵状菱形",
+  "flower": "淡紫或白色蝶形花",
+  "fruit": "细长圆柱形荚果，下垂",
+  "confusables": "菜豆（库中P372，荚果较短、种子肾形）；扁豆（库中本阶段，荚果扁宽）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P30",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1127257-2"
+  ],
+  "notes": "POWO 将长豇豆作为亚种 subsp. sesquipedalis 处理，其栽培起源于东北非和东非热带。"
  }
 ]
