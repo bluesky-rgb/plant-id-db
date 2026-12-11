@@ -26957,5 +26957,973 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:626641-1"
   ],
   "notes": ""
+ },
+ {
+  "id": "P1083",
+  "name_zh": "棕榈（棕树）",
+  "name_sci": "Trachycarpus fortunei",
+  "family": "棕榈科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中南部至缅甸北部",
+  "life_form": "乔木",
+  "key_features": "单干直立，树干裹着厚厚的棕褐色纤维状老叶鞘（棕皮）；掌状叶近圆形，深裂成许多狭长裂片",
+  "leaf": "掌状深裂，裂片先端常下垂，叶柄两侧有细齿",
+  "flower": "雌雄异株，黄色小花组成大型圆锥花序",
+  "fruit": "肾形核果，成熟时蓝黑色、被白粉",
+  "confusables": "蒲葵（叶裂片下垂更明显、无棕皮包裹）；欧洲矮棕（丛生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:670182-1"
+  ],
+  "notes": "Palmweb 指出本种是最耐寒的栽培棕榈之一，在英国可露地越冬。"
+ },
+ {
+  "id": "P1084",
+  "name_zh": "蒲葵",
+  "name_sci": "Livistona chinensis",
+  "family": "棕榈科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本南部至中国（广东）",
+  "life_form": "乔木",
+  "key_features": "单干，叶大型扇状，裂片先端二裂、柔软下垂如流苏；叶柄下部两侧有倒钩刺",
+  "leaf": "掌状浅裂至中裂，裂片尖端下垂",
+  "flower": "两性花，黄绿色，圆锥花序生于叶间",
+  "fruit": "椭圆形核果，蓝绿至蓝黑色",
+  "confusables": "棕榈（树干裹棕皮、裂片较硬直）；澳洲蒲葵",
+  "caution": "叶柄刺可划伤皮肤",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:668021-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1085",
+  "name_zh": "丝葵（加州蒲葵）",
+  "name_sci": "Washingtonia filifera",
+  "family": "棕榈科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国加利福尼亚州南部至亚利桑那州，以及墨西哥（下加利福尼亚、索诺拉西部）",
+  "life_form": "乔木",
+  "key_features": "树干粗壮，枯叶常不脱落，在干上垂成一圈“草裙”；扇形叶裂片间有许多白色丝状纤维",
+  "leaf": "掌状，裂片间垂挂白色细丝",
+  "flower": "两性花，白色，花序长而下垂",
+  "fruit": "小核果，黑色",
+  "confusables": "菜棕（叶为肋掌状、无白丝）；布迪椰子（羽状叶）",
+  "caution": "叶柄具钩刺",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:267788-2"
+  ],
+  "notes": "POWO 将常见的“大丝葵”（Washingtonia robusta）作为本种的变种 W. filifera var. robusta 处理。"
+ },
+ {
+  "id": "P1086",
+  "name_zh": "王棕（大王椰）",
+  "name_sci": "Roystonea regia",
+  "family": "棕榈科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国佛罗里达南部、墨西哥中北部和东南部至中美洲和加勒比地区",
+  "life_form": "乔木",
+  "key_features": "树干灰白色、光滑，中部常膨大呈纺锤形；顶部有一段光亮的绿色冠茎（叶鞘筒）；羽状叶大而拱垂",
+  "leaf": "羽状，小叶在叶轴上排成多列",
+  "flower": "花序生于冠茎下方，花白色",
+  "fruit": "小球形果，紫黑色",
+  "confusables": "假槟榔（树干无明显膨大）；狐尾椰子（叶像狐尾）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:222809-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1087",
+  "name_zh": "菜棕（箬棕）",
+  "name_sci": "Sabal palmetto",
+  "family": "棕榈科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部至古巴西部",
+  "life_form": "乔木",
+  "key_features": "单干，老叶柄基部常残留在干上交叉呈网格状；叶为肋掌状，中轴明显弯曲，叶片向下翻卷",
+  "leaf": "肋掌状，裂片间有丝状纤维",
+  "flower": "两性花，乳白色，花序长于叶",
+  "fruit": "小球形核果，黑色",
+  "confusables": "丝葵（叶较平、裂片间丝更多）；锯齿棕（矮生、匍匐）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1004566-2",
+   "https://plants.ces.ncsu.edu/plants/sabal-palmetto/"
+  ],
+  "notes": "NC State 指出本种常与大丝葵（Washingtonia robusta）混淆。"
+ },
+ {
+  "id": "P1088",
+  "name_zh": "锯齿棕（锯棕榈）",
+  "name_sci": "Serenoa repens",
+  "family": "棕榈科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部",
+  "life_form": "灌木",
+  "key_features": "茎多匍匐于地面或地下，成片生长；扇形叶灰绿至银蓝色，叶柄边缘有细锯齿",
+  "leaf": "掌状，坚硬，叶柄具细锯齿",
+  "flower": "花小，乳白色，有香气",
+  "fruit": "椭圆形核果，熟时蓝黑色",
+  "confusables": "针棕（叶柄基部有长针刺）；菜棕幼株（叶柄无锯齿）",
+  "caution": "叶柄锯齿可划伤皮肤",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:941782-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1089",
+  "name_zh": "布迪椰子（果冻椰子）",
+  "name_sci": "Butia odorata",
+  "family": "棕榈科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（南里奥格兰德州）至乌拉圭",
+  "life_form": "乔木",
+  "key_features": "树干粗短，有残存叶基；羽状叶灰蓝色、向下弯成弓形；果实橙黄色，可食",
+  "leaf": "羽状，灰蓝绿色，叶柄有刺",
+  "flower": "花序生于叶间，花黄至紫色",
+  "fruit": "卵圆形核果，橙黄色，簇生",
+  "confusables": "金山葵（叶绿色、不弓曲）；智利酒椰子（树干粗大）",
+  "caution": "叶柄具刺",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60455904-2"
+  ],
+  "notes": "园艺上常称“Butia capitata”，但 POWO 记载的 B. capitata 仅分布于巴西中东部，常见栽培类群多为本种。"
+ },
+ {
+  "id": "P1090",
+  "name_zh": "金山葵（皇后葵）",
+  "name_sci": "Syagrus romanzoffiana",
+  "family": "棕榈科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西至阿根廷东北部",
+  "life_form": "乔木",
+  "key_features": "单干笔直，灰色有环纹；羽状叶长而柔软，小叶在叶轴上簇生成多列，整片叶像羽毛般蓬松下垂",
+  "leaf": "羽状，小叶多列排列",
+  "flower": "花序大，生于叶间，花乳黄色",
+  "fruit": "卵球形核果，橙黄色",
+  "confusables": "王棕（树干有绿色冠茎）；狐尾椰子",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:246966-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1091",
+  "name_zh": "霸王棕（比斯麦棕）",
+  "name_sci": "Bismarckia nobilis",
+  "family": "棕榈科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马达加斯加北部和西部",
+  "life_form": "乔木",
+  "key_features": "单干粗壮；叶为巨大、坚硬的近圆形扇形叶，常呈银蓝色，叶柄粗长",
+  "leaf": "掌状，银蓝或绿色，裂片坚硬",
+  "flower": "雌雄异株，花序生于叶间",
+  "fruit": "大型球形果，褐色",
+  "confusables": "蓝棕（叶较小，墨西哥原产）；蒲葵（叶绿色、下垂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:664859-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1092",
+  "name_zh": "三角椰子",
+  "name_sci": "Chrysalidocarpus decaryi",
+  "family": "棕榈科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马达加斯加东南部",
+  "life_form": "乔木",
+  "key_features": "叶鞘在树干顶部三列排列，形成明显的三角形柱状结构；羽状叶灰绿色，三列向外伸展",
+  "leaf": "羽状，小叶多，叶鞘被红褐色绒毛",
+  "flower": "花序生于叶间",
+  "fruit": "球形果",
+  "confusables": "散尾葵（丛生、无三角排列）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77314602-1"
+  ],
+  "notes": "旧名 Dypsis decaryi；POWO 现置于 Chrysalidocarpus 属。"
+ },
+ {
+  "id": "P1093",
+  "name_zh": "狐尾椰子",
+  "name_sci": "Wodyetia bifurcata",
+  "family": "棕榈科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚昆士兰北部（梅尔维尔山脉）",
+  "life_form": "乔木",
+  "key_features": "羽状叶的小叶再分裂并环绕叶轴辐射排列，整片叶蓬松，像一条狐狸尾巴",
+  "leaf": "羽状，小叶多裂、围绕叶轴排列",
+  "flower": "花序生于冠茎下方",
+  "fruit": "卵形果，熟时橙红色",
+  "confusables": "王棕（小叶不呈辐射状）；金山葵",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:903383-1"
+  ],
+  "notes": "POWO 记载本种原生范围仅限于昆士兰北部的梅尔维尔山脉。"
+ },
+ {
+  "id": "P1094",
+  "name_zh": "假槟榔（亚历山大椰子）",
+  "name_sci": "Archontophoenix alexandrae",
+  "family": "棕榈科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚昆士兰东北部和东部",
+  "life_form": "乔木",
+  "key_features": "单干细直，灰白色有环纹；顶部有绿色光亮冠茎；羽状叶，小叶背面灰白色",
+  "leaf": "羽状，小叶背面灰白",
+  "flower": "花序生于冠茎下方，花乳白色",
+  "fruit": "小球形果，熟时红色",
+  "confusables": "王棕（树干中部膨大）；槟榔（库中P177）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:664083-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1095",
+  "name_zh": "青棕（秀丽射叶椰）",
+  "name_sci": "Ptychosperma elegans",
+  "family": "棕榈科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚昆士兰北部和东部",
+  "life_form": "小乔木",
+  "key_features": "单干纤细，有绿色冠茎；羽状叶，小叶顶端平截呈锯齿状，像被剪过",
+  "leaf": "羽状，小叶先端截形有齿",
+  "flower": "花序生于冠茎下方，花白色",
+  "fruit": "卵形果，鲜红色",
+  "confusables": "假槟榔（小叶尖）；圣诞椰子",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:669378-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1096",
+  "name_zh": "江边刺葵（美丽针葵）",
+  "name_sci": "Phoenix roebelenii",
+  "family": "棕榈科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南）至中南半岛北部",
+  "life_form": "灌木",
+  "key_features": "矮小单干或丛生，树干有残存叶柄基；羽状叶柔软拱垂，基部小叶变成硬刺",
+  "leaf": "羽状，下部小叶变为针刺",
+  "flower": "雌雄异株，花小，黄色",
+  "fruit": "长圆形小核果，熟时紫黑色",
+  "confusables": "雪佛里椰子（无刺）；加那利海枣（库中P750，高大）",
+  "caution": "叶基硬刺锐利",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:668945-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1097",
+  "name_zh": "林刺葵（银海枣）",
+  "name_sci": "Phoenix sylvestris",
+  "family": "棕榈科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度西南部、斯里兰卡",
+  "life_form": "乔木",
+  "key_features": "单干，干上残留菱形叶柄基；羽状叶灰绿色，小叶在叶轴上多向排列，基部小叶变为刺",
+  "leaf": "羽状，灰绿色，基部有刺",
+  "flower": "雌雄异株，花序生于叶间",
+  "fruit": "长圆形核果，熟时橙黄至紫褐色",
+  "confusables": "海枣（库中P285）；加那利海枣",
+  "caution": "叶基刺锐利",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60458340-2"
+  ],
+  "notes": "POWO 记载的原生范围仅为印度西南部和斯里兰卡。"
+ },
+ {
+  "id": "P1098",
+  "name_zh": "非洲刺葵（塞内加尔海枣）",
+  "name_sci": "Phoenix reclinata",
+  "family": "棕榈科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "热带和南部非洲、科摩罗、马达加斯加、阿拉伯半岛西南部",
+  "life_form": "乔木或灌木",
+  "key_features": "丛生，多根细干从基部斜向外伸展；羽状叶亮绿色，基部有刺",
+  "leaf": "羽状，下部小叶成刺",
+  "flower": "雌雄异株，花序橙黄色",
+  "fruit": "卵形果，橙色",
+  "confusables": "江边刺葵（植株小）；林刺葵（单干）",
+  "caution": "叶基刺锐利",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:668943-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1099",
+  "name_zh": "糖棕（扇椰子）",
+  "name_sci": "Borassus flabellifer",
+  "family": "棕榈科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度至中南半岛、爪哇至小巽他群岛",
+  "life_form": "乔木",
+  "key_features": "高大单干、粗壮灰黑色；叶为硕大坚硬的扇形掌状叶，叶柄边缘有黑色锯齿",
+  "leaf": "掌状，大而硬，叶柄有锯齿",
+  "flower": "雌雄异株，雌花序结大型果实",
+  "fruit": "大型球形核果，紫黑色，内有2–3枚种子",
+  "confusables": "贝叶棕（一次开花后死亡）；蒲葵",
+  "caution": "叶柄锯齿锋利",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:664873-1"
+  ],
+  "notes": "Kew Bulletin 指出，由于本种被广泛栽培，其自然分布范围基本无法确定。"
+ },
+ {
+  "id": "P1100",
+  "name_zh": "贝叶棕",
+  "name_sci": "Corypha umbraculifera",
+  "family": "棕榈科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度西部和南部、斯里兰卡",
+  "life_form": "乔木",
+  "key_features": "高大单干；叶为巨大掌状叶，叶柄有刺；一生只开一次花，顶生巨大的圆锥花序，结果后整株死亡",
+  "leaf": "掌状，极大，叶柄具刺",
+  "flower": "顶生大型圆锥花序，花乳白色",
+  "fruit": "球形核果",
+  "confusables": "糖棕（多次开花）；行李椰子（C. utan）",
+  "caution": "叶柄刺锐利",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:666347-1"
+  ],
+  "notes": "英文俗名 talipot palm。"
+ },
+ {
+  "id": "P1101",
+  "name_zh": "西谷椰子",
+  "name_sci": "Metroxylon sagu",
+  "family": "棕榈科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "马鲁古群岛至新几内亚",
+  "life_form": "乔木",
+  "key_features": "丛生，生于沼泽；羽状叶大，叶柄常有刺；开花结实后该茎死亡",
+  "leaf": "羽状，大型",
+  "flower": "顶生大型花序",
+  "fruit": "球形果，表面覆鳞片",
+  "confusables": "桄榔（不生沼泽、叶背白）",
+  "caution": "叶柄刺",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:668244-1"
+  ],
+  "notes": "POWO 记载本种已引入婆罗洲、爪哇、马来半岛等地。"
+ },
+ {
+  "id": "P1102",
+  "name_zh": "桄榔（砂糖椰子）",
+  "name_sci": "Arenga pinnata",
+  "family": "棕榈科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "泰国半岛至马来群岛西部和中部",
+  "life_form": "乔木",
+  "key_features": "单干，干上包裹着黑色粗纤维；羽状叶大，小叶基部有耳状裂片、背面灰白色",
+  "leaf": "羽状，小叶背面灰白",
+  "flower": "花序从上部叶腋往下依次开放",
+  "fruit": "球形果，熟时黄褐色",
+  "confusables": "西谷椰子（丛生、沼生）；鱼尾葵",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:664261-1"
+  ],
+  "notes": "Palms of New Guinea 指出，本种的原始自然分布不明，但在南亚和东南亚广泛栽培。"
+ },
+ {
+  "id": "P1103",
+  "name_zh": "孔雀椰子（单干鱼尾葵）",
+  "name_sci": "Caryota urens",
+  "family": "棕榈科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度南部、斯里兰卡、不丹南部至中国南部和爪哇中西部",
+  "life_form": "乔木",
+  "key_features": "单干；二回羽状叶，小叶呈不规则三角形、先端啮蚀状，像鱼尾；花序从上往下依次抽出",
+  "leaf": "二回羽状，小叶鱼尾形",
+  "flower": "花序长而下垂，似马尾",
+  "fruit": "球形果，熟时红色",
+  "confusables": "短穗鱼尾葵（库中P556，丛生）",
+  "caution": "果实及果汁可刺激皮肤，勿食用",
+  "danger": "注意",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:665636-1",
+   "https://plants.ces.ncsu.edu/plants/caryota-mitis/"
+  ],
+  "notes": "毒性依据 NC State 对同属短穗鱼尾葵（Caryota mitis）的记录（低，果实有毒、可致皮炎），非本种专门记录。"
+ },
+ {
+  "id": "P1104",
+  "name_zh": "蛇皮果",
+  "name_sci": "Salacca zalacca",
+  "family": "棕榈科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "苏门答腊南部至爪哇西南部",
+  "life_form": "丛生灌木",
+  "key_features": "几乎无地上茎，叶丛生、羽状，叶柄和叶轴密生长刺；果实表面覆盖褐色鳞片，像蛇皮",
+  "leaf": "羽状，叶柄具密刺",
+  "flower": "花序短，生于基部",
+  "fruit": "梨形或球形果，红褐色鳞片包裹",
+  "confusables": "西谷椰子（植株大、生沼泽）",
+  "caution": "全株多长刺",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:670335-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1105",
+  "name_zh": "安第斯蜡棕",
+  "name_sci": "Ceroxylon quindiuense",
+  "family": "棕榈科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "哥伦比亚和秘鲁北部",
+  "life_form": "乔木",
+  "key_features": "极高大纤细的单干，树干覆盖白色蜡层，看起来呈灰白色；羽状叶聚生于顶端",
+  "leaf": "羽状，背面灰白",
+  "flower": "花序生于叶间",
+  "fruit": "球形果，熟时橙红色",
+  "confusables": "王棕（树干无蜡）；巴西蜡棕",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:665697-1"
+  ],
+  "notes": "哥伦比亚资料（Useful Plants of Boyacá）将其保护状况列为濒危。"
+ },
+ {
+  "id": "P1106",
+  "name_zh": "智利酒椰子",
+  "name_sci": "Jubaea chilensis",
+  "family": "棕榈科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "智利中部",
+  "life_form": "乔木",
+  "key_features": "树干极粗壮，灰色光滑，常有膨大部位；羽状叶聚成浓密树冠",
+  "leaf": "羽状，硬直",
+  "flower": "花序生于叶间",
+  "fruit": "球形核果，黄色",
+  "confusables": "布迪椰子（树干矮、叶灰蓝）；加那利海枣",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:131713-2"
+  ],
+  "notes": "Kew 物种简介指出，本种是南美洲分布最靠南的棕榈。"
+ },
+ {
+  "id": "P1107",
+  "name_zh": "蓝棕（墨西哥蓝棕）",
+  "name_sci": "Brahea armata",
+  "family": "棕榈科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（下加利福尼亚、索诺拉）",
+  "life_form": "乔木",
+  "key_features": "单干，叶为坚硬的掌状叶，呈醒目的银蓝色；花序极长，伸出叶冠外并弓垂",
+  "leaf": "掌状，银蓝色，叶柄具刺",
+  "flower": "花序长达数米，花乳白色",
+  "fruit": "球形核果，黄褐色",
+  "confusables": "霸王棕（叶更大、马达加斯加产）；丝葵（叶绿色有丝）",
+  "caution": "叶柄具刺",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:664889-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1108",
+  "name_zh": "巴西蜡棕（卡纳巴蜡棕）",
+  "name_sci": "Copernicia prunifera",
+  "family": "棕榈科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东北部（至米纳斯吉拉斯州北部）",
+  "life_form": "乔木",
+  "key_features": "单干，下部常残留螺旋排列的叶柄基；掌状叶近圆形，叶表面有蜡质",
+  "leaf": "掌状，有蜡质，叶柄具刺",
+  "flower": "花序长于叶",
+  "fruit": "卵形果，熟时黑色",
+  "confusables": "蓝棕；菜棕",
+  "caution": "叶柄具刺",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:666273-1"
+  ],
+  "notes": "旧名 Copernicia cerifera 为异名。"
+ },
+ {
+  "id": "P1109",
+  "name_zh": "巴巴苏棕",
+  "name_sci": "Attalea speciosa",
+  "family": "棕榈科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "苏里南南部至玻利维亚",
+  "life_form": "乔木",
+  "key_features": "高大单干；羽状叶直立、近乎竖向伸展，长可达数米；果实簇生",
+  "leaf": "羽状，长而直立",
+  "flower": "花序生于叶间",
+  "fruit": "长椭圆形大果，木质坚硬",
+  "confusables": "油棕（库中P542，叶拱垂、果红）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:664470-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1110",
+  "name_zh": "埃及姜果棕（叉干棕）",
+  "name_sci": "Hyphaene thebaica",
+  "family": "棕榈科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "西非热带地区至埃及和阿拉伯半岛",
+  "life_form": "乔木",
+  "key_features": "少有的会分枝的棕榈，树干多次二叉分枝；扇形叶坚硬，叶柄有黑色刺",
+  "leaf": "掌状，坚硬",
+  "flower": "雌雄异株",
+  "fruit": "卵形果，褐色有光泽，果肉纤维状",
+  "confusables": "阿根棕（不分枝）；糖棕",
+  "caution": "叶柄刺锐利",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:667540-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1111",
+  "name_zh": "酒椰（拉菲亚椰子）",
+  "name_sci": "Raphia farinifera",
+  "family": "棕榈科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲、科摩罗、马达加斯加北部和东部",
+  "life_form": "丛生灌木或小乔木",
+  "key_features": "叶极长，羽状叶直立向上；果实表面覆盖有光泽的覆瓦状鳞片",
+  "leaf": "羽状，极长",
+  "flower": "大型花序",
+  "fruit": "长卵形果，覆盖红褐色鳞片",
+  "confusables": "西谷椰子（叶较短）",
+  "caution": "叶缘及叶轴有刺",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:669503-1"
+  ],
+  "notes": "旧名 Raphia ruffia 为异名。"
+ },
+ {
+  "id": "P1112",
+  "name_zh": "斐济扇葵（太平洋棕）",
+  "name_sci": "Pritchardia pacifica",
+  "family": "棕榈科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "汤加（瓦瓦乌岛）",
+  "life_form": "乔木",
+  "key_features": "单干；叶为大而硬的扇形叶，叶面有褶皱、裂片短，边缘较平整",
+  "leaf": "掌状，有褶，浅裂",
+  "flower": "花序短于叶柄",
+  "fruit": "小球形果，黑色",
+  "confusables": "蒲葵（裂片深而下垂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:669288-1"
+  ],
+  "notes": "POWO 记载本种原产仅限汤加瓦瓦乌岛，已引入斐济、萨摩亚等太平洋岛屿。"
+ },
+ {
+  "id": "P1113",
+  "name_zh": "圣诞椰子（马尼拉椰子）",
+  "name_sci": "Adonidia merrillii",
+  "family": "棕榈科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "婆罗洲（沙巴）至菲律宾（巴拉望等）",
+  "life_form": "小乔木",
+  "key_features": "单干细直，有绿色冠茎；羽状叶拱曲，小叶硬挺；冬季结满鲜红色果实，像圣诞装饰",
+  "leaf": "羽状，小叶硬挺",
+  "flower": "花序生于冠茎下方",
+  "fruit": "卵形果，鲜红色成串",
+  "confusables": "青棕（小叶先端截形）；假槟榔",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:663990-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1114",
+  "name_zh": "国王椰子",
+  "name_sci": "Ravenea rivularis",
+  "family": "棕榈科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马达加斯加西南部",
+  "life_form": "乔木",
+  "key_features": "单干，基部常膨大；羽状叶柔软、略扭曲，小叶整齐排成两列",
+  "leaf": "羽状，小叶两列",
+  "flower": "雌雄异株",
+  "fruit": "小球形果，红色",
+  "confusables": "金山葵（小叶多列）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:669550-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1115",
+  "name_zh": "刺轴榈（刺叶轴榈）",
+  "name_sci": "Licuala spinosa",
+  "family": "棕榈科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "孟加拉国至菲律宾",
+  "life_form": "丛生灌木",
+  "key_features": "茎多数丛生；叶圆形掌状，深裂成楔形裂片，先端平截有齿；叶柄密生倒钩刺",
+  "leaf": "圆形，深裂为楔形裂片",
+  "flower": "花序长，花小，白色",
+  "fruit": "小球形果，熟时橙红色",
+  "confusables": "圆叶轴榈（库中P557，叶完整不深裂）",
+  "caution": "叶柄倒钩刺",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:667962-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1116",
+  "name_zh": "澳洲蒲葵",
+  "name_sci": "Livistona australis",
+  "family": "棕榈科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部和东南部",
+  "life_form": "乔木",
+  "key_features": "高大单干；叶为大型圆形掌状叶，裂片先端下垂；叶柄有刺",
+  "leaf": "掌状，深裂，裂片下垂",
+  "flower": "花序生于叶间，花乳白色",
+  "fruit": "球形核果，红褐至黑色",
+  "confusables": "蒲葵（中国原产）；棕榈",
+  "caution": "叶柄刺",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:668014-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1117",
+  "name_zh": "针棕",
+  "name_sci": "Rhapidophyllum hystrix",
+  "family": "棕榈科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部",
+  "life_form": "灌木",
+  "key_features": "几乎无茎，丛生；叶为深裂的掌状叶，叶鞘处长出许多长而硬的黑色针刺",
+  "leaf": "掌状，深裂，裂片顶端有齿",
+  "flower": "花序藏于叶丛基部",
+  "fruit": "卵形果，红褐色",
+  "confusables": "锯齿棕（叶柄锯齿、无长针刺）",
+  "caution": "叶基长针刺锐利",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:669569-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1118",
+  "name_zh": "阿根棕（努比亚棕）",
+  "name_sci": "Medemia argun",
+  "family": "棕榈科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "埃及南部至苏丹北部",
+  "life_form": "乔木",
+  "key_features": "单干；叶为灰蓝绿色的掌状叶，叶柄有黑色刺；生于沙漠绿洲",
+  "leaf": "掌状，灰蓝绿色，叶柄有刺",
+  "flower": "雌雄异株",
+  "fruit": "卵形果，紫褐色有光泽",
+  "confusables": "埃及姜果棕（树干分叉）",
+  "caution": "叶柄刺",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:668220-1"
+  ],
+  "notes": "Kew 物种简介指出，本种果实最早由考古学家在古埃及墓葬中发现，直到 1837 年才在努比亚沙漠发现活体植株。"
+ },
+ {
+  "id": "P1119",
+  "name_zh": "佛罗里达白果棕",
+  "name_sci": "Thrinax radiata",
+  "family": "棕榈科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国佛罗里达南部、墨西哥东南部至尼加拉瓜、加勒比北部",
+  "life_form": "乔木",
+  "key_features": "单干细长；叶为扇形掌状叶，正面亮绿、背面淡绿，叶柄基部开裂；果实白色",
+  "leaf": "掌状，裂片下垂",
+  "flower": "花序生于叶间，花白色",
+  "fruit": "小球形果，白色",
+  "confusables": "银棕（叶背银白）；菜棕",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:670162-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1120",
+  "name_zh": "银棕",
+  "name_sci": "Coccothrinax argentata",
+  "family": "棕榈科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美国佛罗里达南部、巴哈马至特克斯和凯科斯群岛、墨西哥东南部、哥伦比亚",
+  "life_form": "灌木或乔木",
+  "key_features": "单干纤细；掌状叶深裂，叶背银白色，风吹时闪闪发光",
+  "leaf": "掌状，深裂，背面银白",
+  "flower": "花序短，花白色",
+  "fruit": "小球形果，熟时紫黑色",
+  "confusables": "佛罗里达白果棕（叶背淡绿）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:62341-2"
+  ],
+  "notes": "哥伦比亚资料（CPLC）将其保护状况列为濒危。"
+ },
+ {
+  "id": "P1121",
+  "name_zh": "沼地棕（帕乌尔棕）",
+  "name_sci": "Acoelorraphe wrightii",
+  "family": "棕榈科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美国佛罗里达、墨西哥、中美洲至哥伦比亚、加勒比地区",
+  "life_form": "丛生乔木",
+  "key_features": "多干丛生，细长树干被褐色纤维；叶为掌状、深裂，叶柄有橙色弯刺；常生于沼泽地",
+  "leaf": "掌状，深裂，叶柄具橙色刺",
+  "flower": "花序长，伸出叶外",
+  "fruit": "小球形果，熟时黑色",
+  "confusables": "锯齿棕（匍匐）；针棕",
+  "caution": "叶柄刺",
+  "danger": "无",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:663912-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1122",
+  "name_zh": "雪佛里椰子（竹茎玲珑椰子）",
+  "name_sci": "Chamaedorea seifrizii",
+  "family": "棕榈科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥东南部至洪都拉斯",
+  "life_form": "丛生灌木",
+  "key_features": "多根细茎丛生，有明显节环，像竹子；羽状叶细长，小叶狭窄",
+  "leaf": "羽状，小叶狭长",
+  "flower": "雌雄异株，花序橙黄",
+  "fruit": "小球形果，熟时黑色",
+  "confusables": "袖珍椰子（库中P359，单干）；散尾葵（库中P360）",
+  "caution": "果肉汁液可刺激皮肤",
+  "danger": "注意",
+  "phase": "P28",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:54954-2",
+   "https://plants.ces.ncsu.edu/plants/chamaedorea-seifrizii/"
+  ],
+  "notes": "NC State 评为低毒：敏感者徒手接触果肉可引起皮肤刺激。"
  }
 ]
