@@ -41048,5 +41048,1041 @@
    "https://plants.ces.ncsu.edu/plants/dietes/"
   ],
   "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P1643",
+  "name_zh": "酸模（遏蓝菜酸模）",
+  "name_sci": "Rumex acetosa",
+  "family": "蓼科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧亚温带，非洲西北部",
+  "life_form": "多年生草本",
+  "key_features": "茎直立，有纵沟；基生叶箭形，有长柄，味酸；圆锥花序顶生，花小，雌雄异株，带红色",
+  "leaf": "基生叶长圆形，基部箭形；茎生叶无柄抱茎",
+  "flower": "圆锥花序，花小，淡红色",
+  "fruit": "瘦果三棱形，包于增大的内花被片中",
+  "confusables": "皱叶酸模（库中本阶段，叶缘强烈皱波）；山酸模（库中P716，叶肾形）",
+  "caution": "大量食用可致不适",
+  "danger": "注意",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:332105-2",
+   "https://plants.ces.ncsu.edu/plants/rumex/"
+  ],
+  "notes": "毒性评级借自酸模属（NC State 评为低毒，毒性成分为可溶性草酸钙）。Kew 物种简介称其曾作为蔬菜栽培，现主要作为野生食用植物。"
+ },
+ {
+  "id": "P1644",
+  "name_zh": "皱叶酸模（羊蹄叶）",
+  "name_sci": "Rumex crispus",
+  "family": "蓼科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚，北非，欧亚温带",
+  "life_form": "多年生草本",
+  "key_features": "主根粗大，黄色；叶披针形，边缘强烈皱波状；圆锥花序大而密，果期红褐色",
+  "leaf": "基生叶披针形，边缘皱波",
+  "flower": "圆锥花序，花多数轮生，绿色",
+  "fruit": "瘦果三棱形，内花被片宽心形，各具瘤状突起",
+  "confusables": "钝叶酸模（库中本阶段，叶宽、基部心形）",
+  "caution": "大量食用可致不适",
+  "danger": "注意",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:224413-2",
+   "https://plants.ces.ncsu.edu/plants/rumex-crispus/",
+   "https://plants.ces.ncsu.edu/plants/rumex/"
+  ],
+  "notes": "NC State 评为低毒。"
+ },
+ {
+  "id": "P1645",
+  "name_zh": "钝叶酸模（宽叶酸模）",
+  "name_sci": "Rumex obtusifolius",
+  "family": "蓼科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至西伯利亚中部和伊朗，非洲西北部",
+  "life_form": "多年生草本",
+  "key_features": "叶大，长圆状卵形，先端钝，基部心形，叶脉常带红色；圆锥花序疏松",
+  "leaf": "基生叶宽大，卵状长圆形",
+  "flower": "圆锥花序，花轮生，绿色",
+  "fruit": "瘦果三棱形，内花被片边缘有长齿",
+  "confusables": "皱叶酸模（库中本阶段，叶窄而皱）",
+  "caution": "大量食用可致不适",
+  "danger": "注意",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:310739-2",
+   "https://plants.ces.ncsu.edu/plants/rumex/"
+  ],
+  "notes": "毒性评级借自酸模属（NC State 评为低毒，毒性成分为可溶性草酸钙）。"
+ },
+ {
+  "id": "P1646",
+  "name_zh": "虎杖",
+  "name_sci": "Reynoutria japonica",
+  "family": "蓼科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国和东亚温带",
+  "life_form": "多年生粗壮草本",
+  "key_features": "根状茎粗壮横走；茎中空如竹，有紫红色斑点；叶宽卵形，先端突尖，基部截形；圆锥花序腋生，花白色",
+  "leaf": "单叶互生，宽卵形，基部截平",
+  "flower": "圆锥花序腋生，花小，白色",
+  "fruit": "瘦果三棱形，包于具翅的花被内",
+  "confusables": "红蓼（库中本阶段，一年生、花序下垂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:435655-1",
+   "https://plants.ces.ncsu.edu/plants/reynoutria-japonica/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 指出其常与红蓼混淆，并将其列为北卡罗来纳州入侵种。旧名 Polygonum cuspidatum。"
+ },
+ {
+  "id": "P1647",
+  "name_zh": "何首乌",
+  "name_sci": "Pleuropterus multiflorus",
+  "family": "蓼科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至中南半岛北部，台湾",
+  "life_form": "多年生缠绕草本",
+  "key_features": "块根肥厚，红褐色；茎缠绕，多分枝；叶卵状心形；圆锥花序大而疏散，花小，白色或淡绿色",
+  "leaf": "单叶互生，卵状心形，有托叶鞘",
+  "flower": "圆锥花序，花小，白色",
+  "fruit": "瘦果三棱形，包于具翅花被内",
+  "confusables": "卷茎蓼（库中P122，一年生、无块根）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:695253-1"
+  ],
+  "notes": "POWO 将 Reynoutria multiflora 列为本种异名。"
+ },
+ {
+  "id": "P1648",
+  "name_zh": "水蓼（辣蓼）",
+  "name_sci": "Persicaria hydropiper",
+  "family": "蓼科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "大洋洲"
+  ],
+  "distribution": "非洲西北部，欧亚温带至马来西亚西部和中部，澳大利亚",
+  "life_form": "一年生草本",
+  "key_features": "茎红褐色，节部膨大；叶披针形，有辛辣味，具腺点；穗状花序细长下垂，花稀疏，淡绿或淡红",
+  "leaf": "单叶互生，披针形，有托叶鞘",
+  "flower": "穗状花序细弱下垂，花疏生",
+  "fruit": "瘦果卵形，扁平或三棱",
+  "confusables": "酸模叶蓼（库中本阶段，叶有黑斑、无辣味）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77069479-1",
+   "https://plants.ces.ncsu.edu/plants/persicaria-hydropiper/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称其在许多文化中被视为可食，用作调味料，味辛辣。"
+ },
+ {
+  "id": "P1649",
+  "name_zh": "红蓼（荭草）",
+  "name_sci": "Persicaria orientalis",
+  "family": "蓼科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "印度至俄罗斯远东和澳大利亚北部、东部",
+  "life_form": "一年生高大草本",
+  "key_features": "植株高可达2米，全株密被长柔毛；叶宽卵形；穗状花序粗壮下垂，花密集，粉红色至红色",
+  "leaf": "单叶互生，宽卵形，被毛",
+  "flower": "穗状花序下垂，花密，红色",
+  "fruit": "瘦果近圆形，扁平，黑褐色",
+  "confusables": "虎杖（库中本阶段，多年生、花白色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60455314-2",
+   "https://plants.ces.ncsu.edu/plants/persicaria-orientalis/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 指出其常与虎杖混淆。"
+ },
+ {
+  "id": "P1650",
+  "name_zh": "酸模叶蓼（马蓼）",
+  "name_sci": "Persicaria lapathifolia",
+  "family": "蓼科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "北美洲",
+   "大洋洲"
+  ],
+  "distribution": "北半球亚北极和温带至马来西亚西部和中部，北非至埃塞俄比亚，澳大利亚北部和东部",
+  "life_form": "一年生草本",
+  "key_features": "茎节膨大；叶披针形，上面常有黑褐色新月形斑；穗状花序密集，常数个组成圆锥状，花淡红或白色",
+  "leaf": "单叶互生，披针形，常具暗斑",
+  "flower": "穗状花序，花密，粉白色",
+  "fruit": "瘦果宽卵形，扁平",
+  "confusables": "春蓼（库中本阶段，托叶鞘有长缘毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77069480-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1651",
+  "name_zh": "杠板归（贯叶蓼）",
+  "name_sci": "Persicaria perfoliata",
+  "family": "蓼科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "土耳其东北至俄罗斯远东和新几内亚",
+  "life_form": "一年生攀援草本",
+  "key_features": "茎有倒生钩刺；叶三角形，盾状着生；托叶鞘叶状，圆形，穿茎；短穗状花序，果熟时蓝色肉质",
+  "leaf": "单叶互生，正三角形，叶柄盾生，有倒刺",
+  "flower": "短穗状花序，花小，白色或淡红",
+  "fruit": "瘦果包于蓝色肉质花被内",
+  "confusables": "卷茎蓼（库中P122，无倒刺）",
+  "caution": "茎有倒刺",
+  "danger": "无",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:695101-1",
+   "https://plants.ces.ncsu.edu/plants/persicaria-perfoliata/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 将其列为北卡罗来纳州B类有害杂草，并提醒清除时戴手套以免刺伤。"
+ },
+ {
+  "id": "P1652",
+  "name_zh": "萹蓄（扁竹）",
+  "name_sci": "Polygonum aviculare",
+  "family": "蓼科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚至厄立特里亚，欧亚温带",
+  "life_form": "一年生草本",
+  "key_features": "茎平卧或斜升，多分枝，节明显；叶小，椭圆形；托叶鞘膜质撕裂；花小，1–5朵簇生叶腋",
+  "leaf": "单叶互生，椭圆形，小",
+  "flower": "花簇生叶腋，绿色带白或粉边",
+  "fruit": "瘦果三棱形，黑褐色",
+  "confusables": "繁缕（库中P103，叶对生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:695422-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1653",
+  "name_zh": "拳参（紫参）",
+  "name_sci": "Bistorta officinalis",
+  "family": "蓼科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧亚温带，摩洛哥",
+  "life_form": "多年生草本",
+  "key_features": "根状茎肥厚弯曲；基生叶长圆状披针形，叶柄有翅；穗状花序圆柱形，顶生，花密集，淡粉红色",
+  "leaf": "基生叶长圆形，有长柄；茎生叶小",
+  "flower": "穗状花序圆柱形，花淡红或白色",
+  "fruit": "瘦果三棱形，褐色",
+  "confusables": "珠芽拳参（库中P720，花序下部有珠芽）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60430545-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1654",
+  "name_zh": "苦荞麦（鞑靼荞麦）",
+  "name_sci": "Fagopyrum tataricum",
+  "family": "蓼科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏至中国中部",
+  "life_form": "一年生草本",
+  "key_features": "茎直立，绿色或带紫；叶宽三角形；总状花序，花小，白色或淡绿色；瘦果有三棱和沟槽，味苦",
+  "leaf": "单叶互生，宽三角形",
+  "flower": "总状花序腋生或顶生，花小，绿白色",
+  "fruit": "瘦果三棱形，棱上有波状齿，有沟",
+  "confusables": "荞麦（库中P368，花粉红白色、果棱光滑）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:694553-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1655",
+  "name_zh": "珊瑚藤",
+  "name_sci": "Antigonon leptopus",
+  "family": "蓼科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至中美洲",
+  "life_form": "多年生攀援藤本",
+  "key_features": "有块根；卷须生于花序轴顶端；叶卵状心形，网脉明显；花序总状，花粉红色，萼片花瓣状",
+  "leaf": "单叶互生，卵状心形，叶面皱",
+  "flower": "总状花序，花鲜粉红色",
+  "fruit": "瘦果三棱形，包于宿存花被内",
+  "confusables": "何首乌（库中本阶段，花白色、无卷须）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:15860-2"
+  ],
+  "notes": "POWO 记录其已在全球热带广泛归化。"
+ },
+ {
+  "id": "P1656",
+  "name_zh": "春蓼（桃叶蓼）",
+  "name_sci": "Persicaria maculosa",
+  "family": "蓼科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧亚温带至中南半岛，马卡罗尼西亚至北非",
+  "life_form": "一年生草本",
+  "key_features": "茎直立，节膨大；叶披针形，常有暗色斑；托叶鞘筒状，顶端有短缘毛；穗状花序较短而密，粉红色",
+  "leaf": "单叶互生，披针形，常具暗斑",
+  "flower": "穗状花序密集，粉红色",
+  "fruit": "瘦果宽卵形，黑色有光泽",
+  "confusables": "酸模叶蓼（库中本阶段，托叶鞘无缘毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:695052-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1657",
+  "name_zh": "尾穗苋（老枪谷）",
+  "name_sci": "Amaranthus caudatus",
+  "family": "苋科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "厄瓜多尔至阿根廷西北部",
+  "life_form": "一年生草本",
+  "key_features": "植株高大；圆锥花序顶生，由多数穗状花序组成，细长下垂，红色或紫红色",
+  "leaf": "单叶互生，卵状长圆形",
+  "flower": "圆锥花序下垂，穗细长，深红色",
+  "fruit": "胞果近球形，种子淡黄或黑色",
+  "confusables": "苋（库中本阶段，花序不下垂）；反枝苋（库中P093，花序直立绿色）",
+  "caution": "大量食用可致不适",
+  "danger": "注意",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:316347-2",
+   "https://plants.ces.ncsu.edu/plants/amaranthus-hypochondriacus/",
+   "https://plants.ces.ncsu.edu/plants/amaranthus-retroflexus/"
+  ],
+  "notes": "NC State 称苋属植物本身无毒，但生长在高氮土壤中时叶片会积累硝酸盐；其反枝苋页面则因放牧家畜的硝酸盐中毒评为高毒。本种未见单独分级，按警示规则标注意。"
+ },
+ {
+  "id": "P1658",
+  "name_zh": "苋（雁来红）",
+  "name_sci": "Amaranthus tricolor",
+  "family": "苋科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "亚洲热带",
+  "life_form": "一年生草本",
+  "key_features": "茎粗壮；叶卵形，绿色或常带红、紫、黄色斑块；花簇腋生或成短穗，绿色",
+  "leaf": "单叶互生，卵形至菱状卵形，常有彩色斑",
+  "flower": "花簇腋生或顶生短穗状",
+  "fruit": "胞果卵状长圆形，环状横裂",
+  "confusables": "尾穗苋（库中本阶段，花序长而下垂）",
+  "caution": "大量食用可致不适",
+  "danger": "注意",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:327386-2",
+   "https://plants.ces.ncsu.edu/plants/amaranthus-hypochondriacus/",
+   "https://plants.ces.ncsu.edu/plants/amaranthus-retroflexus/"
+  ],
+  "notes": "NC State 称苋属植物本身无毒，但生长在高氮土壤中时叶片会积累硝酸盐；其反枝苋页面则因放牧家畜的硝酸盐中毒评为高毒。本种未见单独分级，按警示规则标注意。"
+ },
+ {
+  "id": "P1659",
+  "name_zh": "刺苋",
+  "name_sci": "Amaranthus spinosus",
+  "family": "苋科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带美洲",
+  "life_form": "一年生草本",
+  "key_features": "茎多分枝，常带红色；叶腋有一对尖刺；穗状花序腋生或顶生，绿色",
+  "leaf": "单叶互生，菱状卵形，叶腋有1对刺",
+  "flower": "穗状花序，花小，绿色",
+  "fruit": "胞果长圆形",
+  "confusables": "反枝苋（库中P093，无刺）",
+  "caution": "大量食用可致不适；叶腋有刺",
+  "danger": "注意",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:10711-2",
+   "https://plants.ces.ncsu.edu/plants/amaranthus-hypochondriacus/",
+   "https://plants.ces.ncsu.edu/plants/amaranthus-retroflexus/"
+  ],
+  "notes": "NC State 称苋属植物本身无毒，但生长在高氮土壤中时叶片会积累硝酸盐；其反枝苋页面则因放牧家畜的硝酸盐中毒评为高毒。本种未见单独分级，按警示规则标注意。"
+ },
+ {
+  "id": "P1660",
+  "name_zh": "长芒苋（帕尔默苋）",
+  "name_sci": "Amaranthus palmeri",
+  "family": "苋科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚南部至得克萨斯和墨西哥",
+  "life_form": "一年生草本",
+  "key_features": "雌雄异株；植株高大；叶菱状卵形，叶柄常长于叶片；穗状花序细长，雌花苞片具硬长芒，刺手",
+  "leaf": "单叶互生，菱状卵形，长柄",
+  "flower": "穗状花序细长，雌株苞片具硬芒",
+  "fruit": "胞果近球形",
+  "confusables": "反枝苋（库中P093，雌雄同株、叶柄短）",
+  "caution": "大量食用可致不适",
+  "danger": "注意",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:327376-2",
+   "https://plants.ces.ncsu.edu/plants/amaranthus-hypochondriacus/",
+   "https://plants.ces.ncsu.edu/plants/amaranthus-retroflexus/"
+  ],
+  "notes": "NC State 称苋属植物本身无毒，但生长在高氮土壤中时叶片会积累硝酸盐；其反枝苋页面则因放牧家畜的硝酸盐中毒评为高毒。本种未见单独分级，按警示规则标注意。POWO 记录其已引入中国东南部、朝鲜及欧洲多国。"
+ },
+ {
+  "id": "P1661",
+  "name_zh": "青葙（野鸡冠花）",
+  "name_sci": "Celosia argentea",
+  "family": "苋科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲",
+  "life_form": "一年生草本",
+  "key_features": "茎直立；叶披针形；穗状花序顶生，塔状或圆柱状，初为粉红色，后变银白色，有光泽",
+  "leaf": "单叶互生，披针形至卵状披针形",
+  "flower": "穗状花序圆柱形，干膜质，粉红至银白",
+  "fruit": "胞果卵形，种子黑色有光泽",
+  "confusables": "千日红（库中本阶段，花序球形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:316350-2",
+   "https://plants.ces.ncsu.edu/plants/celosia-argentea/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P1662",
+  "name_zh": "千日红",
+  "name_sci": "Gomphrena globosa",
+  "family": "苋科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至巴西",
+  "life_form": "一年生草本",
+  "key_features": "全株被白色长毛；叶对生，长椭圆形；头状花序球形，紫红、粉红或白色，干膜质，久不褪色",
+  "leaf": "单叶对生，长椭圆形，被毛",
+  "flower": "头状花序球形，单生或2–3个，紫红色",
+  "fruit": "胞果近球形",
+  "confusables": "青葙（库中本阶段，花序穗状、叶互生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:327333-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1663",
+  "name_zh": "土荆芥（墨西哥茶）",
+  "name_sci": "Dysphania ambrosioides",
+  "family": "苋科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美洲，亚南极岛屿",
+  "life_form": "一年生或短命多年生草本",
+  "key_features": "全株有浓烈刺激性气味，被腺毛；叶长圆状披针形，边缘有齿；花小，绿色，团集成穗状",
+  "leaf": "单叶互生，长圆状披针形，有不规则齿，背面有腺点",
+  "flower": "花簇成穗状，绿色",
+  "fruit": "胞果扁球形，包于花被内",
+  "confusables": "藜（库中P112，无强烈气味）",
+  "caution": "有毒，误用可致中毒",
+  "danger": "有毒",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1198060-2",
+   "https://plants.ces.ncsu.edu/plants/dysphania-ambrosioides/"
+  ],
+  "notes": "NC State 评为中毒，毒性成分为驱蛔素（ascaridole）等萜类过氧化物，并称其曾用于驱除肠道寄生虫，但所需剂量可致中毒。旧名 Chenopodium ambrosioides。"
+ },
+ {
+  "id": "P1664",
+  "name_zh": "地肤（扫帚菜）",
+  "name_sci": "Bassia scoparia",
+  "family": "苋科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲东部至亚洲温带",
+  "life_form": "一年生草本",
+  "key_features": "植株密集分枝，呈卵球形；叶细窄，披针状条形；秋季全株常变红；花小，腋生",
+  "leaf": "单叶互生，条状披针形",
+  "flower": "花小，1–3朵腋生，绿色",
+  "fruit": "胞果扁球形，包于花被内，花被有横生翅",
+  "confusables": "藜（库中P112，叶宽、有粉）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:164422-1",
+   "https://plants.ces.ncsu.edu/plants/bassia-scoparia/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称其在美国多个州被列为有害杂草。旧名 Kochia scoparia。"
+ },
+ {
+  "id": "P1665",
+  "name_zh": "牛膝（怀牛膝）",
+  "name_sci": "Achyranthes bidentata",
+  "family": "苋科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "亚洲热带和亚热带至太平洋西北部",
+  "life_form": "多年生草本",
+  "key_features": "根圆柱形；茎四棱，节部膨大；叶对生，椭圆形；穗状花序，花后反折贴近花轴，小苞片刺状",
+  "leaf": "单叶对生，椭圆形至披针形",
+  "flower": "穗状花序，花开后向下反折",
+  "fruit": "胞果长圆形，包于宿存花被内，易钩附",
+  "confusables": "莲子草（库中本阶段，匍匐、花序头状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:58678-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1666",
+  "name_zh": "榆钱菠菜（山菠菜）",
+  "name_sci": "Atriplex hortensis",
+  "family": "苋科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "高加索至中亚",
+  "life_form": "一年生草本",
+  "key_features": "茎直立；叶三角状卵形至戟形，绿色或紫红色；雌花有两枚大型圆形苞片，果期扩大如膜质片",
+  "leaf": "单叶互生，三角状卵形，基部戟形",
+  "flower": "圆锥状穗状花序，花小",
+  "fruit": "胞果包于两枚圆形苞片内",
+  "confusables": "菠菜（库中P387，果有刺）；藜（库中P112，无大苞片）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:272934-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1667",
+  "name_zh": "莲子草（虾钳菜）",
+  "name_sci": "Alternanthera sessilis",
+  "family": "苋科",
+  "continents": [
+   "亚洲",
+   "大洋洲",
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "亚洲热带和亚热带至澳大利亚北部和东部，墨西哥南部至热带美洲",
+  "life_form": "多年生草本",
+  "key_features": "茎匍匐或斜升，节处生根；叶对生，条状披针形至倒卵形；头状花序1–4个腋生，无梗，白色",
+  "leaf": "单叶对生，长圆形",
+  "flower": "头状花序腋生，无梗，白色",
+  "fruit": "胞果倒心形",
+  "confusables": "喜旱莲子草（库中P116，花序有长梗、茎中空）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1069792-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1668",
+  "name_zh": "香石竹（康乃馨）",
+  "name_sci": "Dianthus caryophyllus",
+  "family": "石竹科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "巴尔干半岛",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "全株被白粉，灰绿色；茎节膨大；叶线状披针形；花单生或数朵，芳香，花瓣边缘有不规则齿",
+  "leaf": "单叶对生，线状披针形，基部抱茎",
+  "flower": "花顶生，单生或2–5朵，花瓣有齿",
+  "fruit": "蒴果卵球形",
+  "confusables": "石竹（库中本阶段，叶较宽、花较小）",
+  "caution": "叶误食可致轻度不适",
+  "danger": "注意",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:153205-1",
+   "https://plants.ces.ncsu.edu/plants/dianthus-caryophyllus/",
+   "https://plants.ces.ncsu.edu/plants/dianthus/"
+  ],
+  "notes": "NC State 评为低毒；石竹属页面称叶误食可致轻度胃肠不适，敏感者接触可致轻度皮炎。"
+ },
+ {
+  "id": "P1669",
+  "name_zh": "石竹（中国石竹）",
+  "name_sci": "Dianthus chinensis",
+  "family": "石竹科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲东部至亚洲温带和印度北部",
+  "life_form": "多年生草本",
+  "key_features": "茎丛生，节膨大；叶线状披针形；花单生或数朵，紫红、粉红或白色，花瓣先端有浅齿，喉部有斑纹",
+  "leaf": "单叶对生，线状披针形",
+  "flower": "花单生或成聚伞花序，花瓣有齿",
+  "fruit": "蒴果圆筒形",
+  "confusables": "瞿麦（库中本阶段，花瓣深裂成丝状）",
+  "caution": "叶误食可致轻度不适",
+  "danger": "注意",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:153215-1",
+   "https://plants.ces.ncsu.edu/plants/dianthus/"
+  ],
+  "notes": "毒性评级借自石竹属（NC State 评为低毒，可致皮炎和呕吐，毒性成分为三萜皂苷）。"
+ },
+ {
+  "id": "P1670",
+  "name_zh": "须苞石竹（美国石竹）",
+  "name_sci": "Dianthus barbatus",
+  "family": "石竹科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲山地，俄罗斯远东南部至朝鲜北部",
+  "life_form": "多年生草本",
+  "key_features": "茎直立，四棱；叶较宽，披针形；花多数密集成头状聚伞花序，苞片先端须状；花色多样，常有环纹",
+  "leaf": "单叶对生，披针形至卵状披针形",
+  "flower": "头状聚伞花序，花多，苞片具长须",
+  "fruit": "蒴果卵状长圆形",
+  "confusables": "石竹（库中本阶段，花疏生）",
+  "caution": "叶误食可致轻度不适",
+  "danger": "注意",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:306674-2",
+   "https://plants.ces.ncsu.edu/plants/dianthus/"
+  ],
+  "notes": "毒性评级借自石竹属（NC State 评为低毒，可致皮炎和呕吐，毒性成分为三萜皂苷）。"
+ },
+ {
+  "id": "P1671",
+  "name_zh": "瞿麦",
+  "name_sci": "Dianthus superbus",
+  "family": "石竹科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧亚温带",
+  "life_form": "多年生草本",
+  "key_features": "茎丛生；叶线状披针形；花淡紫红色或白色，芳香，花瓣边缘深裂成细丝状",
+  "leaf": "单叶对生，线状披针形",
+  "flower": "花1–2朵顶生，花瓣细裂成流苏状",
+  "fruit": "蒴果圆筒形",
+  "confusables": "石竹（库中本阶段，花瓣仅浅齿）",
+  "caution": "叶误食可致轻度不适",
+  "danger": "注意",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:153941-1",
+   "https://plants.ces.ncsu.edu/plants/dianthus/"
+  ],
+  "notes": "毒性评级借自石竹属（NC State 评为低毒，可致皮炎和呕吐，毒性成分为三萜皂苷）。"
+ },
+ {
+  "id": "P1672",
+  "name_zh": "少女石竹（西洋石竹）",
+  "name_sci": "Dianthus deltoides",
+  "family": "石竹科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚",
+  "life_form": "多年生草本",
+  "key_features": "植株低矮，常形成垫状；叶短小，线状披针形；花小，深粉红色，中部有深色环纹和白点",
+  "leaf": "单叶对生，线形，短小",
+  "flower": "花单生，小，粉红带深色环",
+  "fruit": "蒴果",
+  "confusables": "香石竹（库中本阶段，植株高大）",
+  "caution": "叶误食可致轻度不适",
+  "danger": "注意",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:302054-2",
+   "https://plants.ces.ncsu.edu/plants/dianthus-deltoides/"
+  ],
+  "notes": "NC State 评为低毒，称未见误食报告，曾有接触丁香石竹致皮肤刺激和呕吐的报告。"
+ },
+ {
+  "id": "P1673",
+  "name_zh": "圆锥石头花（满天星）",
+  "name_sci": "Gypsophila paniculata",
+  "family": "石竹科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲中东部至蒙古西部",
+  "life_form": "多年生草本",
+  "key_features": "主根粗壮；茎多分枝，形成球状；叶披针形，灰绿色；圆锥状聚伞花序，花极多而小，白色",
+  "leaf": "单叶对生，披针形至线状披针形",
+  "flower": "圆锥状聚伞花序，花小，白色",
+  "fruit": "蒴果球形",
+  "confusables": "白玉草（库中本阶段，花萼膨大）",
+  "caution": "有毒，可致皮炎",
+  "danger": "有毒",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:154563-1",
+   "https://plants.ces.ncsu.edu/plants/gypsophila-paniculata/"
+  ],
+  "notes": "NC State 评为中毒，并标注可致接触性皮炎。"
+ },
+ {
+  "id": "P1674",
+  "name_zh": "肥皂草（石碱花）",
+  "name_sci": "Saponaria officinalis",
+  "family": "石竹科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至高加索",
+  "life_form": "多年生草本",
+  "key_features": "根状茎横走；茎直立；叶椭圆状披针形，有3脉；聚伞花序顶生，花淡粉红或白色，有香气",
+  "leaf": "单叶对生，椭圆形，具3条主脉",
+  "flower": "聚伞花序，花粉白色，花瓣5",
+  "fruit": "蒴果长圆状卵形",
+  "confusables": "石竹（库中本阶段，叶线形）",
+  "caution": "误食可致恶心、呕吐",
+  "danger": "注意",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:156627-1",
+   "https://plants.ces.ncsu.edu/plants/saponaria-officinalis/"
+  ],
+  "notes": "NC State 评为低毒，毒性成分为皂苷，误食可致恶心、呕吐、腹泻；并称其汁液中含皂苷，可起泡用于洗涤。"
+ },
+ {
+  "id": "P1675",
+  "name_zh": "毛剪秋罗（玫瑰剪秋罗）",
+  "name_sci": "Silene coronaria",
+  "family": "石竹科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲中东部和东南部至伊朗北部，中亚至喜马拉雅西部",
+  "life_form": "二年生或短命多年生草本",
+  "key_features": "全株密被白色绵毛，银灰色；叶长圆形；花单生枝顶，鲜洋红色，花瓣宽",
+  "leaf": "单叶对生，长圆状披针形，被白绵毛",
+  "flower": "花单生，洋红色或白色",
+  "fruit": "蒴果",
+  "confusables": "皱叶剪秋罗（库中本阶段，花红色成头状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60461121-2",
+   "https://plants.ces.ncsu.edu/plants/silene-coronaria/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。旧名 Lychnis coronaria。"
+ },
+ {
+  "id": "P1676",
+  "name_zh": "皱叶剪秋罗（马耳他十字）",
+  "name_sci": "Silene chalcedonica",
+  "family": "石竹科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲东部至西伯利亚和中国（甘肃）",
+  "life_form": "多年生草本",
+  "key_features": "茎直立，被毛；叶卵状披针形；花多数集成头状，鲜红色，花瓣二裂",
+  "leaf": "单叶对生，卵状披针形，抱茎",
+  "flower": "头状聚伞花序，花鲜红色",
+  "fruit": "蒴果",
+  "confusables": "毛剪秋罗（库中本阶段，全株白绵毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:157059-1",
+   "https://plants.ces.ncsu.edu/plants/silene-chalcedonica/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。旧名 Lychnis chalcedonica。"
+ },
+ {
+  "id": "P1677",
+  "name_zh": "白玉草（狗筋麦瓶草）",
+  "name_sci": "Silene vulgaris",
+  "family": "石竹科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧亚温带，马卡罗尼西亚，北非",
+  "life_form": "多年生草本",
+  "key_features": "全株无毛，灰绿色；叶卵状披针形；花萼膨大成膀胱状，有网脉；花瓣白色，二深裂",
+  "leaf": "单叶对生，卵状披针形",
+  "flower": "聚伞花序，花白色，萼囊状膨大",
+  "fruit": "蒴果近球形",
+  "confusables": "白花蝇子草（库中本阶段，萼不膨大、雌雄异株）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:158668-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1678",
+  "name_zh": "麦仙翁",
+  "name_sci": "Agrostemma githago",
+  "family": "石竹科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲东南部和东部至伊朗北部",
+  "life_form": "一年生草本",
+  "key_features": "全株被白色长柔毛；叶线形；花大，紫红色，萼裂片长于花瓣；种子黑色",
+  "leaf": "单叶对生，线状披针形",
+  "flower": "花单生，紫红色，萼片细长",
+  "fruit": "蒴果卵形，种子黑色有瘤",
+  "confusables": "毛剪秋罗（库中本阶段，全株绵毛、萼短）",
+  "caution": "种子有毒",
+  "danger": "有毒",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:150316-1",
+   "https://plants.ces.ncsu.edu/plants/agrostemma-githago/"
+  ],
+  "notes": "NC State 评为中毒，称其对家畜、鸟类和人有毒。"
+ },
+ {
+  "id": "P1679",
+  "name_zh": "绒毛卷耳（夏雪草）",
+  "name_sci": "Cerastium tomentosum",
+  "family": "石竹科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "科西嘉、西西里、意大利（亚平宁山脉中南部）",
+  "life_form": "多年生草本",
+  "key_features": "匍匐蔓生，形成垫状；全株密被白色绒毛；花白色，花瓣先端二裂",
+  "leaf": "单叶对生，条状披针形，银白",
+  "flower": "聚伞花序，花白色，花瓣二裂",
+  "fruit": "蒴果圆筒形",
+  "confusables": "繁缕（库中P103，叶绿色无绒毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:152715-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1680",
+  "name_zh": "大爪草",
+  "name_sci": "Spergula arvensis",
+  "family": "石竹科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至西伯利亚和印度西北，马卡罗尼西亚，非洲西北部，埃塞俄比亚至东非",
+  "life_form": "一年生草本",
+  "key_features": "茎丛生；叶线形，假轮生；花小，白色，花梗果期下垂",
+  "leaf": "单叶线形，假轮生",
+  "flower": "聚伞花序，花小，白色",
+  "fruit": "蒴果卵形，种子有窄翼",
+  "confusables": "繁缕（库中P103，叶卵形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:158725-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1681",
+  "name_zh": "白花蝇子草（白剪秋罗）",
+  "name_sci": "Silene latifolia",
+  "family": "石竹科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧亚温带，非洲西北部",
+  "life_form": "一年生至多年生草本",
+  "key_features": "雌雄异株；全株被腺毛；叶卵状披针形；花白色，傍晚开放，花瓣二裂",
+  "leaf": "单叶对生，卵状披针形",
+  "flower": "聚伞花序，花白色",
+  "fruit": "蒴果卵形",
+  "confusables": "白玉草（库中本阶段，花萼膨大成囊）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:157647-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1682",
+  "name_zh": "孩儿参（太子参）",
+  "name_sci": "Pseudostellaria heterophylla",
+  "family": "石竹科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东南部至中国和日本中南部",
+  "life_form": "多年生草本",
+  "key_features": "块根纺锤形；茎单生，下部叶小，顶端4叶近轮生；花二型，顶生花白色，闭锁花生于下部",
+  "leaf": "茎顶4叶十字形排列，卵状披针形",
+  "flower": "花白色，花瓣先端微凹",
+  "fruit": "蒴果卵形",
+  "confusables": "繁缕（库中P103，无块根）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P42",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:156276-1"
+  ],
+  "notes": ""
  }
 ]
