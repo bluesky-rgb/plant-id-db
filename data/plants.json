@@ -35974,5 +35974,1022 @@
    "https://plants.ces.ncsu.edu/plants/hydrastis-canadensis/"
   ],
   "notes": "NC State 评为低毒，指出其红色浆果状果实不可食，并称本种在北卡罗来纳列为濒危或需特别关注。"
+ },
+ {
+  "id": "P1443",
+  "name_zh": "旱芹（芹菜）",
+  "name_sci": "Apium graveolens",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚至北非，欧洲至西喜马拉雅",
+  "life_form": "二年生草本",
+  "key_features": "全株有浓烈芹菜香气；茎有纵棱；基生叶1–2回羽状，小叶菱形有粗齿；夏季开白色小花，复伞形花序，常无总苞",
+  "leaf": "基生叶1–2回羽状分裂，小叶菱状卵形，有齿",
+  "flower": "复伞形花序，花小，白色或绿白色",
+  "fruit": "双悬果，近圆形，很小",
+  "confusables": "水芹（库中P479，水生、叶2回羽状）；欧当归（库中本阶段，植株高大、叶革质发亮）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:838067-1",
+   "https://plants.ces.ncsu.edu/plants/apium-graveolens/"
+  ],
+  "notes": "NC State 称其为栽培芹菜和根芹的野生亲缘种，芹菜籽即取自本种。"
+ },
+ {
+  "id": "P1444",
+  "name_zh": "欧洲防风（欧防风）",
+  "name_sci": "Pastinaca sativa",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚中部和黎巴嫩",
+  "life_form": "二年生草本",
+  "key_features": "第一年为基生叶丛；第二年抽出粗壮有棱的中空花茎；叶1回羽状，小叶有齿；夏季开黄色复伞形花",
+  "leaf": "1回羽状复叶，小叶卵形，有齿或浅裂",
+  "flower": "复伞形花序，花黄色，无总苞",
+  "fruit": "双悬果，扁平，有窄翅",
+  "confusables": "金色亚历山大（库中本阶段，叶为3出复叶）；欧独活（库中本阶段，花白色）",
+  "caution": "全株含呋喃香豆素，汁液沾皮后遇日光可致严重皮炎",
+  "danger": "有毒",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:845768-1",
+   "https://plants.ces.ncsu.edu/plants/pastinaca-sativa/"
+  ],
+  "notes": "NC State 评为中毒，称其有毒且可致严重皮炎；全株含呋喃香豆素，可使皮肤对光敏感而灼伤，处理时应戴手套、穿长袖长裤。"
+ },
+ {
+  "id": "P1445",
+  "name_zh": "欧当归（拉维纪）",
+  "name_sci": "Levisticum officinale",
+  "family": "伞形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "伊朗南部至阿富汗",
+  "life_form": "多年生草本",
+  "key_features": "植株高大，有浓烈芹菜样香气；叶大，2–3回羽状，小叶楔形有光泽；夏季开黄绿色复伞形花",
+  "leaf": "2–3回羽状复叶，小叶倒卵状楔形，上部有齿",
+  "flower": "复伞形花序，花黄绿色",
+  "fruit": "双悬果，有翅状棱",
+  "confusables": "旱芹（库中本阶段，植株较矮）；欧白芷（库中本阶段，花球形、绿白色）",
+  "caution": "无",
+  "danger": "注意",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:844187-1",
+   "https://plants.ces.ncsu.edu/plants/levisticum-officinale/"
+  ],
+  "notes": "NC State 评为低毒，毒性成分为挥发油，特别是苯酞内酯类。POWO 记录其已广泛引入欧洲和北美。"
+ },
+ {
+  "id": "P1446",
+  "name_zh": "欧白芷（圣天使草）",
+  "name_sci": "Angelica archangelica",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "格陵兰，欧洲至西西伯利亚",
+  "life_form": "二年生或短命多年生草本",
+  "key_features": "植株高大，有浓烈香气；茎粗壮中空；叶大，2–3回羽状，叶柄基部膨大成鞘；夏季开绿白色小花，组成球形复伞形花序",
+  "leaf": "2–3回羽状复叶，小叶卵形有齿，叶鞘膨大",
+  "flower": "复伞形花序，近球形，花绿白色",
+  "fruit": "双悬果，有翅状棱",
+  "confusables": "林当归（库中本阶段，茎常带紫色）；毒参（库中P029，茎有紫斑、有鼠臭味）",
+  "caution": "可致光敏和接触性皮炎；与毒参相似，食用前须确认",
+  "danger": "注意",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:837560-1",
+   "https://plants.ces.ncsu.edu/plants/angelica-archangelica/"
+  ],
+  "notes": "NC State 评为低毒，指出可致光敏和接触性皮炎，并提醒本种与毒参等有毒植物相似，食用前须核实种类。"
+ },
+ {
+  "id": "P1447",
+  "name_zh": "林当归（林白芷）",
+  "name_sci": "Angelica sylvestris",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚和蒙古",
+  "life_form": "二年生或多年生草本",
+  "key_features": "茎中空，常带紫色，有白粉；叶2–3回羽状，叶柄基部有膨大的鞘；夏秋开白色或淡粉色复伞形花",
+  "leaf": "2–3回羽状复叶，小叶卵形，有细齿",
+  "flower": "复伞形花序，花白色或带粉",
+  "fruit": "双悬果，有翅",
+  "confusables": "欧白芷（库中本阶段，花绿白、花序球形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:837777-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1448",
+  "name_zh": "白芷（兴安白芷）",
+  "name_sci": "Angelica dahurica",
+  "family": "伞形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚南部至中国北部和日本",
+  "life_form": "多年生草本",
+  "key_features": "根粗大圆锥形；茎粗壮中空，常带紫色；叶2–3回羽状，叶鞘膨大成囊状；夏季开白色复伞形花",
+  "leaf": "2–3回羽状复叶，小叶有不规则锯齿",
+  "flower": "复伞形花序，花白色",
+  "fruit": "双悬果，有宽翅",
+  "confusables": "当归（库中P425，花白、小叶较宽、产中国西部）；欧白芷（库中本阶段，花绿白）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60451989-2"
+  ],
+  "notes": "POWO 记录其分布至台湾（包括 var. formosana）。"
+ },
+ {
+  "id": "P1449",
+  "name_zh": "峨参（欧峨参）",
+  "name_sci": "Anthriscus sylvestris",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "温带欧亚至热带非洲山地",
+  "life_form": "二年生或多年生草本",
+  "key_features": "春末开花，常成片生于路边林缘；茎中空有沟；叶2–3回羽状，细裂似蕨；白色小花组成复伞形花序",
+  "leaf": "2–3回羽状复叶，小叶细裂",
+  "flower": "复伞形花序，花白色，无总苞",
+  "fruit": "双悬果，长圆形，光滑",
+  "confusables": "毒参（库中P029，茎有紫斑）；雪维菜（库中本阶段，一年生、植株矮）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:837969-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1450",
+  "name_zh": "雪维菜（法国香芹）",
+  "name_sci": "Anthriscus cerefolium",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "中欧东部至伊朗北部",
+  "life_form": "一年生或二年生草本",
+  "key_features": "植株矮小柔弱；叶2–3回羽状细裂，似欧芹；有茴香样淡香；开小白花，复伞形花序少花",
+  "leaf": "2–3回羽状复叶，细裂",
+  "flower": "复伞形花序，花小，白色",
+  "fruit": "双悬果，细长，有喙",
+  "confusables": "峨参（库中本阶段，植株高大）；欧芹（库中P408，叶更厚、有光泽）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:837913-1",
+   "https://plants.ces.ncsu.edu/plants/anthriscus-cerefolium/"
+  ],
+  "notes": "NC State 页面未给出毒性评级，称叶和花可作调料。"
+ },
+ {
+  "id": "P1451",
+  "name_zh": "羊角芹（欧洲羊角芹）",
+  "name_sci": "Aegopodium podagraria",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "温带欧亚",
+  "life_form": "多年生草本",
+  "key_features": "以根状茎蔓延，常形成大片地被；叶2回3出，小叶卵形有齿；初夏开白色平顶复伞形花",
+  "leaf": "2回3出复叶，小叶卵形，有锯齿",
+  "flower": "复伞形花序，平顶，花白色",
+  "fruit": "双悬果，长卵形",
+  "confusables": "峨参（库中本阶段，叶细裂似蕨）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:5849-2",
+   "https://plants.ces.ncsu.edu/plants/aegopodium-podagraria/"
+  ],
+  "notes": "NC State 页面未给出毒性评级，指出本种扩张性强，在美国东北多州被视为入侵种。"
+ },
+ {
+  "id": "P1452",
+  "name_zh": "欧独活（欧洲独活）",
+  "name_sci": "Heracleum sphondylium",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至土耳其，摩洛哥",
+  "life_form": "二年生或多年生草本",
+  "key_features": "茎粗壮中空有棱，有粗毛；叶大，1回羽状，裂片宽而浅裂，有毛；夏季开白色或淡粉色大复伞形花，边缘花的外侧花瓣增大",
+  "leaf": "1回羽状复叶，小叶宽大，浅裂，有毛",
+  "flower": "复伞形花序，花白色，边花有辐射瓣",
+  "fruit": "双悬果，扁平，有翅",
+  "confusables": "巨独活（库中P147，植株巨大、茎有紫斑）；北美独活（库中本阶段，产北美和东亚）",
+  "caution": "汁液沾皮后遇日光可致光敏性皮炎",
+  "danger": "注意",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:843179-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13731896/"
+  ],
+  "notes": "PMC 文献指出本种含光毒性呋喃香豆素，皮肤接触汁液后再受紫外线照射可引起植物日光性皮炎。"
+ },
+ {
+  "id": "P1453",
+  "name_zh": "北美独活（牛防风）",
+  "name_sci": "Heracleum maximum",
+  "family": "伞形科",
+  "continents": [
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "俄罗斯远东至日本，亚北极美洲至美国",
+  "life_form": "多年生草本",
+  "key_features": "植株高大；茎粗壮中空有毛；叶大，3出，小叶宽阔掌状浅裂；夏季开白色大复伞形花",
+  "leaf": "3出复叶，小叶宽大，掌状浅裂，有齿",
+  "flower": "复伞形花序，花白色，边花有辐射瓣",
+  "fruit": "双悬果，扁平",
+  "confusables": "巨独活（库中P147，更巨大）；欧独活（库中本阶段，叶为羽状）",
+  "caution": "有光敏性，远离宠物和儿童",
+  "danger": "注意",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:843087-1",
+   "https://plants.ces.ncsu.edu/plants/heracleum-maximum/"
+  ],
+  "notes": "NC State 评为低毒，提醒远离宠物和儿童；并称本种是该属唯一原产北美的种，常与巨独活混淆。"
+ },
+ {
+  "id": "P1454",
+  "name_zh": "斑点毒芹（北美毒芹）",
+  "name_sci": "Cicuta maculata",
+  "family": "伞形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "北美洲（含墨西哥北部）",
+  "life_form": "多年生草本",
+  "key_features": "根簇生，块状；茎中空有紫色条纹或斑点，节间有横隔；叶2–3回羽状，小叶披针形有齿，侧脉伸向齿间缺刻；夏季开白色复伞形花",
+  "leaf": "2–3回羽状复叶，小叶披针形，有锯齿",
+  "flower": "复伞形花序，花白色",
+  "fruit": "双悬果，近圆形，有棱",
+  "confusables": "毒芹（库中P132，产欧亚）；野胡萝卜（库中P115，茎有粗毛、花序中央常有紫花）",
+  "caution": "全株剧毒，根最毒，误食可致死",
+  "danger": "剧毒",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:58605-2",
+   "https://plants.ces.ncsu.edu/plants/cicuta-maculata/"
+  ],
+  "notes": "NC State 评为高毒，标注误食高度有毒并可能致死，症状包括肌肉痉挛、瞳孔散大和抽搐；全株有毒，以根为甚。NC State 称其小叶侧脉伸向齿间缺刻，可借此与其他伞形科区分。"
+ },
+ {
+  "id": "P1455",
+  "name_zh": "毒水芹（藏红花水芹）",
+  "name_sci": "Oenanthe crocata",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "马德拉群岛，西欧至地中海西部和中部",
+  "life_form": "多年生草本（湿生）",
+  "key_features": "生于沟渠和湿地；根成簇纺锤状；茎中空有沟；叶3–4回羽状，小叶楔形有齿；夏季开白色复伞形花",
+  "leaf": "3–4回羽状复叶，小叶楔形，有齿",
+  "flower": "复伞形花序，花白色",
+  "fruit": "双悬果，圆柱形",
+  "confusables": "水芹（库中P479，可食、产亚洲）；细叶水芹（库中本阶段，叶裂片更细）",
+  "caution": "全株剧毒，根尤甚，误食可致死",
+  "danger": "剧毒",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:845253-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13807830/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC1950598/"
+  ],
+  "notes": "PMC 综述称本种含致命的 C17 聚乙炔类成分（如水芹毒素），属欧洲最毒植物之列；另一篇 PMC 文献记录有中毒致死病例。"
+ },
+ {
+  "id": "P1456",
+  "name_zh": "细叶水芹（水生水芹）",
+  "name_sci": "Oenanthe aquatica",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至蒙古和伊朗北部",
+  "life_form": "二年生水生草本",
+  "key_features": "生于浅水；茎基部膨大中空；水下叶细裂成丝状，水上叶2–3回羽状；夏季开白色复伞形花",
+  "leaf": "水上叶2–3回羽状，水下叶丝裂",
+  "flower": "复伞形花序，花白色",
+  "fruit": "双悬果，卵形",
+  "confusables": "毒水芹（库中本阶段，叶裂片较宽、根成簇纺锤状）",
+  "caution": "根含水芹毒素类成分，不可入口",
+  "danger": "注意",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:845226-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8779323/"
+  ],
+  "notes": "PMC 文献指出本种根中含水芹毒素等聚乙炔类成分、果实含肉豆蔻醚，属潜在有毒物质；未查到明确评级，按警示标为注意。"
+ },
+ {
+  "id": "P1457",
+  "name_zh": "愚人芹（洋毒芹）",
+  "name_sci": "Aethusa cynapium",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至土耳其东北部和高加索",
+  "life_form": "一年生或二年生草本",
+  "key_features": "叶2–3回羽状，深绿有光泽，似欧芹；小伞形花序下有3枚细长下垂小苞片，偏向一侧；开白色小花",
+  "leaf": "2–3回羽状复叶，裂片细",
+  "flower": "复伞形花序，花白色，小苞片长而下垂",
+  "fruit": "双悬果，卵球形，有粗棱",
+  "confusables": "欧芹（库中P408，小伞形花序无下垂小苞片）；毒参（库中P029，茎有紫斑）",
+  "caution": "含毒芹碱，不可误作欧芹食用",
+  "danger": "有毒",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:837341-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10795576/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12031007/"
+  ],
+  "notes": "PMC 综述把本种列为伞形科有毒植物，称其含毒芹碱；另一篇 PMC 文献记录有人误食含本种的沙拉后中毒。"
+ },
+ {
+  "id": "P1458",
+  "name_zh": "没药芹（甜没药）",
+  "name_sci": "Myrrhis odorata",
+  "family": "伞形科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "中欧至巴尔干半岛西部",
+  "life_form": "多年生草本",
+  "key_features": "全株有茴香样甜香；叶大，2–3回羽状，柔软多毛，常有白斑；初夏开白色复伞形花；果长而有棱，熟时深褐色",
+  "leaf": "2–3回羽状复叶，小叶有齿，柔软有毛",
+  "flower": "复伞形花序，花白色",
+  "fruit": "双悬果，长条形，有锐棱",
+  "confusables": "峨参（库中本阶段，无甜香、果较短）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:845120-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1459",
+  "name_zh": "茴芹（洋茴香）",
+  "name_sci": "Pimpinella anisum",
+  "family": "伞形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其东南部至以色列中部，塞浦路斯",
+  "life_form": "一年生草本",
+  "key_features": "有茴香样香气；基生叶近圆形有齿，上部叶细裂成线形；夏季开白色复伞形花",
+  "leaf": "基生叶圆形或3裂，茎生叶羽状细裂",
+  "flower": "复伞形花序，花白色",
+  "fruit": "双悬果，卵形，有毛",
+  "confusables": "莳萝（库中P409，叶全为丝状、花黄）；毒参（库中P029，茎有紫斑）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:846658-1"
+  ],
+  "notes": "Kew 资料提醒不要把本种与八角（五味子科）混淆，二者精油都含茴香脑。"
+ },
+ {
+  "id": "P1460",
+  "name_zh": "北柴胡（柴胡）",
+  "name_sci": "Bupleurum chinense",
+  "family": "伞形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至朝鲜北部",
+  "life_form": "多年生草本",
+  "key_features": "主根粗硬；茎丛生，上部多分枝呈之字形；单叶，倒披针形至线状披针形，有平行脉；秋季开小黄花，复伞形花序",
+  "leaf": "单叶互生，倒披针形，全缘，平行脉",
+  "flower": "复伞形花序，花小，黄色",
+  "fruit": "双悬果，椭圆形，棱狭翅状",
+  "confusables": "防风（库中本阶段，叶羽状细裂、花白）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:839099-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1461",
+  "name_zh": "防风",
+  "name_sci": "Saposhnikovia divaricata",
+  "family": "伞形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚南部至朝鲜和中国北部",
+  "life_form": "多年生草本",
+  "key_features": "根粗长；茎二歧分枝；基生叶2–3回羽状细裂，叶柄扁长；夏秋开白色复伞形花",
+  "leaf": "2–3回羽状复叶，裂片狭",
+  "flower": "复伞形花序，花白色",
+  "fruit": "双悬果，有瘤状突起",
+  "confusables": "北柴胡（库中本阶段，单叶、花黄）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:847902-1"
+  ],
+  "notes": "POWO 把 Ledebouriella divaricata 处理为本种异名。"
+ },
+ {
+  "id": "P1462",
+  "name_zh": "积雪草（雷公根）",
+  "name_sci": "Centella asiatica",
+  "family": "伞形科",
+  "continents": [
+   "亚洲",
+   "非洲",
+   "大洋洲"
+  ],
+  "distribution": "高加索，热带和亚热带旧世界至澳大利亚东部和西太平洋",
+  "life_form": "多年生匍匐草本",
+  "key_features": "茎细长匍匐，节上生根；叶肾形或圆形，边缘有钝齿；叶腋生短梗，伞形花序有2–4朵小花，紫红色",
+  "leaf": "单叶簇生于节，肾形至圆形，有钝齿，掌状脉",
+  "flower": "单伞形花序，花小，紫红或白",
+  "fruit": "双悬果，扁圆，有网纹",
+  "confusables": "铜钱草类（五加科天胡荽属，叶多为盾状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1197718-2",
+   "https://plants.ces.ncsu.edu/plants/centella-asiatica/"
+  ],
+  "notes": "NC State 页面未给出毒性评级，称叶可食、本种广泛药用；并指出它在若干太平洋岛屿被视为高度入侵种。"
+ },
+ {
+  "id": "P1463",
+  "name_zh": "扁叶刺芹（蓝刺芹）",
+  "name_sci": "Eryngium planum",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "中欧东部至蒙古和西喜马拉雅",
+  "life_form": "多年生草本",
+  "key_features": "茎上部带蓝色；基生叶长卵形有柄，有钝齿，茎生叶掌状分裂有刺齿；夏季开蓝色球形头状花序，下有一轮带刺苞片",
+  "leaf": "基生叶长卵形，有齿；茎生叶掌裂有刺",
+  "flower": "头状花序球形，蓝色，苞片线形有刺",
+  "fruit": "双悬果，有鳞片",
+  "confusables": "大刺芹（库中本阶段，苞片宽银白色）；海滨刺芹（库中P659，叶灰白革质、生于海滨）",
+  "caution": "苞片有刺",
+  "danger": "无",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:841973-1",
+   "https://plants.ces.ncsu.edu/plants/eryngium-planum/"
+  ],
+  "notes": "NC State 页面未给出毒性评级，标注有刺、有异味。"
+ },
+ {
+  "id": "P1464",
+  "name_zh": "丝兰叶刺芹（响尾蛇草）",
+  "name_sci": "Eryngium yuccifolium",
+  "family": "伞形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "叶硬，长带形，似丝兰叶，边缘有稀疏软刺；夏季开白绿色球形头状花序，多个聚生",
+  "leaf": "基生叶带状，平行脉，边缘有刺毛",
+  "flower": "头状花序球形，白绿色",
+  "fruit": "双悬果，有鳞片",
+  "confusables": "扁叶刺芹（库中本阶段，花蓝色）",
+  "caution": "叶缘有刺",
+  "danger": "无",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:842103-1",
+   "https://plants.ces.ncsu.edu/plants/eryngium-yuccifolium/"
+  ],
+  "notes": "NC State 页面未给出毒性评级，称其球形白色头状花序直径约1英寸。"
+ },
+ {
+  "id": "P1465",
+  "name_zh": "大刺芹（银苞刺芹）",
+  "name_sci": "Eryngium giganteum",
+  "family": "伞形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其北部至高加索",
+  "life_form": "二年生或短命多年生草本",
+  "key_features": "茎粗壮，带银蓝色；头状花序大，圆锥形，淡绿转蓝，下有一轮宽阔银白色带刺苞片",
+  "leaf": "基生叶心形，有齿；茎生叶抱茎，有刺齿",
+  "flower": "头状花序圆锥形，苞片宽，银白色",
+  "fruit": "双悬果，有鳞片",
+  "confusables": "扁叶刺芹（库中本阶段，苞片细线形）",
+  "caution": "苞片有刺",
+  "danger": "无",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:841804-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1466",
+  "name_zh": "大星芹（大花星芹）",
+  "name_sci": "Astrantia major",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "中欧和南欧至北高加索",
+  "life_form": "多年生草本",
+  "key_features": "基生叶掌状3–7深裂，有长柄；夏季开花，小花密集成半球形，下有一轮纸质星状苞片，白色、粉色或带绿色脉",
+  "leaf": "基生叶掌状深裂，有齿",
+  "flower": "伞形花序半球形，下托纸质星状苞片",
+  "fruit": "双悬果，有鳞片状突起",
+  "confusables": "扁叶刺芹（库中本阶段，苞片有刺）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:838340-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1467",
+  "name_zh": "大阿米芹（假蕾丝花）",
+  "name_sci": "Ammi majus",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚、地中海至土库曼斯坦南部和阿拉伯半岛",
+  "life_form": "一年生草本",
+  "key_features": "茎直立，分枝；下部叶1–2回羽状，小叶有齿，上部叶细裂；夏季开白色大复伞形花，总苞片细裂",
+  "leaf": "下部叶羽状，小叶披针形有齿；上部叶细裂",
+  "flower": "复伞形花序，花白色，总苞片羽状细裂",
+  "fruit": "双悬果，小，卵形",
+  "confusables": "齿阿米（库中本阶段，花后伞辐变硬内收）；野胡萝卜（库中P115，茎有粗毛）",
+  "caution": "可致光敏性皮炎",
+  "danger": "注意",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:837486-1",
+   "https://plants.ces.ncsu.edu/plants/ammi-majus/"
+  ],
+  "notes": "NC State 评为低毒，症状为光敏（晒伤样皮炎）。"
+ },
+ {
+  "id": "P1468",
+  "name_zh": "齿阿米（牙签草）",
+  "name_sci": "Visnaga daucoides",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚、地中海至伊朗和埃塞俄比亚东部",
+  "life_form": "一年生或二年生草本",
+  "key_features": "叶多回羽状细裂成丝状；夏季开白色复伞形花；果期伞辐增粗变硬并向内收拢",
+  "leaf": "叶2–3回羽状，裂片丝状",
+  "flower": "复伞形花序，花白色，总苞片细裂",
+  "fruit": "双悬果，卵形",
+  "confusables": "大阿米芹（库中本阶段，下部叶小叶较宽、伞辐不变硬）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:849956-1"
+  ],
+  "notes": "POWO 接受名为 Visnaga daucoides，旧名 Ammi visnaga。"
+ },
+ {
+  "id": "P1469",
+  "name_zh": "小窃衣（破子草）",
+  "name_sci": "Torilis japonica",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "温带欧亚至印度支那北部，摩洛哥西北部",
+  "life_form": "一年生或二年生草本",
+  "key_features": "茎有贴伏短毛；叶1–3回羽状，有粗毛；夏季开小白花或带粉，复伞形花序；果有钩刺，易黏附衣物",
+  "leaf": "1–3回羽状复叶，小叶披针形，有齿",
+  "flower": "复伞形花序，花小，白色带粉",
+  "fruit": "双悬果，卵形，密生钩刺",
+  "confusables": "峨参（库中本阶段，果光滑）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:849533-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1470",
+  "name_zh": "鸭儿芹（三叶芹）",
+  "name_sci": "Cryptotaenia japonica",
+  "family": "伞形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "越南至库页岛和温带东亚",
+  "life_form": "多年生草本",
+  "key_features": "叶为3出复叶，小叶菱状卵形，有不规则锯齿；开白色小花，组成稀疏的复伞形或圆锥状花序",
+  "leaf": "3出复叶，小叶菱状卵形，有齿",
+  "flower": "花序疏散，花小，白色",
+  "fruit": "双悬果，线状长圆形",
+  "confusables": "加拿大鸭儿芹（库中本阶段，产北美）",
+  "caution": "大量食用可能有毒，接触可致皮炎",
+  "danger": "注意",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:840846-1",
+   "https://plants.ces.ncsu.edu/plants/cryptotaenia-japonica/"
+  ],
+  "notes": "NC State 评为低毒，指出大量食用可能有毒、接触可能引起皮炎，对伞形科过敏者应谨慎。"
+ },
+ {
+  "id": "P1471",
+  "name_zh": "加拿大鸭儿芹",
+  "name_sci": "Cryptotaenia canadensis",
+  "family": "伞形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "叶为3出复叶，小叶卵形有重锯齿；开白色小花，花序疏散，伞辐长短不一",
+  "leaf": "3出复叶，小叶卵形，有重锯齿",
+  "flower": "花序疏散，花小，白色",
+  "fruit": "双悬果，长圆形",
+  "confusables": "鸭儿芹（库中本阶段，产东亚）；金色亚历山大（库中本阶段，花黄）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:840843-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1472",
+  "name_zh": "马芹（亚历山大草）",
+  "name_sci": "Smyrnium olusatrum",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚、地中海至乍得",
+  "life_form": "二年生或多年生草本",
+  "key_features": "植株粗壮，有浓烈气味；叶3出，有光泽，小叶宽阔有齿；早春开黄绿色复伞形花；果熟时黑色",
+  "leaf": "基生叶3出复叶，小叶宽卵形，有光泽",
+  "flower": "复伞形花序，花黄绿色",
+  "fruit": "双悬果，近球形，熟时黑色",
+  "confusables": "欧当归（库中本阶段，叶为羽状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:849121-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1473",
+  "name_zh": "阿魏",
+  "name_sci": "Ferula assa-foetida",
+  "family": "伞形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "伊朗南部",
+  "life_form": "多年生草本",
+  "key_features": "根粗大；有强烈蒜样臭味；叶大，多回羽状深裂；花茎粗壮高大，开黄色复伞形花",
+  "leaf": "基生叶多回羽状，裂片宽",
+  "flower": "复伞形花序，花黄色",
+  "fruit": "双悬果，扁平，有翅",
+  "confusables": "巨阿魏（库中本阶段，叶裂片细丝状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:842190-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1474",
+  "name_zh": "巨阿魏（巨茴香）",
+  "name_sci": "Ferula communis",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "地中海至阿拉伯半岛和坦桑尼亚",
+  "life_form": "多年生草本",
+  "key_features": "基生叶大，多回羽状细裂成丝状；花茎粗壮可达数米；开黄色复伞形花，中央花序几无柄",
+  "leaf": "叶多回羽状，裂片丝状",
+  "flower": "复伞形花序，花黄色",
+  "fruit": "双悬果，扁平，有翅",
+  "confusables": "茴香（库中P410，植株较小、有茴香香气）；阿魏（库中本阶段，叶裂片宽）",
+  "caution": "有毒化学型可致出血性中毒，不可入口",
+  "danger": "剧毒",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:842235-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4764105/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7731292/"
+  ],
+  "notes": "PMC 综述称家畜食用本种常引起致死性疾病“阿魏病”；另一篇 PMC 文献指出其有毒化学型富含阿魏烯醇，可致人畜致死性出血综合征。本种有毒和无毒两种化学型，外形无法区分。"
+ },
+ {
+  "id": "P1475",
+  "name_zh": "泽芹（北美泽芹）",
+  "name_sci": "Sium suave",
+  "family": "伞形科",
+  "continents": [
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "温带亚洲，亚北极美洲至美国",
+  "life_form": "多年生草本（湿生）",
+  "key_features": "生于沼泽和水边；茎有棱，中空；叶1回羽状，小叶狭披针形有细齿，水下叶细裂；夏季开白色复伞形花",
+  "leaf": "1回羽状复叶，小叶线状披针形，有细锯齿",
+  "flower": "复伞形花序，花白色，有总苞片",
+  "fruit": "双悬果，卵形，有棱",
+  "confusables": "斑点毒芹（库中本阶段，叶2–3回羽状、侧脉伸向齿间缺刻）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:849061-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1476",
+  "name_zh": "金色亚历山大（金花芹）",
+  "name_sci": "Zizia aurea",
+  "family": "伞形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中东部至美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "叶2回3出，小叶卵形有细齿；春末开金黄色平顶复伞形花，中央小花无柄",
+  "leaf": "2回3出复叶，小叶卵形至披针形，有锯齿",
+  "flower": "复伞形花序，花黄色，中央花无柄",
+  "fruit": "双悬果，长圆形，有棱",
+  "confusables": "欧洲防风（库中本阶段，叶为1回羽状、二年生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:850044-1",
+   "https://plants.ces.ncsu.edu/plants/zizia-aurea/"
+  ],
+  "notes": "NC State 页面未给出毒性评级，称其为黑凤蝶幼虫的寄主植物。"
+ },
+ {
+  "id": "P1477",
+  "name_zh": "长柱香根芹（茴香根芹）",
+  "name_sci": "Osmorhiza longistylis",
+  "family": "伞形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中东部至美国中西部和东部",
+  "life_form": "多年生草本",
+  "key_features": "根有茴香样气味；叶2回3出，小叶卵形有齿；春末开小白花，花序少花，花柱长于花瓣",
+  "leaf": "2回3出复叶，小叶卵形，有锯齿",
+  "flower": "复伞形花序，花小，白色，花柱伸出",
+  "fruit": "双悬果，细长，有刚毛",
+  "confusables": "加拿大鸭儿芹（库中本阶段，叶为3出复叶、无茴香味）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:845559-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1478",
+  "name_zh": "欧洲变豆菜",
+  "name_sci": "Sanicula europaea",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至西伯利亚西南部和伊朗北部，非洲西北部",
+  "life_form": "多年生草本",
+  "key_features": "基生叶有长柄，掌状3–5深裂，有光泽，边缘有齿；夏季开白色或淡粉色小花，组成小球形伞形花序",
+  "leaf": "基生叶掌状深裂，有齿，有光泽",
+  "flower": "伞形花序，小球形，花白色或淡粉",
+  "fruit": "双悬果，有钩刺",
+  "confusables": "大星芹（库中本阶段，花下有纸质苞片）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:847832-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1479",
+  "name_zh": "蛇床",
+  "name_sci": "Cnidium monnieri",
+  "family": "伞形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "温带亚洲至印度支那",
+  "life_form": "一年生草本",
+  "key_features": "茎有棱，分枝；叶2–3回羽状细裂，裂片线形；夏季开白色复伞形花，有总苞片",
+  "leaf": "2–3回羽状复叶，裂片线形",
+  "flower": "复伞形花序，花白色",
+  "fruit": "双悬果，椭圆形，棱翅状",
+  "confusables": "小窃衣（库中本阶段，果有钩刺）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:840463-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1480",
+  "name_zh": "毒细叶芹（醉人香叶芹）",
+  "name_sci": "Chaerophyllum temulum",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至土耳其北部和中部、高加索，非洲西北部",
+  "life_form": "二年生草本",
+  "key_features": "茎有粗毛，常有紫色斑点，节部膨大；叶2–3回羽状，有毛；初夏开白色复伞形花",
+  "leaf": "2–3回羽状复叶，小叶有钝裂",
+  "flower": "复伞形花序，花白色",
+  "fruit": "双悬果，细长",
+  "confusables": "峨参（库中本阶段，茎无紫斑、毛少）；毒参（库中P029，茎光滑有紫斑）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:840275-1"
+  ],
+  "notes": "未查到对本种的明确毒性评级来源。"
+ },
+ {
+  "id": "P1481",
+  "name_zh": "川芎",
+  "name_sci": "Conioselinum anthriscoides",
+  "family": "伞形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国",
+  "life_form": "多年生草本",
+  "key_features": "根茎呈不规则结节状团块，有浓烈香气；茎丛生，节膨大；叶2–3回羽状；开白色复伞形花",
+  "leaf": "2–3回羽状复叶，小叶羽状分裂",
+  "flower": "复伞形花序，花白色",
+  "fruit": "双悬果，卵形",
+  "confusables": "当归（库中P425，叶裂片较宽）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77146159-1"
+  ],
+  "notes": "POWO 接受名为 Conioselinum anthriscoides，常见旧名 Ligusticum chuanxiong。"
+ },
+ {
+  "id": "P1482",
+  "name_zh": "阿育魏（印度藏茴香）",
+  "name_sci": "Trachyspermum ammi",
+  "family": "伞形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "伊拉克至中亚和缅甸",
+  "life_form": "一年生草本",
+  "key_features": "有百里香样香气；叶2–3回羽状细裂成丝状；开白色小花，复伞形花序；果小，有疣状突起",
+  "leaf": "2–3回羽状复叶，裂片丝状",
+  "flower": "复伞形花序，花小，白色",
+  "fruit": "双悬果，卵形，有疣状突起",
+  "confusables": "孜然芹（库中P417，果较长、有刺毛）；莳萝（库中P409，花黄）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P37",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:849765-1"
+  ],
+  "notes": "Kew 引用的热带东非植物志指出本种原产地其实不明。"
  }
 ]
