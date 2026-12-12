@@ -40042,5 +40042,1011 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:267419-1"
   ],
   "notes": "寄主信息据 Kew 物种简介。"
+ },
+ {
+  "id": "P1603",
+  "name_zh": "卷丹（虎皮百合）",
+  "name_sci": "Lilium lancifolium",
+  "family": "百合科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至日本和西藏",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "茎直立，有白色绵毛；叶腋常生紫黑色珠芽；花下垂，橙红色，花被片反卷，密布紫黑色斑点",
+  "leaf": "叶互生，披针形，无柄，叶腋有珠芽",
+  "flower": "花数朵下垂，橙红色带黑斑，花被片强烈反卷",
+  "fruit": "蒴果长圆形（常以珠芽繁殖）",
+  "confusables": "山丹（库中本阶段，无珠芽、斑点少）；川百合（库中本阶段，叶腋无珠芽）",
+  "caution": "对猫有毒",
+  "danger": "注意",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:537628-1",
+   "https://plants.ces.ncsu.edu/plants/lilium-lancifolium/",
+   "https://plants.ces.ncsu.edu/plants/lilium-speciosum/"
+  ],
+  "notes": "NC State 本种页面标注对猫有害；NC State 在鹿子百合页面指出，所有百合对猫都有毒（吃叶、舔花粉或喝插过百合的瓶中水均可中毒）；本种未见对人的毒性分级，按警示规则标注意。旧名 Lilium tigrinum。"
+ },
+ {
+  "id": "P1604",
+  "name_zh": "野百合",
+  "name_sci": "Lilium brownii",
+  "family": "百合科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至缅甸东北",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "鳞茎球形，白色；茎高可达1米余；花大，喇叭形，乳白色，外面带紫色，芳香",
+  "leaf": "叶散生，披针形至倒披针形",
+  "flower": "花单生或数朵，喇叭形，乳白色，外侧带紫晕",
+  "fruit": "蒴果长圆形，有棱",
+  "confusables": "岷江百合（库中本阶段，花内喉部黄色）",
+  "caution": "对猫有毒",
+  "danger": "注意",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60447947-2",
+   "https://plants.ces.ncsu.edu/plants/lilium-speciosum/"
+  ],
+  "notes": "NC State 在鹿子百合页面指出，所有百合对猫都有毒（吃叶、舔花粉或喝插过百合的瓶中水均可中毒）；本种未见对人的毒性分级，按警示规则标注意。"
+ },
+ {
+  "id": "P1605",
+  "name_zh": "岷江百合（王百合）",
+  "name_sci": "Lilium regale",
+  "family": "百合科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川西部）",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "茎高可达1.5米；叶细长密生；花大，喇叭形，白色，喉部黄色，外面带紫红色，芳香",
+  "leaf": "叶散生，条形，密集",
+  "flower": "花数朵至二十余朵，喇叭形，白色带紫晕，喉部黄",
+  "fruit": "蒴果长圆形",
+  "confusables": "野百合（库中本阶段，叶较宽）；圣母百合（库中本阶段，花被片外面纯白）",
+  "caution": "有毒，对猫可致命",
+  "danger": "有毒",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:537767-1",
+   "https://plants.ces.ncsu.edu/plants/lilium-regale/"
+  ],
+  "notes": "NC State 评为中毒，并称本种对猫有毒、可致命。"
+ },
+ {
+  "id": "P1606",
+  "name_zh": "圣母百合（白花百合）",
+  "name_sci": "Lilium candidum",
+  "family": "百合科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "北马其顿南部至土耳其西南，黎巴嫩至以色列",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "秋季先生基生叶莲座越冬；次年夏季抽茎开花；花纯白色，宽漏斗形，花药金黄，芳香",
+  "leaf": "基生叶宽披针形，茎生叶较小",
+  "flower": "总状花序，花纯白色，漏斗形",
+  "fruit": "蒴果（栽培中较少结实）",
+  "confusables": "岷江百合（库中本阶段，花外带紫晕）",
+  "caution": "对猫有毒",
+  "danger": "注意",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:537512-1",
+   "https://plants.ces.ncsu.edu/plants/lilium-speciosum/"
+  ],
+  "notes": "NC State 在鹿子百合页面指出，所有百合对猫都有毒（吃叶、舔花粉或喝插过百合的瓶中水均可中毒）；本种未见对人的毒性分级，按警示规则标注意。"
+ },
+ {
+  "id": "P1607",
+  "name_zh": "欧洲百合（头巾百合）",
+  "name_sci": "Lilium martagon",
+  "family": "百合科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲西南部和中部至蒙古",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "茎生叶常数片轮生；花下垂，粉紫色带深色斑点，花被片强烈反卷呈头巾状",
+  "leaf": "叶轮生，倒披针形",
+  "flower": "总状花序，花多朵下垂，紫粉色带斑点",
+  "fruit": "蒴果倒卵形",
+  "confusables": "卷丹（库中本阶段，花橙红色、有珠芽）",
+  "caution": "对猫有毒",
+  "danger": "注意",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:537662-1",
+   "https://plants.ces.ncsu.edu/plants/lilium-speciosum/"
+  ],
+  "notes": "NC State 在鹿子百合页面指出，所有百合对猫都有毒（吃叶、舔花粉或喝插过百合的瓶中水均可中毒）；本种未见对人的毒性分级，按警示规则标注意。"
+ },
+ {
+  "id": "P1608",
+  "name_zh": "川百合",
+  "name_sci": "Lilium davidii",
+  "family": "百合科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿萨姆至中国中部和缅甸西北",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "鳞茎可食；叶条形，密生；花下垂，橙红色，花被片反卷，有黑色斑点",
+  "leaf": "叶散生，条形，边缘反卷",
+  "flower": "花单生或数朵，下垂，橙红色带黑斑",
+  "fruit": "蒴果长圆形",
+  "confusables": "卷丹（库中本阶段，叶较宽、有珠芽）",
+  "caution": "对猫有毒",
+  "danger": "注意",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:537550-1",
+   "https://plants.ces.ncsu.edu/plants/lilium-speciosum/"
+  ],
+  "notes": "NC State 在鹿子百合页面指出，所有百合对猫都有毒（吃叶、舔花粉或喝插过百合的瓶中水均可中毒）；本种未见对人的毒性分级，按警示规则标注意。"
+ },
+ {
+  "id": "P1609",
+  "name_zh": "山丹（细叶百合）",
+  "name_sci": "Lilium pumilum",
+  "family": "百合科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚至朝鲜北部",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "植株较矮；叶细条形；花下垂，鲜红色，花被片反卷，通常无斑点或斑点很少",
+  "leaf": "叶散生，细条形",
+  "flower": "花单生或数朵，下垂，鲜红色",
+  "fruit": "蒴果长圆形",
+  "confusables": "卷丹（库中本阶段，花有密集黑斑）",
+  "caution": "对猫有毒",
+  "danger": "注意",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323396-2",
+   "https://plants.ces.ncsu.edu/plants/lilium-speciosum/"
+  ],
+  "notes": "NC State 在鹿子百合页面指出，所有百合对猫都有毒（吃叶、舔花粉或喝插过百合的瓶中水均可中毒）；本种未见对人的毒性分级，按警示规则标注意。"
+ },
+ {
+  "id": "P1610",
+  "name_zh": "鹿子百合（美丽百合）",
+  "name_sci": "Lilium speciosum",
+  "family": "百合科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部、台湾、日本（四国、九州）",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "茎斜生；叶宽披针形；花下垂或平展，白色至粉红色，带深红色斑点和乳突，花被片反卷，芳香",
+  "leaf": "叶互生，宽披针形，有短柄",
+  "flower": "总状花序，花粉白色带红斑，花被片反卷",
+  "fruit": "蒴果近球形",
+  "confusables": "欧洲百合（库中本阶段，叶轮生）",
+  "caution": "对猫有毒",
+  "danger": "注意",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:537798-1",
+   "https://plants.ces.ncsu.edu/plants/lilium-speciosum/"
+  ],
+  "notes": "NC State 在鹿子百合页面指出，所有百合对猫都有毒（吃叶、舔花粉或喝插过百合的瓶中水均可中毒）；本种未见对人的毒性分级，按警示规则标注意。"
+ },
+ {
+  "id": "P1611",
+  "name_zh": "林生郁金香",
+  "name_sci": "Tulipa sylvestris",
+  "family": "百合科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "地中海、欧洲中南部和东部至哈萨克斯坦和伊朗",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "花茎细；花蕾下垂，开放后上举；花黄色，外侧花被片带绿晕，有香气",
+  "leaf": "基生叶2–3枚，条状披针形",
+  "flower": "花单生，黄色，星状开展",
+  "fruit": "蒴果",
+  "confusables": "克氏郁金香（库中本阶段，花白色带红）",
+  "caution": "鳞茎误食可致不适",
+  "danger": "注意",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:543106-1",
+   "https://plants.ces.ncsu.edu/plants/tulipa/"
+  ],
+  "notes": "毒性评级借自郁金香属（NC State 评为低毒）。"
+ },
+ {
+  "id": "P1612",
+  "name_zh": "克氏郁金香（淑女郁金香）",
+  "name_sci": "Tulipa clusiana",
+  "family": "百合科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "伊拉克北部至喜马拉雅西部",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "植株纤细；叶细窄；花被片白色，外轮外面带红色宽条纹，基部有深紫色斑",
+  "leaf": "基生叶条形，灰绿色",
+  "flower": "花单生，白色带红条，中心紫斑",
+  "fruit": "蒴果",
+  "confusables": "林生郁金香（库中本阶段，花黄色）",
+  "caution": "鳞茎误食可致不适",
+  "danger": "注意",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:542880-1",
+   "https://plants.ces.ncsu.edu/plants/tulipa/"
+  ],
+  "notes": "毒性评级借自郁金香属（NC State 评为低毒）。"
+ },
+ {
+  "id": "P1613",
+  "name_zh": "皇冠贝母（冠花贝母）",
+  "name_sci": "Fritillaria imperialis",
+  "family": "百合科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其中东部和东南部至喜马拉雅西部",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "茎粗壮，高可达1米；顶端一簇叶状苞片之下环生多朵下垂钟形花，橙红或黄色；鳞茎有异味",
+  "leaf": "叶轮生或散生，披针形，有光泽",
+  "flower": "花数朵下垂成冠状，钟形，橙红或黄色",
+  "fruit": "蒴果有翅",
+  "confusables": "花格贝母（库中本阶段，花单生有方格纹）",
+  "caution": "新鲜鳞茎有毒",
+  "danger": "注意",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:535166-1",
+   "https://plants.ces.ncsu.edu/plants/fritillaria-imperialis/"
+  ],
+  "notes": "NC State 评为低毒，称新鲜鳞茎有毒，煮熟后可食。"
+ },
+ {
+  "id": "P1614",
+  "name_zh": "花格贝母（蛇头贝母）",
+  "name_sci": "Fritillaria meleagris",
+  "family": "百合科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西西伯利亚",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "植株纤细；花单生下垂，钟形，紫红色或白色，具明显方格状花纹",
+  "leaf": "叶互生，条形，灰绿色",
+  "flower": "花单生，下垂，钟形，有方格纹",
+  "fruit": "蒴果",
+  "confusables": "皇冠贝母（库中本阶段，花多朵成冠）",
+  "caution": "鳞茎误食可致不适",
+  "danger": "注意",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:535213-1",
+   "https://plants.ces.ncsu.edu/plants/fritillaria-imperialis/"
+  ],
+  "notes": "毒性评级借自同属的皇冠贝母（NC State 评为低毒）。Kew 物种简介称其常见于冬季会淹水的潮湿草甸。"
+ },
+ {
+  "id": "P1615",
+  "name_zh": "浙贝母",
+  "name_sci": "Fritillaria thunbergii",
+  "family": "百合科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中亚（塔尔巴哈台山；哈萨克斯坦、新疆）",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "鳞茎由2–3枚肥厚鳞片组成；上部叶先端卷曲成卷须状；花下垂，钟形，淡黄绿色，内有紫色方格斑",
+  "leaf": "叶对生或轮生，条状披针形，先端卷曲",
+  "flower": "花1至数朵，下垂，淡黄绿色",
+  "fruit": "蒴果有宽翅",
+  "confusables": "花格贝母（库中本阶段，花紫红色、叶先端不卷）",
+  "caution": "鳞茎误食可致不适",
+  "danger": "注意",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:535342-1",
+   "https://plants.ces.ncsu.edu/plants/fritillaria-imperialis/"
+  ],
+  "notes": "毒性评级借自同属的皇冠贝母（NC State 评为低毒）。POWO 记录其已引入中国东南部、日本和朝鲜；Kew 物种简介称其在中国作为药材商业栽培已约700年，确切原生分布尚不清楚。"
+ },
+ {
+  "id": "P1616",
+  "name_zh": "大百合",
+  "name_sci": "Cardiocrinum giganteum",
+  "family": "百合科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国中部",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "植株高大，茎可高达2–3米；叶心形，有长柄；总状花序着生十余朵喇叭形白花，内面带紫红条纹；开花结实后鳞茎死亡",
+  "leaf": "叶互生，宽卵状心形，网状脉，有长柄",
+  "flower": "总状花序，花喇叭形，白色带紫纹",
+  "fruit": "蒴果长圆形",
+  "confusables": "岷江百合（库中本阶段，叶条形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:532549-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1617",
+  "name_zh": "老鸦瓣（光慈姑）",
+  "name_sci": "Amana edulis",
+  "family": "百合科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至日本中南部",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "植株矮小；早春开花；基生叶2枚，条形；花单生，白色，外面带紫红色条纹，花下有2枚线形苞片",
+  "leaf": "基生叶2枚，长条形",
+  "flower": "花单生，白色带紫纹，钟状",
+  "fruit": "蒴果近球形",
+  "confusables": "林生郁金香（库中本阶段，花黄色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:530059-1"
+  ],
+  "notes": "旧名 Tulipa edulis。"
+ },
+ {
+  "id": "P1618",
+  "name_zh": "喇叭水仙（洋水仙）",
+  "name_sci": "Narcissus pseudonarcissus",
+  "family": "石蒜科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "西欧",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "叶扁平带状；花单生，花被片淡黄色，副花冠长喇叭形，与花被片近等长或更长，黄色",
+  "leaf": "基生叶带状，灰绿色",
+  "flower": "花单生，横向或稍下垂，副花冠喇叭形",
+  "fruit": "蒴果",
+  "confusables": "水仙（库中P144，一茎多花、副花冠杯状）；丁香水仙（库中本阶段，叶圆柱形）",
+  "caution": "全株有毒，鳞茎毒性最强",
+  "danger": "注意",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:66177-1",
+   "https://plants.ces.ncsu.edu/plants/narcissus-pseudonarcissus/"
+  ],
+  "notes": "NC State 评为低毒，误食可致呕吐、流涎、腹泻，大量摄入可致抽搐、低血压、震颤和心律失常，鳞茎毒性最强。"
+ },
+ {
+  "id": "P1619",
+  "name_zh": "丁香水仙（长寿水仙）",
+  "name_sci": "Narcissus jonquilla",
+  "family": "石蒜科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "葡萄牙南部和东部至西班牙中部和南部",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "叶近圆柱形，深绿色；每茎着花1–3朵（可更多），深黄色，副花冠短杯状，香气浓",
+  "leaf": "基生叶细长，近圆柱形",
+  "flower": "伞形花序，花深黄色，副花冠小杯状",
+  "fruit": "蒴果",
+  "confusables": "喇叭水仙（库中本阶段，副花冠长喇叭形）；细香葱（库中P414，叶中空、花紫色）",
+  "caution": "全株有毒",
+  "danger": "注意",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:66066-1",
+   "https://plants.ces.ncsu.edu/plants/narcissus-jonquilla/"
+  ],
+  "notes": "NC State 评为低毒。"
+ },
+ {
+  "id": "P1620",
+  "name_zh": "红口水仙（诗人水仙）",
+  "name_sci": "Narcissus poeticus",
+  "family": "石蒜科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲中东部和南部至乌克兰",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "花单生，花被片纯白色，副花冠极短，碟状，黄色，边缘红色，香气浓",
+  "leaf": "基生叶带状",
+  "flower": "花单生，白色，副花冠碟状带红边",
+  "fruit": "蒴果",
+  "confusables": "水仙（库中P144，一茎多花）",
+  "caution": "全株有毒",
+  "danger": "注意",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:66165-1",
+   "https://plants.ces.ncsu.edu/plants/narcissus-poeticus/"
+  ],
+  "notes": "NC State 评为低毒。"
+ },
+ {
+  "id": "P1621",
+  "name_zh": "雪片莲（春雪片莲）",
+  "name_sci": "Leucojum vernum",
+  "family": "石蒜科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "比利时至乌克兰",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "早春开花；花茎中空；花下垂，宽钟形，白色，6枚花被片等长，先端有绿色或黄色斑点",
+  "leaf": "基生叶带状，深绿色",
+  "flower": "花1–2朵，下垂，白色钟形，尖端有绿斑",
+  "fruit": "蒴果",
+  "confusables": "雪滴花（库中P227，内外花被片不等长）",
+  "caution": "鳞茎、茎和叶误食有剧毒",
+  "danger": "剧毒",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:65769-1",
+   "https://plants.ces.ncsu.edu/plants/leucojum-vernum/"
+  ],
+  "notes": "NC State 评为高毒，称鳞茎、茎和叶对人和宠物误食后毒性很强，毒性成分为石蒜碱和加兰他敏。"
+ },
+ {
+  "id": "P1622",
+  "name_zh": "孤挺花（颠茄百合）",
+  "name_sci": "Amaryllis belladonna",
+  "family": "石蒜科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "夏末先抽出光秃花葶，开花时无叶；花漏斗形，粉红色，芳香；叶在花后长出",
+  "leaf": "基生叶带状，花后萌发",
+  "flower": "伞形花序，花6–12朵，粉红色，漏斗形",
+  "fruit": "蒴果",
+  "confusables": "朱顶红（库中本阶段，花葶中空、与叶同期）；石蒜（库中P143，花被片窄而反卷）",
+  "caution": "全株有毒",
+  "danger": "注意",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:62705-1",
+   "https://plants.ces.ncsu.edu/plants/amaryllis-belladonna/"
+  ],
+  "notes": "NC State 评为低毒，毒性成分为石蒜碱等生物碱。NC State 指出其常与朱顶红属和鹿葱混淆。"
+ },
+ {
+  "id": "P1623",
+  "name_zh": "忽地笑（黄花石蒜）",
+  "name_sci": "Lycoris aurea",
+  "family": "石蒜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至中南半岛",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "秋季先抽花葶开花，花后长叶；花鲜黄色，花被片窄而强烈反卷，边缘皱波，雄蕊伸出",
+  "leaf": "基生叶宽带状，花后萌发",
+  "flower": "伞形花序，花黄色，花被片反卷，雄蕊长伸",
+  "fruit": "蒴果",
+  "confusables": "石蒜（库中P143，花红色）",
+  "caution": "鳞茎有毒",
+  "danger": "注意",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60455958-2",
+   "https://plants.ces.ncsu.edu/plants/lycoris-aurea/"
+  ],
+  "notes": "NC State 评为低毒；NC State 石蒜属页面称大量误食可致呕吐、腹泻、抽搐，甚至死亡。"
+ },
+ {
+  "id": "P1624",
+  "name_zh": "葱莲（玉帘）",
+  "name_sci": "Zephyranthes candida",
+  "family": "石蒜科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东南部和南部至阿根廷东北部",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "叶狭条形，肉质，常绿；花葶中空；花单生，白色，直立，6枚花被片近等长",
+  "leaf": "基生叶狭条形，肉质，似葱叶但实心",
+  "flower": "花单生，白色，漏斗形",
+  "fruit": "蒴果近球形",
+  "confusables": "韭（库中P415，叶扁、花小成伞形）；番红花（库中P399，花紫色）",
+  "caution": "全株有毒",
+  "danger": "注意",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:67201-1",
+   "https://plants.ces.ncsu.edu/plants/zephyranthes/"
+  ],
+  "notes": "毒性评级借自葱莲属（NC State 评为低毒），毒性成分为石蒜碱、加兰他敏等菲啶类生物碱。"
+ },
+ {
+  "id": "P1625",
+  "name_zh": "文殊兰",
+  "name_sci": "Crinum asiaticum",
+  "family": "石蒜科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "印度洋岛屿、亚洲热带和亚热带至西南太平洋",
+  "life_form": "多年生大型鳞茎草本",
+  "key_features": "鳞茎粗大，延伸成假茎；叶宽带状，肉质；伞形花序多花，白色，花被片狭条形，芳香",
+  "leaf": "叶多数，宽带状，边缘波状",
+  "flower": "伞形花序，花白色，花被裂片细长",
+  "fruit": "蒴果近球形",
+  "confusables": "水鬼蕉（库中本阶段，有副花冠）",
+  "caution": "全株有毒",
+  "danger": "注意",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:63796-1",
+   "https://plants.ces.ncsu.edu/plants/crinum/"
+  ],
+  "notes": "毒性评级借自文殊兰属（NC State 评为低毒），症状为恶心、胃痛、呕吐和腹泻。"
+ },
+ {
+  "id": "P1626",
+  "name_zh": "水鬼蕉（蜘蛛兰）",
+  "name_sci": "Hymenocallis littoralis",
+  "family": "石蒜科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至秘鲁北部和巴西",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "叶带状，深绿色；花白色，花被裂片细长下垂，雄蕊基部连合成漏斗状副花冠，芳香",
+  "leaf": "基生叶带状",
+  "flower": "伞形花序，花白色，有漏斗状副花冠",
+  "fruit": "蒴果",
+  "confusables": "文殊兰（库中本阶段，无副花冠）；海水仙（库中P662，叶灰绿）",
+  "caution": "鳞茎有毒",
+  "danger": "注意",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30048918-2",
+   "https://plants.ces.ncsu.edu/plants/hymenocallis/"
+  ],
+  "notes": "毒性评级借自水鬼蕉属（NC State 评为低毒），鳞茎误食可致恶心、呕吐和腹泻。"
+ },
+ {
+  "id": "P1627",
+  "name_zh": "网球花（火球花）",
+  "name_sci": "Scadoxus multiflorus",
+  "family": "石蒜科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "热带和南部非洲至阿拉伯半岛西南",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "先抽花葶，顶生球形伞形花序，由上百朵鲜红色小花组成，雄蕊伸出；叶在花后或同期长出",
+  "leaf": "叶3–6枚，长圆形，有柄",
+  "flower": "球形伞形花序，花红色，雄蕊长伸",
+  "fruit": "浆果球形，红色",
+  "confusables": "大花葱（库中本阶段，花紫色）",
+  "caution": "鳞茎有毒",
+  "danger": "注意",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:66765-1",
+   "https://plants.ces.ncsu.edu/plants/scadoxus-multiflorus/"
+  ],
+  "notes": "NC State 评为低毒，称鳞茎含有毒生物碱，症状为流涎、恶心、呕吐和腹泻。旧名 Haemanthus multiflorus。"
+ },
+ {
+  "id": "P1628",
+  "name_zh": "大花葱（巨葱）",
+  "name_sci": "Allium giganteum",
+  "family": "石蒜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "伊朗东北至中亚",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "花葶高可达1.5米；顶生大型球形伞形花序，直径可达10厘米以上，由许多紫色小花组成；叶带状，花期常枯黄",
+  "leaf": "基生叶宽带状，灰绿色",
+  "flower": "球形伞形花序，花多数，紫色星状",
+  "fruit": "蒴果",
+  "confusables": "洋葱（库中P385，花葶中空膨大）；网球花（库中本阶段，花红色）",
+  "caution": "大量食用可致不适",
+  "danger": "注意",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:528087-1",
+   "https://plants.ces.ncsu.edu/plants/allium-giganteum/"
+  ],
+  "notes": "NC State 评为低毒，并标注对猫、狗有害。"
+ },
+ {
+  "id": "P1629",
+  "name_zh": "薤白（小根蒜）",
+  "name_sci": "Allium macrostemon",
+  "family": "石蒜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国和琉球群岛",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "鳞茎近球形；叶中空，半圆柱形；伞形花序常有大量暗紫色珠芽，花淡紫色至淡红色；全株有葱蒜味",
+  "leaf": "基生叶3–5枚，中空，半圆柱形",
+  "flower": "伞形花序，花淡紫色，常混生珠芽",
+  "fruit": "蒴果",
+  "confusables": "细香葱（库中P414，无珠芽）；韭（库中P415，叶扁实心）",
+  "caution": "大量食用可致不适",
+  "danger": "注意",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:528368-1",
+   "https://plants.ces.ncsu.edu/plants/allium/"
+  ],
+  "notes": "毒性评级借自葱属（NC State 评为低毒），大量食用可致恶心、呕吐和腹泻。"
+ },
+ {
+  "id": "P1630",
+  "name_zh": "紫娇花（非洲小百合）",
+  "name_sci": "Tulbaghia violacea",
+  "family": "石蒜科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省至夸祖鲁-纳塔尔",
+  "life_form": "多年生球根草本",
+  "key_features": "叶细长带状，揉碎有浓烈蒜味；花葶细长，顶生伞形花序，花淡紫色，星状",
+  "leaf": "基生叶细带状，灰绿色，有蒜味",
+  "flower": "伞形花序，花淡紫色，管状星形",
+  "fruit": "蒴果",
+  "confusables": "韭（库中P415，花白色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:542801-1",
+   "https://plants.ces.ncsu.edu/plants/tulbaghia-violacea/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 指出其常与韭菜混淆，叶和根状茎揉碎后有浓烈蒜味。"
+ },
+ {
+  "id": "P1631",
+  "name_zh": "朱顶红（花朱顶红）",
+  "name_sci": "Hippeastrum puniceum",
+  "family": "石蒜科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "南美洲热带",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "花葶中空；花2–4朵，大型漏斗状，橙红色，喉部带绿白色；叶带状，与花同期或稍后",
+  "leaf": "基生叶带状",
+  "flower": "伞形花序，花大，橙红色，漏斗形",
+  "fruit": "蒴果",
+  "confusables": "孤挺花（库中本阶段，花葶实心、无叶开花）；君子兰（库中P298，叶深绿革质）",
+  "caution": "全株有毒",
+  "danger": "有毒",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:122815-2",
+   "https://plants.ces.ncsu.edu/plants/hippeastrum/"
+  ],
+  "notes": "毒性评级借自朱顶红属（NC State 评为中毒）。旧名 Hippeastrum equestre、Amaryllis equestris。"
+ },
+ {
+  "id": "P1632",
+  "name_zh": "鸢尾（蓝蝴蝶）",
+  "name_sci": "Iris tectorum",
+  "family": "鸢尾科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国",
+  "life_form": "多年生根状茎草本",
+  "key_features": "叶剑形，薄而宽；花蓝紫色，外花被片中央有白色鸡冠状突起，带深色网纹",
+  "leaf": "叶基生，剑形，两列",
+  "flower": "花1–2朵，蓝紫色，有鸡冠状附属物",
+  "fruit": "蒴果长椭圆形，有6棱",
+  "confusables": "蝴蝶花（库中本阶段，花淡蓝白色）；玉蝉花（库中P467，无鸡冠）",
+  "caution": "根状茎误食可致不适",
+  "danger": "注意",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:439168-1",
+   "https://plants.ces.ncsu.edu/plants/iris-spuria/"
+  ],
+  "notes": "毒性评级借自同属的 Iris spuria（NC State 评为低毒，根茎含量最高，可致皮肤刺激）。"
+ },
+ {
+  "id": "P1633",
+  "name_zh": "蝴蝶花",
+  "name_sci": "Iris japonica",
+  "family": "鸢尾科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至缅甸，日本中南部",
+  "life_form": "多年生根状茎草本",
+  "key_features": "常绿；有细长匍匐枝；叶剑形，有光泽；花淡蓝色或淡紫白色，外花被片边缘有齿裂，中央有黄色鸡冠状突起",
+  "leaf": "叶基生，剑形，深绿有光泽",
+  "flower": "圆锥花序多花，花淡蓝白色，边缘撕裂状",
+  "fruit": "蒴果椭圆形",
+  "confusables": "鸢尾（库中本阶段，花蓝紫色、叶较薄）",
+  "caution": "根状茎误食可致不适",
+  "danger": "注意",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:438741-1",
+   "https://plants.ces.ncsu.edu/plants/iris-spuria/"
+  ],
+  "notes": "毒性评级借自同属的 Iris spuria（NC State 评为低毒，根茎含量最高，可致皮肤刺激）。"
+ },
+ {
+  "id": "P1634",
+  "name_zh": "西伯利亚鸢尾",
+  "name_sci": "Iris sibirica",
+  "family": "鸢尾科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲中部至蒙古",
+  "life_form": "多年生根状茎草本",
+  "key_features": "丛生；叶细长条形；花茎中空，高于叶丛；花蓝紫色，外花被片有白色及深色脉纹",
+  "leaf": "叶基生，条形，较窄",
+  "flower": "花2–3朵，蓝紫色，无须毛",
+  "fruit": "蒴果卵圆形",
+  "confusables": "玉蝉花（库中P467，花大，中脉黄色）；马蔺（库中本阶段，植株矮）",
+  "caution": "根状茎误食可致不适",
+  "danger": "注意",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:439087-1",
+   "https://plants.ces.ncsu.edu/plants/iris-spuria/"
+  ],
+  "notes": "毒性评级借自同属的 Iris spuria（NC State 评为低毒，根茎含量最高，可致皮肤刺激）。"
+ },
+ {
+  "id": "P1635",
+  "name_zh": "马蔺",
+  "name_sci": "Iris lactea",
+  "family": "鸢尾科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "亚洲温带至喜马拉雅西部",
+  "life_form": "多年生根状茎草本",
+  "key_features": "密集丛生；叶坚韧，细条形，灰绿色；花浅蓝色至蓝紫色，花被片上有深色条纹",
+  "leaf": "叶基生，条形，坚韧，灰绿",
+  "flower": "花1–3朵，浅蓝紫色",
+  "fruit": "蒴果长椭圆柱形",
+  "confusables": "西伯利亚鸢尾（库中本阶段，花茎较高）",
+  "caution": "根状茎误食可致不适",
+  "danger": "注意",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:438774-1",
+   "https://plants.ces.ncsu.edu/plants/iris-spuria/"
+  ],
+  "notes": "毒性评级借自同属的 Iris spuria（NC State 评为低毒，根茎含量最高，可致皮肤刺激）。"
+ },
+ {
+  "id": "P1636",
+  "name_zh": "网脉鸢尾",
+  "name_sci": "Iris reticulata",
+  "family": "鸢尾科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其中部和东部至伊朗和土库曼斯坦",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "早春开花；鳞茎外有网状纤维皮；叶四棱形，花期较短；花紫色，外花被片有黄色斑纹",
+  "leaf": "叶四棱形，先端尖",
+  "flower": "花单生，紫色带黄斑",
+  "fruit": "蒴果",
+  "confusables": "番红花（库中P399，花被片相似、叶有白色中脉）",
+  "caution": "鳞茎误食可致不适",
+  "danger": "注意",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:439030-1",
+   "https://plants.ces.ncsu.edu/plants/iris-spuria/"
+  ],
+  "notes": "毒性评级借自同属的 Iris spuria（NC State 评为低毒，根茎含量最高，可致皮肤刺激）。"
+ },
+ {
+  "id": "P1637",
+  "name_zh": "香根鸢尾（白鸢尾）",
+  "name_sci": "Iris pallida",
+  "family": "鸢尾科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "意大利北部至巴尔干西北",
+  "life_form": "多年生根状茎草本",
+  "key_features": "叶剑形，灰绿色，被白粉；花大，淡蓝紫色，外花被片有黄色须毛，芳香",
+  "leaf": "叶基生，剑形，灰白绿色",
+  "flower": "花数朵，淡蓝紫色，有须毛",
+  "fruit": "蒴果",
+  "confusables": "鸢尾（库中本阶段，花有鸡冠而非须毛）",
+  "caution": "根状茎误食可致不适",
+  "danger": "注意",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:438939-1",
+   "https://plants.ces.ncsu.edu/plants/iris-spuria/"
+  ],
+  "notes": "毒性评级借自同属的 Iris spuria（NC State 评为低毒，根茎含量最高，可致皮肤刺激）。POWO 记录德国鸢尾为本种与 Iris variegata 的杂交种。"
+ },
+ {
+  "id": "P1638",
+  "name_zh": "金黄火星花",
+  "name_sci": "Crocosmia aurea",
+  "family": "鸢尾科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "苏丹至南非",
+  "life_form": "多年生球茎草本",
+  "key_features": "球茎扁圆；叶剑形；花葶分枝，花橙黄色至橙红色，漏斗形，花被片平展",
+  "leaf": "叶基生，剑形，两列",
+  "flower": "穗状花序分枝，花橙黄色",
+  "fruit": "蒴果",
+  "confusables": "萱草类（阿福花科，花大单生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:436425-1"
+  ],
+  "notes": "POWO 记录常见园艺种火星花（雄黄兰）为本种与 C. pottsii 的杂交种。"
+ },
+ {
+  "id": "P1639",
+  "name_zh": "小苍兰（香雪兰）",
+  "name_sci": "Freesia refracta",
+  "family": "鸢尾科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南和西南偏南",
+  "life_form": "多年生球茎草本",
+  "key_features": "叶剑形；花茎上部弯折近水平；花偏向一侧排列，漏斗形，乳白色至黄色，芳香",
+  "leaf": "叶基生，剑形",
+  "flower": "穗状花序偏向一侧，花漏斗形，白色或黄色",
+  "fruit": "蒴果",
+  "confusables": "唐菖蒲类（花茎直立、花大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:437030-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1640",
+  "name_zh": "窄叶蓝眼草",
+  "name_sci": "Sisyrinchium angustifolium",
+  "family": "鸢尾科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "丛生，外形似草；叶窄剑形，扁平；花茎有翅；花小，蓝紫色，花被片先端有小尖，中心黄色",
+  "leaf": "叶基生，窄剑形",
+  "flower": "花小，数朵，蓝紫色，中心黄",
+  "fruit": "蒴果球形",
+  "confusables": "马蔺（库中本阶段，花大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:440925-1",
+   "https://plants.ces.ncsu.edu/plants/sisyrinchium-angustifolium/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P1641",
+  "name_zh": "虎皮花（老虎花）",
+  "name_sci": "Tigridia pavonia",
+  "family": "鸢尾科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至洪都拉斯",
+  "life_form": "多年生鳞茎草本",
+  "key_features": "叶剑形，有褶；花大，三角形，外花被片3枚宽大，红、橙或黄色，中央杯部有密集深色斑点",
+  "leaf": "叶基生，剑形，具纵褶",
+  "flower": "花单生，三瓣形，杯部有斑点",
+  "fruit": "蒴果",
+  "confusables": "鸢尾（库中本阶段，花蓝紫色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:441553-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1642",
+  "name_zh": "大花离被鸢尾",
+  "name_sci": "Dietes grandiflora",
+  "family": "鸢尾科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省南部和东南部至夸祖鲁-纳塔尔",
+  "life_form": "多年生根状茎草本",
+  "key_features": "常绿，丛生；叶剑形，硬直；花白色，外花被片基部有黄色斑，花柱淡紫色，花瓣状",
+  "leaf": "叶基生，剑形，革质",
+  "flower": "花白色带黄斑和淡紫色花柱",
+  "fruit": "蒴果",
+  "confusables": "蝴蝶花（库中本阶段，花淡蓝色、边缘撕裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P41",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:436870-1",
+   "https://plants.ces.ncsu.edu/plants/dietes/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
  }
 ]
