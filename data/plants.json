@@ -39027,5 +39027,1020 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:286966-1"
   ],
   "notes": ""
+ },
+ {
+  "id": "P1563",
+  "name_zh": "灰籽南瓜（银籽南瓜）",
+  "name_sci": "Cucurbita argyrosperma",
+  "family": "葫芦科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至尼加拉瓜",
+  "life_form": "一年生草质藤本",
+  "key_features": "茎蔓生，有卷须；叶大，浅裂，常有白色斑纹；花大，黄色，钟形；瓠果形状多样，种子大而扁，边缘银白或灰色",
+  "leaf": "单叶互生，宽心形，3–5浅裂，常有银白斑",
+  "flower": "花单生，钟形，橙黄色",
+  "fruit": "瓠果圆形或长形，种子大，边缘明显",
+  "confusables": "南瓜（库中P380，果柄基部明显膨大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:928111-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1564",
+  "name_zh": "黑籽南瓜（无花果叶南瓜）",
+  "name_sci": "Cucurbita ficifolia",
+  "family": "葫芦科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "秘鲁至玻利维亚",
+  "life_form": "多年生草质藤本（常作一年生栽培）",
+  "key_features": "植株粗壮，蔓长；叶圆形，5深裂；花黄色；瓠果椭圆形，绿色带白色条纹，果肉白色，种子黑色",
+  "leaf": "单叶互生，圆形，掌状5深裂",
+  "flower": "花单生，钟形，黄色",
+  "fruit": "瓠果长圆形，绿底白纹，种子黑色",
+  "confusables": "南瓜（库中P380，叶浅裂、种子白色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:292369-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1565",
+  "name_zh": "野西葫芦（得州野瓜）",
+  "name_sci": "Cucurbita melopepo",
+  "family": "葫芦科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东南部至墨西哥东北",
+  "life_form": "一年生草质藤本",
+  "key_features": "茎有粗毛和卷须；叶三角状心形，浅裂；花黄色；果小，圆形或梨形，绿白色条纹，果皮坚硬，果肉苦",
+  "leaf": "单叶互生，三角状心形，浅裂，粗糙",
+  "flower": "花单生，钟形，黄色",
+  "fruit": "瓠果小，圆形，果皮硬，有条纹",
+  "confusables": "灰籽南瓜（库中本阶段，果大）；刺囊瓜（库中本阶段，果有软刺）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:292399-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1566",
+  "name_zh": "甜瓜（香瓜）",
+  "name_sci": "Cucumis melo",
+  "family": "葫芦科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "埃塞俄比亚至南部非洲，叙利亚西南至阿拉伯半岛和印度次大陆，新几内亚至澳大利亚北部和中部",
+  "life_form": "一年生蔓生草本",
+  "key_features": "茎有棱及短刚毛，有卷须；叶近圆形或肾形，浅裂；花黄色，雌雄同株；瓠果形状、颜色多样，有香气",
+  "leaf": "单叶互生，近圆形，3–7浅裂，被毛",
+  "flower": "花单生或簇生，黄色，钟形",
+  "fruit": "瓠果球形至长圆形，果皮光滑或有网纹",
+  "confusables": "黄瓜（库中P379，果长、有瘤刺）；西瓜（库中P381，叶羽状深裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:292238-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1567",
+  "name_zh": "火参果（角瓜）",
+  "name_sci": "Cucumis metuliferus",
+  "family": "葫芦科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "热带和南部非洲，阿拉伯半岛西南",
+  "life_form": "一年生蔓生草本",
+  "key_features": "茎有刚毛；叶浅裂；花黄色；果椭圆形，表面有粗大角状突起，成熟时橙黄色，果肉绿色胶冻状",
+  "leaf": "单叶互生，宽卵形，3–5浅裂",
+  "flower": "花单生，黄色",
+  "fruit": "瓠果椭圆形，有角状突起，熟时橙色",
+  "confusables": "黄瓜（库中P379，果绿色、瘤刺小）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:116468-3"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1568",
+  "name_zh": "葫芦（瓠瓜）",
+  "name_sci": "Lagenaria siceraria",
+  "family": "葫芦科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "西部热带非洲至埃塞俄比亚和坦桑尼亚",
+  "life_form": "一年生攀援草本",
+  "key_features": "全株被黏毛；叶心状卵形；花白色，傍晚开放；瓠果形状多样，葫芦形、长棒形或扁球形，老熟后果皮木质化",
+  "leaf": "单叶互生，心状卵形，不分裂或浅裂",
+  "flower": "花单生，白色，5瓣，夜间开放",
+  "fruit": "瓠果葫芦形或棒形，老熟后果皮坚硬",
+  "confusables": "冬瓜（库中本阶段，果被白粉、花黄色）",
+  "caution": "苦味瓠瓜汁有毒，偶可致命",
+  "danger": "注意",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:134809-2",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4316287/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3307184/"
+  ],
+  "notes": "PMC 病例报告称瓠瓜汁在某些情况下会因葫芦素含量升高而变苦，饮用苦汁可致腹痛、呕吐、呕血和低血压，偶可致命；印度曾报告3例饮用极苦瓠瓜汁后死亡。未见毒性分级，按规则标注意。"
+ },
+ {
+  "id": "P1569",
+  "name_zh": "苦瓜",
+  "name_sci": "Momordica charantia",
+  "family": "葫芦科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "旧世界热带、亚热带至南太平洋",
+  "life_form": "一年生攀援草本",
+  "key_features": "茎细，有卷须；叶掌状5–7深裂，有臭味；花黄色；果纺锤形，表面有瘤状突起，成熟时橙黄色，开裂露出鲜红色种皮",
+  "leaf": "单叶互生，掌状5–7深裂，边缘有齿",
+  "flower": "花单生，黄色，5瓣",
+  "fruit": "瓠果纺锤形，多瘤，熟时橙黄并开裂，种子有红色假种皮",
+  "confusables": "木鳖子（库中本阶段，果大而有软刺）；丝瓜（库中本阶段，果长而光滑）",
+  "caution": "成熟果和种子有毒",
+  "danger": "有毒",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:293413-1",
+   "https://plants.ces.ncsu.edu/plants/momordica-charantia/"
+  ],
+  "notes": "NC State 评为中毒，称果实未熟时可食，成熟后有毒；成熟果和种子不应食用。"
+ },
+ {
+  "id": "P1570",
+  "name_zh": "木鳖子（木鳖）",
+  "name_sci": "Momordica cochinchinensis",
+  "family": "葫芦科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "亚洲热带和亚热带至昆士兰北部",
+  "life_form": "多年生攀援草质藤本",
+  "key_features": "有块根；叶3–5深裂，叶柄有腺体；花大，淡黄色，基部有黑斑；果卵球形，密生软刺，成熟时鲜红色，种子扁平",
+  "leaf": "单叶互生，掌状3–5深裂",
+  "flower": "花单生，淡黄色，基部有深色斑",
+  "fruit": "瓠果卵球形，有软刺，熟时红色",
+  "confusables": "苦瓜（库中本阶段，果有瘤、纺锤形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:293419-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1571",
+  "name_zh": "丝瓜",
+  "name_sci": "Luffa aegyptiaca",
+  "family": "葫芦科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆",
+  "life_form": "一年生攀援草本",
+  "key_features": "茎有棱，卷须分叉；叶掌状5–7裂；花黄色，雄花成总状；果圆柱形，光滑，有纵纹，老熟后内部成网状纤维（丝瓜络）",
+  "leaf": "单叶互生，掌状浅裂至深裂",
+  "flower": "雄花总状，雌花单生，黄色",
+  "fruit": "瓠果圆柱形，光滑，老熟后纤维化",
+  "confusables": "广东丝瓜（库中本阶段，果有锐棱）；黄瓜（库中P379，果有瘤刺）",
+  "caution": "曾有食用果实致死的报告",
+  "danger": "注意",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:293060-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10608718/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4441156/"
+  ],
+  "notes": "PMC 综述称曾有食用 Luffa cylindrica（本种异名）果实后死亡的报告，与葫芦素有关；未见毒性分级，按规则标注意。旧名 Luffa cylindrica。"
+ },
+ {
+  "id": "P1572",
+  "name_zh": "广东丝瓜（棱角丝瓜）",
+  "name_sci": "Luffa acutangula",
+  "family": "葫芦科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆",
+  "life_form": "一年生攀援草本",
+  "key_features": "茎有棱；叶近圆形，5–7浅裂；花黄色；果棒状，有8–10条锐利纵棱",
+  "leaf": "单叶互生，近圆形，浅裂",
+  "flower": "雄花总状，雌花单生，黄色",
+  "fruit": "瓠果棒状，具锐棱",
+  "confusables": "丝瓜（库中本阶段，果无锐棱）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:105280-3"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1573",
+  "name_zh": "冬瓜",
+  "name_sci": "Benincasa hispida",
+  "family": "葫芦科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "马来西亚群岛中部和南部至西南太平洋",
+  "life_form": "一年生蔓生草本",
+  "key_features": "全株密被硬毛；叶掌状5–7浅裂；花大，黄色；果大，长圆形或球形，幼时有毛，成熟时被白色蜡粉",
+  "leaf": "单叶互生，肾状近圆形，5–7浅裂",
+  "flower": "花单生，黄色",
+  "fruit": "瓠果大，长圆形，被白粉",
+  "confusables": "南瓜（库中P380，果无白粉）；葫芦（库中本阶段，花白色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:163640-3"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1574",
+  "name_zh": "佛手瓜（合掌瓜）",
+  "name_sci": "Sicyos edulis",
+  "family": "葫芦科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至伯利兹",
+  "life_form": "多年生攀援草本",
+  "key_features": "根块状；茎蔓长，有卷须；叶近圆形，浅裂；花小，淡绿白色；果梨形，有5条纵沟，顶端似合掌，内仅1粒大种子",
+  "leaf": "单叶互生，宽卵形，3–5浅裂",
+  "flower": "花小，淡黄绿色",
+  "fruit": "瓠果梨形，有纵沟，单种子",
+  "confusables": "刺果瓜（库中本阶段，果小成簇、有刺）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:293946-1"
+  ],
+  "notes": "旧名 Sechium edule（POWO 已并入 Sicyos 属）。"
+ },
+ {
+  "id": "P1575",
+  "name_zh": "栝楼（瓜蒌）",
+  "name_sci": "Trichosanthes kirilowii",
+  "family": "葫芦科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国北部和东部至日本和中南半岛",
+  "life_form": "多年生攀援草本",
+  "key_features": "块根肥厚；叶近圆形，3–7浅裂至深裂；花白色，花冠裂片边缘丝状流苏；果椭圆形，成熟时橙黄色",
+  "leaf": "单叶互生，近圆形，掌状分裂",
+  "flower": "雄花总状，雌花单生，白色，边缘丝裂",
+  "fruit": "瓠果椭圆形，熟时橙黄",
+  "confusables": "蛇瓜（库中本阶段，果细长弯曲）",
+  "caution": "根（天花粉）用药可致过敏等不良反应",
+  "danger": "注意",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:294222-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9015872/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8806483/"
+  ],
+  "notes": "PMC 文献称天花粉（本种根）与某些中药合用时可能增加皮疹和过敏性休克等不良反应风险，其所含天花粉蛋白在临床应用中可致过敏性休克；未见毒性分级，按规则标注意。"
+ },
+ {
+  "id": "P1576",
+  "name_zh": "蛇瓜",
+  "name_sci": "Trichosanthes cucumerina",
+  "family": "葫芦科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "亚洲热带和亚热带至澳大利亚北部",
+  "life_form": "一年生攀援草本",
+  "key_features": "茎细，有卷须；叶圆形，浅裂；花白色，花冠边缘丝状流苏，夜间开放；果极细长，常弯曲，熟时橙红色",
+  "leaf": "单叶互生，近圆形，3–7浅裂",
+  "flower": "花白色，边缘丝裂",
+  "fruit": "瓠果细长圆柱形，可长逾1米，常弯曲",
+  "confusables": "栝楼（库中本阶段，果椭圆）；丝瓜（库中本阶段，花黄色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:294175-1"
+  ],
+  "notes": "旧名 Trichosanthes anguina 已被 POWO 并入本种。"
+ },
+ {
+  "id": "P1577",
+  "name_zh": "罗汉果",
+  "name_sci": "Siraitia grosvenorii",
+  "family": "葫芦科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部（至贵州）",
+  "life_form": "多年生攀援草本",
+  "key_features": "有块根；全株被短柔毛；叶卵状心形；花淡黄色；果球形或长圆形，被柔毛，干后褐色",
+  "leaf": "单叶互生，卵状心形，全缘",
+  "flower": "雄花总状，雌花单生，淡黄色",
+  "fruit": "瓠果球形，被毛",
+  "confusables": "栝楼（库中本阶段，叶分裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:914594-1"
+  ],
+  "notes": "旧名 Momordica grosvenorii。"
+ },
+ {
+  "id": "P1578",
+  "name_zh": "绞股蓝",
+  "name_sci": "Gynostemma pentaphyllum",
+  "family": "葫芦科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "千岛群岛至亚洲热带和亚热带",
+  "life_form": "多年生攀援草本",
+  "key_features": "茎细弱；叶为鸟足状复叶，常5小叶；花小，黄绿色，组成圆锥花序；浆果球形，熟时黑色",
+  "leaf": "鸟足状复叶，小叶3–9枚，常5枚",
+  "flower": "圆锥花序，花小，黄绿色，星状",
+  "fruit": "浆果球形，黑色",
+  "confusables": "乌蔹莓类（葡萄科，花序伞房状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:292905-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1579",
+  "name_zh": "喷瓜",
+  "name_sci": "Ecballium elaterium",
+  "family": "葫芦科",
+  "continents": [
+   "非洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "加那利群岛，地中海至俄罗斯欧洲部分南部和伊朗北部",
+  "life_form": "多年生蔓生草本",
+  "key_features": "无卷须，全株粗糙多毛；叶三角状心形，边缘波状；花黄色；果椭圆形，多刺毛，成熟后一触即脱落并喷射汁液和种子",
+  "leaf": "单叶互生，三角状心形，粗糙",
+  "flower": "花黄色，钟形",
+  "fruit": "瓠果椭圆形，被刚毛，熟时喷射种子",
+  "confusables": "黄瓜（库中P379，有卷须）",
+  "caution": "全株有毒，误用果汁可致命",
+  "danger": "注意",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:292573-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3614208/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13713755/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3412249/"
+  ],
+  "notes": "PMC 文献称全株有毒，尤以绿色果实为甚，未稀释果汁滴鼻可致上呼吸道阻塞等致命并发症；突尼斯致死性植物中毒病例系列中包括本种；另有心肾衰竭致死病例的文献记录。未见毒性分级，按规则标注意。"
+ },
+ {
+  "id": "P1580",
+  "name_zh": "刺囊瓜（北美野黄瓜）",
+  "name_sci": "Echinocystis lobata",
+  "family": "葫芦科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大至美国中西部和东部",
+  "life_form": "一年生攀援草本",
+  "key_features": "生长迅速，卷须3分叉；叶掌状5浅裂；雄花白色，组成直立总状花序；果卵形，充气囊状，有软刺，干后网状",
+  "leaf": "单叶互生，掌状3–7浅裂",
+  "flower": "雄花总状，白色，6裂",
+  "fruit": "瓠果卵形，膨大，有软刺",
+  "confusables": "刺果瓜（库中本阶段，果小、成簇）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:292597-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1581",
+  "name_zh": "红瓜（印度小黄瓜）",
+  "name_sci": "Coccinia grandis",
+  "family": "葫芦科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "热带非洲，阿拉伯半岛西部，亚洲热带和亚热带",
+  "life_form": "多年生攀援草本",
+  "key_features": "有块根；卷须不分叉；叶五角状心形，光滑；花白色，钟形；果椭圆形，熟时鲜红色",
+  "leaf": "单叶互生，五角状心形，浅裂",
+  "flower": "花单生，白色，钟形",
+  "fruit": "瓠果椭圆形，熟时红色",
+  "confusables": "黄瓜（库中P379，花黄色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:291972-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1582",
+  "name_zh": "刺果瓜",
+  "name_sci": "Sicyos angulatus",
+  "family": "葫芦科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中部和东部",
+  "life_form": "一年生攀援草本",
+  "key_features": "生长迅速，茎有黏毛，卷须分叉；叶近圆形，5角状浅裂；花小，淡绿白色；果小，卵形，被长刺毛，数个聚生成头状",
+  "leaf": "单叶互生，近圆形，5角状浅裂",
+  "flower": "花小，淡绿白色，雄花总状",
+  "fruit": "瓠果小，有刺毛，聚生",
+  "confusables": "刺囊瓜（库中本阶段，果单生、大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30348317-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1583",
+  "name_zh": "赤瓟",
+  "name_sci": "Thladiantha dubia",
+  "family": "葫芦科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国中部和东部及朝鲜",
+  "life_form": "多年生攀援草本",
+  "key_features": "有块根；全株被黄白色长柔毛；叶宽卵状心形；花黄色，钟形，雌雄异株；果卵状长圆形，熟时鲜红色，有纵纹",
+  "leaf": "单叶互生，宽卵状心形，有细齿",
+  "flower": "花单生，钟形，黄色",
+  "fruit": "瓠果卵状长圆形，熟时红色",
+  "confusables": "红瓜（库中本阶段，花白色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:294067-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1584",
+  "name_zh": "垂果瓜（爬地黄瓜）",
+  "name_sci": "Melothria pendula",
+  "family": "葫芦科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美国中部和东部至热带美洲",
+  "life_form": "多年生攀援草本",
+  "key_features": "茎纤细；叶五角状，浅裂，粗糙；花小，黄色；果小，椭圆形，熟时黑色",
+  "leaf": "单叶互生，宽卵形，3–5浅裂",
+  "flower": "花小，黄色",
+  "fruit": "瓠果小，椭圆形，有斑纹，熟时黑色",
+  "confusables": "刺果瓜（库中本阶段，果有刺）",
+  "caution": "成熟果有强烈泻下作用",
+  "danger": "注意",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:293293-1",
+   "https://plants.ces.ncsu.edu/plants/melothria-pendula/"
+  ],
+  "notes": "NC State 评为低毒，称其果实可能有毒，未熟浅绿时可生食，但尤其熟黑后有强烈泻下作用。"
+ },
+ {
+  "id": "P1585",
+  "name_zh": "月光花（夜牵牛）",
+  "name_sci": "Ipomoea alba",
+  "family": "旋花科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美洲热带和亚热带",
+  "life_form": "多年生缠绕藤本",
+  "key_features": "茎有乳汁，常有小刺状突起；叶心形；花大，纯白色，高脚碟状，花冠管长，夜间迅速开放，芳香",
+  "leaf": "单叶互生，心形，全缘或3裂",
+  "flower": "花单生或数朵，白色，高脚碟状，长管",
+  "fruit": "蒴果卵形",
+  "confusables": "圆叶牵牛（库中P088，白天开花、花小）",
+  "caution": "种子误食有毒",
+  "danger": "注意",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:129128-2",
+   "https://plants.ces.ncsu.edu/plants/ipomoea-alba/"
+  ],
+  "notes": "NC State 评为低毒，毒性成分为吲哚类生物碱（麦角酸、麦角酰胺等）。NC State 指出其常与圆叶牵牛混淆。"
+ },
+ {
+  "id": "P1586",
+  "name_zh": "茑萝（茑萝松）",
+  "name_sci": "Ipomoea quamoclit",
+  "family": "旋花科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至中美洲",
+  "life_form": "一年生缠绕草本",
+  "key_features": "茎细长；叶羽状深裂，裂片线形；花小，深红色，高脚碟状，五角星形",
+  "leaf": "单叶互生，羽状细裂，裂片线形",
+  "flower": "聚伞花序腋生，花深红色，星形",
+  "fruit": "蒴果卵形",
+  "confusables": "圆叶茑萝（库中本阶段，叶心形）",
+  "caution": "大量种子可致幻",
+  "danger": "注意",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:326361-2",
+   "https://plants.ces.ncsu.edu/plants/ipomoea-quamoclit/"
+  ],
+  "notes": "NC State 评为低毒，症状为呕吐，大量种子可致幻；并称其对狗、猫和马有毒。"
+ },
+ {
+  "id": "P1587",
+  "name_zh": "五爪金龙",
+  "name_sci": "Ipomoea cairica",
+  "family": "旋花科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "热带和南部非洲，西印度洋岛屿，以色列至阿拉伯半岛，印度至台湾",
+  "life_form": "多年生缠绕草本",
+  "key_features": "有块根；叶掌状5深裂几达基部；花淡紫红色，漏斗状，中心色深",
+  "leaf": "单叶互生，掌状5深裂",
+  "flower": "聚伞花序，花淡紫色，漏斗状",
+  "fruit": "蒴果近球形",
+  "confusables": "茑萝（库中本阶段，叶羽状细裂）；牵牛（库中P087，叶3裂）",
+  "caution": "种子误食有毒",
+  "danger": "注意",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:268564-1",
+   "https://plants.ces.ncsu.edu/plants/ipomoea/"
+  ],
+  "notes": "毒性评级借自番薯属（NC State 评为低毒）。"
+ },
+ {
+  "id": "P1588",
+  "name_zh": "变色牵牛（蓝花牵牛）",
+  "name_sci": "Ipomoea indica",
+  "family": "旋花科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美洲热带和亚热带",
+  "life_form": "多年生缠绕藤本",
+  "key_features": "生长旺盛；叶心形或3裂；花大，蓝紫色，午后渐变紫红；多花簇生",
+  "leaf": "单叶互生，心形或3裂，被毛",
+  "flower": "花数朵簇生，漏斗状，蓝紫色",
+  "fruit": "蒴果近球形",
+  "confusables": "牵牛（库中P087，一年生、花较小）",
+  "caution": "种子误食有毒",
+  "danger": "注意",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:269086-1",
+   "https://plants.ces.ncsu.edu/plants/ipomoea/"
+  ],
+  "notes": "毒性评级借自番薯属（NC State 评为低毒）。"
+ },
+ {
+  "id": "P1589",
+  "name_zh": "厚藤（马鞍藤）",
+  "name_sci": "Ipomoea pes-caprae",
+  "family": "旋花科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲",
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带和亚热带海岸",
+  "life_form": "多年生匍匐草本",
+  "key_features": "生于海滨沙滩；茎匍匐很长；叶厚，顶端深凹二裂；花紫红色，漏斗状",
+  "leaf": "单叶互生，厚革质，顶端二裂",
+  "flower": "聚伞花序，花紫红色，漏斗状",
+  "fruit": "蒴果球形",
+  "confusables": "蕹菜（库中P480，叶箭形、水生）",
+  "caution": "种子误食有毒",
+  "danger": "注意",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30040623-2",
+   "https://plants.ces.ncsu.edu/plants/ipomoea/"
+  ],
+  "notes": "毒性评级借自番薯属（NC State 评为低毒）。"
+ },
+ {
+  "id": "P1590",
+  "name_zh": "三色牵牛（天堂蓝牵牛）",
+  "name_sci": "Ipomoea tricolor",
+  "family": "旋花科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥",
+  "life_form": "一年生缠绕草本（原产地多年生）",
+  "key_features": "叶心形，光滑；花大，天蓝色，喉部白色至淡黄，上午开放下午凋谢",
+  "leaf": "单叶互生，心形，全缘",
+  "flower": "花数朵腋生，漏斗状，天蓝色",
+  "fruit": "蒴果卵形，种子黑色",
+  "confusables": "三色旋花（库中本阶段，非缠绕）；牵牛（库中P087，叶3裂、被毛）",
+  "caution": "种子有毒，可致幻",
+  "danger": "注意",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:269966-1",
+   "https://plants.ces.ncsu.edu/plants/ipomoea-tricolor/"
+  ],
+  "notes": "NC State 评为低毒，称种子误食可致幻觉、瞳孔散大、恶心、呕吐、腹泻和嗜睡，食叶和茎可致呕吐，毒性成分为致幻的麦角酸类；并称其对狗、猫和马有毒。NC State 指出其常与三色旋花混淆。"
+ },
+ {
+  "id": "P1591",
+  "name_zh": "树牵牛（南美旋花）",
+  "name_sci": "Ipomoea carnea",
+  "family": "旋花科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至南美洲热带",
+  "life_form": "直立或攀援灌木",
+  "key_features": "茎粗壮，中空；叶卵状心形，较大；花淡粉红色至淡紫色，漏斗状，喉部色深",
+  "leaf": "单叶互生，卵形至心形，全缘",
+  "flower": "聚伞花序，花淡粉紫色，漏斗状",
+  "fruit": "蒴果卵形",
+  "confusables": "木玫瑰（库中本阶段，花黄色、攀援）",
+  "caution": "对山羊、牛等家畜有毒",
+  "danger": "注意",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30299665-2",
+   "https://plants.ces.ncsu.edu/plants/ipomoea/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4527508/"
+  ],
+  "notes": "毒性评级借自番薯属（NC State 评为低毒）。PMC 文献报告阿根廷北部山羊因采食本种中毒，出现共济失调、消瘦、痉挛性瘫痪乃至死亡。"
+ },
+ {
+  "id": "P1592",
+  "name_zh": "圆叶茑萝（橙红茑萝）",
+  "name_sci": "Ipomoea coccinea",
+  "family": "旋花科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "一年生缠绕草本",
+  "key_features": "茎细；叶心形，全缘或有角；花小，橙红色，高脚碟状，喉部黄色",
+  "leaf": "单叶互生，心形，有时具角",
+  "flower": "聚伞花序，花橙红色，管状",
+  "fruit": "蒴果球形",
+  "confusables": "茑萝（库中本阶段，叶羽状细裂）",
+  "caution": "种子误食有毒",
+  "danger": "注意",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:268659-1",
+   "https://plants.ces.ncsu.edu/plants/ipomoea-coccinea/"
+  ],
+  "notes": "NC State 评为低毒。"
+ },
+ {
+  "id": "P1593",
+  "name_zh": "打碗花",
+  "name_sci": "Calystegia hederacea",
+  "family": "旋花科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "埃塞俄比亚，阿富汗至日本",
+  "life_form": "多年生草质藤本",
+  "key_features": "根状茎细长白色；茎平卧或缠绕；叶戟形，基部有2裂片；花淡粉红色，漏斗状，花冠外有2枚大苞片包住花萼",
+  "leaf": "单叶互生，戟形或三角状卵形",
+  "flower": "花单生叶腋，淡粉红色，有2大苞片",
+  "fruit": "蒴果卵球形",
+  "confusables": "田旋花（库中P114，苞片小而远离花萼）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:265660-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1594",
+  "name_zh": "三色旋花",
+  "name_sci": "Convolvulus tricolor",
+  "family": "旋花科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚，地中海西部和中部至毛里塔尼亚",
+  "life_form": "一年生草本",
+  "key_features": "植株低矮丛生，不缠绕；叶倒披针形；花冠漏斗状，外缘蓝色，中间白色，喉部黄色",
+  "leaf": "单叶互生，倒披针形，全缘",
+  "flower": "花单生叶腋，蓝、白、黄三色",
+  "fruit": "蒴果球形",
+  "confusables": "三色牵牛（库中本阶段，为缠绕藤本）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:267127-1",
+   "https://plants.ces.ncsu.edu/plants/convolvulus-tricolor/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 指出其常与三色牵牛、小花矮牵牛和矮牵牛混淆。"
+ },
+ {
+  "id": "P1595",
+  "name_zh": "银旋花（银叶旋花）",
+  "name_sci": "Convolvulus cneorum",
+  "family": "旋花科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "地中海中部（意大利、巴尔干西北、西西里、突尼斯）",
+  "life_form": "常绿小灌木",
+  "key_features": "株形紧凑；叶披针形，密被银白色丝状毛，有光泽；花白色，漏斗状，花蕾带粉红",
+  "leaf": "单叶互生，披针形，银白色",
+  "flower": "花数朵顶生，白色，喉部黄色",
+  "fruit": "蒴果",
+  "confusables": "三色旋花（库中本阶段，一年生、叶绿色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:266046-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1596",
+  "name_zh": "马蹄金（小金钱草）",
+  "name_sci": "Dichondra micrantha",
+  "family": "旋花科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加勒比",
+  "life_form": "多年生匍匐草本",
+  "key_features": "茎细长，节上生根，成片覆盖地面；叶小，肾形至圆形；花极小，淡黄绿色",
+  "leaf": "单叶互生，肾形至圆形，全缘",
+  "flower": "花单生叶腋，极小，黄绿色",
+  "fruit": "蒴果近球形，二裂",
+  "confusables": "积雪草（伞形科，叶缘有齿）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:79457-2"
+  ],
+  "notes": "旧名 Dichondra repens 被 POWO 列为本种异名。"
+ },
+ {
+  "id": "P1597",
+  "name_zh": "美丽银背藤（夏威夷小木玫瑰）",
+  "name_sci": "Argyreia nervosa",
+  "family": "旋花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至缅甸",
+  "life_form": "大型木质藤本",
+  "key_features": "茎和叶背密被银白色绒毛；叶大，心形；花淡紫红色，漏斗状，外被白毛；果球形，包于宿萼内",
+  "leaf": "单叶互生，宽心形，背面银白色",
+  "flower": "聚伞花序，花淡紫色，漏斗状",
+  "fruit": "浆果状，球形，宿萼木质",
+  "confusables": "木玫瑰（库中本阶段，花黄色）",
+  "caution": "种子含致幻生物碱，误食可致中毒",
+  "danger": "注意",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:265238-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12286086/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3813891/"
+  ],
+  "notes": "PMC 文献称其种子含麦角酸酰胺（LSA），文献中有食用种子后中毒的病例报告；德国医学期刊《常见中毒原因》综述将其列入新型精神活性物质中毒。未见毒性分级，按规则标注意。"
+ },
+ {
+  "id": "P1598",
+  "name_zh": "木玫瑰（木质玫瑰藤）",
+  "name_sci": "Distimake tuberosus",
+  "family": "旋花科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥南部至圭亚那和厄瓜多尔，加勒比",
+  "life_form": "多年生木质藤本",
+  "key_features": "茎缠绕，有块根；叶掌状7深裂；花亮黄色，漏斗状；果期宿萼扩大成木质花瓣状",
+  "leaf": "单叶互生，掌状7深裂",
+  "flower": "花数朵，亮黄色，漏斗状",
+  "fruit": "蒴果，宿萼木质展开",
+  "confusables": "五爪金龙（库中本阶段，花淡紫）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77163293-1"
+  ],
+  "notes": "旧名 Merremia tuberosa（POWO 现置于 Distimake 属）。"
+ },
+ {
+  "id": "P1599",
+  "name_zh": "蓝星花（巴西矮牵牛）",
+  "name_sci": "Evolvulus glomeratus",
+  "family": "旋花科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "南美洲热带",
+  "life_form": "多年生亚灌木",
+  "key_features": "植株低矮蔓生，不缠绕；茎叶被银灰色毛；花小，天蓝色，碟形，中心白色，多在晴天开放",
+  "leaf": "单叶互生，椭圆形，被毛",
+  "flower": "花单生或簇生，天蓝色",
+  "fruit": "蒴果",
+  "confusables": "三色旋花（库中本阶段，花有黄心）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:268045-1",
+   "https://plants.ces.ncsu.edu/plants/evolvulus-glomeratus/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P1600",
+  "name_zh": "菟丝子（中国菟丝子）",
+  "name_sci": "Cuscuta chinensis",
+  "family": "旋花科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲",
+   "北美洲"
+  ],
+  "distribution": "西部和东北部热带非洲，马达加斯加，亚洲至澳大利亚北部和东部，美国西南至墨西哥",
+  "life_form": "一年生寄生草本",
+  "key_features": "无叶，无根（寄生后）；茎细丝状，黄色，缠绕寄主吸取养分；花小，白色，簇生成球状",
+  "leaf": "无叶",
+  "flower": "簇生，花小，白色，钟状",
+  "fruit": "蒴果球形，几全为宿存花冠包围",
+  "confusables": "日本菟丝子（库中P804，茎较粗、带紫斑）；原野菟丝子（库中本阶段，花冠裂片尖）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:267360-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1601",
+  "name_zh": "原野菟丝子（田野菟丝子）",
+  "name_sci": "Cuscuta campestris",
+  "family": "旋花科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "加拿大至危地马拉，加勒比，南美洲西部",
+  "life_form": "一年生寄生草本",
+  "key_features": "茎细丝状，黄色或橙色，缠绕寄主；花小，白色，簇生",
+  "leaf": "无叶",
+  "flower": "聚伞花序簇生，花小，白色",
+  "fruit": "蒴果扁球形",
+  "confusables": "菟丝子（库中本阶段，蒴果几全被花冠包住）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:72786-2"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1602",
+  "name_zh": "百里香菟丝子（欧洲菟丝子）",
+  "name_sci": "Cuscuta epithymum",
+  "family": "旋花科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚，欧洲（含北非）至新疆",
+  "life_form": "一年生寄生草本",
+  "key_features": "茎极细，红色或紫红色，常寄生于帚石南、荆豆和三叶草上；花小，粉白色，密集成小球",
+  "leaf": "无叶",
+  "flower": "簇生成头状，花小，粉白色",
+  "fruit": "蒴果近球形",
+  "confusables": "菟丝子（库中本阶段，茎黄色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P40",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:267419-1"
+  ],
+  "notes": "寄主信息据 Kew 物种简介。"
  }
 ]
