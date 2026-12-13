@@ -42084,5 +42084,1011 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:156276-1"
   ],
   "notes": ""
+ },
+ {
+  "id": "P1683",
+  "name_zh": "薜荔（凉粉果）",
+  "name_sci": "Ficus pumila",
+  "family": "桑科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至东亚温带及中南半岛",
+  "life_form": "常绿攀援或匍匐灌木",
+  "key_features": "幼枝以不定根攀附墙壁或树干；营养枝叶小而薄，结果枝叶大而革质；隐头果（榕果）单生叶腋，梨形或倒卵形；全株有白色乳汁",
+  "leaf": "单叶互生，营养枝叶卵状心形，结果枝叶卵状椭圆形，革质",
+  "flower": "花生于中空的花序托（榕果）内，外面不可见",
+  "fruit": "榕果梨形，成熟时黄绿色至带紫色",
+  "confusables": "地果（库中本阶段，匍匐地面，榕果生于地下茎上）",
+  "caution": "乳汁可能刺激皮肤",
+  "danger": "注意",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:853513-1",
+   "https://plants.ces.ncsu.edu/plants/ficus/"
+  ],
+  "notes": "毒性评级借自榕属（NC State 评为低毒：乳汁可引起轻度皮肤刺激，日晒下尤甚），非本种专门记录。"
+ },
+ {
+  "id": "P1684",
+  "name_zh": "西克莫无花果（埃及榕）",
+  "name_sci": "Ficus sycomorus",
+  "family": "桑科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "非洲至阿拉伯半岛",
+  "life_form": "落叶或半常绿乔木",
+  "key_features": "树冠宽展；叶宽卵形至近圆形，粗糙；榕果成簇生于主干和粗枝上的无叶短枝；有白色乳汁",
+  "leaf": "单叶互生，宽卵形至近圆形，表面粗糙",
+  "flower": "花生于榕果内",
+  "fruit": "榕果近球形，成熟时黄色至带红色，成簇着生于老枝干",
+  "confusables": "无花果（库中P217，叶掌状深裂）",
+  "caution": "乳汁可能刺激皮肤",
+  "danger": "注意",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:853797-1",
+   "https://plants.ces.ncsu.edu/plants/ficus/"
+  ],
+  "notes": "毒性评级借自榕属（NC State 评为低毒：乳汁可引起轻度皮肤刺激，日晒下尤甚），非本种专门记录。POWO 把黎巴嫩-叙利亚和巴勒斯坦列为引种地。"
+ },
+ {
+  "id": "P1685",
+  "name_zh": "对叶榕（牛奶子）",
+  "name_sci": "Ficus hispida",
+  "family": "桑科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中国南部至热带亚洲及澳大利亚北部",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "全株被糙毛；叶通常对生，厚纸质，两面粗糙；榕果生于老茎或无叶的下垂枝上，也有腋生；有白色乳汁",
+  "leaf": "单叶对生，卵状长椭圆形，两面被粗毛",
+  "flower": "花生于榕果内",
+  "fruit": "榕果陀螺形，成熟时黄色，被糙毛",
+  "confusables": "大果榕（库中本阶段，叶互生、宽大）",
+  "caution": "乳汁可能刺激皮肤",
+  "danger": "注意",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:852981-1",
+   "https://plants.ces.ncsu.edu/plants/ficus/"
+  ],
+  "notes": "毒性评级借自榕属（NC State 评为低毒：乳汁可引起轻度皮肤刺激，日晒下尤甚），非本种专门记录。"
+ },
+ {
+  "id": "P1686",
+  "name_zh": "大果榕（木瓜榕）",
+  "name_sci": "Ficus auriculata",
+  "family": "桑科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "巴基斯坦东北部至中国南部及马来半岛",
+  "life_form": "常绿小乔木",
+  "key_features": "树冠宽；叶互生，宽大，宽卵状心形；榕果大，扁球形，簇生于树干基部或老茎短枝上；有白色乳汁",
+  "leaf": "单叶互生，宽卵状心形，基部心形",
+  "flower": "花生于榕果内",
+  "fruit": "榕果大，扁球形至梨形，成熟时红褐色，簇生于老干",
+  "confusables": "对叶榕（库中本阶段，叶对生、被糙毛）",
+  "caution": "乳汁可能刺激皮肤",
+  "danger": "注意",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:852452-1",
+   "https://plants.ces.ncsu.edu/plants/ficus/"
+  ],
+  "notes": "毒性评级借自榕属（NC State 评为低毒：乳汁可引起轻度皮肤刺激，日晒下尤甚），非本种专门记录。"
+ },
+ {
+  "id": "P1687",
+  "name_zh": "黄葛树（绿黄葛树）",
+  "name_sci": "Ficus virens",
+  "family": "桑科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带及亚热带亚洲至加罗林群岛和澳大利亚东部",
+  "life_form": "落叶或半常绿大乔木",
+  "key_features": "有板根或气生根；叶薄革质，卵状披针形至椭圆形，先端短渐尖；新叶伸展时托叶脱落明显；榕果腋生，球形；有白色乳汁",
+  "leaf": "单叶互生，卵状披针形至椭圆状卵形",
+  "flower": "花生于榕果内",
+  "fruit": "榕果球形，成熟时黄色或紫红色",
+  "confusables": "高山榕（库中本阶段，叶厚革质、榕果较大）；菩提树（库中P022，叶尖细长尾状）",
+  "caution": "乳汁可能刺激皮肤",
+  "danger": "注意",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:853954-1",
+   "https://plants.ces.ncsu.edu/plants/ficus/"
+  ],
+  "notes": "毒性评级借自榕属（NC State 评为低毒：乳汁可引起轻度皮肤刺激，日晒下尤甚），非本种专门记录。"
+ },
+ {
+  "id": "P1688",
+  "name_zh": "高山榕（大青树）",
+  "name_sci": "Ficus altissima",
+  "family": "桑科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至热带亚洲",
+  "life_form": "常绿大乔木",
+  "key_features": "有气生根；叶厚革质，宽卵形至宽椭圆形，基生侧脉明显；顶芽被银白色毛；榕果成对腋生，椭圆状卵形；有白色乳汁",
+  "leaf": "单叶互生，厚革质，宽卵形",
+  "flower": "花生于榕果内",
+  "fruit": "榕果椭圆状卵形，成熟时红色或带黄色",
+  "confusables": "孟加拉榕（库中P546，叶背被毛）；黄葛树（库中本阶段，叶较薄）",
+  "caution": "乳汁可能刺激皮肤",
+  "danger": "注意",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:852369-1",
+   "https://plants.ces.ncsu.edu/plants/ficus/"
+  ],
+  "notes": "毒性评级借自榕属（NC State 评为低毒：乳汁可引起轻度皮肤刺激，日晒下尤甚），非本种专门记录。"
+ },
+ {
+  "id": "P1689",
+  "name_zh": "聚果榕（优昙婆罗）",
+  "name_sci": "Ficus racemosa",
+  "family": "桑科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "巴基斯坦至澳大利亚北部",
+  "life_form": "落叶或半常绿乔木",
+  "key_features": "榕果密集簇生于主干和老枝上生出的短枝；叶椭圆状倒卵形至椭圆形；有白色乳汁",
+  "leaf": "单叶互生，椭圆形至长椭圆形",
+  "flower": "花生于榕果内",
+  "fruit": "榕果梨形，成熟时橙红色，成簇着生于树干",
+  "confusables": "西克莫无花果（库中本阶段，叶近圆形、粗糙）",
+  "caution": "乳汁可能刺激皮肤",
+  "danger": "注意",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:853540-1",
+   "https://plants.ces.ncsu.edu/plants/ficus/"
+  ],
+  "notes": "毒性评级借自榕属（NC State 评为低毒：乳汁可引起轻度皮肤刺激，日晒下尤甚），非本种专门记录。"
+ },
+ {
+  "id": "P1690",
+  "name_zh": "地果（地瓜榕）",
+  "name_sci": "Ficus tikoua",
+  "family": "桑科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿萨姆至中国中部和南部及中南半岛",
+  "life_form": "匍匐木质藤本或亚灌木",
+  "key_features": "茎匍匐地面，节上生根；叶坚纸质，倒卵状椭圆形，边缘有疏齿；榕果生于匍匐茎上，常埋于土中；有白色乳汁",
+  "leaf": "单叶互生，倒卵状椭圆形，边缘具波状疏齿",
+  "flower": "花生于榕果内",
+  "fruit": "榕果球形，成熟时深红色，常半埋于土中",
+  "confusables": "薜荔（库中本阶段，攀援墙壁或树干）",
+  "caution": "乳汁可能刺激皮肤",
+  "danger": "注意",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:853834-1",
+   "https://plants.ces.ncsu.edu/plants/ficus/"
+  ],
+  "notes": "毒性评级借自榕属（NC State 评为低毒：乳汁可引起轻度皮肤刺激，日晒下尤甚），非本种专门记录。"
+ },
+ {
+  "id": "P1691",
+  "name_zh": "黑桑",
+  "name_sci": "Morus nigra",
+  "family": "桑科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "伊朗西部和西南部",
+  "life_form": "落叶乔木",
+  "key_features": "树冠宽；叶宽卵形，基部心形，表面粗糙，背面被毛，边缘有锯齿，有时分裂；聚花果短圆柱形，成熟时紫黑色；有白色乳汁",
+  "leaf": "单叶互生，宽卵形，基部心形，粗糙",
+  "flower": "雌雄花均为短穗状花序，绿色",
+  "fruit": "聚花果（桑葚）椭圆形，成熟时紫黑色",
+  "confusables": "桑树（库中P058，叶光滑）；红桑（库中本阶段，原产北美）",
+  "caution": "未成熟果实和乳汁可能有毒",
+  "danger": "注意",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:854688-1",
+   "https://plants.ces.ncsu.edu/plants/morus-rubra/",
+   "https://plants.ces.ncsu.edu/plants/morus-alba/"
+  ],
+  "notes": "毒性评级借自同属的红桑和白桑（NC State 均评为低毒；红桑页面称未成熟果实和乳汁有毒，成熟果实无害），非本种专门记录。POWO 把欧洲、北非、中亚多地列为引种地。"
+ },
+ {
+  "id": "P1692",
+  "name_zh": "红桑（美洲桑）",
+  "name_sci": "Morus rubra",
+  "family": "桑科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中部和东部",
+  "life_form": "落叶乔木",
+  "key_features": "叶宽卵形至近圆形，常有不规则裂片，表面粗糙，背面被软毛；雌雄异株；聚花果圆柱形，成熟时深紫色至黑色；有白色乳汁",
+  "leaf": "单叶互生，宽卵形，不裂或2–3裂",
+  "flower": "葇荑状穗状花序，绿色",
+  "fruit": "聚花果长圆柱形，成熟时深紫红色至黑色",
+  "confusables": "桑树（库中P058，叶光滑无毛）；黑桑（库中本阶段，原产伊朗）",
+  "caution": "未成熟果实和乳汁有毒",
+  "danger": "注意",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:854710-1",
+   "https://plants.ces.ncsu.edu/plants/morus-rubra/"
+  ],
+  "notes": "NC State 评为低毒：未成熟果实和各部位的白色乳汁有毒，成熟果实无害。"
+ },
+ {
+  "id": "P1693",
+  "name_zh": "橙桑（桑橙）",
+  "name_sci": "Maclura pomifera",
+  "family": "桑科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国俄克拉何马东南部至得克萨斯和阿肯色",
+  "life_form": "落叶乔木",
+  "key_features": "枝条有腋生硬刺，小枝呈之字形；树皮橙褐色，有深沟；叶卵形，有光泽；雌株结大型球形聚花果，表面凹凸，切开有乳汁",
+  "leaf": "单叶互生，卵形至长圆状披针形，全缘，有光泽",
+  "flower": "雌雄异株，花小，绿色，头状或穗状",
+  "fruit": "聚花果球形，表面有褶皱，黄绿色，有乳汁",
+  "confusables": "柘（库中本阶段，果较小、叶常3裂）",
+  "caution": "接触可致皮炎",
+  "danger": "注意",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:148738-2",
+   "https://plants.ces.ncsu.edu/plants/maclura-pomifera/"
+  ],
+  "notes": "NC State 页面标注其可致接触性皮炎，但未给出毒性评级，按警示规则标注意。POWO 把美国其他多州和欧洲东南部列为引种地。"
+ },
+ {
+  "id": "P1694",
+  "name_zh": "柘（柘树）",
+  "name_sci": "Maclura tricuspidata",
+  "family": "桑科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至越南，朝鲜半岛南部",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "枝有棘刺；叶卵形至倒卵形，全缘或3裂；雌雄异株；聚花果近球形，成熟时橘红色；有乳汁",
+  "leaf": "单叶互生，卵形，全缘或3浅裂",
+  "flower": "头状花序，单生或成对腋生",
+  "fruit": "聚花果近球形，成熟时橘红色，肉质",
+  "confusables": "橙桑（库中本阶段，果大、叶不裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:854453-1"
+  ],
+  "notes": "POWO 将 Cudrania triloba 列为其异名。"
+ },
+ {
+  "id": "P1695",
+  "name_zh": "尖蜜拉（小菠萝蜜）",
+  "name_sci": "Artocarpus integer",
+  "family": "桑科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "泰国半岛至马来西亚群岛",
+  "life_form": "常绿乔木",
+  "key_features": "幼枝和叶被褐色硬毛；叶厚革质，倒卵形至椭圆形；聚花果长圆柱形，生于树干和粗枝上；全株有白色乳汁",
+  "leaf": "单叶互生，倒卵形至椭圆形，革质",
+  "flower": "雌雄同株，花序生于老干",
+  "fruit": "聚花果圆柱形至长圆形，表面有六角形瘤突，成熟时黄褐色",
+  "confusables": "菠萝蜜（库中P175，果更大、幼枝无毛）；面包树（库中P553，叶羽状深裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:582622-1"
+  ],
+  "notes": "POWO 把阿萨姆、老挝和越南列为引种地。"
+ },
+ {
+  "id": "P1696",
+  "name_zh": "玛雅坚果（面包坚果树）",
+  "name_sci": "Brosimum alicastrum",
+  "family": "桑科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至中美洲和加勒比地区，南至秘鲁和巴西北部",
+  "life_form": "常绿乔木",
+  "key_features": "高大乔木，有白色乳汁；叶椭圆形，革质，有光泽；头状花序球形，腋生；果近球形，内含1粒大种子",
+  "leaf": "单叶互生，椭圆形至长圆形，全缘，有光泽",
+  "flower": "头状花序球形，雄花多数，雌花1朵",
+  "fruit": "果近球形，成熟时橙色至黄色，种子大",
+  "confusables": "无",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:850824-1"
+  ],
+  "notes": "POWO 把佛罗里达、特立尼达和多巴哥、向风群岛列为引种地。"
+ },
+ {
+  "id": "P1697",
+  "name_zh": "美洲橡胶树（巴拿马橡胶树）",
+  "name_sci": "Castilla elastica",
+  "family": "桑科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至中美洲，南至哥伦比亚和厄瓜多尔",
+  "life_form": "落叶乔木",
+  "key_features": "树干通直，割伤后流出大量白色乳汁；叶大，长椭圆形，基部心形，两面被毛；聚花果肉质，盘状",
+  "leaf": "单叶互生，长椭圆形，大，被毛，基部心形",
+  "flower": "雌雄同株，花序盘状",
+  "fruit": "聚花果扁平盘状，肉质，成熟时橙红色",
+  "confusables": "橡皮树（库中P334，叶光滑无毛、革质）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:850895-1"
+  ],
+  "notes": "POWO 把南亚、东南亚、太平洋多地和加勒比多地列为引种地。"
+ },
+ {
+  "id": "P1698",
+  "name_zh": "墨西哥琉桑（解毒琉桑）",
+  "name_sci": "Dorstenia contrajerva",
+  "family": "桑科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带美洲",
+  "life_form": "多年生草本",
+  "key_features": "有根状茎；叶基生，掌状深裂，有长柄；花序托扁平，方形或不规则多角形，花密生于其上表面",
+  "leaf": "叶基生，掌状3–7深裂，具长柄",
+  "flower": "花序托盘状，绿色，扁平",
+  "fruit": "瘦果嵌生于花序托内",
+  "confusables": "无",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:319180-2"
+  ],
+  "notes": "POWO 把佛罗里达、印度、爪哇、小笠原诸岛和越南列为引种地。"
+ },
+ {
+  "id": "P1699",
+  "name_zh": "欧荨麻（小荨麻）",
+  "name_sci": "Urtica urens",
+  "family": "荨麻科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至西伯利亚和喜马拉雅，非洲北部和东北部热带至阿拉伯半岛",
+  "life_form": "一年生草本",
+  "key_features": "植株较矮，全株有螫毛；叶小，椭圆形至卵形，边缘有粗锯齿；雌雄同株，花序短，腋生",
+  "leaf": "单叶对生，卵形至椭圆形，边缘有深锯齿",
+  "flower": "穗状花序短，腋生，绿色",
+  "fruit": "瘦果卵形",
+  "confusables": "异株荨麻（库中P230，多年生、植株较高）",
+  "caution": "刺毛触碰可致刺痛",
+  "danger": "注意",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:857987-1",
+   "https://plants.ces.ncsu.edu/plants/urtica-dioica/"
+  ],
+  "notes": "毒性评级借自同属的异株荨麻（NC State 评为低毒：茎叶刺毛可引起持续数分钟的强烈灼痛和瘙痒），非本种专门记录。"
+ },
+ {
+  "id": "P1700",
+  "name_zh": "麻叶荨麻（焮麻）",
+  "name_sci": "Urtica cannabina",
+  "family": "荨麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中亚至西伯利亚和中国",
+  "life_form": "多年生草本",
+  "key_features": "有横走根状茎；全株有螫毛；叶掌状3全裂，裂片再羽状深裂；花序圆锥状，腋生",
+  "leaf": "单叶对生，掌状3全裂，裂片羽状深裂",
+  "flower": "圆锥花序，绿色",
+  "fruit": "瘦果狭卵形",
+  "confusables": "异株荨麻（库中P230，叶不分裂）",
+  "caution": "刺毛触碰可致刺痛",
+  "danger": "注意",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:857465-1",
+   "https://plants.ces.ncsu.edu/plants/urtica-dioica/"
+  ],
+  "notes": "毒性评级借自同属的异株荨麻（NC State 评为低毒：茎叶刺毛可引起持续数分钟的强烈灼痛和瘙痒），非本种专门记录。POWO 把俄罗斯欧洲部分、德国和乌克兰等地列为引种地。"
+ },
+ {
+  "id": "P1701",
+  "name_zh": "苎麻",
+  "name_sci": "Boehmeria nivea",
+  "family": "荨麻科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "印度次大陆至东亚温带和中南半岛（POWO 原产地列表还含库克群岛）",
+  "life_form": "多年生亚灌木或灌木",
+  "key_features": "茎丛生，无螫毛；叶宽卵形，边缘有粗齿，背面密被白色绵毛；圆锥花序腋生",
+  "leaf": "单叶互生，宽卵形，背面银白色",
+  "flower": "圆锥花序，花小，淡绿色",
+  "fruit": "瘦果小，包于宿存花被内",
+  "confusables": "异株荨麻（库中P230，有螫毛、叶背不白）；水麻（库中本阶段，叶背白色、叶狭长）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:55676-3"
+  ],
+  "notes": "POWO 把美洲、非洲和太平洋多地列为引种地。"
+ },
+ {
+  "id": "P1702",
+  "name_zh": "水麻",
+  "name_sci": "Debregeasia orientalis",
+  "family": "荨麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国中部和南部及缅甸西北部，东亚温带",
+  "life_form": "落叶灌木",
+  "key_features": "小枝纤细，被毛；叶狭长圆形至披针形，边缘有细齿，背面被白色毡毛；花序生于叶腋，球形；果序球形，成熟时橙黄色",
+  "leaf": "单叶互生，狭披针形，背面灰白色",
+  "flower": "团伞花序球形，生于老枝叶腋",
+  "fruit": "瘦果聚成球形果序，橙黄色，肉质",
+  "confusables": "苎麻（库中本阶段，叶宽卵形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:959906-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1703",
+  "name_zh": "友谊冷水花（皱叶冷水花）",
+  "name_sci": "Pilea involucrata",
+  "family": "荨麻科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "中美洲至秘鲁和向风群岛",
+  "life_form": "多年生草本",
+  "key_features": "植株低矮，匍匐或斜升；叶对生，宽卵形，表面有明显皱纹，常带古铜色或紫褐色；花序聚伞状",
+  "leaf": "单叶对生，宽卵形，表面皱，脉间凸起",
+  "flower": "聚伞花序，花小，淡粉红色",
+  "fruit": "瘦果小",
+  "confusables": "镜面草（库中P340，叶盾状着生、圆形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77091436-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1704",
+  "name_zh": "小叶冷水花（礼花草）",
+  "name_sci": "Pilea microphylla",
+  "family": "荨麻科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至南美洲北部和秘鲁，美国东南部至加勒比地区",
+  "life_form": "一年生或二年生草本",
+  "key_features": "植株矮小，多分枝，肉质；叶极小，倒卵形，密生；花极小，成团生于叶腋，开放时雄蕊弹出花粉",
+  "leaf": "单叶对生，倒卵形至匙形，长仅数毫米",
+  "flower": "聚伞花序簇生叶腋，极小",
+  "fruit": "瘦果极小",
+  "confusables": "墙草（库中P786，叶较大、披针形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1162156-2",
+   "https://plants.ces.ncsu.edu/plants/pilea-microphylla/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称其名“炮弹花”源于花朵会将花粉弹射出去。"
+ },
+ {
+  "id": "P1705",
+  "name_zh": "加拿大艾麻（林荨麻）",
+  "name_sci": "Laportea canadensis",
+  "family": "荨麻科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至墨西哥",
+  "life_form": "多年生草本",
+  "key_features": "茎直立，有螫毛和普通毛；叶互生，宽卵形，边缘有粗锯齿，有长柄；雌花序顶生，雄花序腋生",
+  "leaf": "单叶互生，宽卵形，边缘具粗锯齿",
+  "flower": "圆锥状聚伞花序，绿白色",
+  "fruit": "瘦果扁，深色有光泽",
+  "confusables": "异株荨麻（库中P230，叶对生）",
+  "caution": "刺毛触碰可致剧痛性皮炎",
+  "danger": "有毒",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30335783-2",
+   "https://plants.ces.ncsu.edu/plants/laportea-canadensis/"
+  ],
+  "notes": "NC State 评为中毒：地上部分的螫毛可引起疼痛性接触性皮炎，灼痛通常约一小时后消退。旧名 Urtica canadensis。"
+ },
+ {
+  "id": "P1706",
+  "name_zh": "大蝎子草（喜马拉雅荨麻）",
+  "name_sci": "Girardinia diversifolia",
+  "family": "荨麻科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "热带和亚热带旧世界：非洲、马达加斯加、也门、南亚至东亚",
+  "life_form": "多年生高大草本",
+  "key_features": "高可达2米；全株密生螫毛；叶宽大，常掌状3–7深裂，边缘有锯齿；雌花序穗状，簇生",
+  "leaf": "单叶互生，宽卵形，常掌状3–7裂，边缘有粗齿",
+  "flower": "雌雄同株，穗状或圆锥状花序，绿色",
+  "fruit": "瘦果宽卵形，扁",
+  "confusables": "异株荨麻（库中P230，叶不分裂、植株较矮）",
+  "caution": "刺毛触碰可致皮肤刺激",
+  "danger": "注意",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:908775-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7180999/"
+  ],
+  "notes": "PMC 文献称其英文名“喜马拉雅荨麻”源于刺毛触碰皮肤会引起刺激，未给出毒性评级，按警示规则标注意。"
+ },
+ {
+  "id": "P1707",
+  "name_zh": "婴儿泪（金钱麻）",
+  "name_sci": "Soleirolia soleirolii",
+  "family": "荨麻科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "地中海中西部：巴利阿里群岛、科西嘉、撒丁岛、意大利",
+  "life_form": "多年生匍匐草本",
+  "key_features": "植株纤细，匍匐成垫状；叶极小，近圆形，互生；花极小，单生叶腋",
+  "leaf": "单叶互生，近圆形，长仅数毫米，全缘",
+  "flower": "花单生叶腋，极小，淡绿色",
+  "fruit": "瘦果极小",
+  "confusables": "小叶冷水花（库中本阶段，叶对生、倒卵形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:856545-1"
+  ],
+  "notes": "旧名 Helxine soleirolii。POWO 把西欧多国、马卡罗尼西亚、美洲和塔斯马尼亚等地列为引种地。"
+ },
+ {
+  "id": "P1708",
+  "name_zh": "雾水葛",
+  "name_sci": "Pouzolzia zeylanica",
+  "family": "荨麻科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带亚洲至澳大利亚北部",
+  "life_form": "多年生草本",
+  "key_features": "茎直立或平卧，被毛；叶多对生，卵形，全缘；团伞花序腋生",
+  "leaf": "单叶对生（上部有时互生），卵形至宽卵形，全缘",
+  "flower": "团伞花序腋生，花小",
+  "fruit": "瘦果卵球形，有光泽",
+  "confusables": "墙草（库中P786，叶互生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:856264-1"
+  ],
+  "notes": "POWO 把萨尔瓦多、佛罗里达和海湾国家列为引种地。"
+ },
+ {
+  "id": "P1709",
+  "name_zh": "新西兰树荨麻",
+  "name_sci": "Urtica ferox",
+  "family": "荨麻科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰",
+  "life_form": "常绿灌木",
+  "key_features": "高可达数米；茎、叶柄和叶两面有长而硬的螫毛；叶狭三角状披针形，边缘有深而尖的锯齿",
+  "leaf": "单叶对生，狭三角状卵形，边缘有粗尖齿",
+  "flower": "雌雄异株，花序腋生",
+  "fruit": "瘦果小",
+  "confusables": "异株荨麻（库中P230，草本、螫毛较短）",
+  "caution": "刺毛触碰可致剧痛，严重时有全身症状",
+  "danger": "注意",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:857569-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9352542/",
+   "https://plants.ces.ncsu.edu/plants/urtica-dioica/"
+  ],
+  "notes": "PMC 文献称其螫刺属于同类植物中最疼痛之列，可引起全身症状，甚至危及生命；但未给出毒性评级，按警示规则标注意。"
+ },
+ {
+  "id": "P1710",
+  "name_zh": "巨型火麻树（大刺树）",
+  "name_sci": "Dendrocnide excelsa",
+  "family": "荨麻科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部：新南威尔士、昆士兰",
+  "life_form": "常绿乔木",
+  "key_features": "可高达数十米；叶大，心形，有长柄，边缘有齿，叶和嫩枝被螫毛",
+  "leaf": "单叶互生，宽卵状心形，大，边缘有锯齿",
+  "flower": "圆锥状花序，腋生",
+  "fruit": "瘦果小，着生于肉质花梗上",
+  "confusables": "金皮树（库中P318，灌木或小乔木、叶较小）",
+  "caution": "切勿触碰，刺毛可致长期剧痛",
+  "danger": "注意",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:851442-1",
+   "https://www.poisonsinfo.health.qld.gov.au/plants-and-mushrooms/stinging-tree-dendrocnide",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10147923/"
+  ],
+  "notes": "昆士兰卫生部毒物信息中心页面称接触叶或枝条会令中空的刺毛扎入皮肤，引起剧烈刺痛，可持续数天甚至数月。PMC 文献从本种分离出致痛肽毒素 ExTxA。两者均未给出可对应的毒性评级，按警示规则标注意。旧名 Laportea gigas。"
+ },
+ {
+  "id": "P1711",
+  "name_zh": "钝叶号角树",
+  "name_sci": "Cecropia obtusifolia",
+  "family": "荨麻科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至厄瓜多尔",
+  "life_form": "常绿乔木",
+  "key_features": "茎中空有节，分枝少；叶大，盾状着生，掌状深裂成9–16个钝头裂片，背面灰白；花序指状簇生",
+  "leaf": "单叶互生，盾状，掌状深裂，裂片先端钝圆",
+  "flower": "雌雄异株，穗状花序数枚簇生",
+  "fruit": "聚花果长圆柱形",
+  "confusables": "盾叶号角树（库中P529，裂片较少）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:850947-1"
+  ],
+  "notes": "POWO 把夏威夷列为引种地。"
+ },
+ {
+  "id": "P1712",
+  "name_zh": "大麻（火麻）",
+  "name_sci": "Cannabis sativa",
+  "family": "大麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中亚至新疆和巴基斯坦",
+  "life_form": "一年生草本",
+  "key_features": "茎直立，有纵沟，被毛；叶掌状复叶，小叶3–9枚，披针形，边缘有锯齿；雌雄异株，雄花序圆锥状，雌花序簇生",
+  "leaf": "掌状复叶，小叶3–9，披针形，有粗齿",
+  "flower": "雄花圆锥花序，黄绿色；雌花丛生叶腋",
+  "fruit": "瘦果扁卵形，包于宿存苞片内",
+  "confusables": "葎草（库中P111，藤本、茎有倒刺）",
+  "caution": "误食可致中毒",
+  "danger": "注意",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:306087-2",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8366259/"
+  ],
+  "notes": "PMC 兽医文献称犬多因误食植物材料或大麻食品中毒，多数不致命但可出现严重临床症状；未给出毒性评级，按警示规则标注意。POWO 把世界各地广泛列为引种地。"
+ },
+ {
+  "id": "P1713",
+  "name_zh": "啤酒花（忽布）",
+  "name_sci": "Humulus lupulus",
+  "family": "大麻科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至西伯利亚和伊朗北部，摩洛哥",
+  "life_form": "多年生缠绕草本",
+  "key_features": "茎右旋缠绕，有倒钩刺；叶卵形，常3–5裂，边缘有粗齿；雌花序球果状，由膜质苞片覆瓦状排列",
+  "leaf": "单叶对生，卵形，3–5裂或不裂，表面粗糙",
+  "flower": "雄花圆锥花序；雌花序球果状，淡绿色",
+  "fruit": "果穗球果状，苞片内含瘦果和黄色腺体",
+  "confusables": "葎草（库中P111，叶5–7深裂、果穗不呈球果状）",
+  "caution": "可致皮肤刺激；对犬有毒",
+  "danger": "注意",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:303502-2",
+   "https://plants.ces.ncsu.edu/plants/humulus-lupulus/"
+  ],
+  "notes": "NC State 评为低毒：接触可致轻微皮肤刺激；犬误食可出现喘息、体温升高、癫痫发作甚至死亡。"
+ },
+ {
+  "id": "P1714",
+  "name_zh": "美洲朴（北美朴）",
+  "name_sci": "Celtis occidentalis",
+  "family": "大麻科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中西部和东部",
+  "life_form": "落叶乔木",
+  "key_features": "树皮灰褐色，有木栓质瘤状突起和深沟；叶卵形，基部偏斜，三出脉，边缘中上部有锯齿；核果单生叶腋",
+  "leaf": "单叶互生，卵形，基部不对称，三出脉",
+  "flower": "花小，绿色，与新叶同出",
+  "fruit": "核果近球形，成熟时红色至紫色",
+  "confusables": "糖朴（库中本阶段，叶全缘或近全缘）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:301424-2",
+   "https://plants.ces.ncsu.edu/plants/celtis-occidentalis/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P1715",
+  "name_zh": "南欧朴（地中海朴）",
+  "name_sci": "Celtis australis",
+  "family": "大麻科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "地中海地区至伊朗北部",
+  "life_form": "落叶乔木",
+  "key_features": "树皮灰色光滑；叶披针状卵形，先端长渐尖，基部偏斜，边缘有尖锯齿，表面粗糙；核果单生，有长柄",
+  "leaf": "单叶互生，披针状卵形，先端长尾尖，基部偏斜",
+  "flower": "花小，绿色，与新叶同出",
+  "fruit": "核果近球形，成熟时紫黑色",
+  "confusables": "美洲朴（库中本阶段，原产北美、叶较宽）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:850999-1"
+  ],
+  "notes": "POWO 把阿根廷、中欧数国、加那利群岛、马德拉、新南威尔士和乌兹别克斯坦列为引种地。"
+ },
+ {
+  "id": "P1716",
+  "name_zh": "糖朴（光叶朴）",
+  "name_sci": "Celtis laevigata",
+  "family": "大麻科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东南部至墨西哥，百慕大",
+  "life_form": "落叶乔木",
+  "key_features": "树皮灰色，较平滑，有木栓质瘤突；叶披针状卵形，基部偏斜，全缘或仅有少数锯齿；核果单生，成熟时橙红色至紫色",
+  "leaf": "单叶互生，长卵状披针形，全缘或近全缘",
+  "flower": "花小，绿色",
+  "fruit": "核果近球形，成熟时橙红色至深紫色",
+  "confusables": "美洲朴（库中本阶段，叶缘中上部有锯齿）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:836997-1",
+   "https://plants.ces.ncsu.edu/plants/celtis-laevigata/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P1717",
+  "name_zh": "珊瑚朴",
+  "name_sci": "Celtis julianae",
+  "family": "大麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部",
+  "life_form": "落叶乔木",
+  "key_features": "小枝、叶背和叶柄密被黄褐色绒毛；叶宽卵形至卵状椭圆形，中上部边缘有钝齿；核果单生叶腋，较大，成熟时橙红色",
+  "leaf": "单叶互生，宽卵形，背面密被短柔毛",
+  "flower": "花小，与新叶同出",
+  "fruit": "核果卵球形，成熟时金黄色至橙红色",
+  "confusables": "黑弹树（库中本阶段，叶无毛、果蓝黑色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:836989-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1718",
+  "name_zh": "黑弹树（小叶朴）",
+  "name_sci": "Celtis bungeana",
+  "family": "大麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至朝鲜半岛",
+  "life_form": "落叶乔木",
+  "key_features": "树皮灰色平滑；小枝和叶无毛；叶狭卵形至卵状椭圆形，中部以上有浅齿或近全缘；核果单生，果柄长，成熟时蓝黑色",
+  "leaf": "单叶互生，卵状椭圆形，无毛",
+  "flower": "花小，淡绿色",
+  "fruit": "核果近球形，成熟时蓝黑色，果柄细长",
+  "confusables": "珊瑚朴（库中本阶段，枝叶密被毛、果橙红色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:851012-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1719",
+  "name_zh": "四蕊朴",
+  "name_sci": "Celtis tetrandra",
+  "family": "大麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "巴基斯坦北部至中国南部和马来西亚西部",
+  "life_form": "落叶或半常绿乔木",
+  "key_features": "幼枝被柔毛；叶卵形至卵状椭圆形，基部偏斜，边缘中上部有锯齿；核果单生或成对，成熟时黄色至橙红色",
+  "leaf": "单叶互生，卵状椭圆形，基部稍偏斜",
+  "flower": "花小，雄蕊4",
+  "fruit": "核果近球形，成熟时黄色至橙红色",
+  "confusables": "珊瑚朴（库中本阶段，叶背密被黄褐色毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:851188-1"
+  ],
+  "notes": "POWO 将 Celtis sinensis var. tetrandra 列为其同模式异名。"
+ },
+ {
+  "id": "P1720",
+  "name_zh": "青檀",
+  "name_sci": "Pteroceltis tatarinowii",
+  "family": "大麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国",
+  "life_form": "落叶乔木",
+  "key_features": "树皮灰色，不规则长片状剥落；叶卵形，三出脉，边缘有锯齿；翅果近圆形，周围有宽翅",
+  "leaf": "单叶互生，卵形，基部三出脉",
+  "flower": "花单性，雌雄同株，花小",
+  "fruit": "翅果近圆形，中央为坚果，四周有宽薄翅",
+  "confusables": "黑弹树（库中本阶段，果为核果、无翅）；榆树（库中P038，翅果较小、果核居中）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:856413-1"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P1721",
+  "name_zh": "山黄麻",
+  "name_sci": "Trema orientale",
+  "family": "大麻科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "旧世界热带和亚热带至澳大利亚；含非洲、马达加斯加、亚洲及太平洋多个岛屿",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "小枝被灰褐色短柔毛；叶卵状披针形，基部心形略偏斜，边缘有细锯齿，背面被灰白色毛；聚伞花序腋生",
+  "leaf": "单叶互生，卵状披针形，基部心形，背面密被柔毛",
+  "flower": "聚伞花序腋生，花小，淡绿色",
+  "fruit": "核果小，卵球形，成熟时黑色",
+  "confusables": "构树（库中P057，叶常分裂、有乳汁）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:856758-1"
+  ],
+  "notes": "POWO 将 Celtis orientalis 列为其异名。"
+ },
+ {
+  "id": "P1722",
+  "name_zh": "糙叶树",
+  "name_sci": "Aphananthe aspera",
+  "family": "大麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至越南及东亚温带",
+  "life_form": "落叶乔木",
+  "key_features": "树皮带褐色，平滑或纵裂；叶卵形至卵状椭圆形，表面粗糙，被糙伏毛，侧脉直伸至齿尖；核果近球形，成熟时紫黑色",
+  "leaf": "单叶互生，卵形，两面粗糙，侧脉羽状平行直达齿尖",
+  "flower": "雄花成聚伞花序，雌花单生叶腋",
+  "fruit": "核果近球形，被细伏毛，成熟时紫黑色",
+  "confusables": "朴树类（库中本阶段，叶三出脉）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P43",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:850347-1"
+  ],
+  "notes": ""
  }
 ]
