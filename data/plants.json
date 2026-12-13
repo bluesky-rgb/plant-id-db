@@ -48096,5 +48096,982 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:808903-1"
   ],
   "notes": "未见本种的毒性评级来源。NC State 称其温度低于5°C时不宜露地栽培。"
+ },
+ {
+  "id": "P1923",
+  "name_zh": "灰胡桃（白胡桃）",
+  "name_sci": "Juglans cinerea",
+  "family": "胡桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中北部和东部",
+  "life_form": "落叶乔木",
+  "key_features": "奇数羽状复叶，小叶11–17，被腺毛；树皮灰色，有浅纵裂；果长卵形，外果皮有黏腺毛，核有尖棱",
+  "leaf": "奇数羽状复叶，小叶长圆状披针形，边缘有细齿，背面被毛",
+  "flower": "雌雄同株，雄花为下垂柔荑花序",
+  "fruit": "核果状坚果，长卵形，外被黏毛",
+  "confusables": "黑胡桃（库中P241，果圆球形）；苦味山核桃（库中本阶段，芽硫黄色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:442334-1",
+   "https://plants.ces.ncsu.edu/plants/juglans-cinerea/"
+  ],
+  "notes": "未见人体毒性评级来源。NC State 称其根会释放胡桃醌，对其他植物有毒（化感作用），并称本种因溃疡病在部分地区濒危。"
+ },
+ {
+  "id": "P1924",
+  "name_zh": "加州黑胡桃（南加州黑胡桃）",
+  "name_sci": "Juglans californica",
+  "family": "胡桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚西南部",
+  "life_form": "落叶小乔木或灌木",
+  "key_features": "常多干丛生；奇数羽状复叶，小叶11–19，较小；果球形，较小，外果皮绿色",
+  "leaf": "奇数羽状复叶，小叶披针形，边缘有细齿",
+  "flower": "雄花为下垂柔荑花序",
+  "fruit": "核果状坚果，球形，核有浅沟",
+  "confusables": "北加州黑胡桃（库中本阶段，单干大乔木）；黑胡桃（库中P241，果较大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30014392-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1925",
+  "name_zh": "北加州黑胡桃（欣兹胡桃）",
+  "name_sci": "Juglans hindsii",
+  "family": "胡桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚中北部",
+  "life_form": "落叶乔木",
+  "key_features": "通常单干；奇数羽状复叶，小叶15–19，披针形；果球形，核较光滑",
+  "leaf": "奇数羽状复叶，小叶披针形，边缘有细齿",
+  "flower": "雄花为下垂柔荑花序",
+  "fruit": "核果状坚果，球形",
+  "confusables": "加州黑胡桃（库中本阶段，常多干丛生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:131754-2"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 把俄勒冈和高加索列为引种地。"
+ },
+ {
+  "id": "P1926",
+  "name_zh": "亚利桑那胡桃",
+  "name_sci": "Juglans major",
+  "family": "胡桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚利桑那至俄克拉何马南部和墨西哥北部",
+  "life_form": "落叶乔木",
+  "key_features": "奇数羽状复叶，小叶9–15，披针形；生于溪谷；果球形，核有深沟",
+  "leaf": "奇数羽状复叶，小叶卵状披针形，边缘有锯齿",
+  "flower": "雄花为柔荑花序",
+  "fruit": "核果状坚果，球形",
+  "confusables": "黑胡桃（库中P241，小叶较多）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:131762-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1927",
+  "name_zh": "光皮山核桃（猪山核桃）",
+  "name_sci": "Carya glabra",
+  "family": "胡桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中部和东部",
+  "life_form": "落叶乔木",
+  "key_features": "树皮灰色，具交织的浅纵脊；奇数羽状复叶，小叶多为5，无毛；果梨形，外果皮薄，不完全开裂",
+  "leaf": "奇数羽状复叶，小叶5（–7），长椭圆状披针形，无毛",
+  "flower": "雄花为三出下垂柔荑花序",
+  "fruit": "坚果梨形至近球形，外果皮薄",
+  "confusables": "毛山核桃（库中本阶段，小叶背面密被毛）；粗皮山核桃（库中P611，树皮片状剥落）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30055752-2",
+   "https://plants.ces.ncsu.edu/plants/carya-glabra/"
+  ],
+  "notes": "NC State 页面标注对猫、狗、马无毒，未给人体毒性评级。"
+ },
+ {
+  "id": "P1928",
+  "name_zh": "毛山核桃（嘲鸫山核桃）",
+  "name_sci": "Carya tomentosa",
+  "family": "胡桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "安大略南部至美国中部和东部",
+  "life_form": "落叶乔木",
+  "key_features": "枝、叶背和叶柄密被毛；小叶7–9；果球形，外果皮厚，四瓣裂",
+  "leaf": "奇数羽状复叶，小叶7–9，背面密被毛",
+  "flower": "雄花为三出柔荑花序",
+  "fruit": "坚果球形至椭圆形，外果皮厚",
+  "confusables": "光皮山核桃（库中本阶段，叶无毛、小叶5）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:47847-2",
+   "https://plants.ces.ncsu.edu/plants/carya-tomentosa/"
+  ],
+  "notes": "NC State 页面标注对猫、狗、马无毒，未给人体毒性评级。"
+ },
+ {
+  "id": "P1929",
+  "name_zh": "苦味山核桃（苦胡桃）",
+  "name_sci": "Carya cordiformis",
+  "family": "胡桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中部和东部",
+  "life_form": "落叶乔木",
+  "key_features": "冬芽硫黄色，裸露；小叶7–11，狭长；果近球形，外果皮薄，有4条棱翅，种仁苦",
+  "leaf": "奇数羽状复叶，小叶7–11，披针形",
+  "flower": "雄花为三出柔荑花序",
+  "fruit": "坚果近球形，外果皮具4棱，种仁味苦",
+  "confusables": "灰胡桃（库中本阶段，果有黏毛）；美国山核桃（库中P242，小叶更多）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30187393-2",
+   "https://plants.ces.ncsu.edu/plants/carya-cordiformis/"
+  ],
+  "notes": "NC State 页面标注对猫、狗、马无毒，未给人体毒性评级。NC State 称其常与灰胡桃混淆。"
+ },
+ {
+  "id": "P1930",
+  "name_zh": "大果山核桃（壳皮山核桃）",
+  "name_sci": "Carya laciniosa",
+  "family": "胡桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中部和东部",
+  "life_form": "落叶乔木",
+  "key_features": "树皮呈长条片状剥落；小叶多为7；果大，长椭圆形，外果皮厚",
+  "leaf": "奇数羽状复叶，小叶7（5–9），背面被毛",
+  "flower": "雄花为三出柔荑花序",
+  "fruit": "坚果大，椭圆形，外果皮厚，四瓣裂",
+  "confusables": "粗皮山核桃（库中P611，小叶多为5、果较小）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:442172-1",
+   "https://plants.ces.ncsu.edu/plants/carya-laciniosa/"
+  ],
+  "notes": "NC State 页面标注对猫、狗、马无毒，未给人体毒性评级。NC State 称本种在北卡州罕见，多生于低湿林地和河漫滩。"
+ },
+ {
+  "id": "P1931",
+  "name_zh": "山核桃（小核桃）",
+  "name_sci": "Carya cathayensis",
+  "family": "胡桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（贵州南部至浙江）",
+  "life_form": "落叶乔木",
+  "key_features": "幼枝、芽和叶背被橙黄色腺鳞；奇数羽状复叶，小叶5–7；果倒卵形，具4纵棱",
+  "leaf": "奇数羽状复叶，小叶披针形，背面有腺鳞",
+  "flower": "雄花为三出柔荑花序",
+  "fruit": "坚果倒卵形，外果皮具4棱",
+  "confusables": "美国山核桃（库中P242，小叶更多、果长）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:442154-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1932",
+  "name_zh": "高加索枫杨（翼果胡桃）",
+  "name_sci": "Pterocarya fraxinifolia",
+  "family": "胡桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其至伊朗西北部和北部，高加索",
+  "life_form": "落叶乔木",
+  "key_features": "常从根部萌蘖成丛；奇数羽状复叶，小叶多数；果序长而下垂，小坚果两侧有翅",
+  "leaf": "奇数羽状复叶，小叶11–27，长圆形，边缘有锯齿",
+  "flower": "雌花序下垂，长穗状",
+  "fruit": "果序长串下垂，小坚果具2翅",
+  "confusables": "枫杨（库中P917，叶轴有翅）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:442471-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 引 IUCN 评级为易危（VU）。"
+ },
+ {
+  "id": "P1933",
+  "name_zh": "化香树",
+  "name_sci": "Platycarya strobilacea",
+  "family": "胡桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至越南，朝鲜半岛，日本中部和南部",
+  "life_form": "落叶小乔木",
+  "key_features": "奇数羽状复叶；花序直立，雌花序成球果状；果序卵状椭圆形，苞片宿存，干后褐色似松球",
+  "leaf": "奇数羽状复叶，小叶7–23，卵状披针形，边缘有重锯齿",
+  "flower": "两性花序直立，雄花序在上，雌花序在下",
+  "fruit": "果序球果状，小坚果扁，具窄翅",
+  "confusables": "枫杨（库中P917，果序下垂、果有大翅）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:442460-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1934",
+  "name_zh": "青钱柳（摇钱树）",
+  "name_sci": "Cyclocarya paliurus",
+  "family": "胡桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至海南，台湾",
+  "life_form": "落叶乔木",
+  "key_features": "奇数羽状复叶；果序下垂，坚果周围有圆盘状翅",
+  "leaf": "奇数羽状复叶，小叶7–9，长椭圆形，边缘有锯齿",
+  "flower": "雌花序下垂",
+  "fruit": "坚果扁球形，周围有圆形膜质翅",
+  "confusables": "枫杨（库中P917，果具2翅）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:442206-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1935",
+  "name_zh": "甜桦（黑桦）",
+  "name_sci": "Betula lenta",
+  "family": "桦木科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国东部",
+  "life_form": "落叶乔木",
+  "key_features": "树皮深色，光滑不剥落，有横向皮孔；叶卵形，边缘有细重锯齿",
+  "leaf": "叶互生，卵形至长圆形，基部心形，边缘有细锯齿",
+  "flower": "雄柔荑花序下垂，雌花序直立",
+  "fruit": "果穗直立，长圆柱形",
+  "confusables": "黄桦（库中本阶段，树皮黄铜色剥落）；纸皮桦（库中P608，树皮白色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295125-1"
+  ],
+  "notes": "未见本种的毒性评级来源。NC State 称从本种提取的冬青油与白珠树提取的相同。"
+ },
+ {
+  "id": "P1936",
+  "name_zh": "黄桦（金桦）",
+  "name_sci": "Betula alleghaniensis",
+  "family": "桦木科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中北部和东部",
+  "life_form": "落叶乔木",
+  "key_features": "树皮黄铜色至银灰色，薄片状横向剥落；叶卵形，边缘有重锯齿",
+  "leaf": "叶互生，卵形至长圆形，边缘有重锯齿",
+  "flower": "雄柔荑花序下垂",
+  "fruit": "果穗直立，卵状",
+  "confusables": "甜桦（库中本阶段，树皮深色不剥落）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:32106-2"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 列 Betula lutea 为异名。"
+ },
+ {
+  "id": "P1937",
+  "name_zh": "河桦（红桦）",
+  "name_sci": "Betula nigra",
+  "family": "桦木科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "落叶乔木",
+  "key_features": "常多干；树皮红褐色至肉桂色，薄片状卷曲剥落；叶菱状卵形，边缘有重锯齿",
+  "leaf": "叶互生，菱状卵形，边缘有重锯齿，背面有毛",
+  "flower": "雄柔荑花序下垂",
+  "fruit": "果穗短圆柱形，春末成熟",
+  "confusables": "垂枝桦（库中P195，树皮白色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295155-1"
+  ],
+  "notes": "未见本种的毒性评级来源。NC State 称其为唯一适应美国南部低海拔地区的本地桦树。"
+ },
+ {
+  "id": "P1938",
+  "name_zh": "糙皮桦（喜马拉雅桦）",
+  "name_sci": "Betula utilis",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿富汗至中国北部和中部，缅甸北部",
+  "life_form": "落叶乔木",
+  "key_features": "树皮白色至红褐色，薄纸状层层剥落；叶卵形，侧脉明显；生于高山林线附近",
+  "leaf": "叶互生，卵形，边缘有重锯齿，侧脉8–14对",
+  "flower": "雄柔荑花序下垂",
+  "fruit": "果穗圆柱形",
+  "confusables": "纸皮桦（库中P608，北美产）；岳桦（库中本阶段，树皮灰白）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295229-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1939",
+  "name_zh": "岳桦（石桦）",
+  "name_sci": "Betula ermanii",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚至日本",
+  "life_form": "落叶乔木",
+  "key_features": "树皮灰白色至淡橙色，片状剥落；枝常弯曲；叶三角状卵形，侧脉明显",
+  "leaf": "叶互生，三角状卵形，边缘有不规则锯齿",
+  "flower": "雄柔荑花序下垂",
+  "fruit": "果穗直立，长圆形",
+  "confusables": "糙皮桦（库中本阶段，喜马拉雅产）；毛桦（库中P694，欧洲产）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295076-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1940",
+  "name_zh": "红桤木（俄勒冈桤木）",
+  "name_sci": "Alnus rubra",
+  "family": "桦木科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "阿拉斯加至加利福尼亚",
+  "life_form": "落叶乔木",
+  "key_features": "树皮灰白色，光滑；叶卵形，边缘反卷并有粗重锯齿；果序木质，似小松球",
+  "leaf": "叶互生，卵形至椭圆形，边缘向下反卷",
+  "flower": "雄柔荑花序下垂，雌花序直立",
+  "fruit": "木质小球果状果序",
+  "confusables": "白桤木（库中本阶段，叶缘不反卷）；欧洲桤木（库中P612，叶先端凹）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:294986-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 把英国和阿根廷南部列为引种地。"
+ },
+ {
+  "id": "P1941",
+  "name_zh": "辽东桤木（毛赤杨）",
+  "name_sci": "Alnus hirsuta",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚南部至日本",
+  "life_form": "落叶乔木",
+  "key_features": "嫩枝和叶背被毛；叶近圆形，边缘有浅裂和重锯齿；果序木质，球果状",
+  "leaf": "叶互生，近圆形至宽卵形，背面被毛",
+  "flower": "雄柔荑花序下垂",
+  "fruit": "木质小球果状果序",
+  "confusables": "欧洲桤木（库中P612，叶无毛、先端凹）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77176842-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1942",
+  "name_zh": "白桤木（菱叶桤木）",
+  "name_sci": "Alnus rhombifolia",
+  "family": "桦木科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国西部至墨西哥（下加利福尼亚北部）",
+  "life_form": "落叶乔木",
+  "key_features": "生于溪岸；树皮灰白色；叶菱状卵形，边缘平展，有细锯齿；果序木质",
+  "leaf": "叶互生，菱状卵形至椭圆形，边缘不反卷",
+  "flower": "雄柔荑花序下垂",
+  "fruit": "木质小球果状果序",
+  "confusables": "红桤木（库中本阶段，叶缘反卷）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:294983-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1943",
+  "name_zh": "榛叶桤木（光滑桤木）",
+  "name_sci": "Alnus serrulata",
+  "family": "桦木科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中部和东部",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "丛生成灌丛，生于溪岸和沼泽；叶倒卵形，边缘有细锯齿；春季开花，雌花后结球果状果序",
+  "leaf": "叶互生，倒卵形，边缘有细密锯齿",
+  "flower": "雌雄同株，春季开花",
+  "fruit": "木质小球果状果序，内有小坚果",
+  "confusables": "美洲铁木（库中本阶段，乔木、果序似啤酒花）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:294991-1",
+   "https://plants.ces.ncsu.edu/plants/alnus-serrulata/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称种加词指叶缘细齿。"
+ },
+ {
+  "id": "P1944",
+  "name_zh": "意大利桤木（心叶桤木）",
+  "name_sci": "Alnus cordata",
+  "family": "桦木科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "科西嘉东北部，意大利南部",
+  "life_form": "落叶乔木",
+  "key_features": "树冠圆锥形；叶心形，有光泽，边缘有细锯齿；果序较大，木质",
+  "leaf": "叶互生，宽卵形，基部心形，有光泽",
+  "flower": "雄柔荑花序下垂",
+  "fruit": "木质球果状果序，较大",
+  "confusables": "欧洲桤木（库中P612，叶先端凹、无光泽）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:294902-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 把阿尔巴尼亚列为误记。"
+ },
+ {
+  "id": "P1945",
+  "name_zh": "美洲榛",
+  "name_sci": "Corylus americana",
+  "family": "桦木科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大至美国中北部和东部",
+  "life_form": "落叶灌木",
+  "key_features": "根蘖丛生；叶宽卵形，边缘有重锯齿；坚果包于叶状总苞内，总苞边缘有齿",
+  "leaf": "叶互生，宽卵形，边缘有重锯齿，背面被毛",
+  "flower": "雄柔荑花序下垂，雌花小，柱头红色",
+  "fruit": "坚果，包于叶状总苞",
+  "confusables": "欧洲榛（库中P206，总苞较短）；喙榛（库中本阶段，总苞延长成喙）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295439-1",
+   "https://plants.ces.ncsu.edu/plants/corylus-americana/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称属名源自希腊语“头盔”，指坚果外壳形状。"
+ },
+ {
+  "id": "P1946",
+  "name_zh": "土耳其榛（乔木榛）",
+  "name_sci": "Corylus colurna",
+  "family": "桦木科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "东南欧至伊朗北部",
+  "life_form": "落叶乔木",
+  "key_features": "单干乔木，树皮灰褐色，木栓质；叶宽卵形；坚果簇生，总苞深裂，裂片反卷",
+  "leaf": "叶互生，宽卵形至近圆形，边缘有重锯齿",
+  "flower": "雄柔荑花序下垂",
+  "fruit": "坚果数个簇生，总苞深裂成线形裂片",
+  "confusables": "欧洲榛（库中P206，灌木）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295453-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1947",
+  "name_zh": "喙榛",
+  "name_sci": "Corylus cornuta",
+  "family": "桦木科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大至美国",
+  "life_form": "落叶灌木",
+  "key_features": "丛生；叶卵形；坚果包于总苞内，总苞延伸成细长喙状管",
+  "leaf": "叶互生，卵形至宽卵形，边缘有重锯齿",
+  "flower": "雄柔荑花序下垂",
+  "fruit": "坚果，总苞延长成管状喙",
+  "confusables": "美洲榛（库中本阶段，总苞不成喙）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:108018-1",
+   "https://plants.ces.ncsu.edu/plants/corylus-cornuta/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称其坚果可食，总苞向外伸展成喙状，常名由此而来。"
+ },
+ {
+  "id": "P1948",
+  "name_zh": "美洲鹅耳枥（蓝山毛榉）",
+  "name_sci": "Carpinus caroliniana",
+  "family": "桦木科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国东南部，墨西哥至中美洲",
+  "life_form": "落叶小乔木",
+  "key_features": "树干灰蓝色，光滑，有肌肉状纵向起伏；叶卵形，边缘有重锯齿；果序下垂，小坚果着生于三裂叶状苞片",
+  "leaf": "叶互生，卵状长圆形，边缘有重锯齿",
+  "flower": "雄柔荑花序下垂",
+  "fruit": "果序下垂，苞片三裂",
+  "confusables": "欧洲鹅耳枥（库中P605，欧洲产）；美洲铁木（库中本阶段，树皮条状剥落）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295249-1"
+  ],
+  "notes": "未见本种的毒性评级来源。Kew Neotropikey 称本种也分布于墨西哥和中美洲（危地马拉、洪都拉斯西部）。"
+ },
+ {
+  "id": "P1949",
+  "name_zh": "美洲铁木（美洲穗子榆）",
+  "name_sci": "Ostrya virginiana",
+  "family": "桦木科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部，美国中部和东部至怀俄明，墨西哥至中美洲",
+  "life_form": "落叶乔木",
+  "key_features": "树皮灰褐色，细条状剥落；叶卵形，边缘有重锯齿；果序下垂，小坚果包于膨大的囊状苞内",
+  "leaf": "叶互生，卵状长圆形，边缘有重锯齿",
+  "flower": "雄柔荑花序3枚簇生，4月开花",
+  "fruit": "果序下垂，由多个囊状苞组成",
+  "confusables": "美洲鹅耳枥（库中本阶段，树皮光滑）；欧洲铁木（库中本阶段，欧洲产）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295672-1",
+   "https://plants.ces.ncsu.edu/plants/ostrya-virginiana/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称其常名源于木材坚硬及果序形态。"
+ },
+ {
+  "id": "P1950",
+  "name_zh": "欧洲铁木（欧洲穗子榆）",
+  "name_sci": "Ostrya carpinifolia",
+  "family": "桦木科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲中南部和南部至高加索、黎巴嫩",
+  "life_form": "落叶乔木",
+  "key_features": "树皮灰褐色，老时片状开裂；叶卵形，边缘有重锯齿；果序下垂，小坚果包于膨大的囊状苞内",
+  "leaf": "叶互生，卵形，边缘有重锯齿",
+  "flower": "雄柔荑花序下垂",
+  "fruit": "果序下垂，囊状苞多数",
+  "confusables": "欧洲鹅耳枥（库中P605，苞片三裂叶状）；美洲铁木（库中本阶段，北美产）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295664-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 把匈牙利列为已灭绝地。"
+ },
+ {
+  "id": "P1951",
+  "name_zh": "美国榆（白榆）",
+  "name_sci": "Ulmus americana",
+  "family": "榆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至墨西哥北部",
+  "life_form": "落叶乔木",
+  "key_features": "树冠瓶状；叶互生，椭圆形，基部偏斜，边缘有重锯齿；早春先叶开花，花小；翅果椭圆形，边缘有睫毛",
+  "leaf": "叶互生，椭圆形，基部不对称，边缘有重锯齿，背面被毛",
+  "flower": "花小，簇生，绿红色，早春先叶开放",
+  "fruit": "翅果扁平，椭圆形，周边有毛",
+  "confusables": "红榆（库中本阶段，叶粗糙、芽有锈毛）；榆树（库中P038，叶小）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:304464-2",
+   "https://plants.ces.ncsu.edu/plants/ulmus-americana/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称其高18–24米，易受荷兰榆树病危害。"
+ },
+ {
+  "id": "P1952",
+  "name_zh": "红榆（滑榆）",
+  "name_sci": "Ulmus rubra",
+  "family": "榆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中部和东部",
+  "life_form": "落叶乔木",
+  "key_features": "叶大，表面极粗糙，基部偏斜；芽被锈红色毛；内树皮黏滑；翅果近圆形",
+  "leaf": "叶互生，长椭圆形，长15厘米以上，表面粗糙",
+  "flower": "花簇生，早春开放",
+  "fruit": "翅果近圆形，中央种子处被毛",
+  "confusables": "美国榆（库中本阶段，叶较平滑）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:306680-2",
+   "https://plants.ces.ncsu.edu/plants/ulmus-rubra/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P1953",
+  "name_zh": "欧洲山榆（光叶榆）",
+  "name_sci": "Ulmus glabra",
+  "family": "榆科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西西伯利亚和伊朗西北部、北部",
+  "life_form": "落叶乔木",
+  "key_features": "叶大，表面粗糙，基部强烈偏斜，先端常3裂；翅果较大，种子位于中央",
+  "leaf": "叶互生，倒卵形，基部偏斜，先端常有尖裂",
+  "flower": "花簇生，早春先叶开放",
+  "fruit": "翅果宽椭圆形，种子居中",
+  "confusables": "欧洲野榆（库中本阶段，叶小而光滑）；欧洲白榆（库中本阶段，花梗长）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:302887-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1954",
+  "name_zh": "欧洲野榆（田榆）",
+  "name_sci": "Ulmus minor",
+  "family": "榆科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至中亚和伊朗北部、西北部，非洲西北部",
+  "life_form": "落叶乔木",
+  "key_features": "常有根蘖；小枝有时具木栓翅；叶较小，表面光滑，基部偏斜；翅果倒卵形，种子靠近顶端",
+  "leaf": "叶互生，椭圆形至倒卵形，表面光滑，边缘有重锯齿",
+  "flower": "花簇生，早春先叶开放",
+  "fruit": "翅果倒卵形，种子位于上部",
+  "confusables": "欧洲山榆（库中本阶段，叶大而粗糙）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:856890-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1955",
+  "name_zh": "翅榆（翼枝榆）",
+  "name_sci": "Ulmus alata",
+  "family": "榆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东南部",
+  "life_form": "落叶乔木",
+  "key_features": "小枝两侧常有木栓质宽翅；叶小，长椭圆形；翅果小，边缘有长毛",
+  "leaf": "叶互生，长椭圆形，长3–6厘米，边缘有重锯齿",
+  "flower": "花簇生，早春开放",
+  "fruit": "翅果小，椭圆形，边缘有长毛",
+  "confusables": "榔榆（库中P910，秋季开花、树皮斑驳剥落）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:302994-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1956",
+  "name_zh": "欧洲白榆（长梗榆）",
+  "name_sci": "Ulmus laevis",
+  "family": "榆科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西西伯利亚和土耳其西北部",
+  "life_form": "落叶乔木",
+  "key_features": "树干基部常有板根；叶基部强烈偏斜；花和翅果具细长下垂的柄；翅果边缘有睫毛",
+  "leaf": "叶互生，倒卵形，基部极不对称",
+  "flower": "花梗细长，花序下垂",
+  "fruit": "翅果长柄下垂，边缘有毛",
+  "confusables": "欧洲山榆（库中本阶段，花梗短）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:856879-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1957",
+  "name_zh": "厚叶榆（雪松榆）",
+  "name_sci": "Ulmus crassifolia",
+  "family": "榆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东南部至墨西哥东北部",
+  "life_form": "落叶乔木",
+  "key_features": "小枝常有木栓翅；叶小而厚，表面粗糙；夏末秋初开花",
+  "leaf": "叶互生，椭圆形，厚，长2–5厘米，表面粗糙",
+  "flower": "秋季开花，花簇生",
+  "fruit": "翅果小，边缘有毛",
+  "confusables": "翅榆（库中本阶段，春季开花）；榔榆（库中P910，叶较光滑）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:302278-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1958",
+  "name_zh": "九月榆（晚花榆）",
+  "name_sci": "Ulmus serotina",
+  "family": "榆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东南部至墨西哥（科阿韦拉、新莱昂）",
+  "life_form": "落叶乔木",
+  "key_features": "小枝常有木栓翅；叶长椭圆形，基部偏斜；秋季开花，花序下垂",
+  "leaf": "叶互生，长椭圆形，边缘有重锯齿",
+  "flower": "秋季开花，总状花序下垂",
+  "fruit": "翅果椭圆形，边缘有长毛",
+  "confusables": "厚叶榆（库中本阶段，叶小而厚）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:259375-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1959",
+  "name_zh": "北美水榆",
+  "name_sci": "Planera aquatica",
+  "family": "榆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东南部",
+  "life_form": "落叶小乔木或大灌木",
+  "key_features": "常多干，生于河漫滩和沼泽；叶卵形，边缘有锯齿；果为具软瘤状突起的小核果",
+  "leaf": "叶互生，卵形至长椭圆形，边缘有单锯齿",
+  "flower": "花小，簇生",
+  "fruit": "小核果，表面有不规则肉质突起",
+  "confusables": "美国榆（库中本阶段，翅果）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:305500-2"
+  ],
+  "notes": "未见本种的毒性评级来源。NC State 称其生长慢、寿命长，常为多干的大灌木或小乔木。"
+ },
+ {
+  "id": "P1960",
+  "name_zh": "高加索榉（高加索榆）",
+  "name_sci": "Zelkova carpinifolia",
+  "family": "榆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其东部至伊朗北部和东北部",
+  "life_form": "落叶乔木",
+  "key_features": "树皮光滑，灰色，老时片状剥落；叶椭圆形，边缘有圆钝锯齿；果为小核果",
+  "leaf": "叶互生，椭圆形，边缘有钝圆齿",
+  "flower": "花小，生于叶腋",
+  "fruit": "小核果，无翅",
+  "confusables": "榉树（库中P908，叶缘锯齿尖）；克里特榉（库中P760，灌木状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:858073-1"
+  ],
+  "notes": "未见本种的毒性评级来源。Kew 物种简介称本属与榆属不同之处在于树皮光滑，并引 IUCN 评级为近危。"
+ },
+ {
+  "id": "P1961",
+  "name_zh": "刺榆",
+  "name_sci": "Hemiptelea davidii",
+  "family": "榆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至朝鲜半岛",
+  "life_form": "落叶小乔木或灌木",
+  "key_features": "小枝有坚硬长枝刺；叶椭圆形，边缘有整齐粗锯齿；果为斜卵形小坚果，上半部具鸡冠状翅",
+  "leaf": "叶互生，椭圆形，边缘有粗锯齿",
+  "flower": "花与叶同时开放，簇生",
+  "fruit": "小坚果斜卵形，一侧有窄翅",
+  "confusables": "榆树（库中P038，无刺、翅果圆形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:854166-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1962",
+  "name_zh": "印度榆（全缘叶榆）",
+  "name_sci": "Holoptelea integrifolia",
+  "family": "榆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中南半岛，婆罗洲东部",
+  "life_form": "落叶乔木",
+  "key_features": "叶全缘；翅果近圆形，膜质翅宽大",
+  "leaf": "叶互生，椭圆形，全缘",
+  "flower": "花小，簇生",
+  "fruit": "翅果圆形，翅宽",
+  "confusables": "榔榆（库中P910，叶缘有齿）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P49",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:854174-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
