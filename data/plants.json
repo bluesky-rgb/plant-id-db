@@ -47092,5 +47092,1009 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791989-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1883",
+  "name_zh": "黄龙胆（大黄龙胆）",
+  "name_sci": "Gentiana lutea",
+  "family": "龙胆科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲山地至土耳其西部",
+  "life_form": "多年生草本",
+  "key_features": "植株高大，茎粗壮不分枝；叶对生，宽卵形，具明显弧形平行脉；花黄色，簇生于茎上部叶腋，花冠深裂近基部",
+  "leaf": "叶对生，宽椭圆形至卵形，基部抱茎，具5–7条弧形脉",
+  "flower": "花多朵轮生于上部叶腋，花冠黄色，裂片狭长",
+  "fruit": "蒴果",
+  "confusables": "龙胆（库中本阶段，花蓝紫色）；十字龙胆（库中本阶段，花冠4裂、蓝色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:368453-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1884",
+  "name_zh": "龙胆（粗糙龙胆）",
+  "name_sci": "Gentiana scabra",
+  "family": "龙胆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚东南部至日本，中国北部和东部",
+  "life_form": "多年生草本",
+  "key_features": "茎直立；叶对生，卵状披针形，边缘和叶脉粗糙；花簇生于茎顶和上部叶腋，蓝紫色，筒状钟形",
+  "leaf": "叶对生，无柄，卵形至卵状披针形，具3–5条主脉，边缘粗糙",
+  "flower": "花冠筒状钟形，蓝紫色，裂片间有褶",
+  "fruit": "蒴果，种子有翅",
+  "confusables": "无茎龙胆（库中P228，几无茎、花单生）；柳叶龙胆（库中本阶段，叶狭长、花沿茎排列）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:368876-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1885",
+  "name_zh": "柳叶龙胆",
+  "name_sci": "Gentiana asclepiadea",
+  "family": "龙胆科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至伊朗西北部",
+  "life_form": "多年生草本",
+  "key_features": "茎拱垂；叶对生，披针形，排列整齐；花蓝色，1–3朵生于上部叶腋，沿茎一侧排列",
+  "leaf": "叶对生，披针形至卵状披针形，无柄，具弧形脉",
+  "flower": "花冠漏斗状钟形，蓝色，内有斑点和条纹",
+  "fruit": "蒴果",
+  "confusables": "龙胆（库中本阶段，茎直立、花簇生顶端）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:367809-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 把英国列为引种地。"
+ },
+ {
+  "id": "P1886",
+  "name_zh": "闭花龙胆（安氏龙胆）",
+  "name_sci": "Gentiana andrewsii",
+  "family": "龙胆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中南部至美国北部和东部，科罗拉多",
+  "life_form": "多年生草本",
+  "key_features": "茎直立；叶对生，披针形；花蓝紫色，簇生于茎顶和上部叶腋，花冠顶端闭合不开展",
+  "leaf": "叶对生，卵状披针形，无柄",
+  "flower": "花冠筒状，蓝紫色，顶端闭合",
+  "fruit": "蒴果",
+  "confusables": "龙胆（库中本阶段，花冠顶端开放）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:367759-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 把科罗拉多、马萨诸塞、佛蒙特、弗吉尼亚列为已灭绝地。"
+ },
+ {
+  "id": "P1887",
+  "name_zh": "十字龙胆",
+  "name_sci": "Gentiana cruciata",
+  "family": "龙胆科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西西伯利亚和伊朗北部",
+  "life_form": "多年生草本",
+  "key_features": "茎斜升；叶对生，基部合生成鞘，交互对生；花蓝色，簇生于上部叶腋，花冠4裂",
+  "leaf": "叶对生，披针形，基部连合，较厚",
+  "flower": "花簇生，花冠筒状钟形，4裂，蓝色",
+  "fruit": "蒴果",
+  "confusables": "柳叶龙胆（库中本阶段，花冠5裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:368046-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1888",
+  "name_zh": "欧洲百金花（小矢车菊）",
+  "name_sci": "Centaurium erythraea",
+  "family": "龙胆科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "亚速尔群岛、摩洛哥、欧洲至西伯利亚西南部和伊朗，也门",
+  "life_form": "二年生草本",
+  "key_features": "基生叶莲座状；茎直立，上部二歧分枝；花粉红色，在茎顶排成伞房状聚伞花序，花冠5裂",
+  "leaf": "基生叶倒卵形，成莲座；茎生叶对生，较小",
+  "flower": "聚伞花序，花粉红色，花冠高脚碟状",
+  "fruit": "蒴果",
+  "confusables": "玫红沙巴草（库中本阶段，北美产、花较大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:326619-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1889",
+  "name_zh": "玫红沙巴草（角茎沙巴蒂）",
+  "name_sci": "Sabatia angularis",
+  "family": "龙胆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "二年生草本",
+  "key_features": "茎四棱，有翅；叶对生，卵形，基部抱茎；花粉红色，5裂，中心有黄绿色星形斑",
+  "leaf": "叶对生，卵形，基部心形抱茎",
+  "flower": "聚伞花序对生分枝，花粉红色，有香气",
+  "fruit": "蒴果，种子细小",
+  "confusables": "欧洲百金花（库中本阶段，花较小、无黄心）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:370501-1"
+  ],
+  "notes": "未见本种的毒性评级来源。NC State 称本种花有香气，中心有黄绿色星形斑，曾获选2020年北卡州年度野花。"
+ },
+ {
+  "id": "P1890",
+  "name_zh": "贯叶黄花龙胆（黄草龙胆）",
+  "name_sci": "Blackstonia perfoliata",
+  "family": "龙胆科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至地中海和伊拉克",
+  "life_form": "一年生草本",
+  "key_features": "全株灰绿色；茎生叶对生，基部合生，茎从中穿过；花黄色，6–8裂",
+  "leaf": "茎生叶对生，三角状卵形，基部合生贯穿",
+  "flower": "聚伞花序，花黄色，花冠6–8裂",
+  "fruit": "蒴果",
+  "confusables": "欧洲百金花（库中本阶段，花粉红色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:366508-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 把阿尔及利亚、突尼斯列为误记。"
+ },
+ {
+  "id": "P1891",
+  "name_zh": "流苏龙胆（缘毛扁蕾）",
+  "name_sci": "Gentianopsis crinita",
+  "family": "龙胆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大南部至美国中北部和西部",
+  "life_form": "一年生或二年生草本",
+  "key_features": "茎直立；叶对生，披针形；花单生枝顶，蓝紫色，花冠4裂，裂片边缘有流苏状细裂",
+  "leaf": "叶对生，披针形至卵形",
+  "flower": "花单生，花冠4裂，蓝紫色，裂片具流苏",
+  "fruit": "蒴果",
+  "confusables": "闭花龙胆（库中本阶段，花冠闭合）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:108751-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1892",
+  "name_zh": "绿龙胆（巨伞龙胆）",
+  "name_sci": "Frasera speciosa",
+  "family": "龙胆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国西部和中部至墨西哥北部",
+  "life_form": "一次结实的多年生草本",
+  "key_features": "多年以莲座叶生长，开花后死亡；花茎高大，叶轮生；花绿白色带紫斑，花冠4裂",
+  "leaf": "基生叶大，长椭圆形；茎生叶3–4片轮生",
+  "flower": "圆锥花序，花冠4裂，绿白色，有紫色斑点",
+  "fruit": "蒴果",
+  "confusables": "黄龙胆（库中本阶段，叶对生、花黄色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:367689-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1893",
+  "name_zh": "草原龙胆（洋桔梗野生种）",
+  "name_sci": "Eustoma exaltatum",
+  "family": "龙胆科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美国中部和南部至委内瑞拉西北部，加勒比",
+  "life_form": "一年生或多年生草本",
+  "key_features": "全株灰绿色，被白粉；叶对生，长椭圆形，基部抱茎；花钟形，淡紫色、蓝紫色或白色",
+  "leaf": "叶对生，长椭圆形，灰绿色，基部抱茎",
+  "flower": "花单生或少数，花冠宽钟形，5裂",
+  "fruit": "蒴果",
+  "confusables": "闭花龙胆（库中本阶段，花冠闭合）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:367440-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1894",
+  "name_zh": "紫芳草（波斯紫罗兰）",
+  "name_sci": "Exacum affine",
+  "family": "龙胆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "索科特拉岛，阿曼西南部",
+  "life_form": "一年生草本",
+  "key_features": "植株矮小多分枝；叶对生，卵形，有光泽；花小，淡紫色，花冠5裂，雄蕊黄色突出",
+  "leaf": "叶对生，卵形，全缘，有光泽",
+  "flower": "花腋生或顶生，淡紫色，花药黄色",
+  "fruit": "蒴果",
+  "confusables": "非洲紫罗兰（库中P353，叶被毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:367449-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1895",
+  "name_zh": "欧洲报春（报春花）",
+  "name_sci": "Primula vulgaris",
+  "family": "报春花科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至高加索西部和黎巴嫩",
+  "life_form": "多年生草本",
+  "key_features": "叶基生成莲座，皱缩，倒卵形；花单生于细长花梗，淡黄色，喉部深黄，有香气",
+  "leaf": "叶基生，倒卵状长圆形，表面皱缩，边缘有不规则齿",
+  "flower": "花单生于花梗，花冠淡黄色，5裂",
+  "fruit": "蒴果",
+  "confusables": "黄花九轮草（库中本阶段，花成伞形花序）",
+  "caution": "低毒",
+  "danger": "注意",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:702779-1",
+   "https://plants.ces.ncsu.edu/plants/primula-vulgaris/"
+  ],
+  "notes": "NC State 评为低毒。"
+ },
+ {
+  "id": "P1896",
+  "name_zh": "黄花九轮草（药用报春）",
+  "name_sci": "Primula veris",
+  "family": "报春花科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至西伯利亚和伊朗，阿尔及利亚",
+  "life_form": "多年生草本",
+  "key_features": "叶基生，皱缩；花葶顶端生伞形花序，花下垂，深黄色，喉部有橙色斑，萼筒膨大",
+  "leaf": "叶基生，卵形至长圆形，有皱纹，被毛",
+  "flower": "伞形花序，花冠管状，深黄色，有香气",
+  "fruit": "蒴果",
+  "confusables": "欧洲报春（库中本阶段，花单生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:702751-1"
+  ],
+  "notes": "未见本种的毒性评级来源；报春花属内 NC State 评级不一致（欧洲报春低毒、四季报春中等），按规则不借用。"
+ },
+ {
+  "id": "P1897",
+  "name_zh": "四季报春（鄂报春）",
+  "name_sci": "Primula obconica",
+  "family": "报春花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部，缅甸",
+  "life_form": "多年生草本",
+  "key_features": "叶基生，圆心形，有长柄，被腺毛；伞形花序，花淡紫、粉红或白色",
+  "leaf": "叶基生，卵圆形至圆形，边缘有浅齿，被腺毛",
+  "flower": "伞形花序，花冠高脚碟状，5裂",
+  "fruit": "蒴果",
+  "confusables": "报春花（库中本阶段，一年生、轮生花序）",
+  "caution": "含报春苷宁（primin），误食有毒，叶毛可致接触性皮炎",
+  "danger": "有毒",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:702340-1",
+   "https://plants.ces.ncsu.edu/plants/primula-obconica/"
+  ],
+  "notes": "NC State 评为中等毒性，毒性成分为苯醌类的报春苷宁和一种黄酮。"
+ },
+ {
+  "id": "P1898",
+  "name_zh": "日本报春（日本九轮草）",
+  "name_sci": "Primula japonica",
+  "family": "报春花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "千岛群岛至日本（本州、四国）",
+  "life_form": "多年生草本",
+  "key_features": "叶基生，大，倒卵形；花葶粗壮，花轮生成多层，红紫、粉或白色",
+  "leaf": "叶基生，倒卵状长圆形，边缘有细齿",
+  "flower": "花数轮排列于花葶上，花冠紫红色",
+  "fruit": "蒴果",
+  "confusables": "报春花（库中本阶段，植株小、花淡紫）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:702109-1"
+  ],
+  "notes": "未见本种的毒性评级来源；报春花属内 NC State 评级不一致（欧洲报春低毒、四季报春中等），按规则不借用。POWO 把英国、爱尔兰和美国东北部列为引种地。"
+ },
+ {
+  "id": "P1899",
+  "name_zh": "球花报春（齿叶报春）",
+  "name_sci": "Primula denticulata",
+  "family": "报春花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿富汗东部至中国（四川西部、云南、贵州）和缅甸北部",
+  "life_form": "多年生草本",
+  "key_features": "叶基生，倒披针形，边缘有细齿；花葶直立，顶端头状花序球形，花淡紫至紫色",
+  "leaf": "叶基生，倒披针形至长圆形，边缘有细齿",
+  "flower": "头状花序球形，花冠淡紫色，喉部黄色",
+  "fruit": "蒴果",
+  "confusables": "日本报春（库中本阶段，花数轮）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:701821-1"
+  ],
+  "notes": "未见本种的毒性评级来源；报春花属内 NC State 评级不一致（欧洲报春低毒、四季报春中等），按规则不借用。"
+ },
+ {
+  "id": "P1900",
+  "name_zh": "报春花（小种报春）",
+  "name_sci": "Primula malacoides",
+  "family": "报春花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国（云南、贵州、广西西部）和缅甸北部",
+  "life_form": "一年生草本",
+  "key_features": "叶基生，卵形，边缘有浅裂；花葶细，伞形花序2–6轮，花小，淡紫、粉或白色",
+  "leaf": "叶基生，卵形至椭圆形，边缘浅裂并有齿",
+  "flower": "伞形花序多轮，花小，粉紫色",
+  "fruit": "蒴果",
+  "confusables": "四季报春（库中本阶段，叶圆、花较大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:702241-1"
+  ],
+  "notes": "未见本种的毒性评级来源；报春花属内 NC State 评级不一致（欧洲报春低毒、四季报春中等），按规则不借用。"
+ },
+ {
+  "id": "P1901",
+  "name_zh": "流星花（流星报春）",
+  "name_sci": "Primula meadia",
+  "family": "报春花科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中南部至美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "叶基生；花葶顶生伞形花序，花下垂，花冠裂片强烈反卷，雄蕊合成尖锥状",
+  "leaf": "叶基生，长椭圆形",
+  "flower": "伞形花序，花白至粉紫色，花冠反卷",
+  "fruit": "蒴果",
+  "confusables": "仙客来（库中P354，花单生、叶有斑纹）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60447606-2"
+  ],
+  "notes": "未见本种的毒性评级来源；报春花属内 NC State 评级不一致（欧洲报春低毒、四季报春中等），按规则不借用。本种曾置于 Dodecatheon 属，POWO 现归入报春花属。"
+ },
+ {
+  "id": "P1902",
+  "name_zh": "金钱草（铜钱珍珠菜）",
+  "name_sci": "Lysimachia nummularia",
+  "family": "报春花科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚西南部和土耳其西北部",
+  "life_form": "匍匐亚灌木状草本",
+  "key_features": "茎匍匐，节上生根成毯状；叶对生，圆形；花单生叶腋，黄色，杯状，花瓣有红色小点",
+  "leaf": "叶对生，近圆形，全缘",
+  "flower": "花单生于叶腋，杯状，黄色，5裂",
+  "fruit": "蒴果",
+  "confusables": "七瓣莲（库中P718，花白色、叶轮生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:701260-1",
+   "https://plants.ces.ncsu.edu/plants/lysimachia-nummularia/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称其在部分地区为入侵杂草。"
+ },
+ {
+  "id": "P1903",
+  "name_zh": "矮桃（珍珠菜）",
+  "name_sci": "Lysimachia clethroides",
+  "family": "报春花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东南部至中南半岛和东亚温带",
+  "life_form": "多年生草本",
+  "key_features": "具根状茎，常成片；叶互生，卵状椭圆形；总状花序顶生，花密集，白色，花序向一侧弯曲",
+  "leaf": "叶互生，卵状椭圆形至宽披针形，顶端渐尖",
+  "flower": "总状花序弯曲，长30–45厘米，花小，白色，星形",
+  "fruit": "蒴果",
+  "confusables": "斑点珍珠菜（库中本阶段，花黄色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:701080-1",
+   "https://plants.ces.ncsu.edu/plants/lysimachia-clethroides/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P1904",
+  "name_zh": "毛黄连花（欧洲黄连花）",
+  "name_sci": "Lysimachia vulgaris",
+  "family": "报春花科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚和喜马拉雅西部",
+  "life_form": "多年生草本",
+  "key_features": "茎直立；叶对生或3–4片轮生，披针形，有黑色腺点；圆锥花序顶生，花黄色",
+  "leaf": "叶对生或轮生，披针形，有腺点",
+  "flower": "顶生圆锥花序，花黄色，5裂",
+  "fruit": "蒴果",
+  "confusables": "斑点珍珠菜（库中本阶段，花轮生于叶腋）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:701414-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1905",
+  "name_zh": "斑点珍珠菜（斑点过路黄）",
+  "name_sci": "Lysimachia punctata",
+  "family": "报春花科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲中东部和东南部至伊朗北部",
+  "life_form": "多年生草本",
+  "key_features": "茎直立被毛；叶3–4片轮生，卵状披针形；花黄色，轮生于叶腋，沿茎上部排列",
+  "leaf": "叶轮生，卵状披针形，被毛",
+  "flower": "花数朵生于叶腋，星形，黄色",
+  "fruit": "蒴果",
+  "confusables": "毛黄连花（库中本阶段，顶生圆锥花序）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:701308-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1906",
+  "name_zh": "琉璃繁缕（海绿）",
+  "name_sci": "Lysimachia arvensis",
+  "family": "报春花科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至中亚和喜马拉雅，北非至埃塞俄比亚和阿拉伯半岛",
+  "life_form": "一年生或二年生草本",
+  "key_features": "茎四棱，匍匐或斜升；叶对生，卵形，无柄，背面有黑点；花单生叶腋，橙红色（偶蓝色），花梗细长",
+  "leaf": "叶对生，卵形，无柄，背面有腺点",
+  "flower": "花单生，花冠辐状，5裂，橙红色",
+  "fruit": "蒴果球形，盖裂",
+  "confusables": "繁缕（库中P103，花白色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77100386-1"
+  ],
+  "notes": "未见本种的毒性评级来源，按规则不依 POWO 的“毒物”用途标签评级。POWO 列 Anagallis arvensis 为异名。"
+ },
+ {
+  "id": "P1907",
+  "name_zh": "小红仙客来（早春仙客来）",
+  "name_sci": "Cyclamen coum",
+  "family": "报春花科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "保加利亚东部至高加索和以色列",
+  "life_form": "多年生草本（块茎）",
+  "key_features": "具扁球形块茎；叶圆形至肾形，常有银色斑纹；冬末早春开花，花小，粉红至洋红，花瓣反折，基部有深色斑",
+  "leaf": "叶基生，圆形至肾形，全缘，常有银斑",
+  "flower": "花单生，花瓣5枚向上反折，粉红色",
+  "fruit": "蒴果，花梗卷曲",
+  "confusables": "仙客来（库中P354，花大、叶心形）",
+  "caution": "根和块茎有毒，误食可致呕吐、腹泻",
+  "danger": "注意",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:700707-1",
+   "https://plants.ces.ncsu.edu/plants/cyclamen/"
+  ],
+  "notes": "毒性评级借自仙客来属（NC State 评为低毒，毒性成分为三萜皂苷，有毒部位为根），非本种专门记录。NC State 称本种喜石灰质土壤。"
+ },
+ {
+  "id": "P1908",
+  "name_zh": "朱砂根（富贵子）",
+  "name_sci": "Ardisia crenata",
+  "family": "报春花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度东北部至日本和菲律宾",
+  "life_form": "常绿灌木",
+  "key_features": "叶互生，革质，椭圆形，边缘有波状圆齿；花小，白至淡粉，星形，成伞形花序；果球形，鲜红色，常宿存至翌年开花",
+  "leaf": "叶互生，椭圆状披针形，边缘有皱波状腺齿",
+  "flower": "伞形花序侧生，花星形，白色或淡粉",
+  "fruit": "核果球形，亮红色",
+  "confusables": "桐花树（库中P646，红树、果非红色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:586890-1",
+   "https://plants.ces.ncsu.edu/plants/ardisia-crenata/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称其在佛罗里达已被列为入侵物种。"
+ },
+ {
+  "id": "P1909",
+  "name_zh": "大车前（欧洲车前）",
+  "name_sci": "Plantago major",
+  "family": "车前科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "温带欧亚至阿拉伯半岛，马卡罗尼西亚，北非和南非",
+  "life_form": "一年生或多年生草本",
+  "key_features": "叶基生成莲座，宽卵形，具3–7条弧形纵脉，叶柄长；穗状花序细长，花小，绿褐色",
+  "leaf": "叶基生，宽卵形，全缘或有波状齿，弧形脉明显",
+  "flower": "穗状花序圆柱形，花小，密生",
+  "fruit": "蒴果盖裂，种子6–20粒",
+  "confusables": "车前（库中P099，叶较窄、种子较少）；长叶车前（库中本阶段，叶披针形）",
+  "caution": "大量食用种子可致血压下降",
+  "danger": "注意",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:321286-2",
+   "https://plants.ces.ncsu.edu/plants/plantago-major/"
+  ],
+  "notes": "NC State 未给评级，但提示大量食用可致血压下降，按规则标注意。"
+ },
+ {
+  "id": "P1910",
+  "name_zh": "长叶车前（窄叶车前）",
+  "name_sci": "Plantago lanceolata",
+  "family": "车前科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚，北非至毛里塔尼亚，温带欧亚",
+  "life_form": "多年生草本",
+  "key_features": "叶基生，披针形，具3–5条纵脉；花葶有棱，高于叶；穗短，卵圆形至圆柱形，雄蕊伸出",
+  "leaf": "叶基生，披针形至线状披针形，具平行纵脉",
+  "flower": "穗状花序短，花小，褐色，花药白色伸出",
+  "fruit": "蒴果",
+  "confusables": "大车前（库中本阶段，叶宽卵形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:321285-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1911",
+  "name_zh": "黄花毛地黄（小黄毛地黄）",
+  "name_sci": "Digitalis lutea",
+  "family": "车前科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲中部",
+  "life_form": "多年生草本",
+  "key_features": "茎直立；叶互生，披针形，光滑；总状花序偏向一侧，花小，淡黄色，筒状",
+  "leaf": "叶互生，长圆状披针形，边缘有细齿，无毛",
+  "flower": "总状花序，花冠筒状，淡黄色",
+  "fruit": "蒴果",
+  "confusables": "大花毛地黄（库中本阶段，花较大、内有褐色网纹）；毛地黄（库中P128，花紫红色）",
+  "caution": "全株有毒，误食可致心律失常",
+  "danger": "剧毒",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:802039-1",
+   "https://plants.ces.ncsu.edu/plants/digitalis-purpurea/",
+   "https://plants.ces.ncsu.edu/plants/digitalis-obscura/"
+  ],
+  "notes": "毒性评级借自同属的毛地黄（D. purpurea）和锈点毛地黄（D. obscura），NC State 均评为高毒，非本种专门记录。"
+ },
+ {
+  "id": "P1912",
+  "name_zh": "大花毛地黄（黄毛地黄）",
+  "name_sci": "Digitalis grandiflora",
+  "family": "车前科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲中部至西伯利亚西部",
+  "life_form": "二年生或多年生草本",
+  "key_features": "茎直立被毛；叶互生，卵状披针形；总状花序，花较大，淡黄色，内有褐色网纹",
+  "leaf": "叶互生，卵状披针形，边缘有齿，被毛",
+  "flower": "总状花序，花冠钟状，淡黄色，内有褐色斑纹",
+  "fruit": "蒴果",
+  "confusables": "黄花毛地黄（库中本阶段，花小、无斑纹）；毛地黄（库中P128，花紫红色）",
+  "caution": "全株有毒，误食可致心律失常",
+  "danger": "剧毒",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60453625-2",
+   "https://plants.ces.ncsu.edu/plants/digitalis-purpurea/",
+   "https://plants.ces.ncsu.edu/plants/digitalis-obscura/"
+  ],
+  "notes": "毒性评级借自同属的毛地黄（D. purpurea）和锈点毛地黄（D. obscura），NC State 均评为高毒，非本种专门记录。"
+ },
+ {
+  "id": "P1913",
+  "name_zh": "金鱼草",
+  "name_sci": "Antirrhinum majus",
+  "family": "车前科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "西班牙北部至法国中南部和东部",
+  "life_form": "亚灌木（常作一年生栽培）",
+  "key_features": "叶披针形，有光泽，下部对生、上部互生；总状花序顶生，花冠二唇形，喉部闭合",
+  "leaf": "叶披针形，长约7厘米，全缘，无毛",
+  "flower": "总状花序，花冠二唇形，喉部被隆起封闭",
+  "fruit": "蒴果，孔裂",
+  "confusables": "柳穿鱼（库中本阶段，花有长距）；毛地黄（库中P128，花冠筒状下垂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:799180-1"
+  ],
+  "notes": "未见本种的毒性评级来源。NC State 称属名源自希腊语，意为“似鼻”。"
+ },
+ {
+  "id": "P1914",
+  "name_zh": "柳穿鱼（普通柳穿鱼）",
+  "name_sci": "Linaria vulgaris",
+  "family": "车前科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚和中亚",
+  "life_form": "多年生草本",
+  "key_features": "具根状茎；叶线形，灰绿色，密集互生；总状花序，花黄色，下唇有橙色隆起，基部有长距",
+  "leaf": "叶互生，线形，灰绿色",
+  "flower": "总状花序，花冠二唇形，黄色，喉部橙色，有距",
+  "fruit": "蒴果",
+  "confusables": "金鱼草（库中本阶段，无距）；蔓柳穿鱼（库中P775，匍匐、花紫色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:325777-2"
+  ],
+  "notes": "未见本种的毒性评级来源。NC State 将其列为北卡州入侵种。"
+ },
+ {
+  "id": "P1915",
+  "name_zh": "石蚕叶婆婆纳（鸟眼婆婆纳）",
+  "name_sci": "Veronica chamaedrys",
+  "family": "车前科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚和中亚",
+  "life_form": "多年生草本",
+  "key_features": "茎匍匐后斜升，有两列柔毛；叶对生，卵形，有圆齿；总状花序腋生，花蓝色，中心白色",
+  "leaf": "叶对生，卵形，边缘有粗圆齿，几无柄",
+  "flower": "腋生总状花序，花冠4裂，蓝色带深色脉",
+  "fruit": "蒴果心形",
+  "confusables": "阿拉伯婆婆纳（库中P085，一年生、花单生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:811804-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1916",
+  "name_zh": "穗花婆婆纳（穗花）",
+  "name_sci": "Veronica spicata",
+  "family": "车前科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚中部和新疆西北部",
+  "life_form": "多年生草本",
+  "key_features": "茎直立；叶对生，披针形，有齿；顶生密集穗状花序，花蓝紫色，雄蕊伸出",
+  "leaf": "叶对生，长圆状披针形，边缘有圆齿",
+  "flower": "顶生穗状花序，花小，蓝紫色",
+  "fruit": "蒴果",
+  "confusables": "腹水草（库中本阶段，叶轮生、花白色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:812676-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1917",
+  "name_zh": "北美腹水草（库氏草）",
+  "name_sci": "Veronicastrum virginicum",
+  "family": "车前科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "茎直立高大；叶3–7片轮生，披针形；顶生细长穗状花序，常数枝成烛台状，花白色或淡粉",
+  "leaf": "叶轮生，披针形，边缘有细齿",
+  "flower": "顶生穗状花序，花小，白色，雄蕊伸出",
+  "fruit": "蒴果",
+  "confusables": "穗花婆婆纳（库中本阶段，叶对生、花蓝紫）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:264772-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1918",
+  "name_zh": "毛地黄钓钟柳（白钓钟柳）",
+  "name_sci": "Penstemon digitalis",
+  "family": "车前科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和中东部",
+  "life_form": "多年生草本",
+  "key_features": "茎直立；叶对生，披针形；圆锥花序，花白色，管状二唇形，内有紫色条纹，退化雄蕊有毛",
+  "leaf": "基生叶椭圆形，茎生叶对生，披针形，无柄",
+  "flower": "圆锥花序，花冠管状，白色",
+  "fruit": "蒴果",
+  "confusables": "毛地黄（库中P128，花紫红、有毒）；白龟头花（库中本阶段，花密集成穗）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:808077-1",
+   "https://plants.ces.ncsu.edu/plants/penstemon-digitalis/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称本种虽种名为“毛地黄”，但并非毛地黄，也没有毛地黄的毒性。"
+ },
+ {
+  "id": "P1919",
+  "name_zh": "白龟头花（白蛇头花）",
+  "name_sci": "Chelone glabra",
+  "family": "车前科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中北部和东部",
+  "life_form": "多年生草本",
+  "key_features": "茎直立；叶对生，披针形，边缘有锯齿；花白色，偶带粉色，密集顶生，二唇形，上唇拱覆下唇",
+  "leaf": "叶对生，披针形，有锯齿",
+  "flower": "顶生密集穗状花序，花白色，二唇形",
+  "fruit": "蒴果",
+  "confusables": "毛地黄钓钟柳（库中本阶段，圆锥花序疏散）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:274468-2"
+  ],
+  "notes": "未见本种的毒性评级来源。NC State 称属名在希腊语中意为“龟”，指花形。"
+ },
+ {
+  "id": "P1920",
+  "name_zh": "杉叶藻",
+  "name_sci": "Hippuris vulgaris",
+  "family": "车前科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "亚北极和温带地区",
+  "life_form": "水生多年生草本",
+  "key_features": "茎直立不分枝，部分沉水；叶线形，6–12片轮生；花极小，无花瓣，生于叶腋",
+  "leaf": "叶轮生，线形，全缘",
+  "flower": "花小，单生叶腋，无花冠",
+  "fruit": "小坚果状",
+  "confusables": "金鱼藻（库中P459，叶分叉）；穗状狐尾藻（库中P463，叶羽状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430352-1"
+  ],
+  "notes": "未见本种的毒性评级来源。Kew 的 Neotropikey 检索表称本属花极度退化、无花冠，叶轮生。"
+ },
+ {
+  "id": "P1921",
+  "name_zh": "假马齿苋（过长沙）",
+  "name_sci": "Bacopa monnieri",
+  "family": "车前科",
+  "continents": [
+   "亚洲",
+   "非洲",
+   "北美洲",
+   "南美洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带",
+  "life_form": "一年生草本或亚灌木",
+  "key_features": "茎匍匐，节上生根，肉质；叶对生，倒卵形，肉质，无柄；花单生叶腋，白色至淡紫色",
+  "leaf": "叶对生，倒卵形至匙形，肉质，全缘",
+  "flower": "花单生，花冠5裂，白色或淡蓝紫色",
+  "fruit": "蒴果",
+  "confusables": "马齿苋（库中P083，花黄色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1072674-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1922",
+  "name_zh": "炮仗竹（爆竹花）",
+  "name_sci": "Russelia equisetiformis",
+  "family": "车前科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥",
+  "life_form": "多年生亚灌木",
+  "key_features": "茎细长多分枝，绿色，下垂；叶退化成鳞片状，几无叶；花管状，鲜红色，大量下垂",
+  "leaf": "叶小，鳞片状或线形，早落",
+  "flower": "花管状，红色",
+  "fruit": "蒴果",
+  "confusables": "木贼（库中P863，蕨类、无花）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P48",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:808903-1"
+  ],
+  "notes": "未见本种的毒性评级来源。NC State 称其温度低于5°C时不宜露地栽培。"
  }
 ]
