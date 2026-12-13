@@ -46102,5 +46102,995 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:58133-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1843",
+  "name_zh": "三色堇（野生三色堇）",
+  "name_sci": "Viola tricolor",
+  "family": "堇菜科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚西南部及伊朗西北部",
+  "life_form": "一年生至多年生草本",
+  "key_features": "茎多分枝；叶卵形至披针形，托叶大，羽状深裂；花两侧对称，常三色（紫、白、黄），下花瓣有距",
+  "leaf": "基生叶卵形，茎生叶披针形，边缘有圆齿；托叶叶状，羽状深裂",
+  "flower": "花单生叶腋，花瓣5，紫、白、黄三色",
+  "fruit": "蒴果椭圆形，3瓣裂，种子多数",
+  "confusables": "紫花地丁（库中P107，花单色紫、无茎）；野堇菜（库中本阶段，花较小、淡黄白色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:869428-1",
+   "https://plants.ces.ncsu.edu/plants/viola-tricolor/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称其花可食，种加词意为“三色”。"
+ },
+ {
+  "id": "P1844",
+  "name_zh": "香堇菜（香紫罗兰）",
+  "name_sci": "Viola odorata",
+  "family": "堇菜科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至伊朗西部和北部，非洲西北部",
+  "life_form": "多年生草本",
+  "key_features": "无地上茎，具匍匐枝；叶基生，心形至肾形；花深紫或白色，有浓香，下花瓣具距",
+  "leaf": "叶基生，宽心形至肾形，边缘有圆齿，被短毛",
+  "flower": "花单生于花葶，深紫色或白色，芳香",
+  "fruit": "蒴果球形，被毛",
+  "confusables": "紫花地丁（库中P107，叶长圆形、无香）；里文堇菜（库中本阶段，无香、具地上茎）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:868828-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1845",
+  "name_zh": "普通蓝堇菜（姐妹堇菜）",
+  "name_sci": "Viola sororia",
+  "family": "堇菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至墨西哥东部",
+  "life_form": "多年生草本",
+  "key_features": "无地上茎；叶基生，宽心形，边缘有圆齿；花蓝紫色，侧瓣内面有须毛；常有闭锁花",
+  "leaf": "叶基生，心形至肾形，边缘具圆齿",
+  "flower": "花单生于花葶，蓝紫色，偶白色带紫纹",
+  "fruit": "蒴果椭圆形",
+  "confusables": "紫花地丁（库中P107，叶较窄长）；鸟足堇菜（库中本阶段，叶掌状深裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:266976-2"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 把奥地利、德国、日本、韩国等地列为引种地。"
+ },
+ {
+  "id": "P1846",
+  "name_zh": "鸟足堇菜",
+  "name_sci": "Viola pedata",
+  "family": "堇菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "无地上茎；叶掌状3–5全裂，裂片再分裂；花较大，扁平，淡紫至蓝紫色，雄蕊橙色明显",
+  "leaf": "叶基生，掌状深裂，裂片线形",
+  "flower": "花单生，花瓣5，扁平展开，淡紫色",
+  "fruit": "蒴果",
+  "confusables": "普通蓝堇菜（库中本阶段，叶心形不裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:286957-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1847",
+  "name_zh": "加拿大堇菜",
+  "name_sci": "Viola canadensis",
+  "family": "堇菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚北极美洲至美国中东部和东部",
+  "life_form": "多年生草本",
+  "key_features": "具地上茎，较高；叶心形，顶端渐尖；花白色，基部黄色，花瓣背面带紫晕",
+  "leaf": "茎生叶心形，边缘有齿，顶端渐尖",
+  "flower": "花腋生，白色，喉部黄色，花瓣背面淡紫",
+  "fruit": "蒴果卵形",
+  "confusables": "短毛黄堇菜（库中本阶段，花黄色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:867832-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1848",
+  "name_zh": "短毛黄堇菜",
+  "name_sci": "Viola pubescens",
+  "family": "堇菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "具地上茎，被柔毛；叶宽心形；花黄色，下方花瓣有紫褐色脉纹",
+  "leaf": "茎生叶宽心形至肾形，边缘有圆齿",
+  "flower": "花腋生，黄色，具褐紫色纹",
+  "fruit": "蒴果卵形，被毛",
+  "confusables": "加拿大堇菜（库中本阶段，花白色）；双花堇菜（库中本阶段，植株小、高山生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:266880-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1849",
+  "name_zh": "里文堇菜（普通堇菜）",
+  "name_sci": "Viola riviniana",
+  "family": "堇菜科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "加那利群岛，欧洲至东爱琴海群岛，非洲西北部",
+  "life_form": "多年生草本",
+  "key_features": "基生叶成莲座，侧生花茎；叶心形；花蓝紫色，距淡色、较粗，常带缺刻",
+  "leaf": "叶心形至肾形，边缘有圆齿",
+  "flower": "花腋生，蓝紫色，距淡白色",
+  "fruit": "蒴果",
+  "confusables": "香堇菜（库中本阶段，有香、匍匐枝）；犬堇菜（库中本阶段，叶较窄、距黄白色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:869126-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1850",
+  "name_zh": "野堇菜（田野三色堇）",
+  "name_sci": "Viola arvensis",
+  "family": "堇菜科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至西伯利亚和伊朗，马卡罗尼西亚至非洲西北部",
+  "life_form": "一年生草本",
+  "key_features": "茎直立或斜升；托叶羽状深裂；花小，淡黄白色，上花瓣有时带紫，花瓣短于萼片",
+  "leaf": "叶卵形至披针形，边缘有圆齿；托叶羽裂",
+  "flower": "花单生叶腋，淡黄白色，花瓣不长于萼片",
+  "fruit": "蒴果球形",
+  "confusables": "三色堇（库中本阶段，花较大、花瓣长于萼片）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:291320-2",
+   "https://plants.ces.ncsu.edu/plants/viola-arvensis/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P1851",
+  "name_zh": "澳洲堇菜（常春藤叶堇菜）",
+  "name_sci": "Viola hederacea",
+  "family": "堇菜科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部和东南部，新西兰北岛",
+  "life_form": "多年生草本",
+  "key_features": "以匍匐茎铺地成片；叶肾形；花小，白色，中央紫色，花瓣近平展，几无距",
+  "leaf": "叶基生，肾形至圆形，全缘或有浅齿",
+  "flower": "花单生于细长花葶，白色带紫心",
+  "fruit": "蒴果小",
+  "confusables": "香堇菜（库中本阶段，花深紫、有香）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:868284-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 把中国东南部和马来半岛列为引种地。"
+ },
+ {
+  "id": "P1852",
+  "name_zh": "角堇（有角堇菜）",
+  "name_sci": "Viola cornuta",
+  "family": "堇菜科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "比利牛斯山",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "茎匍匐丛生；花淡紫至堇色，具细长上翘的蜜距，略香",
+  "leaf": "叶卵形，边缘有齿；托叶大，羽裂",
+  "flower": "花单生，花瓣5，紫色，距细长",
+  "fruit": "蒴果",
+  "confusables": "三色堇（库中本阶段，距短）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:867953-1"
+  ],
+  "notes": "未见本种的毒性评级来源。Kew 物种简介称其为常见花坛植物，花有细长、向上的蜜距，种名“有角”即由此而来；三色堇类花有4枚花瓣朝上、1枚朝下。"
+ },
+ {
+  "id": "P1853",
+  "name_zh": "双花堇菜",
+  "name_sci": "Viola biflora",
+  "family": "堇菜科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "北温带和亚高山地区至苏门答腊北部",
+  "life_form": "多年生草本",
+  "key_features": "植株矮小；叶肾形；花黄色，常两朵，下花瓣有紫褐色脉纹，距短",
+  "leaf": "叶肾形至心形，边缘有圆齿",
+  "flower": "花1–2朵，黄色，具深色脉纹",
+  "fruit": "蒴果长圆形",
+  "confusables": "短毛黄堇菜（库中本阶段，茎被毛、叶宽心形、北美产）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:867746-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1854",
+  "name_zh": "犬堇菜",
+  "name_sci": "Viola canina",
+  "family": "堇菜科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至蒙古，摩洛哥",
+  "life_form": "多年生草本",
+  "key_features": "无基生莲座；叶卵形至长卵形，基部截形或浅心形；花蓝色，距黄白色",
+  "leaf": "叶卵形至三角状卵形，边缘有浅齿",
+  "flower": "花腋生，蓝色，距黄白色",
+  "fruit": "蒴果",
+  "confusables": "里文堇菜（库中本阶段，有基生叶莲座、距淡白色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:294863-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1855",
+  "name_zh": "中华秋海棠（秋海棠）",
+  "name_sci": "Begonia grandis",
+  "family": "秋海棠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部",
+  "life_form": "多年生草本（块茎）",
+  "key_features": "具块茎，茎直立；叶斜卵形，基部偏心形，背面和叶柄常带红色；叶腋常生珠芽；花粉红色，雌雄同株；蒴果具3翅，其中1翅较大",
+  "leaf": "叶互生，斜卵形，基部偏斜，背面带红色",
+  "flower": "二歧聚伞花序，花粉红色",
+  "fruit": "蒴果下垂，具不等大的3翅",
+  "confusables": "蟆叶秋海棠（库中P352，根状茎、叶有银斑）",
+  "caution": "汁液可刺激皮肤",
+  "danger": "注意",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60458941-2",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。POWO 把日本、韩国和意大利西西里列为引种地。"
+ },
+ {
+  "id": "P1856",
+  "name_zh": "四季秋海棠",
+  "name_sci": "Begonia cucullata",
+  "family": "秋海棠科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "玻利维亚至巴西和阿根廷北部",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "茎肉质多汁；叶卵圆形，有光泽，绿或紫红色；花红、粉或白色",
+  "leaf": "叶互生，卵圆形，边缘有齿和缘毛，有光泽",
+  "flower": "聚伞花序腋生，花红、粉或白色",
+  "fruit": "蒴果具3翅",
+  "confusables": "斑叶竹节秋海棠（库中本阶段，茎竹节状、叶有银斑）",
+  "caution": "含可溶性草酸钙，误食可致口腔灼痛",
+  "danger": "注意",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:315562-2",
+   "https://plants.ces.ncsu.edu/plants/begonia/",
+   "https://plants.ces.ncsu.edu/plants/begonia-wax-types/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。NC State 四季秋海棠类群页面称误食可致口、喉、唇、舌灼痛和肿胀。"
+ },
+ {
+  "id": "P1857",
+  "name_zh": "斑叶竹节秋海棠（波点秋海棠）",
+  "name_sci": "Begonia maculata",
+  "family": "秋海棠科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（里约热内卢）",
+  "life_form": "灌木状多年生草本",
+  "key_features": "茎直立，节明显；叶长斜卵形，表面深绿布满银白色圆斑，背面红色；花白色或淡粉，下垂成簇",
+  "leaf": "叶互生，长斜卵形，表面有银白色斑点，背面红色",
+  "flower": "聚伞花序下垂，花白色或淡粉",
+  "fruit": "蒴果具翅",
+  "confusables": "红花竹节秋海棠（库中本阶段，叶无斑、花猩红）",
+  "caution": "汁液可刺激皮肤",
+  "danger": "注意",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:105130-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/",
+   "https://plants.ces.ncsu.edu/plants/begonia-cane-types/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。NC State 竹节类秋海棠页面称此类茎直立少分枝、节部增粗。"
+ },
+ {
+  "id": "P1858",
+  "name_zh": "红花竹节秋海棠",
+  "name_sci": "Begonia coccinea",
+  "family": "秋海棠科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（里约热内卢）",
+  "life_form": "附生亚灌木",
+  "key_features": "茎竹节状；叶长卵形，有光泽，边缘常带红色；花珊瑚红至猩红，成串下垂",
+  "leaf": "叶互生，长卵形，绿色，边缘红色",
+  "flower": "聚伞花序下垂，花猩红色",
+  "fruit": "蒴果具3翅，红色",
+  "confusables": "斑叶竹节秋海棠（库中本阶段，叶有银斑、花白色）",
+  "caution": "汁液可刺激皮肤",
+  "danger": "注意",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:315561-2",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P1859",
+  "name_zh": "玻利维亚秋海棠",
+  "name_sci": "Begonia boliviensis",
+  "family": "秋海棠科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "玻利维亚中南部和南部至阿根廷西北部",
+  "life_form": "多年生草本（块茎）",
+  "key_features": "具块茎；茎下垂或拱垂；叶狭长披针形，边缘有齿；花橙红色，花被片狭长，下垂",
+  "leaf": "叶互生，狭披针形，边缘具锯齿",
+  "flower": "花下垂，橙红至猩红色，花被片狭长",
+  "fruit": "蒴果具翅",
+  "confusables": "四季秋海棠（库中本阶段，叶卵圆、花不下垂）",
+  "caution": "汁液可刺激皮肤",
+  "danger": "注意",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:104291-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P1860",
+  "name_zh": "萨瑟兰秋海棠",
+  "name_sci": "Begonia sutherlandii",
+  "family": "秋海棠科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "坦桑尼亚至非洲南部",
+  "life_form": "多年生草本（块茎）",
+  "key_features": "具块茎；茎细，带红色；叶斜披针形，边缘有齿，叶脉红色；花橙色",
+  "leaf": "叶互生，斜披针形，边缘具齿，脉红色",
+  "flower": "聚伞花序，花橙色",
+  "fruit": "蒴果具翅",
+  "confusables": "玻利维亚秋海棠（库中本阶段，花橙红下垂、南美产）",
+  "caution": "汁液可刺激皮肤",
+  "danger": "注意",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:105841-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P1861",
+  "name_zh": "紫背天葵",
+  "name_sci": "Begonia fimbristipula",
+  "family": "秋海棠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部至海南，泰国",
+  "life_form": "多年生草本（块茎）",
+  "key_features": "具球状块茎；叶常单片基生，宽卵形，背面紫红色；托叶边缘流苏状；花粉红色",
+  "leaf": "叶基生，宽卵形，基部心形，边缘有齿，背面紫红色",
+  "flower": "聚伞花序，花粉红色",
+  "fruit": "蒴果具不等3翅",
+  "confusables": "中华秋海棠（库中本阶段，有地上茎和珠芽）",
+  "caution": "汁液可刺激皮肤",
+  "danger": "注意",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:104673-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P1862",
+  "name_zh": "德雷格秋海棠（枫叶秋海棠）",
+  "name_sci": "Begonia dregei",
+  "family": "秋海棠科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非东开普至夸祖鲁-纳塔尔",
+  "life_form": "茎基膨大的亚灌木",
+  "key_features": "茎基部膨大成块；叶小，斜卵形，常浅裂，边缘有齿，常带紫色脉；花白色",
+  "leaf": "叶互生，斜卵形，浅裂，边缘具齿",
+  "flower": "聚伞花序，花白色",
+  "fruit": "蒴果具翅",
+  "confusables": "萨瑟兰秋海棠（库中本阶段，花橙色）",
+  "caution": "汁液可刺激皮肤",
+  "danger": "注意",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:104575-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P1863",
+  "name_zh": "掌裂秋海棠",
+  "name_sci": "Begonia palmata",
+  "family": "秋海棠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中国南部和中南半岛，台湾",
+  "life_form": "多年生草本",
+  "key_features": "具根状茎；叶大，斜卵形，掌状浅裂至中裂，两面被毛；花白色或粉红色",
+  "leaf": "叶互生，斜卵形，掌状浅裂，被锈褐色毛",
+  "flower": "二歧聚伞花序，花白色或淡粉",
+  "fruit": "蒴果具不等3翅",
+  "confusables": "蟆叶秋海棠（库中P352，叶有银色斑纹）；中华秋海棠（库中本阶段，叶不裂）",
+  "caution": "汁液可刺激皮肤",
+  "danger": "注意",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:105340-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P1864",
+  "name_zh": "夏威夷秋海棠",
+  "name_sci": "Hillebrandia sandwicensis",
+  "family": "秋海棠科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "夏威夷群岛",
+  "life_form": "亚灌木",
+  "key_features": "本属仅此一种，产夏威夷；子房半下位，花萼和花瓣数目较多、分化明显；花粉红至白色",
+  "leaf": "叶互生，大，斜心形，掌状浅裂",
+  "flower": "花单性，萼片和花瓣多枚",
+  "fruit": "蒴果在花柱间开裂",
+  "confusables": "中华秋海棠（库中本阶段，子房下位）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:106195-1"
+  ],
+  "notes": "未见本种的毒性评级来源，按规则不跨属借用秋海棠属评级。Kew 热带植物科鉴定手册称本属只有夏威夷产的这一种；Neotropikey 称其子房半下位、果在花柱间开裂、萼片和花瓣更多更分化。"
+ },
+ {
+  "id": "P1865",
+  "name_zh": "粒状虎耳草",
+  "name_sci": "Saxifraga granulata",
+  "family": "虎耳草科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "欧洲，摩洛哥",
+  "life_form": "多年生草本（具珠芽）",
+  "key_features": "基部具多数小鳞茎状珠芽；基生叶肾形，有圆齿；花茎高，花白色，花瓣5，较大",
+  "leaf": "基生叶肾形，边缘有圆钝齿，具长柄",
+  "flower": "聚伞花序，花白色，花瓣倒卵形",
+  "fruit": "蒴果",
+  "confusables": "圆锥虎耳草（库中P776，叶莲座状有银边）；长叶虎耳草（库中P763，叶带状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:793749-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1866",
+  "name_zh": "山地虎耳草（莲座虎耳草）",
+  "name_sci": "Saxifraga cotyledon",
+  "family": "虎耳草科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "北欧，比利牛斯山，阿尔卑斯山",
+  "life_form": "多年生草本（莲座）",
+  "key_features": "叶宽带状，排成大型莲座，边缘有细齿；开花时抽出大型拱垂圆锥花序，花白色",
+  "leaf": "叶莲座状，倒披针形，边缘有细齿",
+  "flower": "大型圆锥花序，花白色，有时带红点",
+  "fruit": "蒴果",
+  "confusables": "长叶虎耳草（库中P763，叶狭长、单次开花）；圆锥虎耳草（库中P776，植株小）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:793495-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1867",
+  "name_zh": "黄花虎耳草",
+  "name_sci": "Saxifraga aizoides",
+  "family": "虎耳草科",
+  "continents": [
+   "北美洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "亚北极美洲至美国北部，亚北极和亚高山欧洲至西西伯利亚",
+  "life_form": "多年生草本",
+  "key_features": "茎丛生；叶线形，肉质，互生；花黄色至橙红色，常有红点",
+  "leaf": "叶线形至线状披针形，稍肉质，无柄",
+  "flower": "聚伞花序，花黄色或橙色，花瓣5",
+  "fruit": "蒴果",
+  "confusables": "对叶虎耳草（库中P510，叶对生、花紫红）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:793159-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 原生地含格陵兰。"
+ },
+ {
+  "id": "P1868",
+  "name_zh": "血红矾根（珊瑚钟）",
+  "name_sci": "Heuchera sanguinea",
+  "family": "虎耳草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚利桑那至新墨西哥及墨西哥（索诺拉、奇瓦瓦、新莱昂）",
+  "life_form": "多年生草本",
+  "key_features": "叶基生，圆肾形，浅裂；花葶细长，花小，钟状，鲜红色",
+  "leaf": "叶基生，圆形至肾形，5–7浅裂，边缘有齿",
+  "flower": "圆锥花序，花钟状，红色",
+  "fruit": "蒴果",
+  "confusables": "美洲矾根（库中本阶段，花绿白色）；落新妇（库中本阶段，羽状复叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791403-1",
+   "https://plants.ces.ncsu.edu/plants/heuchera-sanguinea/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称其常与杂交落新妇混淆。"
+ },
+ {
+  "id": "P1869",
+  "name_zh": "小花矾根",
+  "name_sci": "Heuchera micrantha",
+  "family": "虎耳草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国西北部至加利福尼亚，不列颠哥伦比亚",
+  "life_form": "多年生草本",
+  "key_features": "叶基生，心形，有浅裂和毛；花葶疏散，花极小，白色或淡粉",
+  "leaf": "叶基生，宽心形，浅裂，边缘有齿",
+  "flower": "疏散圆锥花序，花小，白色",
+  "fruit": "蒴果",
+  "confusables": "血红矾根（库中本阶段，花红色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30041126-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1870",
+  "name_zh": "美洲矾根（矾根）",
+  "name_sci": "Heuchera americana",
+  "family": "虎耳草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中北部和东部",
+  "life_form": "多年生草本",
+  "key_features": "叶基生，圆心形，常有银灰或紫色斑纹；花葶高，花小，绿白色，雄蕊伸出",
+  "leaf": "叶基生，圆形至心形，5–9浅裂，有斑纹",
+  "flower": "狭圆锥花序，花小，绿白色",
+  "fruit": "蒴果",
+  "confusables": "血红矾根（库中本阶段，花红色）；心叶黄水枝（库中本阶段，花白色、花序总状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791302-1",
+   "https://plants.ces.ncsu.edu/plants/heuchera-americana/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称其叶富含单宁、味苦，鹿不喜食；本种曾获选1999年北卡州年度野花。"
+ },
+ {
+  "id": "P1871",
+  "name_zh": "心叶黄水枝（泡沫花）",
+  "name_sci": "Tiarella cordifolia",
+  "family": "虎耳草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "马里兰至佐治亚东北部",
+  "life_form": "多年生草本",
+  "key_features": "具匍匐茎；叶基生，心形，浅裂；春季总状花序直立，花小，白色，雄蕊长而伸出",
+  "leaf": "叶基生，心形，3–5浅裂，边缘有齿",
+  "flower": "总状花序，花白色，雄蕊10，伸出",
+  "fruit": "蒴果",
+  "confusables": "美洲矾根（库中本阶段，花绿白、圆锥花序）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30175905-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1872",
+  "name_zh": "流苏花",
+  "name_sci": "Tellima grandiflora",
+  "family": "虎耳草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "阿留申群岛至美国西部",
+  "life_form": "多年生草本",
+  "key_features": "叶基生，圆心形，浅裂，被毛；花葶高，总状花序，花钟状，绿白色后变粉红，花瓣先端流苏状",
+  "leaf": "叶基生，圆肾形，浅裂，两面被毛",
+  "flower": "总状花序，花钟状，花瓣边缘细裂",
+  "fruit": "蒴果",
+  "confusables": "心叶黄水枝（库中本阶段，花瓣不流苏状）；托尔米草（库中本阶段，叶基生不定芽）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:794860-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 把英国、爱尔兰、德国等地列为引种地。"
+ },
+ {
+  "id": "P1873",
+  "name_zh": "双叶唢呐草",
+  "name_sci": "Mitella diphylla",
+  "family": "虎耳草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中北部和东部",
+  "life_form": "多年生草本",
+  "key_features": "基生叶心形；花葶中部有一对无柄对生叶；花小，白色，花瓣羽状细裂",
+  "leaf": "基生叶心形，浅裂；花葶中部一对对生叶",
+  "flower": "总状花序，花白色，花瓣羽状细裂",
+  "fruit": "蒴果开裂露出黑色种子",
+  "confusables": "心叶黄水枝（库中本阶段，花葶无对生叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791948-1",
+   "https://plants.ces.ncsu.edu/plants/mitella-diphylla/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称种名“双叶”指花葶上的一对对生叶，属名意为“小主教冠”，指成熟蒴果的形状。"
+ },
+ {
+  "id": "P1874",
+  "name_zh": "落新妇（红升麻）",
+  "name_sci": "Astilbe chinensis",
+  "family": "虎耳草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国及日本南部（对马）",
+  "life_form": "多年生草本",
+  "key_features": "二至三回三出复叶，小叶有重锯齿；圆锥花序直立，密集，花小，淡紫红至粉色",
+  "leaf": "二至三回三出复叶，小叶卵形，边缘具重锯齿",
+  "flower": "圆锥花序，花小，淡紫红色",
+  "fruit": "蓇葖果",
+  "confusables": "血红矾根（库中本阶段，单叶）；七叶鬼灯檠（库中本阶段，掌状复叶大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:790271-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1875",
+  "name_zh": "厚叶岩白菜",
+  "name_sci": "Bergenia crassifolia",
+  "family": "虎耳草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚至朝鲜北部",
+  "life_form": "多年生常绿草本",
+  "key_features": "根状茎粗；叶基生，大，厚革质，倒卵形，冬季变红紫；早春开花，花葶粗壮，花粉红至紫红色，聚伞花序",
+  "leaf": "叶基生，倒卵形至近圆形，厚革质，边缘有波状齿",
+  "flower": "聚伞花序，花钟状，粉红至紫红色",
+  "fruit": "蒴果",
+  "confusables": "岩白菜（库中本阶段，叶较窄、产喜马拉雅）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:790361-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1876",
+  "name_zh": "岩白菜（紫花岩白菜）",
+  "name_sci": "Bergenia purpurascens",
+  "family": "虎耳草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅中部至中国（四川西南部、云南北部）及缅甸北部",
+  "life_form": "多年生常绿草本",
+  "key_features": "根状茎粗壮；叶基生，倒卵形，革质，边缘有细齿；花紫红色，花葶带紫色",
+  "leaf": "叶基生，倒卵形至长椭圆形，革质，边缘具细齿",
+  "flower": "聚伞花序，花紫红色",
+  "fruit": "蒴果",
+  "confusables": "厚叶岩白菜（库中本阶段，叶更圆、产西伯利亚）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:790378-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1877",
+  "name_zh": "羽叶鬼灯檠",
+  "name_sci": "Rodgersia pinnata",
+  "family": "虎耳草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川东部、云南、贵州）至缅甸",
+  "life_form": "多年生草本",
+  "key_features": "根状茎粗；叶大，近羽状或掌状复叶，小叶5–9；圆锥花序，花小，白色、粉红或红色",
+  "leaf": "叶为羽状或近掌状复叶，小叶倒卵形，边缘有锯齿",
+  "flower": "大型圆锥花序，花小，无花瓣，萼片粉白",
+  "fruit": "蒴果",
+  "confusables": "鬼灯檠（库中本阶段，掌状复叶5小叶）；落新妇（库中本阶段，二至三回三出复叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:793120-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1878",
+  "name_zh": "鬼灯檠（七叶鬼灯檠）",
+  "name_sci": "Rodgersia podophylla",
+  "family": "虎耳草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东北至朝鲜半岛、日本（北海道南部、本州）",
+  "life_form": "多年生草本",
+  "key_features": "叶大，掌状复叶，小叶5，顶端常3浅裂；新叶带古铜色；圆锥花序，花小，乳白色",
+  "leaf": "掌状复叶，小叶5，倒卵形，顶端有浅裂",
+  "flower": "圆锥花序，花小，乳白色",
+  "fruit": "蒴果",
+  "confusables": "羽叶鬼灯檠（库中本阶段，小叶近羽状排列）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:793122-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1879",
+  "name_zh": "雨伞草（盾叶虎耳草）",
+  "name_sci": "Darmera peltata",
+  "family": "虎耳草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "俄勒冈西南部至加利福尼亚北部和中部",
+  "life_form": "多年生草本",
+  "key_features": "粗壮根状茎沿溪岸生长；早春先叶抽出花葶，花粉红色，成圆头状；叶盾状，大型圆形，掌状浅裂，叶柄粗长",
+  "leaf": "叶盾状着生，圆形，掌状浅裂，边缘有齿",
+  "flower": "聚伞花序圆头状，花粉红色，先叶开放",
+  "fruit": "蓇葖果",
+  "confusables": "鬼灯檠（库中本阶段，复叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:76774-2"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 列 Peltiphyllum peltatum 为异名。"
+ },
+ {
+  "id": "P1880",
+  "name_zh": "托尔米草",
+  "name_sci": "Tolmiea menziesii",
+  "family": "虎耳草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "阿拉斯加至俄勒冈",
+  "life_form": "多年生草本",
+  "key_features": "叶基生，心形，被毛；叶片与叶柄交接处常生出幼株；总状花序，花小，紫褐色，花瓣线形",
+  "leaf": "叶基生，心形至圆形，浅裂，被毛，基部可生不定芽",
+  "flower": "总状花序，花管状，紫褐色，花瓣丝状",
+  "fruit": "蒴果",
+  "confusables": "流苏花（库中本阶段，叶上无幼株、花瓣流苏状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:794907-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1881",
+  "name_zh": "互叶金腰",
+  "name_sci": "Chrysosplenium alternifolium",
+  "family": "虎耳草科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至俄罗斯远东北部和高加索",
+  "life_form": "多年生小草本",
+  "key_features": "茎生叶互生；基生叶肾形，有圆齿，具长柄；花小，无花瓣，萼片黄绿色，周围苞叶亦呈黄绿色",
+  "leaf": "基生叶肾形，边缘有圆齿，茎生叶1–2互生",
+  "flower": "聚伞花序，花小，黄绿色，无花瓣",
+  "fruit": "蒴果杯状，种子小",
+  "confusables": "粒状虎耳草（库中本阶段，花白色有花瓣）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30303328-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1882",
+  "name_zh": "槭叶草",
+  "name_sci": "Mukdenia rossii",
+  "family": "虎耳草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东北至朝鲜半岛",
+  "life_form": "多年生草本",
+  "key_features": "叶基生，掌状5–9深裂，秋季变红；早春花葶先叶抽出，聚伞花序，花小，白色",
+  "leaf": "叶基生，掌状深裂，裂片有齿",
+  "flower": "聚伞花序，花小，白色，钟状",
+  "fruit": "蒴果",
+  "confusables": "鬼灯檠（库中本阶段，掌状复叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P47",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791989-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
