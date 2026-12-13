@@ -44113,5 +44113,990 @@
    "https://plants.ces.ncsu.edu/plants/xanthorhiza-simplicissima/"
   ],
   "notes": "NC State 页面未给出毒性评级。NC State 称其根呈黄色，美洲原住民曾用根制作黄色染料。"
+ },
+ {
+  "id": "P1763",
+  "name_zh": "欧洲小檗（刺檗）",
+  "name_sci": "Berberis vulgaris",
+  "family": "小檗科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至伊朗西部和北部，北非（阿尔及利亚、摩洛哥）",
+  "life_form": "落叶灌木",
+  "key_features": "枝有三叉刺；叶簇生于短枝，边缘有细刺齿；总状花序下垂，花黄色；浆果长椭圆形，红色；内皮和根黄色",
+  "leaf": "叶倒卵形至椭圆形，簇生，边缘具刺状细齿",
+  "flower": "总状花序下垂，花黄色，花瓣6",
+  "fruit": "浆果长椭圆形，成熟时红色",
+  "confusables": "日本小檗（库中P906，叶全缘、花序伞形或单生）；朱利安小檗（库中本阶段，常绿、叶窄长）",
+  "caution": "误食可致胃部不适、恶心、呕吐和腹泻",
+  "danger": "注意",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:328527-2",
+   "https://plants.ces.ncsu.edu/plants/berberis-vulgaris/"
+  ],
+  "notes": "NC State 评为低毒，称误食有毒部位可致胃部不适、恶心、呕吐和腹泻。"
+ },
+ {
+  "id": "P1764",
+  "name_zh": "朱利安小檗（豪猪刺）",
+  "name_sci": "Berberis julianae",
+  "family": "小檗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（重庆至陕西东南部）",
+  "life_form": "常绿灌木",
+  "key_features": "枝具粗壮三叉刺；叶革质，簇生，狭椭圆形，边缘有刺齿；花黄色簇生；浆果蓝黑色被白粉",
+  "leaf": "叶革质，狭椭圆形至披针形，边缘每侧有刺齿，背面淡绿",
+  "flower": "花黄色，数朵簇生于叶腋",
+  "fruit": "浆果长圆形，蓝黑色，被白粉",
+  "confusables": "欧洲小檗（库中本阶段，落叶、果红色）；日本小檗（库中P906，落叶、叶全缘）",
+  "caution": "误食可致胃部不适",
+  "danger": "注意",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:106800-1",
+   "https://plants.ces.ncsu.edu/plants/berberis/"
+  ],
+  "notes": "毒性评级借自小檗属（NC State 评为低毒：含小檗碱，误食可致胃部不适、恶心、呕吐和腹泻），非本种专门记录。"
+ },
+ {
+  "id": "P1765",
+  "name_zh": "达尔文小檗",
+  "name_sci": "Berberis darwinii",
+  "family": "小檗科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "智利中部和中南部至阿根廷南部",
+  "life_form": "常绿灌木",
+  "key_features": "叶小，革质，深绿有光泽，边缘有3–5刺齿；花橙黄色，总状花序；浆果蓝黑色被白粉",
+  "leaf": "叶小，倒卵形，革质，边缘有刺齿",
+  "flower": "总状花序，花橙黄色至橙色",
+  "fruit": "浆果球形，蓝黑色，被白粉",
+  "confusables": "欧洲冬青（库中P202，乔木，叶大）；欧洲小檗（库中本阶段，落叶、果红色）",
+  "caution": "浆果含小檗碱，可致胃部不适（儿童尤甚）",
+  "danger": "注意",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:273235-2",
+   "https://plants.ces.ncsu.edu/plants/berberis-darwinii/"
+  ],
+  "notes": "NC State 评为低毒，称浆果含小檗碱，可致胃部不适，儿童尤甚。"
+ },
+ {
+  "id": "P1766",
+  "name_zh": "阔叶十大功劳（俄勒冈葡萄）",
+  "name_sci": "Berberis aquifolium",
+  "family": "小檗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西南部至加利福尼亚北部",
+  "life_form": "常绿灌木",
+  "key_features": "奇数羽状复叶，小叶革质有光泽，边缘有刺齿；春季开黄色花，总状花序直立簇生；浆果蓝黑色被白粉",
+  "leaf": "奇数羽状复叶，小叶5–9，卵形，边缘具刺齿，有光泽",
+  "flower": "总状花序直立，花黄色",
+  "fruit": "浆果球形，蓝黑色，被白粉",
+  "confusables": "匍匐十大功劳（库中本阶段，植株低矮、小叶无光泽）；十大功劳（库中本阶段，小叶狭披针形）",
+  "caution": "浆果含小檗碱，可致胃部不适（儿童尤甚）",
+  "danger": "注意",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:31334-2",
+   "https://plants.ces.ncsu.edu/plants/berberis-aquifolium/"
+  ],
+  "notes": "NC State 评为低毒，称浆果含小檗碱，可致胃部不适，儿童尤甚；页面列出旧名 Mahonia aquifolium，POWO 也列为异名。"
+ },
+ {
+  "id": "P1767",
+  "name_zh": "十大功劳（细叶十大功劳）",
+  "name_sci": "Berberis fortunei",
+  "family": "小檗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部，台湾",
+  "life_form": "常绿灌木",
+  "key_features": "奇数羽状复叶，小叶狭披针形，边缘每侧有数个刺齿；总状花序簇生，花黄色；浆果蓝黑色被白粉",
+  "leaf": "奇数羽状复叶，小叶5–9，狭披针形，边缘具刺齿",
+  "flower": "总状花序4–10个簇生，花黄色",
+  "fruit": "浆果球形，蓝黑色，被白粉",
+  "confusables": "阔叶十大功劳（库中本阶段，小叶卵形较宽）；南天竹（库中P151，二至三回羽状复叶、果红色）",
+  "caution": "误食可致胃部不适",
+  "danger": "注意",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:106663-1",
+   "https://plants.ces.ncsu.edu/plants/berberis/"
+  ],
+  "notes": "毒性评级借自小檗属（NC State 评为低毒：含小檗碱，误食可致胃部不适、恶心、呕吐和腹泻），非本种专门记录。POWO 列 Mahonia fortunei 为同模式异名。"
+ },
+ {
+  "id": "P1768",
+  "name_zh": "匍匐十大功劳",
+  "name_sci": "Berberis repens",
+  "family": "小檗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至美国西部和中部",
+  "life_form": "常绿小灌木",
+  "key_features": "植株低矮，靠根状茎匍匐蔓延；奇数羽状复叶，小叶边缘有刺齿，表面无光泽；花黄色；浆果蓝黑色被白粉",
+  "leaf": "奇数羽状复叶，小叶3–7，卵形，表面暗绿无光泽，边缘具刺齿",
+  "flower": "总状花序，花黄色",
+  "fruit": "浆果球形，蓝黑色，被白粉",
+  "confusables": "阔叶十大功劳（库中本阶段，植株较高、叶有光泽）",
+  "caution": "误食可致胃部不适",
+  "danger": "注意",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:31531-2",
+   "https://plants.ces.ncsu.edu/plants/berberis-repens/"
+  ],
+  "notes": "NC State 评为低毒。"
+ },
+ {
+  "id": "P1769",
+  "name_zh": "大花淫羊藿",
+  "name_sci": "Epimedium grandiflorum",
+  "family": "小檗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本（本州）",
+  "life_form": "多年生草本",
+  "key_features": "二回三出复叶，小叶心形，边缘有刺毛状细齿；花较大，有长距，白、粉、紫或黄色；具根状茎",
+  "leaf": "二回三出复叶，小叶卵状心形，基部心形，边缘具细刺齿",
+  "flower": "总状花序，花有4枚细长的距",
+  "fruit": "蓇葖果，含少数种子",
+  "confusables": "淫羊藿（库中本阶段，花较小、距短）；北美淫羊藿（库中本阶段，花白色下垂、花瓣反折）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:107279-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1770",
+  "name_zh": "淫羊藿（短角淫羊藿）",
+  "name_sci": "Epimedium brevicornu",
+  "family": "小檗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国北部和中东部，青海",
+  "life_form": "多年生草本",
+  "key_features": "二回三出复叶，小叶卵形，基部心形，边缘有刺齿；圆锥花序，花白色或淡黄色，距短；具根状茎",
+  "leaf": "二回三出复叶，小叶9，卵形，基部深心形，边缘具刺毛状齿",
+  "flower": "圆锥花序，花小，白色或淡黄色，距短于内萼片",
+  "fruit": "蓇葖果",
+  "confusables": "大花淫羊藿（库中本阶段，花大、距长）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:107262-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1771",
+  "name_zh": "八角莲",
+  "name_sci": "Podophyllum versipelle",
+  "family": "小檗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至越南",
+  "life_form": "多年生草本",
+  "key_features": "茎生叶盾状，近圆形，掌状浅裂4–9，边缘有细齿；花深红色，簇生于叶柄近叶片处、悬于叶下；具粗壮根状茎",
+  "leaf": "茎生叶1–2，盾状着生，近圆形，掌状浅裂",
+  "flower": "花5–8朵簇生，深红色，下垂",
+  "fruit": "浆果椭圆形",
+  "confusables": "盾叶鬼臼（库中P255，花单生白色）；桃儿七（库中本阶段，叶3–5深裂、果红色）",
+  "caution": "全株有毒",
+  "danger": "剧毒",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:107606-1",
+   "https://plants.ces.ncsu.edu/plants/podophyllum-peltatum/"
+  ],
+  "notes": "毒性评级借自同属的盾叶鬼臼（库中P255，NC State 评为高毒：除成熟果实外全株剧毒，含鬼臼毒素），非本种专门记录。POWO 现将本种置于鬼臼属。"
+ },
+ {
+  "id": "P1772",
+  "name_zh": "桃儿七（喜马拉雅鬼臼）",
+  "name_sci": "Podophyllum hexandrum",
+  "family": "小檗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿富汗东北部至中国西部和中部",
+  "life_form": "多年生草本",
+  "key_features": "叶2枚，3–5深裂，常有紫褐色斑；花单生，粉红色或白色，先叶或与叶同出；浆果大，卵圆形，成熟时红色",
+  "leaf": "叶掌状3–5深裂，裂片再浅裂，表面常有斑块",
+  "flower": "花单生，花瓣6，粉红色或白色",
+  "fruit": "浆果卵圆形，成熟时红色，种子多数",
+  "confusables": "盾叶鬼臼（库中P255，果黄绿色）；八角莲（库中本阶段，花深红色簇生）",
+  "caution": "全株有毒",
+  "danger": "剧毒",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:327192-2",
+   "https://plants.ces.ncsu.edu/plants/podophyllum-peltatum/"
+  ],
+  "notes": "毒性评级借自同属的盾叶鬼臼（库中P255，NC State 评为高毒：除成熟果实外全株剧毒，含鬼臼毒素），非本种专门记录。POWO 列 Sinopodophyllum hexandrum 为异名。"
+ },
+ {
+  "id": "P1773",
+  "name_zh": "北美淫羊藿",
+  "name_sci": "Vancouveria hexandra",
+  "family": "小檗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "华盛顿州至加利福尼亚西北部",
+  "life_form": "多年生草本",
+  "key_features": "二至三回三出复叶，小叶常三浅裂；花白色，小而下垂，萼片和花瓣反折；具匍匐根状茎",
+  "leaf": "二至三回三出复叶，小叶宽卵形，常三浅裂",
+  "flower": "圆锥花序，花白色下垂，花被片反折",
+  "fruit": "蓇葖果",
+  "confusables": "大花淫羊藿（库中本阶段，花有长距）；双叶草（库中本阶段，叶二深裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:107623-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1774",
+  "name_zh": "双叶草（北美鲜黄连）",
+  "name_sci": "Jeffersonia diphylla",
+  "family": "小檗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中北部和东部",
+  "life_form": "多年生草本",
+  "key_features": "叶基生，具长柄，叶片沿中线深裂成两半；花单生于花葶顶端，白色，花瓣8；蒴果顶部横裂开盖",
+  "leaf": "叶基生，叶片二深裂，两半对称",
+  "flower": "花单生，白色，花瓣8",
+  "fruit": "蒴果梨形，顶端以横缝开裂",
+  "confusables": "血根草（库中P634，叶掌状浅裂、有橙红色汁液）；北美淫羊藿（库中本阶段，复叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1187336-2",
+   "https://plants.ces.ncsu.edu/plants/jeffersonia-diphylla/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P1775",
+  "name_zh": "蓝升麻（北美红毛七）",
+  "name_sci": "Caulophyllum thalictroides",
+  "family": "小檗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中北部和东部",
+  "life_form": "多年生草本",
+  "key_features": "茎单一，叶大，三回三出复叶，蓝绿色；花小，黄绿至紫褐色；种子裸露，肉质种皮深蓝色",
+  "leaf": "茎生叶大，三出分裂多次，小叶2–3浅裂，蓝绿色",
+  "flower": "聚伞花序，花小，黄绿至紫褐色",
+  "fruit": "种子球形，裸露，种皮肉质，深蓝色",
+  "confusables": "唐松草（库中P1436，花有显著雄蕊束、无蓝色种子）；总状升麻（库中P1437，长总状花序白色）",
+  "caution": "种子对人有毒",
+  "danger": "注意",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1056122-2",
+   "https://plants.ces.ncsu.edu/plants/caulophyllum-thalictroides/"
+  ],
+  "notes": "NC State 评为低毒，称种子对人有毒。"
+ },
+ {
+  "id": "P1776",
+  "name_zh": "柚",
+  "name_sci": "Citrus maxima",
+  "family": "芸香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿萨姆至中南半岛",
+  "life_form": "常绿乔木",
+  "key_features": "小枝常有刺；叶大，叶柄有宽翅；花大，白色，芳香；果实很大，球形或梨形，果皮厚，淡黄或黄绿色",
+  "leaf": "单身复叶，叶片大，卵状椭圆形，叶柄翼宽",
+  "flower": "花白色，单生或簇生，芳香",
+  "fruit": "柑果大，球形或梨形，果皮厚",
+  "confusables": "柑橘（库中P388，果小、皮易剥）；香橼（库中本阶段，果长圆、皮粗厚多瘤）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30075266-2"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 把中国南部、印度等地列为引种地。"
+ },
+ {
+  "id": "P1777",
+  "name_zh": "香橼（枸橼）",
+  "name_sci": "Citrus medica",
+  "family": "芸香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅中西部至缅甸",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "枝有短刺；叶柄无翅或近无翅；花常带紫红色；果实长圆形或卵形，果皮粗厚多瘤，柠檬黄色，香气浓",
+  "leaf": "单叶（叶柄无关节或几无翅），椭圆形，边缘有浅钝齿",
+  "flower": "花两性或雄性，花蕾和花瓣外面常带紫红色",
+  "fruit": "柑果长圆形或卵形，果皮厚而粗糙，果肉少",
+  "confusables": "柚（库中本阶段，叶柄有宽翅、果更大）；柑橘（库中P388，果扁球形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:59603-2"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 把中国南部、北非等地列为引种地。"
+ },
+ {
+  "id": "P1778",
+  "name_zh": "金柑（金橘）",
+  "name_sci": "Citrus japonica",
+  "family": "芸香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部至海南",
+  "life_form": "常绿灌木",
+  "key_features": "枝常无刺或有短刺；叶小，叶柄翅狭；花白色；果实小，圆形或椭圆形，金黄色，果皮甜可连皮食",
+  "leaf": "单叶，披针形至椭圆形，叶柄近无翅",
+  "flower": "花白色，单生或2–3朵簇生",
+  "fruit": "柑果小，圆形或长圆形，金黄色，果皮薄而甜",
+  "confusables": "柑橘（库中P388，果大、皮易剥）；枳（库中本阶段，三出复叶、多刺）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:771939-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 列 Fortunella japonica、Fortunella margarita 为异名。"
+ },
+ {
+  "id": "P1779",
+  "name_zh": "枳（枸橘）",
+  "name_sci": "Citrus trifoliata",
+  "family": "芸香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "枝绿色扁，有粗长硬刺；三出复叶，叶柄有窄翅；春季先叶开白花；果球形，被短柔毛，熟时橙黄，极酸多籽",
+  "leaf": "三出复叶，小叶倒卵形，叶柄具翅",
+  "flower": "花白色，先叶开放，花瓣5",
+  "fruit": "柑果球形，被茸毛，橙黄色，酸苦多籽",
+  "confusables": "金柑（库中本阶段，单叶、常绿）；柑橘（库中P388，常绿单叶）",
+  "caution": "果实大量食用可致胃痛和恶心；在阳光下接触可致光敏性皮炎",
+  "danger": "注意",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:772087-1",
+   "https://plants.ces.ncsu.edu/plants/citrus-trifoliata/"
+  ],
+  "notes": "NC State 评为低毒，称含呋喃香豆素，部分人在阳光下接触果实等部位后出现轻微皮肤刺激；果实极酸，大量食用可致胃痛和恶心。POWO 把美国东南部、日本、韩国等地列为引种地。"
+ },
+ {
+  "id": "P1780",
+  "name_zh": "泰国青柠（卡菲尔酸橙）",
+  "name_sci": "Citrus hystrix",
+  "family": "芸香科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "东喜马拉雅至中国（云南、广西北部）及瓦利斯群岛",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "枝有刺；叶柄翅极宽，与叶片近等大，两者以关节相连；花白色；果实小，表面极粗糙多瘤，绿色",
+  "leaf": "单身复叶，叶柄翼大，与叶片以关节相连",
+  "flower": "花白色，芳香",
+  "fruit": "柑果小，球形或梨形，表面多皱瘤，绿至黄绿色",
+  "confusables": "柚（库中本阶段，果大、皮较光滑）；柑橘（库中P388，叶柄翅窄）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:771927-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 原生地含新几内亚、所罗门群岛、瓦努阿图等。"
+ },
+ {
+  "id": "P1781",
+  "name_zh": "手指柠檬（澳洲指橙）",
+  "name_sci": "Citrus australasica",
+  "family": "芸香科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰东南部至新南威尔士东北部",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "枝细密多刺；叶很小；果实细长呈指状，果皮绿、黄、红或紫黑色，果肉为分离的珠粒状汁胞",
+  "leaf": "单叶，很小，倒卵形至菱形",
+  "flower": "花小，白色或淡粉色",
+  "fruit": "柑果细长圆柱形，果肉汁胞呈珠粒状",
+  "confusables": "枳（库中本阶段，三出复叶、果球形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:771856-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1782",
+  "name_zh": "芸香",
+  "name_sci": "Ruta graveolens",
+  "family": "芸香科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "巴尔干半岛北部至克里米亚",
+  "life_form": "多年生亚灌木",
+  "key_features": "全株灰绿色或蓝绿色，有强烈气味；叶二至三回羽状深裂，有透明油点；花黄色，花瓣边缘有细齿，顶生聚伞花序",
+  "leaf": "叶二至三回羽状深裂，裂片倒卵形，灰绿色，有油点",
+  "flower": "聚伞花序，花黄色，花瓣4–5，边缘有齿或呈流苏状",
+  "fruit": "蒴果4–5室",
+  "confusables": "白鲜（库中本阶段，奇数羽状复叶、花白或粉色）",
+  "caution": "接触叶片可致皮炎（含呋喃香豆素）",
+  "danger": "有毒",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:775099-1",
+   "https://plants.ces.ncsu.edu/plants/ruta-graveolens/"
+  ],
+  "notes": "NC State 评为中毒，有毒成分包括呋喃香豆素、芸香苷、挥发油、生物碱等，叶片为有毒部位，可致接触性皮炎。POWO 把欧洲西部、北美等地列为引种地。"
+ },
+ {
+  "id": "P1783",
+  "name_zh": "九里香（七里香）",
+  "name_sci": "Murraya paniculata",
+  "family": "芸香科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带亚洲至瓦努阿图",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "奇数羽状复叶，小叶有光泽、互生，揉碎有香气；花白色，极芳香，聚伞花序；浆果卵形，熟时朱红色",
+  "leaf": "奇数羽状复叶，小叶3–7，倒卵形至卵形，深绿有光泽",
+  "flower": "聚伞花序，花白色，花瓣5，芳香",
+  "fruit": "浆果卵形或椭圆形，朱红色",
+  "confusables": "咖喱叶（库中本阶段，小叶更多、果黑色）；黄皮（库中本阶段，果黄色、可食）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:774441-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 原生地含新几内亚、昆士兰、新南威尔士、所罗门群岛等。"
+ },
+ {
+  "id": "P1784",
+  "name_zh": "咖喱叶（调料九里香）",
+  "name_sci": "Bergera koenigii",
+  "family": "芸香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中国（云南南部、广东）及马来半岛（浮罗交怡）、海南南部",
+  "life_form": "灌木或小乔木",
+  "key_features": "奇数羽状复叶，小叶互生，13–21片，揉之有浓烈咖喱香气；花白色，伞房状聚伞花序；果熟时黑色",
+  "leaf": "奇数羽状复叶，小叶13–21，卵状长圆形或菱状椭圆形，被短毛",
+  "flower": "伞房状聚伞花序，花小，白色",
+  "fruit": "浆果近球形，熟时紫黑色",
+  "confusables": "九里香（库中本阶段，小叶少、果红色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:771522-1"
+  ],
+  "notes": "未见本种的毒性评级来源。东非植物志以异名 Murraya koenigii 记载本种，并称本种为灌木或小乔木，高0.8–4米，小叶13–21片。"
+ },
+ {
+  "id": "P1785",
+  "name_zh": "美洲花椒（北美刺梣）",
+  "name_sci": "Zanthoxylum americanum",
+  "family": "芸香科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中部和东部及墨西哥（新莱昂、塔毛利帕斯）",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "枝有成对皮刺；奇数羽状复叶，有柑橘气味；花小，黄绿色，先叶或与叶同出，簇生于老枝；蓇葖果红褐色，种子黑亮",
+  "leaf": "奇数羽状复叶，小叶5–11，卵形，有透明油点",
+  "flower": "花小，黄绿色，腋生簇生",
+  "fruit": "蓇葖果红褐色，开裂露出黑色种子",
+  "confusables": "花椒（库中P398，原产中国）；山椒（库中本阶段，原产日韩）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:775568-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1786",
+  "name_zh": "山椒（日本花椒）",
+  "name_sci": "Zanthoxylum piperitum",
+  "family": "芸香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至韩国南部、日本",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "枝有成对扁皮刺；奇数羽状复叶，小叶小，边缘有钝齿；雌雄异株；蓇葖果红褐色，表面有油点，种子黑色",
+  "leaf": "奇数羽状复叶，小叶11–19，卵形，小而有油点",
+  "flower": "花小，黄绿色",
+  "fruit": "蓇葖果红褐色，有疣状油点，种子黑色有光泽",
+  "confusables": "花椒（库中P398，小叶较少较大）；美洲花椒（库中本阶段，原产北美）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:775951-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 原生地列表只列日本和韩国。"
+ },
+ {
+  "id": "P1787",
+  "name_zh": "白鲜（燃烧草）",
+  "name_sci": "Dictamnus albus",
+  "family": "芸香科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚西南部及西喜马拉雅",
+  "life_form": "多年生草本",
+  "key_features": "全株有浓烈气味；奇数羽状复叶，小叶有光泽；总状花序直立，花白色或粉红色带紫色脉纹，雄蕊伸出；炎热天气老花和果序会散发可燃油气",
+  "leaf": "奇数羽状复叶，小叶9–13，卵形，有光泽和油点",
+  "flower": "总状花序，花白色或粉红色，具深色脉纹，雄蕊长而伸出",
+  "fruit": "蒴果5裂，被腺点",
+  "confusables": "芸香（库中本阶段，叶多回深裂、花黄色）",
+  "caution": "接触花和叶可致部分人皮疹；大量误食叶片有毒",
+  "danger": "注意",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:772356-1",
+   "https://plants.ces.ncsu.edu/plants/dictamnus-albus/"
+  ],
+  "notes": "NC State 评为低毒，称可致部分人皮疹，叶片大量误食有毒；页面还称炎热天气里老花或果序会散发可燃油气，在无风夜晚以火柴凑近可点燃一团蒸气。"
+ },
+ {
+  "id": "P1788",
+  "name_zh": "墨西哥橘（墨西哥香橙花）",
+  "name_sci": "Choisya ternata",
+  "family": "芸香科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥",
+  "life_form": "常绿灌木",
+  "key_features": "掌状三出复叶，小叶有光泽，揉碎有柑橘香气；花白色，芳香，聚伞花序",
+  "leaf": "掌状三出复叶，小叶长圆形，深绿有光泽，有油点",
+  "flower": "花白色，花瓣4–5，芳香",
+  "fruit": "蒴果",
+  "confusables": "枳（库中本阶段，枝有刺、落叶）；美洲榆橘（库中本阶段，乔木、翅果）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:771812-1",
+   "https://plants.ces.ncsu.edu/plants/choisya-ternata/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。POWO 把英国和马德拉列为引种地。"
+ },
+ {
+  "id": "P1789",
+  "name_zh": "吴茱萸",
+  "name_sci": "Tetradium ruticarpum",
+  "family": "芸香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国中部和南部、中南半岛，台湾",
+  "life_form": "落叶小乔木或灌木",
+  "key_features": "奇数羽状复叶对生，小叶被毛，有油点；聚伞圆锥花序顶生，花小，白色；果紫红色，有粗大油点",
+  "leaf": "奇数羽状复叶对生，小叶5–11，卵形至椭圆形，被柔毛",
+  "flower": "聚伞圆锥花序顶生，花小，白色",
+  "fruit": "蓇葖果紫红色，有油点",
+  "confusables": "黄檗（库中P616，树皮内层鲜黄、果黑色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:909759-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 列 Euodia ruticarpa 为异名，并把日本和韩国列为引种地。"
+ },
+ {
+  "id": "P1790",
+  "name_zh": "黄皮",
+  "name_sci": "Clausena lansium",
+  "family": "芸香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "孟加拉国东北部至中国南部及中南半岛",
+  "life_form": "常绿小乔木",
+  "key_features": "奇数羽状复叶，小叶两侧不对称，有油点；圆锥花序，花白色；果圆形或卵形，淡黄色，被细毛，成串",
+  "leaf": "奇数羽状复叶，小叶5–11，卵形，基部偏斜",
+  "flower": "圆锥花序顶生，花小，白色，芳香",
+  "fruit": "浆果圆形至卵形，淡黄色，被毛",
+  "confusables": "九里香（库中本阶段，果朱红色、不食用）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:772147-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1791",
+  "name_zh": "美洲榆橘（啤酒花树）",
+  "name_sci": "Ptelea trifoliata",
+  "family": "芸香科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至墨西哥",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "三出复叶，有透明油点，揉碎有气味；花小，绿白色，有异味；翅果圆形扁平，周围有宽翅",
+  "leaf": "三出复叶，小叶卵形至椭圆形，有油点",
+  "flower": "伞房状聚伞花序，花小，绿白色，4–5数",
+  "fruit": "翅果近圆形，周边有宽翅，成串宿存",
+  "confusables": "枳（库中本阶段，枝有刺、柑果）；墨西哥橘（库中本阶段，常绿、蒴果）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:774969-1",
+   "https://plants.ces.ncsu.edu/plants/ptelea-trifoliata/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称其圆形扁平果实可作啤酒花代用品，故名啤酒花树。"
+ },
+ {
+  "id": "P1792",
+  "name_zh": "美洲葡萄（狐葡萄）",
+  "name_sci": "Vitis labrusca",
+  "family": "葡萄科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国东部",
+  "life_form": "木质藤本",
+  "key_features": "卷须几乎每节都有（与叶对生，连续）；叶大，背面密被锈褐色或白色绒毛；果实较大，紫黑色",
+  "leaf": "单叶，宽心形，不裂或3浅裂，背面密被绒毛",
+  "flower": "圆锥花序，花小，黄绿色",
+  "fruit": "浆果球形，紫黑色",
+  "confusables": "葡萄（库中P390，叶背无毛或少毛、卷须间断）；河岸葡萄（库中本阶段，叶背无毛、果小）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:307691-2"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 把欧洲南部、土耳其等地列为引种地。"
+ },
+ {
+  "id": "P1793",
+  "name_zh": "河岸葡萄",
+  "name_sci": "Vitis riparia",
+  "family": "葡萄科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至墨西哥（科阿韦拉）",
+  "life_form": "木质藤本",
+  "key_features": "叶宽心形，3浅裂，边缘有粗尖齿，背面几无毛；卷须间断着生；果小，蓝黑色，被白粉，味酸",
+  "leaf": "单叶，宽心形，常3浅裂，裂片尖，边缘具粗齿",
+  "flower": "圆锥花序，花小，芳香",
+  "fruit": "浆果小，球形，蓝黑色，被白粉",
+  "confusables": "美洲葡萄（库中本阶段，叶背密被绒毛）；葡萄（库中P390，果较大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:69009-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1794",
+  "name_zh": "圆叶葡萄（麝香葡萄）",
+  "name_sci": "Vitis rotundifolia",
+  "family": "葡萄科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部至墨西哥",
+  "life_form": "木质藤本",
+  "key_features": "树皮不剥落、有皮孔；卷须不分叉；叶近圆形，边缘有粗齿；果实大，单生或少数成簇，青铜色至紫黑色，皮厚",
+  "leaf": "单叶，近圆形，边缘有粗锯齿，有光泽",
+  "flower": "短圆锥花序，花小",
+  "fruit": "浆果大，球形，少数成簇，皮厚",
+  "confusables": "美洲葡萄（库中本阶段，叶背密被绒毛、果成大串）；葡萄（库中P390，树皮条片状剥落）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:308496-2"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 原生地含巴哈马。"
+ },
+ {
+  "id": "P1795",
+  "name_zh": "五叶地锦（弗吉尼亚爬山虎）",
+  "name_sci": "Parthenocissus quinquefolia",
+  "family": "葡萄科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至萨尔瓦多，百慕大至古巴",
+  "life_form": "落叶木质藤本",
+  "key_features": "掌状复叶，小叶5片，边缘有粗齿；卷须顶端有吸盘；秋叶变红紫色；浆果蓝黑色",
+  "leaf": "掌状复叶，小叶5，倒卵形，边缘具粗齿",
+  "flower": "聚伞花序，花小，黄绿色",
+  "fruit": "浆果球形，蓝黑色",
+  "confusables": "毒漆藤（库中P012，三出复叶）；爬山虎（库中本阶段，单叶3裂）",
+  "caution": "果实误食可能致命，可致恶心、腹痛、呕血、腹泻、瞳孔放大等",
+  "danger": "剧毒",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:184091-2",
+   "https://plants.ces.ncsu.edu/plants/parthenocissus-quinquefolia/"
+  ],
+  "notes": "NC State 评为高毒，称误食果实可能致命，可引起恶心、腹痛、呕血、腹泻、瞳孔放大、头痛、出汗、脉搏微弱、嗜睡和面部抽搐；并以“三叶不碰、五叶可留”的童谣区分本种与毒漆藤。"
+ },
+ {
+  "id": "P1796",
+  "name_zh": "爬山虎（地锦）",
+  "name_sci": "Parthenocissus tricuspidata",
+  "family": "葡萄科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东南部至中国东部及温带东亚",
+  "life_form": "落叶木质藤本",
+  "key_features": "卷须短而多分枝，顶端有吸盘；叶多为单叶3浅裂，幼枝叶可为三出复叶；叶面有光泽，秋季变红；浆果蓝黑色",
+  "leaf": "单叶，宽卵形，常3浅裂，边缘有粗齿，有光泽",
+  "flower": "聚伞花序，花小，黄绿色",
+  "fruit": "浆果球形，蓝黑色，被白粉",
+  "confusables": "五叶地锦（库中本阶段，掌状5小叶）；洋常春藤（库中P152，常绿、以气生根攀援）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:50912710-1",
+   "https://plants.ces.ncsu.edu/plants/parthenocissus-tricuspidata/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称其叶形与毒漆藤相似；本种在美国、欧洲等地为引种。"
+ },
+ {
+  "id": "P1797",
+  "name_zh": "乌蔹莓",
+  "name_sci": "Causonis japonica",
+  "family": "葡萄科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "热带和亚热带亚洲",
+  "life_form": "多年生草质藤本",
+  "key_features": "鸟足状复叶，小叶5片，中央小叶较大；卷须二至三叉分枝；花小，花盘橙红色；浆果近球形，熟时黑色",
+  "leaf": "鸟足状复叶，小叶5，椭圆形，边缘有疏齿",
+  "flower": "复二歧聚伞花序腋生，花小，花盘橙色",
+  "fruit": "浆果近球形，黑色",
+  "confusables": "五叶地锦（库中本阶段，掌状复叶、有吸盘）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60470155-2"
+  ],
+  "notes": "未见本种的毒性评级来源。NC State 五叶地锦页面称两者常被混淆；POWO 把美国东南部数州列为引种地。"
+ },
+ {
+  "id": "P1798",
+  "name_zh": "蛇葡萄（东北蛇葡萄）",
+  "name_sci": "Ampelopsis glandulosa",
+  "family": "葡萄科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中国南部，台湾",
+  "life_form": "落叶木质藤本",
+  "key_features": "叶心形，3–5浅裂至深裂；卷须分叉；花小，绿色；浆果小，成熟时由白、淡绿变为蓝、紫等多色，同一花序上常色彩不一",
+  "leaf": "单叶，宽卵形，3–5裂，边缘有粗齿",
+  "flower": "聚伞花序与叶对生，花小，绿色",
+  "fruit": "浆果球形，小，颜色多变（白、淡蓝、蓝紫）",
+  "confusables": "葡萄（库中P390，果大、树皮剥落）；心叶蛇葡萄（库中本阶段，叶不裂）",
+  "caution": "误食有毒",
+  "danger": "注意",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:869644-1",
+   "https://plants.ces.ncsu.edu/plants/ampelopsis-glandulosa-var-heterophylla/"
+  ],
+  "notes": "毒性评级借自本种的变种异叶蛇葡萄 var. heterophylla（NC State 评为低毒），非原变种专门记录。POWO 原生地还包括日本、韩国、俄罗斯远东和菲律宾。"
+ },
+ {
+  "id": "P1799",
+  "name_zh": "心叶蛇葡萄",
+  "name_sci": "Ampelopsis cordata",
+  "family": "葡萄科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部至墨西哥",
+  "life_form": "落叶木质藤本",
+  "key_features": "叶心形至宽卵形，通常不裂，边缘有粗齿；卷须少；花小，黄绿色；浆果小，蓝绿色至蓝色",
+  "leaf": "单叶，宽心形，不裂，边缘具粗齿",
+  "flower": "聚伞花序，花小，黄绿色",
+  "fruit": "浆果小，球形，蓝绿至蓝色",
+  "confusables": "河岸葡萄（库中本阶段，叶3浅裂、果蓝黑色被白粉）；蛇葡萄（库中本阶段，叶3–5裂）",
+  "caution": "误食有毒",
+  "danger": "注意",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:67418-1",
+   "https://plants.ces.ncsu.edu/plants/ampelopsis-glandulosa-var-heterophylla/"
+  ],
+  "notes": "毒性评级借自同属的异叶蛇葡萄（NC State 评为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P1800",
+  "name_zh": "翡翠阁（方茎青紫葛）",
+  "name_sci": "Cissus quadrangularis",
+  "family": "葡萄科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "热带和南部非洲、马达加斯加、阿拉伯半岛，印度次大陆至缅甸",
+  "life_form": "多年生肉质藤本",
+  "key_features": "茎肉质，四棱形，有翅，分节；叶小，早落，常3裂；卷须与叶对生；浆果小，红色",
+  "leaf": "单叶，小，肉质，宽卵形或3裂，易早落",
+  "flower": "聚伞花序，花小，黄绿色",
+  "fruit": "浆果球形，小，红色",
+  "confusables": "三角大戟（库中P1034，有乳汁、有刺）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:67898-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1801",
+  "name_zh": "扁担藤（崖爬藤）",
+  "name_sci": "Tetrastigma voinierianum",
+  "family": "葡萄科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "老挝至越南",
+  "life_form": "常绿大型木质藤本",
+  "key_features": "茎粗壮；掌状复叶，小叶5片，大而厚，背面和嫩茎被锈色绒毛；卷须不分枝",
+  "leaf": "掌状复叶，小叶5，倒卵形，边缘有疏齿，背面被锈色毛",
+  "flower": "伞形状聚伞花序，花小，绿色",
+  "fruit": "浆果球形",
+  "confusables": "五叶地锦（库中本阶段，落叶、小叶较薄）；洋常春藤（库中P152，单叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:870642-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 把夏威夷列为引种地。"
+ },
+ {
+  "id": "P1802",
+  "name_zh": "葡萄瓮（树葡萄）",
+  "name_sci": "Cyphostemma juttae",
+  "family": "葡萄科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "纳米比亚西北部和中北部",
+  "life_form": "肉质茎干灌木",
+  "key_features": "主干粗大肉质，树皮黄白色，片状剥落；叶大，肉质，边缘有齿，被腺毛；浆果红色成串",
+  "leaf": "单叶，大而肉质，卵形，边缘有锯齿，蓝绿色",
+  "flower": "聚伞花序，花小，黄绿色",
+  "fruit": "浆果卵形，红色，成串",
+  "confusables": "大戟树（库中P1035，有乳汁、多棱茎）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P45",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:68139-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
