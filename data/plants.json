@@ -50064,5 +50064,1012 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60458019-2"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2003",
+  "name_zh": "美国冬青",
+  "name_sci": "Ilex opaca",
+  "family": "冬青科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "常绿乔木",
+  "key_features": "叶革质，椭圆形，边缘有刺齿，叶面暗绿无光泽；雌雄异株；冬季核果红色，宿存枝上",
+  "leaf": "叶互生，革质，边缘有数枚刺齿",
+  "flower": "花小，白绿色，4数",
+  "fruit": "核果球形，红色",
+  "confusables": "欧洲冬青（库中P202，叶面有光泽）；枸骨（库中本阶段，叶近方形）",
+  "caution": "误食浆果可致呕吐、腹泻，毒性轻微",
+  "danger": "注意",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30066096-2",
+   "https://plants.ces.ncsu.edu/plants/ilex-opaca/"
+  ],
+  "notes": "NC State 评为低毒。"
+ },
+ {
+  "id": "P2004",
+  "name_zh": "枸骨（中国冬青）",
+  "name_sci": "Ilex cornuta",
+  "family": "冬青科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至韩国南部，海南",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶厚革质，近长方形，顶端和两侧各有坚硬刺齿；核果红色，簇生叶腋",
+  "leaf": "叶互生，长圆状四方形，有3–5枚硬刺",
+  "flower": "花小，黄绿色，簇生",
+  "fruit": "核果球形，红色",
+  "confusables": "欧洲冬青（库中P202，叶缘刺齿较多）；美国冬青（库中本阶段）",
+  "caution": "误食浆果可致呕吐、腹泻，毒性轻微",
+  "danger": "注意",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:83182-1",
+   "https://plants.ces.ncsu.edu/plants/ilex-cornuta-dor/",
+   "https://plants.ces.ncsu.edu/plants/ilex/"
+  ],
+  "notes": "毒性评级借自本种栽培品种'D'Or'（NC State 评为低毒，称大量食用浆果有轻微毒性），非原种专门记录。"
+ },
+ {
+  "id": "P2005",
+  "name_zh": "齿叶冬青（钝齿冬青）",
+  "name_sci": "Ilex crenata",
+  "family": "冬青科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔东部至东亚温带",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "枝叶细密；叶小，椭圆形，边缘有钝齿；核果黑色",
+  "leaf": "叶互生，小，椭圆形，边缘钝齿",
+  "flower": "花小，白色，4数",
+  "fruit": "核果球形，黑色",
+  "confusables": "黄杨类（叶对生）；北美冬青（库中本阶段，叶缘近全缘）",
+  "caution": "误食浆果可致呕吐、腹泻，毒性轻微",
+  "danger": "注意",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:83193-1",
+   "https://plants.ces.ncsu.edu/plants/ilex-crenata/"
+  ],
+  "notes": "NC State 评为低毒。"
+ },
+ {
+  "id": "P2006",
+  "name_zh": "代茶冬青（亚波冬青）",
+  "name_sci": "Ilex vomitoria",
+  "family": "冬青科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东南部，墨西哥恰帕斯，古巴西部",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶小，椭圆形，边缘有浅圆齿；幼枝紫色；核果红色，半透明",
+  "leaf": "叶互生，椭圆形，边缘浅圆齿",
+  "flower": "花小，白色",
+  "fruit": "核果球形，红色",
+  "confusables": "齿叶冬青（库中本阶段，果黑色）；落叶冬青（库中本阶段，冬季落叶）",
+  "caution": "果实误食可致恶心、呕吐、腹泻",
+  "danger": "注意",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:83863-1",
+   "https://plants.ces.ncsu.edu/plants/ilex-vomitoria/"
+  ],
+  "notes": "NC State 评为低毒，毒性成分为冬青苷、可能的皂苷类糖苷和三萜类，有毒部位为果实。NC State 称其叶曾被用作仪式用茶，大量饮用会引起呕吐。"
+ },
+ {
+  "id": "P2007",
+  "name_zh": "北美冬青（墨果冬青）",
+  "name_sci": "Ilex glabra",
+  "family": "冬青科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "新斯科舍至得克萨斯",
+  "life_form": "常绿灌木",
+  "key_features": "多分枝；叶光滑，倒披针形，近顶端有少数钝齿；核果黑色",
+  "leaf": "叶互生，倒披针形，近全缘",
+  "flower": "花小，白绿色",
+  "fruit": "核果球形，黑色",
+  "confusables": "齿叶冬青（库中本阶段，叶缘全有钝齿）",
+  "caution": "误食浆果可致呕吐、腹泻，毒性轻微",
+  "danger": "注意",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:83326-1",
+   "https://plants.ces.ncsu.edu/plants/ilex-glabra/"
+  ],
+  "notes": "NC State 评为低毒。"
+ },
+ {
+  "id": "P2008",
+  "name_zh": "落叶冬青（负鼠冬青）",
+  "name_sci": "Ilex decidua",
+  "family": "冬青科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东南部至墨西哥东北部",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "叶常簇生于短枝，倒卵形，边缘有钝齿；冬季落叶后红色核果宿存",
+  "leaf": "叶簇生短枝，倒卵形，边缘有钝齿",
+  "flower": "花小，白色",
+  "fruit": "核果球形，红色或橙红色",
+  "confusables": "轮生冬青（库中P919，叶生于长枝）；代茶冬青（库中本阶段，常绿）",
+  "caution": "误食浆果可致呕吐、腹泻，毒性轻微",
+  "danger": "注意",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30032254-2",
+   "https://plants.ces.ncsu.edu/plants/ilex-decidua/"
+  ],
+  "notes": "NC State 评为低毒。"
+ },
+ {
+  "id": "P2009",
+  "name_zh": "达宏冬青",
+  "name_sci": "Ilex cassine",
+  "family": "冬青科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部至得克萨斯东部，墨西哥，巴哈马，古巴",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶革质，倒披针形，多全缘或近顶端有小齿；核果红色",
+  "leaf": "叶互生，倒披针形至长椭圆形",
+  "flower": "花小，白色",
+  "fruit": "核果球形，红色",
+  "confusables": "美国冬青（库中本阶段，叶缘刺齿明显）",
+  "caution": "误食浆果可致呕吐、腹泻，毒性轻微",
+  "danger": "注意",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:83134-1",
+   "https://plants.ces.ncsu.edu/plants/ilex-cassine/"
+  ],
+  "notes": "NC State 评为低毒。"
+ },
+ {
+  "id": "P2010",
+  "name_zh": "铁冬青",
+  "name_sci": "Ilex rotunda",
+  "family": "冬青科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和东南部至中南半岛，韩国南部，日本中部和南部至台湾",
+  "life_form": "常绿乔木",
+  "key_features": "叶全缘，椭圆形，无刺；聚伞花序腋生；核果红色，成簇",
+  "leaf": "叶互生，椭圆形，全缘",
+  "flower": "聚伞花序，花小，白色或淡黄绿色",
+  "fruit": "核果近球形，红色",
+  "confusables": "冬青（库中本阶段，叶缘有浅齿）",
+  "caution": "误食浆果可致呕吐、腹泻，毒性轻微",
+  "danger": "注意",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:83703-1",
+   "https://plants.ces.ncsu.edu/plants/ilex/"
+  ],
+  "notes": "毒性评级借自冬青属（NC State 评为低毒：误食浆果毒性轻微，可致呕吐、腹泻），非本种专门记录。"
+ },
+ {
+  "id": "P2011",
+  "name_zh": "全缘冬青（黐树）",
+  "name_sci": "Ilex integra",
+  "family": "冬青科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "浙江、朝鲜半岛、日本中部和南部至南西诸岛，台湾兰屿",
+  "life_form": "常绿乔木",
+  "key_features": "叶厚革质，倒卵形，全缘；核果红色",
+  "leaf": "叶互生，倒卵状椭圆形，全缘",
+  "flower": "花小，黄绿色，簇生",
+  "fruit": "核果球形，红色",
+  "confusables": "铁冬青（库中本阶段，叶较薄、花序有梗）",
+  "caution": "误食浆果可致呕吐、腹泻，毒性轻微",
+  "danger": "注意",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:83391-1",
+   "https://plants.ces.ncsu.edu/plants/ilex/"
+  ],
+  "notes": "毒性评级借自冬青属（NC State 评为低毒：误食浆果毒性轻微，可致呕吐、腹泻），非本种专门记录。"
+ },
+ {
+  "id": "P2012",
+  "name_zh": "非洲冬青",
+  "name_sci": "Ilex mitis",
+  "family": "冬青科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带和南部非洲，马达加斯加",
+  "life_form": "常绿灌木或乔木",
+  "key_features": "叶椭圆形，全缘或有细齿；核果红色",
+  "leaf": "叶互生，椭圆状披针形",
+  "flower": "花小，白色",
+  "fruit": "核果球形，红色",
+  "confusables": "加那利冬青（库中P754，产马卡罗尼西亚）",
+  "caution": "误食浆果可致呕吐、腹泻，毒性轻微",
+  "danger": "注意",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:83531-1",
+   "https://plants.ces.ncsu.edu/plants/ilex/"
+  ],
+  "notes": "毒性评级借自冬青属（NC State 评为低毒：误食浆果毒性轻微，可致呕吐、腹泻），非本种专门记录。"
+ },
+ {
+  "id": "P2013",
+  "name_zh": "冬青（中华冬青）",
+  "name_sci": "Ilex chinensis",
+  "family": "冬青科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南、缅甸北部，日本中部和南部，台湾",
+  "life_form": "常绿乔木",
+  "key_features": "叶薄革质，椭圆形，边缘有浅圆齿；花淡紫红色；核果红色",
+  "leaf": "叶互生，椭圆形至披针形，边缘浅齿",
+  "flower": "聚伞花序，花淡紫色",
+  "fruit": "核果椭圆形，红色",
+  "confusables": "铁冬青（库中本阶段，叶全缘）",
+  "caution": "误食浆果可致呕吐、腹泻，毒性轻微",
+  "danger": "注意",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:83149-1",
+   "https://plants.ces.ncsu.edu/plants/ilex/"
+  ],
+  "notes": "毒性评级借自冬青属（NC State 评为低毒：误食浆果毒性轻微，可致呕吐、腹泻），非本种专门记录。"
+ },
+ {
+  "id": "P2014",
+  "name_zh": "马德拉冬青（佩拉多冬青）",
+  "name_sci": "Ilex perado",
+  "family": "冬青科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚（亚速尔群岛、加那利群岛、马德拉）",
+  "life_form": "常绿乔木",
+  "key_features": "叶革质，宽椭圆形，全缘或有少数刺齿；核果红色",
+  "leaf": "叶互生，宽卵形至椭圆形",
+  "flower": "花小，白色",
+  "fruit": "核果球形，红色",
+  "confusables": "加那利冬青（库中P754，叶较窄）；欧洲冬青（库中P202，刺齿多）",
+  "caution": "误食浆果可致呕吐、腹泻，毒性轻微",
+  "danger": "注意",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:83622-1",
+   "https://plants.ces.ncsu.edu/plants/ilex/"
+  ],
+  "notes": "毒性评级借自冬青属（NC State 评为低毒：误食浆果毒性轻微，可致呕吐、腹泻），非本种专门记录。"
+ },
+ {
+  "id": "P2015",
+  "name_zh": "毒漆（毒漆树）",
+  "name_sci": "Toxicodendron vernix",
+  "family": "漆树科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中东部和东部",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "奇数羽状复叶互生，小叶全缘，叶轴常红色；核果下垂成串，黄白色；多生于沼泽",
+  "leaf": "奇数羽状复叶，小叶全缘，秋季变橙红",
+  "flower": "圆锥花序下垂，花黄绿色",
+  "fruit": "核果球形，黄白色，光滑",
+  "confusables": "美国白蜡（库中P1963，叶对生、翅果）；火炬树（库中P894，枝密被毛、果红色）",
+  "caution": "全株含漆酚，接触可致严重皮炎；焚烧烟雾也有害",
+  "danger": "剧毒",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:255798-2",
+   "https://plants.ces.ncsu.edu/plants/toxicodendron-vernix/"
+  ],
+  "notes": "NC State 评为高毒，称全株含漆酚，可致皮肤红肿、瘙痒、起疱，吸入焚烧烟雾可致肺部炎症甚至死亡。"
+ },
+ {
+  "id": "P2016",
+  "name_zh": "太平洋毒栎（西部毒栎）",
+  "name_sci": "Toxicodendron diversilobum",
+  "family": "漆树科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西南部至墨西哥北部（及米却肯）",
+  "life_form": "落叶灌木或攀援藤本",
+  "key_features": "三出复叶，小叶边缘波状或浅裂似栎叶；核果白色",
+  "leaf": "三出复叶，小叶浅裂",
+  "flower": "花小，黄绿色",
+  "fruit": "核果球形，白色或黄白色",
+  "confusables": "毒漆藤（库中P012，叶缘多全缘、东部产）；东方毒栎（库中本阶段）",
+  "caution": "全株含漆酚，接触可致严重皮炎；焚烧烟雾也有害",
+  "danger": "剧毒",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:255739-2",
+   "https://plants.ces.ncsu.edu/plants/toxicodendron-vernix/",
+   "https://plants.ces.ncsu.edu/plants/toxicodendron-pubescens/"
+  ],
+  "notes": "毒性评级借自同属的毒漆（T. vernix）和东方毒栎（T. pubescens），二者 NC State 均评为高毒，主要毒性为漆酚引起的接触性皮炎，非本种专门记录。"
+ },
+ {
+  "id": "P2017",
+  "name_zh": "东方毒栎（大西洋毒栎）",
+  "name_sci": "Toxicodendron pubescens",
+  "family": "漆树科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "落叶直立小灌木",
+  "key_features": "三出复叶，小叶浅裂似栎叶，两面被毛；茎被毛；核果被毛，绿白色至棕白色",
+  "leaf": "三出复叶，小叶浅裂，被毛",
+  "flower": "圆锥花序，花黄绿色",
+  "fruit": "核果被毛，绿白色",
+  "confusables": "毒漆藤（库中P012，常攀援、小叶多全缘）；太平洋毒栎（库中本阶段）",
+  "caution": "全株含漆酚，接触可致严重皮炎；焚烧烟雾也有害",
+  "danger": "剧毒",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:255764-2",
+   "https://plants.ces.ncsu.edu/plants/toxicodendron-pubescens/"
+  ],
+  "notes": "NC State 评为高毒，称全株含漆酚，接触或沾染衣物工具、吸入焚烧烟雾都可致严重皮炎。"
+ },
+ {
+  "id": "P2018",
+  "name_zh": "漆树",
+  "name_sci": "Toxicodendron vernicifluum",
+  "family": "漆树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "巴基斯坦北部至朝鲜半岛",
+  "life_form": "落叶乔木",
+  "key_features": "奇数羽状复叶互生，小叶全缘；核果黄色",
+  "leaf": "奇数羽状复叶，小叶卵形，全缘",
+  "flower": "圆锥花序腋生，花黄绿色",
+  "fruit": "核果扁球形，黄色",
+  "confusables": "野漆（库中本阶段，叶无毛）；盐麸木（库中本阶段，叶轴有翅）",
+  "caution": "全株含漆酚，接触可致严重皮炎；焚烧烟雾也有害",
+  "danger": "剧毒",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:71819-1",
+   "https://plants.ces.ncsu.edu/plants/toxicodendron-vernix/",
+   "https://plants.ces.ncsu.edu/plants/toxicodendron-pubescens/"
+  ],
+  "notes": "毒性评级借自同属的毒漆（T. vernix）和东方毒栎（T. pubescens），二者 NC State 均评为高毒，主要毒性为漆酚引起的接触性皮炎，非本种专门记录。POWO 把日本列为引种地。"
+ },
+ {
+  "id": "P2019",
+  "name_zh": "野漆（木蜡树）",
+  "name_sci": "Toxicodendron succedaneum",
+  "family": "漆树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至东亚温带，苏门答腊北部",
+  "life_form": "落叶乔木",
+  "key_features": "奇数羽状复叶，小叶无毛，披针形；秋叶红艳；核果偏斜，黄色",
+  "leaf": "奇数羽状复叶，小叶披针形，全缘，无毛",
+  "flower": "圆锥花序，花黄绿色",
+  "fruit": "核果扁斜，淡黄色",
+  "confusables": "漆树（库中本阶段，小叶被毛）",
+  "caution": "全株含漆酚，接触可致严重皮炎；焚烧烟雾也有害",
+  "danger": "剧毒",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:71802-1",
+   "https://plants.ces.ncsu.edu/plants/toxicodendron-vernix/",
+   "https://plants.ces.ncsu.edu/plants/toxicodendron-pubescens/"
+  ],
+  "notes": "毒性评级借自同属的毒漆（T. vernix）和东方毒栎（T. pubescens），二者 NC State 均评为高毒，主要毒性为漆酚引起的接触性皮炎，非本种专门记录。"
+ },
+ {
+  "id": "P2020",
+  "name_zh": "翅轴盐肤木（光亮漆树）",
+  "name_sci": "Rhus copallinum",
+  "family": "漆树科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中部和东部，墨西哥东北部和中部，古巴",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "奇数羽状复叶，叶轴在小叶间有翅；小叶有光泽；果序直立，核果红色被毛",
+  "leaf": "奇数羽状复叶，小叶长圆状披针形，叶轴有翅",
+  "flower": "圆锥花序，花黄绿色",
+  "fruit": "核果红色，密集成串",
+  "confusables": "火炬树（库中P894，叶轴无翅、枝密被毛）；毒漆（库中本阶段，果白色下垂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:219750-2",
+   "https://plants.ces.ncsu.edu/plants/rhus-copallinum/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P2021",
+  "name_zh": "香漆树（芳香盐肤木）",
+  "name_sci": "Rhus aromatica",
+  "family": "漆树科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "北美洲",
+  "life_form": "落叶灌木",
+  "key_features": "三出复叶，小叶有粗齿；花先叶开放，雄花成柔荑状；核果红色被毛",
+  "leaf": "三出复叶，小叶倒卵形，有粗齿",
+  "flower": "短穗状花序，花黄绿色",
+  "fruit": "核果球形，红色，被毛",
+  "confusables": "毒漆藤（库中P012，顶生小叶有长柄、果白色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30016232-2",
+   "https://plants.ces.ncsu.edu/plants/rhus-aromatica/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P2022",
+  "name_zh": "盐麸木（五倍子树）",
+  "name_sci": "Rhus chinensis",
+  "family": "漆树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "巴基斯坦北部至日本，苏门答腊",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "奇数羽状复叶，叶轴有宽翅；小叶边缘有粗齿，背面被毛；果序直立，核果红色",
+  "leaf": "奇数羽状复叶，叶轴具叶状翅",
+  "flower": "大型圆锥花序，花白色",
+  "fruit": "核果扁球形，橙红色，被毛",
+  "confusables": "翅轴盐肤木（库中本阶段，小叶全缘有光泽）；漆树（库中本阶段，叶轴无翅）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:70452-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2023",
+  "name_zh": "阿月浑子（开心果树）",
+  "name_sci": "Pistacia vera",
+  "family": "漆树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "伊朗东北部至中亚和阿富汗",
+  "life_form": "落叶小乔木",
+  "key_features": "羽状复叶，小叶少数，宽卵形，革质；雌雄异株；果为核果，内果皮成熟时开裂",
+  "leaf": "奇数羽状复叶，小叶较大，革质",
+  "flower": "圆锥花序，无花瓣",
+  "fruit": "核果长卵形，成熟时淡红，内果皮开裂",
+  "confusables": "笃耨香（库中本阶段，小叶较多较小）；乳香黄连木（库中P594，偶数羽状复叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:70280-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 引 IUCN 评级为近危（NT）。"
+ },
+ {
+  "id": "P2024",
+  "name_zh": "笃耨香（松节油黄连木）",
+  "name_sci": "Pistacia terebinthus",
+  "family": "漆树科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "地中海地区",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "奇数羽状复叶，小叶卵形；核果小，红色转褐色",
+  "leaf": "奇数羽状复叶，小叶卵状椭圆形",
+  "flower": "圆锥花序，无花瓣，红紫色",
+  "fruit": "核果卵球形，红色至褐色",
+  "confusables": "乳香黄连木（库中P594，常绿、偶数羽状复叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:70274-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2025",
+  "name_zh": "秘鲁胡椒木（加州胡椒树）",
+  "name_sci": "Schinus molle",
+  "family": "漆树科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "秘鲁至智利北部，巴西南部至阿根廷东北部",
+  "life_form": "常绿乔木",
+  "key_features": "枝条下垂；奇数羽状复叶，小叶多而狭；果序下垂，核果粉红色",
+  "leaf": "奇数羽状复叶，小叶线状披针形",
+  "flower": "圆锥花序，花小，黄白色",
+  "fruit": "核果球形，粉红色",
+  "confusables": "巴西胡椒木（库中本阶段，小叶较少较宽、枝不下垂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:71044-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2026",
+  "name_zh": "巴西胡椒木（粉红胡椒）",
+  "name_sci": "Schinus terebinthifolia",
+  "family": "漆树科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西至阿根廷东北部",
+  "life_form": "常绿灌木或乔木",
+  "key_features": "奇数羽状复叶，叶轴常有窄翅；核果鲜红色",
+  "leaf": "奇数羽状复叶，小叶椭圆形",
+  "flower": "圆锥花序，花小，白色",
+  "fruit": "核果球形，鲜红色",
+  "confusables": "秘鲁胡椒木（库中本阶段，枝下垂、小叶狭）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:71069-1"
+  ],
+  "notes": "未见本种的毒性评级来源。Kew 物种简介称粉红胡椒取自本种。"
+ },
+ {
+  "id": "P2027",
+  "name_zh": "槟榔青（黄酸枣）",
+  "name_sci": "Spondias mombin",
+  "family": "漆树科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带美洲",
+  "life_form": "落叶乔木",
+  "key_features": "奇数羽状复叶，小叶多对；核果卵形，黄色",
+  "leaf": "奇数羽状复叶，小叶长圆形",
+  "flower": "圆锥花序，花小，白色",
+  "fruit": "核果卵形，黄色",
+  "confusables": "芒果（库中P174，单叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:71480-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2028",
+  "name_zh": "马鲁拉树",
+  "name_sci": "Sclerocarya birrea",
+  "family": "漆树科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "西非热带至埃塞俄比亚、坦桑尼亚，南至南部非洲和马达加斯加",
+  "life_form": "落叶乔木",
+  "key_features": "树皮灰色鳞片状；奇数羽状复叶，小叶多对，聚生枝顶；核果圆形，熟时黄色",
+  "leaf": "奇数羽状复叶，聚生枝端",
+  "flower": "花单性，雄花成总状花序",
+  "fruit": "核果近球形，黄色",
+  "confusables": "槟榔青（库中本阶段，产美洲）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:71162-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2029",
+  "name_zh": "药鼠李（欧洲鼠李）",
+  "name_sci": "Rhamnus cathartica",
+  "family": "鼠李科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至新疆和叙利亚西北部，非洲西北部",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "小枝顶端常成刺；叶近对生，卵形，侧脉弧形向上；核果黑色",
+  "leaf": "叶近对生，卵圆形，边缘有细齿，侧脉弧形",
+  "flower": "花小，黄绿色，4数",
+  "fruit": "核果球形，黑色",
+  "confusables": "欧鼠李（库中本阶段，枝无刺、叶全缘）",
+  "caution": "误食果实可致恶心、呕吐、腹泻",
+  "danger": "注意",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:718256-1",
+   "https://plants.ces.ncsu.edu/plants/rhamnus-cathartica/"
+  ],
+  "notes": "NC State 评为低毒，毒性成分为糖苷，并称对人和哺乳动物有轻微毒性。"
+ },
+ {
+  "id": "P2030",
+  "name_zh": "欧鼠李（脆皮鼠李）",
+  "name_sci": "Frangula alnus",
+  "family": "鼠李科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至西伯利亚中部和新疆，非洲西北部",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "枝无刺，有皮孔；叶互生，全缘，侧脉平行；核果由红转黑",
+  "leaf": "叶互生，倒卵形，全缘，侧脉平行",
+  "flower": "花小，白绿色，5数",
+  "fruit": "核果球形，由红转紫黑",
+  "confusables": "药鼠李（库中本阶段，枝有刺、叶缘有齿）",
+  "caution": "误食浆果可致呕吐、消化不良",
+  "danger": "注意",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:717344-1",
+   "https://plants.ces.ncsu.edu/plants/frangula-alnus/"
+  ],
+  "notes": "NC State 评为低毒，称浆果误食可致呕吐和消化不良。NC State 列 Rhamnus frangula 为其旧名。"
+ },
+ {
+  "id": "P2031",
+  "name_zh": "美洲药鼠李（卡斯卡拉）",
+  "name_sci": "Frangula purshiana",
+  "family": "鼠李科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至墨西哥（杜兰戈）",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "叶大，椭圆形，侧脉多而平行；核果由红转黑",
+  "leaf": "叶互生，椭圆形，侧脉平行",
+  "flower": "伞形花序腋生，花小，绿色",
+  "fruit": "核果球形，紫黑色",
+  "confusables": "欧鼠李（库中本阶段，产欧亚）",
+  "caution": "误食果实可致恶心、呕吐、腹泻",
+  "danger": "注意",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30426867-2",
+   "https://plants.ces.ncsu.edu/plants/frangula-alnus/",
+   "https://plants.ces.ncsu.edu/plants/frangula-caroliniana/"
+  ],
+  "notes": "毒性评级借自同属的欧鼠李和卡罗来纳鼠李（NC State 均评为低毒），非本种专门记录。POWO 称其树皮用作药物。"
+ },
+ {
+  "id": "P2032",
+  "name_zh": "意大利鼠李（常绿鼠李）",
+  "name_sci": "Rhamnus alaternus",
+  "family": "鼠李科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "地中海地区",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶革质，有光泽，卵形，边缘有疏齿；花小，雌雄异株；核果红色转黑",
+  "leaf": "叶互生，革质，卵形至披针形",
+  "flower": "短总状花序，花黄绿色",
+  "fruit": "核果倒卵形，红转黑",
+  "confusables": "乳香黄连木（库中P594，羽状复叶）",
+  "caution": "误食可致恶心、呕吐、腹泻",
+  "danger": "注意",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:718169-1",
+   "https://plants.ces.ncsu.edu/plants/rhamnus/"
+  ],
+  "notes": "毒性评级借自鼠李属（NC State 评为低毒，症状为恶心、呕吐、腹泻），非本种专门记录。"
+ },
+ {
+  "id": "P2033",
+  "name_zh": "美洲茶（新泽西茶）",
+  "name_sci": "Ceanothus americanus",
+  "family": "鼠李科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中部和东部",
+  "life_form": "落叶小灌木",
+  "key_features": "叶卵形，三出脉明显，边缘有细齿；夏初开白色小花，组成密集圆锥状花序",
+  "leaf": "叶互生，卵形，基出三脉",
+  "flower": "花序顶生或腋生，花小，乳白色",
+  "fruit": "蒴果三角状球形",
+  "confusables": "绣线菊类（花5瓣、无三出脉）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:319138-2",
+   "https://plants.ces.ncsu.edu/plants/ceanothus-americanus/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P2034",
+  "name_zh": "蓝花美洲茶（加州丁香）",
+  "name_sci": "Ceanothus thyrsiflorus",
+  "family": "鼠李科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "俄勒冈西南部至墨西哥（北下加利福尼亚）",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶有光泽，椭圆形，三出脉；春季开蓝色小花，组成密集圆锥花序",
+  "leaf": "叶互生，椭圆形，基出三脉",
+  "flower": "圆锥花序，花蓝色至淡蓝",
+  "fruit": "蒴果",
+  "confusables": "美洲茶（库中本阶段，花白色、落叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30085424-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2035",
+  "name_zh": "北枳椇（拐枣）",
+  "name_sci": "Hovenia dulcis",
+  "family": "鼠李科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至日本、朝鲜半岛",
+  "life_form": "落叶乔木",
+  "key_features": "叶宽卵形，基出三脉；果序轴膨大肉质、弯曲；果实球形",
+  "leaf": "叶互生，宽卵形，边缘有锯齿",
+  "flower": "聚伞花序，花小，黄绿色",
+  "fruit": "浆果状核果球形，果序轴肉质扭曲",
+  "confusables": "枣（库中P392，有托叶刺）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:717558-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2036",
+  "name_zh": "滨枣（基督荆）",
+  "name_sci": "Paliurus spina-christi",
+  "family": "鼠李科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "地中海地区至中亚和阿富汗西北部",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "枝有成对托叶刺，一直一弯；叶基出三脉；果为圆盘状翅果",
+  "leaf": "叶互生，卵形，基出三脉",
+  "flower": "聚伞花序，花小，黄绿色",
+  "fruit": "核果周围有圆形木质翅",
+  "confusables": "枣（库中P392，果为肉质核果）；叙利亚枣（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:717707-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2037",
+  "name_zh": "滇刺枣（印度枣）",
+  "name_sci": "Ziziphus mauritiana",
+  "family": "鼠李科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "佛得角，撒哈拉至萨赫勒和坦桑尼亚，伊朗南部至澳大利亚",
+  "life_form": "常绿乔木或灌木",
+  "key_features": "枝有托叶刺；叶背密被白色或锈色绒毛，基出三脉；核果可食",
+  "leaf": "叶互生，卵圆形，背面被绒毛",
+  "flower": "聚伞花序腋生，花小，黄绿色",
+  "fruit": "核果球形至长圆形，橙色转红褐",
+  "confusables": "枣（库中P392，叶背无毛、落叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:719349-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 称其用作食物、饲料和药物。"
+ },
+ {
+  "id": "P2038",
+  "name_zh": "叙利亚枣（基督荆枣）",
+  "name_sci": "Ziziphus spina-christi",
+  "family": "鼠李科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "毛里塔尼亚至巴基斯坦",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "枝灰白色，有托叶刺；叶卵形，基出三脉；核果小，黄色至红褐色",
+  "leaf": "叶互生，卵形至长圆形，三出脉",
+  "flower": "聚伞花序，花小",
+  "fruit": "核果球形，黄色至红褐色",
+  "confusables": "滇刺枣（库中本阶段，叶背密被绒毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:719427-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2039",
+  "name_zh": "多花勾儿茶（美洲勾儿茶）",
+  "name_sci": "Berchemia scandens",
+  "family": "鼠李科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中东部和东南部，墨西哥恰帕斯至危地马拉",
+  "life_form": "木质藤本",
+  "key_features": "茎绿色，光滑，缠绕攀援；叶侧脉多而平行；核果蓝黑色",
+  "leaf": "叶互生，卵状椭圆形，侧脉平行",
+  "flower": "圆锥花序，花小，黄绿色",
+  "fruit": "核果椭圆形，蓝黑色",
+  "confusables": "南蛇藤（库中P1999，蒴果黄色）",
+  "caution": "误食可能有轻微毒性",
+  "danger": "注意",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:716722-1",
+   "https://plants.ces.ncsu.edu/plants/berchemia-scandens/"
+  ],
+  "notes": "NC State 评为低毒。"
+ },
+ {
+  "id": "P2040",
+  "name_zh": "雀梅藤",
+  "name_sci": "Sageretia thea",
+  "family": "鼠李科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "厄立特里亚至索马里北部，阿拉伯半岛，中国中部和南部至马来西亚，东亚温带",
+  "life_form": "攀援灌木",
+  "key_features": "小枝有刺；叶近对生，小，椭圆形；核果紫黑色",
+  "leaf": "叶近对生，椭圆形，边缘有细齿",
+  "flower": "穗状圆锥花序，花小，黄绿色",
+  "fruit": "核果近球形，紫黑色",
+  "confusables": "药鼠李（库中本阶段，直立灌木）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:718819-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2041",
+  "name_zh": "鼠李（达乌里鼠李）",
+  "name_sci": "Rhamnus davurica",
+  "family": "鼠李科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚南部至俄罗斯远东和朝鲜半岛",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "枝顶常有大顶芽而无刺；叶宽椭圆形；核果黑色",
+  "leaf": "叶对生或近对生，椭圆形，边缘有细齿",
+  "flower": "花小，黄绿色，簇生",
+  "fruit": "核果球形，黑色",
+  "confusables": "药鼠李（库中本阶段，枝端成刺）",
+  "caution": "误食可致恶心、呕吐、腹泻",
+  "danger": "注意",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:718301-1",
+   "https://plants.ces.ncsu.edu/plants/rhamnus/"
+  ],
+  "notes": "毒性评级借自鼠李属（NC State 评为低毒，症状为恶心、呕吐、腹泻），非本种专门记录。"
+ },
+ {
+  "id": "P2042",
+  "name_zh": "卡罗来纳鼠李",
+  "name_sci": "Frangula caroliniana",
+  "family": "鼠李科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中东部和东南部至墨西哥东北部",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "枝无刺；叶长椭圆形，侧脉平行；核果由红转黑",
+  "leaf": "叶互生，长椭圆形，侧脉平行",
+  "flower": "花小，黄绿色，簇生叶腋",
+  "fruit": "核果球形，红转黑",
+  "confusables": "美洲药鼠李（库中本阶段，产西部）",
+  "caution": "浆果误食可致恶心、呕吐、腹泻",
+  "danger": "注意",
+  "phase": "P51",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:717360-1",
+   "https://plants.ces.ncsu.edu/plants/frangula-caroliniana/"
+  ],
+  "notes": "NC State 评为低毒，毒性成分为糖苷，称浆果对人有毒，可致严重胃肠不适，应看护幼儿。"
  }
 ]
