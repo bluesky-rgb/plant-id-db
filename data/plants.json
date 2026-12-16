@@ -49073,5 +49073,996 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:854174-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1963",
+  "name_zh": "美国白蜡（白梣）",
+  "name_sci": "Fraxinus americana",
+  "family": "木樨科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中部和东部",
+  "life_form": "落叶乔木",
+  "key_features": "奇数羽状复叶对生，小叶5–9，背面灰白色；雌雄异株；翅果单翅，狭长",
+  "leaf": "奇数羽状复叶，对生，小叶卵状椭圆形，背面苍白",
+  "flower": "圆锥花序，花小，无花瓣",
+  "fruit": "单翅果，翅延伸至果体",
+  "confusables": "美国红梣（库中本阶段，小叶背面绿色、被毛）；欧洲白蜡（库中P607，冬芽黑色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:105770-2"
+  ],
+  "notes": "未见本种的毒性评级来源。Kew 物种简介称其木材坚硬、抗冲击，用于工具柄和棒球棒。"
+ },
+ {
+  "id": "P1964",
+  "name_zh": "美国红梣（洋白蜡）",
+  "name_sci": "Fraxinus pennsylvanica",
+  "family": "木樨科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中西部和东部",
+  "life_form": "落叶乔木",
+  "key_features": "奇数羽状复叶对生，小叶7–9，背面绿色常被毛；翅果狭长",
+  "leaf": "奇数羽状复叶，小叶披针形至长椭圆形，边缘有细齿",
+  "flower": "圆锥花序，花小，无花瓣",
+  "fruit": "单翅果，狭倒披针形",
+  "confusables": "美国白蜡（库中本阶段，小叶背面灰白）；白蜡树（库中P039，中国产）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:105864-2"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 引 IUCN 评级为极危（CR）。"
+ },
+ {
+  "id": "P1965",
+  "name_zh": "花梣（欧洲花白蜡）",
+  "name_sci": "Fraxinus ornus",
+  "family": "木樨科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲中东部和南部至高加索，土耳其、黎巴嫩—叙利亚",
+  "life_form": "落叶乔木",
+  "key_features": "奇数羽状复叶对生，小叶5–9；春末开花，花有白色狭长花瓣，组成大型圆锥花序；翅果狭长",
+  "leaf": "奇数羽状复叶，小叶卵状长圆形，边缘有细齿",
+  "flower": "圆锥花序顶生，花白色，花瓣线形",
+  "fruit": "单翅果，长条形",
+  "confusables": "欧洲白蜡（库中P607，花无花瓣）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:609128-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1966",
+  "name_zh": "窄叶白蜡（狭叶梣）",
+  "name_sci": "Fraxinus angustifolia",
+  "family": "木樨科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲中部和南部至以色列中部和巴基斯坦，非洲西北部",
+  "life_form": "落叶乔木",
+  "key_features": "冬芽褐色；奇数羽状复叶，小叶7–13，狭披针形，边缘有尖齿；花先叶开放，无花瓣",
+  "leaf": "奇数羽状复叶，小叶狭披针形，无柄",
+  "flower": "花簇生，无花瓣",
+  "fruit": "单翅果，长椭圆形",
+  "confusables": "欧洲白蜡（库中P607，冬芽黑色、小叶较宽）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:332095-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1967",
+  "name_zh": "水曲柳（满洲白蜡）",
+  "name_sci": "Fraxinus mandshurica",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国中部，日本北部和中部",
+  "life_form": "落叶乔木",
+  "key_features": "奇数羽状复叶对生，小叶7–13，小叶基部着生处有锈色簇毛；雌雄异株",
+  "leaf": "奇数羽状复叶，小叶长圆状披针形，边缘有锯齿",
+  "flower": "圆锥花序，花先叶开放，无花被",
+  "fruit": "单翅果，长圆形，常扭曲",
+  "confusables": "白蜡树（库中P039，小叶较少、无锈色簇毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:609086-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1968",
+  "name_zh": "欧洲丁香（紫丁香）",
+  "name_sci": "Syringa vulgaris",
+  "family": "木樨科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "巴尔干半岛北部至罗马尼亚中北部",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "单叶对生，卵形至心形，全缘；春季开花，圆锥花序密集，花紫色、淡紫或白色，花冠4裂",
+  "leaf": "叶对生，卵形，基部截形或心形，全缘",
+  "flower": "圆锥花序，花冠高脚碟状，4裂",
+  "fruit": "蒴果，长椭圆形",
+  "confusables": "暴马丁香（库中本阶段，花白色、晚开）；紫丁香（库中本阶段，叶更宽于长）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:289009-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1969",
+  "name_zh": "暴马丁香（日本丁香）",
+  "name_sci": "Syringa reticulata",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国和日本",
+  "life_form": "落叶小乔木",
+  "key_features": "树皮有横生皮孔；叶对生，卵形；初夏开花，大型圆锥花序，花乳白色，雄蕊伸出",
+  "leaf": "叶对生，卵形至宽卵形，全缘",
+  "flower": "大型圆锥花序，花白色，花冠筒短",
+  "fruit": "蒴果长圆形",
+  "confusables": "欧洲丁香（库中本阶段，花紫色、春开）；女贞（库中P048，常绿、果为浆果状核果）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:611156-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1970",
+  "name_zh": "紫丁香（华北紫丁香）",
+  "name_sci": "Syringa oblata",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国北部和中部至朝鲜半岛",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "单叶对生，宽卵形，常宽大于长，基部心形；春季开紫色圆锥花序",
+  "leaf": "叶对生，宽卵形至肾形，全缘",
+  "flower": "圆锥花序，花冠紫色，4裂",
+  "fruit": "蒴果",
+  "confusables": "欧洲丁香（库中本阶段，叶长大于宽）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60468403-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1971",
+  "name_zh": "欧洲女贞（普通女贞）",
+  "name_sci": "Ligustrum vulgare",
+  "family": "木樨科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "非洲西北部，欧洲至伊朗西北部",
+  "life_form": "半常绿灌木",
+  "key_features": "叶对生，椭圆状披针形；初夏开白色圆锥花序；果为黑色核果",
+  "leaf": "叶对生，椭圆状披针形，全缘",
+  "flower": "顶生圆锥花序，花白色，4裂",
+  "fruit": "核果，黑色，有光泽",
+  "confusables": "小蜡（库中本阶段，叶较小、果紫黑）；女贞（库中P048，常绿乔木）",
+  "caution": "含丁香苷等糖苷和皂苷，果和叶误食有毒",
+  "danger": "有毒",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:610130-1",
+   "https://plants.ces.ncsu.edu/plants/ligustrum-vulgare/"
+  ],
+  "notes": "NC State 评为中等毒性，毒性成分为丁香苷（女贞苷）、莽草酸、皂苷等，有毒部位为果和叶。"
+ },
+ {
+  "id": "P1972",
+  "name_zh": "日本女贞（金森女贞）",
+  "name_sci": "Ligustrum japonicum",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部至东亚温带",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶对生，厚革质，卵形，有光泽；圆锥花序，花白色；核果椭圆形，黑紫色",
+  "leaf": "叶对生，宽卵形，革质，全缘",
+  "flower": "圆锥花序，花白色",
+  "fruit": "核果，黑紫色",
+  "confusables": "女贞（库中P048，乔木、叶较大）",
+  "caution": "误食有毒",
+  "danger": "有毒",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:610001-1",
+   "https://plants.ces.ncsu.edu/plants/ligustrum-japonicum/"
+  ],
+  "notes": "NC State 评为中等毒性，并列为北卡州入侵种。"
+ },
+ {
+  "id": "P1973",
+  "name_zh": "小蜡（中华女贞）",
+  "name_sci": "Ligustrum sinense",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至越南，台湾",
+  "life_form": "半常绿灌木或小乔木",
+  "key_features": "小枝被短柔毛；叶对生，较小，椭圆形；春末开白色圆锥花序，花有异味；核果近球形，紫黑色",
+  "leaf": "叶对生，椭圆形至卵形",
+  "flower": "圆锥花序，花白色",
+  "fruit": "核果，近球形，紫黑色",
+  "confusables": "欧洲女贞（库中本阶段，叶较狭长）",
+  "caution": "低毒",
+  "danger": "注意",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:610100-1",
+   "https://plants.ces.ncsu.edu/plants/ligustrum-sinense/"
+  ],
+  "notes": "NC State 评为低毒，称其花有异味，并列为北卡州入侵种。"
+ },
+ {
+  "id": "P1974",
+  "name_zh": "连翘（垂枝连翘）",
+  "name_sci": "Forsythia suspensa",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国",
+  "life_form": "落叶灌木",
+  "key_features": "枝条拱垂或匍匐，中空；早春先叶开花，花金黄色，单生或数朵生于叶腋，花冠4深裂",
+  "leaf": "叶对生，单叶或3裂至三出复叶，边缘有锯齿",
+  "flower": "花金黄色，花冠4裂",
+  "fruit": "蒴果，卵球形",
+  "confusables": "迎春花（库中本阶段，花冠5–6裂、枝绿色四棱）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:608900-1"
+  ],
+  "notes": "未见本种的毒性评级来源。Kew 物种简介称其为蔓生落叶灌木，枝条开展下垂，早春在无叶枝上开满金黄色花。"
+ },
+ {
+  "id": "P1975",
+  "name_zh": "素方花（药用茉莉）",
+  "name_sci": "Jasminum officinale",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "外高加索至中国中南部",
+  "life_form": "攀援灌木",
+  "key_features": "枝条细长攀援；奇数羽状复叶对生，小叶5–9；花白色，花冠高脚碟状",
+  "leaf": "奇数羽状复叶，小叶卵状披针形",
+  "flower": "聚伞花序，花白色",
+  "fruit": "浆果，黑色",
+  "confusables": "茉莉花（库中本阶段，单叶、花重瓣常见）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:609672-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1976",
+  "name_zh": "迎春花",
+  "name_sci": "Jasminum nudiflorum",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏东南部至中国中部",
+  "life_form": "落叶蔓性灌木",
+  "key_features": "枝条绿色，四棱，拱垂；三出复叶对生；冬末早春先叶开花，花黄色，单生，花冠5–6裂",
+  "leaf": "三出复叶，小叶卵形",
+  "flower": "花单生于叶腋，黄色",
+  "fruit": "通常不结果",
+  "confusables": "连翘（库中本阶段，花冠4裂、枝中空）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:609662-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1977",
+  "name_zh": "茉莉花",
+  "name_sci": "Jasminum sambac",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至印度",
+  "life_form": "攀援灌木",
+  "key_features": "单叶对生，卵形至椭圆形；花白色，常重瓣，聚伞花序顶生",
+  "leaf": "叶对生，单叶，卵形，纸质",
+  "flower": "聚伞花序，花白色",
+  "fruit": "浆果，紫黑色",
+  "confusables": "素方花（库中本阶段，羽状复叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:609755-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1978",
+  "name_zh": "美国流苏树（北美流苏）",
+  "name_sci": "Chionanthus virginicus",
+  "family": "木樨科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "叶对生，椭圆形，较大；晚春开花，花白色，花瓣狭长丝带状，组成下垂圆锥花序；核果蓝黑色",
+  "leaf": "叶对生，椭圆形至倒卵形，全缘",
+  "flower": "圆锥花序下垂，花白色，花瓣4枚，线形",
+  "fruit": "核果，蓝黑色，被白粉",
+  "confusables": "流苏树（库中P912，叶较小、东亚产）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:319141-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1979",
+  "name_zh": "银白杨",
+  "name_sci": "Populus alba",
+  "family": "杨柳科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲中部和南部至新疆和喜马拉雅西部，非洲北部",
+  "life_form": "落叶乔木",
+  "key_features": "树皮灰白色，有菱形皮孔；长枝叶掌状3–5浅裂，背面密被白色绒毛；短枝叶卵圆形",
+  "leaf": "叶互生，掌状浅裂或卵圆形，背面白色绒毛",
+  "flower": "柔荑花序下垂，先叶开放",
+  "fruit": "蒴果，种子有白色绵毛",
+  "confusables": "毛白杨（库中P036，叶不裂）；欧洲山杨（库中P695，叶背无毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776573-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1980",
+  "name_zh": "欧洲黑杨（黑杨）",
+  "name_sci": "Populus nigra",
+  "family": "杨柳科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至地中海和新疆，非洲北部",
+  "life_form": "落叶乔木",
+  "key_features": "树皮深灰色，有纵裂，老树干常有瘤状突起；叶三角形至菱形，无毛，边缘有细圆齿；叶柄扁平",
+  "leaf": "叶互生，三角状卵形，先端长渐尖，边缘有圆齿",
+  "flower": "雄柔荑花序红色，下垂",
+  "fruit": "蒴果，2瓣裂",
+  "confusables": "小叶杨（库中本阶段，叶菱状倒卵形）；颤杨（库中P613，叶近圆形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776790-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1981",
+  "name_zh": "香脂杨（胶杨）",
+  "name_sci": "Populus balsamifera",
+  "family": "杨柳科",
+  "continents": [
+   "北美洲",
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东北部，亚北极美洲至美国北部",
+  "life_form": "落叶乔木",
+  "key_features": "冬芽大，有黏性树脂；叶卵形，背面灰白色，常带锈色斑；叶柄圆",
+  "leaf": "叶互生，卵形至卵状披针形，边缘有细齿，背面苍白",
+  "flower": "柔荑花序下垂",
+  "fruit": "蒴果，2瓣裂",
+  "confusables": "大齿杨（库中本阶段，叶缘有大齿）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776600-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1982",
+  "name_zh": "大齿杨",
+  "name_sci": "Populus grandidentata",
+  "family": "杨柳科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "北美洲",
+  "life_form": "落叶乔木",
+  "key_features": "树皮光滑，绿灰色；叶近圆形，边缘有粗大波状齿；叶柄扁平",
+  "leaf": "叶互生，宽卵形，边缘有大而钝的齿",
+  "flower": "柔荑花序下垂",
+  "fruit": "蒴果",
+  "confusables": "颤杨（库中P613，叶缘细齿）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:208297-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1983",
+  "name_zh": "小叶杨",
+  "name_sci": "Populus simonii",
+  "family": "杨柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国北部和中部至朝鲜半岛",
+  "life_form": "落叶乔木",
+  "key_features": "小枝有棱；叶菱状倒卵形，较小，基部楔形，无毛；叶柄圆",
+  "leaf": "叶互生，菱状倒卵形至菱状椭圆形，边缘有细锯齿",
+  "flower": "柔荑花序下垂",
+  "fruit": "蒴果，2–3瓣裂",
+  "confusables": "欧洲黑杨（库中本阶段，叶三角形、叶柄扁）；胡杨（库中P488，叶形多变）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776864-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1984",
+  "name_zh": "白柳（欧洲白柳）",
+  "name_sci": "Salix alba",
+  "family": "杨柳科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至中国北部，非洲西北部",
+  "life_form": "落叶乔木",
+  "key_features": "叶披针形，两面被银白色绢毛；树冠开展，枝条不下垂或稍下垂",
+  "leaf": "叶互生，披针形，边缘有细锯齿，被绢毛",
+  "flower": "柔荑花序与叶同时开放",
+  "fruit": "蒴果",
+  "confusables": "垂柳（库中P037，枝条细长下垂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776974-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1985",
+  "name_zh": "黄花柳（山羊柳）",
+  "name_sci": "Salix caprea",
+  "family": "杨柳科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至北亚，中国北部至日本",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "叶宽椭圆形，背面密被灰白色绒毛；早春先叶开花，雄花序大而粗，银白色后转黄色",
+  "leaf": "叶互生，宽椭圆形至倒卵形，背面密被绒毛",
+  "flower": "柔荑花序先叶开放，雄花序卵形",
+  "fruit": "蒴果",
+  "confusables": "灰柳（库中本阶段，叶较狭、托叶明显）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:303599-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1986",
+  "name_zh": "灰柳（欧洲灰柳）",
+  "name_sci": "Salix cinerea",
+  "family": "杨柳科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至西伯利亚西南部和高加索，摩洛哥",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "小枝被灰色绒毛；叶倒卵状长圆形，背面灰色被毛；托叶肾形",
+  "leaf": "叶互生，倒卵状披针形，边缘有波状齿",
+  "flower": "柔荑花序先叶开放",
+  "fruit": "蒴果",
+  "confusables": "黄花柳（库中本阶段，叶宽、花序大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:301107-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1987",
+  "name_zh": "红皮柳（紫柳）",
+  "name_sci": "Salix purpurea",
+  "family": "杨柳科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至高加索，非洲西北部",
+  "life_form": "落叶灌木",
+  "key_features": "枝条细长，紫红色；叶常近对生，倒披针形，背面灰绿色；花药紫红色",
+  "leaf": "叶互生或近对生，倒披针形，上部有细齿",
+  "flower": "柔荑花序细长，花药紫色",
+  "fruit": "蒴果",
+  "confusables": "杞柳（库中本阶段，叶几无柄、东亚产）；蒿柳（库中本阶段，叶极狭长）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:301321-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1988",
+  "name_zh": "蒿柳（篮柳）",
+  "name_sci": "Salix viminalis",
+  "family": "杨柳科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲中部至西伯利亚和新疆",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "枝条细长柔韧；叶极狭长，线状披针形，背面密被银色绢毛，边缘稍反卷",
+  "leaf": "叶互生，线状披针形，背面银白色",
+  "flower": "柔荑花序先叶开放",
+  "fruit": "蒴果",
+  "confusables": "白柳（库中本阶段，叶较短宽）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:779152-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1989",
+  "name_zh": "北美黄花柳（猫柳）",
+  "name_sci": "Salix discolor",
+  "family": "杨柳科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "北美洲",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "冬芽大，红褐色；早春先叶开花，花序银灰色柔毛状；叶椭圆形，背面灰白色",
+  "leaf": "叶互生，椭圆形至倒披针形，背面苍白有白粉",
+  "flower": "柔荑花序先叶开放，银灰色",
+  "fruit": "蒴果",
+  "confusables": "黄花柳（库中本阶段，叶背密被绒毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:284528-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1990",
+  "name_zh": "北美黑柳",
+  "name_sci": "Salix nigra",
+  "family": "杨柳科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至墨西哥",
+  "life_form": "落叶乔木",
+  "key_features": "树皮深褐色至黑色，深裂；叶狭披针形，两面绿色，边缘有细锯齿；常生于水边",
+  "leaf": "叶互生，狭披针形，边缘有细齿，两面绿色",
+  "flower": "柔荑花序与叶同时开放",
+  "fruit": "蒴果",
+  "confusables": "白柳（库中本阶段，叶被银白色绢毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:304250-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1991",
+  "name_zh": "杞柳（彩叶杞柳）",
+  "name_sci": "Salix integra",
+  "family": "杨柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东南部至中国北部、朝鲜半岛和日本",
+  "life_form": "落叶灌木",
+  "key_features": "枝条细长；叶近对生，长椭圆形，几无柄，基部近心形",
+  "leaf": "叶近对生，长圆形，几无柄",
+  "flower": "柔荑花序先叶开放",
+  "fruit": "蒴果",
+  "confusables": "红皮柳（库中本阶段，叶有柄、欧洲产）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:777860-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1992",
+  "name_zh": "山桐子（椅树）",
+  "name_sci": "Idesia polycarpa",
+  "family": "杨柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至东亚温带",
+  "life_form": "落叶乔木",
+  "key_features": "叶大，宽心形，边缘有疏齿，叶柄长，顶端有腺体；雌雄异株；秋冬果序下垂，浆果红色成串",
+  "leaf": "叶互生，宽卵状心形，叶柄长，叶背灰白",
+  "flower": "圆锥花序下垂，花黄绿色，无花瓣",
+  "fruit": "浆果，球形，红色，成串下垂",
+  "confusables": "毛泡桐（库中P915，泡桐科，果为蒴果）；美国梓树（库中P916，果为长蒴果）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:111768-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P1993",
+  "name_zh": "扶芳藤（爬行卫矛）",
+  "name_sci": "Euonymus fortunei",
+  "family": "卫矛科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅东部至东亚温带，马来西亚西部和中部",
+  "life_form": "常绿攀援或匍匐灌木",
+  "key_features": "茎匍匐或借气生根攀援；幼态为匍匐地被，成年态为灌木；叶对生，革质；蒴果开裂露出橙红色假种皮",
+  "leaf": "叶对生，椭圆形，边缘有钝齿",
+  "flower": "聚伞花序，花小，绿白色",
+  "fruit": "蒴果近球形，假种皮橙红色",
+  "confusables": "冬青卫矛（库中本阶段，直立灌木）；洋常春藤（库中P152，叶掌裂）",
+  "caution": "大量误食可致呕吐、腹泻，种子不可食",
+  "danger": "注意",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:160893-1",
+   "https://plants.ces.ncsu.edu/plants/euonymus-fortunei/"
+  ],
+  "notes": "NC State 评为低毒，称本种无中毒记录，但同属多种有毒，应避免大量食用，尤其不可食果实。"
+ },
+ {
+  "id": "P1994",
+  "name_zh": "冬青卫矛（大叶黄杨）",
+  "name_sci": "Euonymus japonicus",
+  "family": "卫矛科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "朝鲜半岛，日本至南西诸岛",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "小枝绿色，四棱；叶对生，厚革质，倒卵形，有光泽，边缘有钝齿；蒴果近球形，假种皮橙红色",
+  "leaf": "叶对生，倒卵形至椭圆形，革质",
+  "flower": "聚伞花序，花小，绿白色",
+  "fruit": "蒴果，4瓣裂，假种皮橙红色",
+  "confusables": "扶芳藤（库中本阶段，匍匐攀援）",
+  "caution": "种子可能有毒，大量误食全株可致不适",
+  "danger": "注意",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:160944-1",
+   "https://plants.ces.ncsu.edu/plants/euonymus-japonicus-aureomarginatus/",
+   "https://plants.ces.ncsu.edu/plants/euonymus/"
+  ],
+  "notes": "毒性评级借自本种栽培品种'Aureomarginatus'（NC State 评为低毒，称种子可能有毒，其余部分大量误食可能有毒），非原种专门记录。"
+ },
+ {
+  "id": "P1995",
+  "name_zh": "美洲卫矛（草莓卫矛）",
+  "name_sci": "Euonymus americanus",
+  "family": "卫矛科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "落叶灌木",
+  "key_features": "枝条绿色，四棱；叶对生，几无柄；蒴果表面有疣状突起，红色，开裂露出橙红色种子",
+  "leaf": "叶对生，狭卵形，几无柄，边缘有细齿",
+  "flower": "花小，5数，淡绿紫色",
+  "fruit": "蒴果有疣刺，红色，种子橙红",
+  "confusables": "冬青卫矛（库中本阶段，常绿、果平滑）",
+  "caution": "大量误食可致呕吐、腹泻，种子不可食",
+  "danger": "注意",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30067863-2",
+   "https://plants.ces.ncsu.edu/plants/euonymus-americanus/"
+  ],
+  "notes": "NC State 评为低毒，称大量误食可致呕吐、腹泻、乏力、寒战、昏迷和抽搐。"
+ },
+ {
+  "id": "P1996",
+  "name_zh": "紫花卫矛（东部火焰卫矛）",
+  "name_sci": "Euonymus atropurpureus",
+  "family": "卫矛科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "安大略南部至美国中部和东部",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "叶对生，椭圆形，秋季变红；花紫红色，4数；蒴果4裂，粉红色，假种皮红色",
+  "leaf": "叶对生，椭圆形至卵形，边缘有细齿",
+  "flower": "聚伞花序，花深紫色",
+  "fruit": "蒴果4裂，粉红，假种皮鲜红",
+  "confusables": "美洲卫矛（库中本阶段，果有疣刺）；欧洲卫矛（库中P623，花绿白色）",
+  "caution": "大量误食可致呕吐、腹泻，种子不可食",
+  "danger": "注意",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:276986-2",
+   "https://plants.ces.ncsu.edu/plants/euonymus/"
+  ],
+  "notes": "毒性评级借自卫矛属（NC State 评为低毒：大量误食可致呕吐、腹泻、乏力、寒战，重者昏迷、抽搐；毒性成分未明，可能为糖苷），非本种专门记录。"
+ },
+ {
+  "id": "P1997",
+  "name_zh": "西南卫矛（桃叶卫矛）",
+  "name_sci": "Euonymus hamiltonianus",
+  "family": "卫矛科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿富汗东部至日本中部和南部",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "叶对生，长椭圆形，较大；蒴果4棱，粉红色，开裂露出橙红色假种皮",
+  "leaf": "叶对生，长椭圆形至椭圆状披针形，边缘有细齿",
+  "flower": "聚伞花序，花4数，淡绿白色",
+  "fruit": "蒴果4浅裂，粉红色",
+  "confusables": "欧洲卫矛（库中P623，叶较小）；卫矛（库中P893，枝有木栓翅）",
+  "caution": "大量误食可致呕吐、腹泻，种子不可食",
+  "danger": "注意",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:160922-1",
+   "https://plants.ces.ncsu.edu/plants/euonymus/"
+  ],
+  "notes": "毒性评级借自卫矛属（NC State 评为低毒：大量误食可致呕吐、腹泻、乏力、寒战，重者昏迷、抽搐；毒性成分未明，可能为糖苷），非本种专门记录。"
+ },
+ {
+  "id": "P1998",
+  "name_zh": "疣枝卫矛",
+  "name_sci": "Euonymus verrucosus",
+  "family": "卫矛科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲中部至日本中部",
+  "life_form": "落叶灌木",
+  "key_features": "小枝密生黑褐色疣状突起；叶对生，卵状椭圆形；蒴果4裂，黄红色，假种皮红色",
+  "leaf": "叶对生，卵形至椭圆形，边缘有细齿",
+  "flower": "聚伞花序，花4数，淡紫褐色",
+  "fruit": "蒴果4深裂，种子黑色，部分包于红色假种皮",
+  "confusables": "欧洲卫矛（库中P623，小枝无疣）",
+  "caution": "大量误食可致呕吐、腹泻，种子不可食",
+  "danger": "注意",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:161173-1",
+   "https://plants.ces.ncsu.edu/plants/euonymus/"
+  ],
+  "notes": "毒性评级借自卫矛属（NC State 评为低毒：大量误食可致呕吐、腹泻、乏力、寒战，重者昏迷、抽搐；毒性成分未明，可能为糖苷），非本种专门记录。"
+ },
+ {
+  "id": "P1999",
+  "name_zh": "南蛇藤（东方南蛇藤）",
+  "name_sci": "Celastrus orbiculatus",
+  "family": "卫矛科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国和日本中部、南部",
+  "life_form": "落叶缠绕藤本",
+  "key_features": "茎缠绕；叶互生，近圆形；秋季蒴果黄色，3裂，露出红色假种皮，果生于叶腋",
+  "leaf": "叶互生，宽倒卵形至近圆形，边缘有钝齿",
+  "flower": "聚伞花序腋生，花小，黄绿色",
+  "fruit": "蒴果球形，黄色，假种皮红色",
+  "confusables": "美洲南蛇藤（库中本阶段，果生于枝顶）",
+  "caution": "误食可能有毒",
+  "danger": "注意",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927512-1",
+   "https://plants.ces.ncsu.edu/plants/celastrus-scandens/"
+  ],
+  "notes": "毒性评级借自同属的美洲南蛇藤（NC State 评为低毒），非本种专门记录。NC State 将本种列为北卡州入侵种和 C 类有害杂草。"
+ },
+ {
+  "id": "P2000",
+  "name_zh": "美洲南蛇藤",
+  "name_sci": "Celastrus scandens",
+  "family": "卫矛科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国北部、东部和中部",
+  "life_form": "落叶缠绕藤本",
+  "key_features": "茎缠绕；叶互生，椭圆形；花序和果序生于枝顶；蒴果橙黄色，开裂露出红色假种皮",
+  "leaf": "叶互生，长椭圆形，边缘有细齿",
+  "flower": "圆锥花序顶生，花小，黄绿色",
+  "fruit": "蒴果橙色，假种皮鲜红",
+  "confusables": "南蛇藤（库中本阶段，果生于叶腋）",
+  "caution": "误食可能有毒",
+  "danger": "注意",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:319139-2",
+   "https://plants.ces.ncsu.edu/plants/celastrus-scandens/"
+  ],
+  "notes": "NC State 评为低毒，称其秋季以红色果实和黄叶著称。"
+ },
+ {
+  "id": "P2001",
+  "name_zh": "智利卫矛（垂柳卫矛）",
+  "name_sci": "Maytenus boaria",
+  "family": "卫矛科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "玻利维亚至巴西东南部和南部，智利",
+  "life_form": "常绿乔木",
+  "key_features": "枝条细长下垂；叶互生，披针形，边缘有细齿；花小，淡绿色；蒴果开裂露出红色假种皮",
+  "leaf": "叶互生，披针形，边缘有细锯齿",
+  "flower": "花小，簇生叶腋，淡绿色",
+  "fruit": "蒴果，种子有红色假种皮",
+  "confusables": "垂柳（库中P037，杨柳科，柔荑花序）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:161827-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2002",
+  "name_zh": "坎氏卫矛（崖地卫矛）",
+  "name_sci": "Paxistima canbyi",
+  "family": "卫矛科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东部",
+  "life_form": "常绿矮灌木",
+  "key_features": "植株低矮，茎匍匐成垫；叶对生，线状长圆形，边缘反卷；花极小，淡红褐色",
+  "leaf": "叶对生，线状长圆形，革质，边缘反卷",
+  "flower": "花小，单生或簇生叶腋",
+  "fruit": "蒴果",
+  "confusables": "扶芳藤（库中本阶段，叶宽、攀援）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P50",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60458019-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
