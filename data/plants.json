@@ -51071,5 +51071,998 @@
    "https://plants.ces.ncsu.edu/plants/frangula-caroliniana/"
   ],
   "notes": "NC State 评为低毒，毒性成分为糖苷，称浆果对人有毒，可致严重胃肠不适，应看护幼儿。"
+ },
+ {
+  "id": "P2043",
+  "name_zh": "爱尔兰常春藤",
+  "name_sci": "Hedera hibernica",
+  "family": "五加科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "西欧至西班牙中部和南部",
+  "life_form": "常绿木质藤本",
+  "key_features": "借气生根攀援；幼态叶掌状3–5浅裂，成年枝叶卵形不裂；伞形花序球形，花黄绿色；浆果黑色",
+  "leaf": "叶互生，革质，幼态叶掌状浅裂",
+  "flower": "伞形花序，花小，黄绿色",
+  "fruit": "浆果球形，黑色",
+  "confusables": "洋常春藤（库中P152，叶片通常较小）；高加索常春藤（库中本阶段，叶大全缘）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77176743-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属的洋常春藤、加那利常春藤被 NC State 评为中等毒性，菱叶常春藤为低毒，同属评级不一致，故不借用。POWO 列 Hedera helix var. hibernica 为本种异名。"
+ },
+ {
+  "id": "P2044",
+  "name_zh": "高加索常春藤（科尔基斯常春藤）",
+  "name_sci": "Hedera colchica",
+  "family": "五加科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其北部至高加索西部",
+  "life_form": "常绿木质藤本",
+  "key_features": "叶大，革质，卵形至心形，多全缘不裂；借气生根攀援；浆果黑色",
+  "leaf": "叶互生，大型，卵状心形，全缘或微浅裂",
+  "flower": "伞形花序，花小，黄绿色",
+  "fruit": "浆果球形，黑色",
+  "confusables": "洋常春藤（库中P152，叶掌状浅裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90679-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属的洋常春藤、加那利常春藤被 NC State 评为中等毒性，菱叶常春藤为低毒，同属评级不一致，故不借用。"
+ },
+ {
+  "id": "P2045",
+  "name_zh": "八角金盘",
+  "name_sci": "Fatsia japonica",
+  "family": "五加科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "韩国南部，日本至南西诸岛",
+  "life_form": "常绿灌木",
+  "key_features": "叶大，掌状7–11深裂，裂片边缘有锯齿，革质有光泽；冬季开白色球状伞形花序，组成大型圆锥花序；果黑色",
+  "leaf": "叶互生，大型，掌状深裂",
+  "flower": "伞形花序再组成圆锥花序，花白色",
+  "fruit": "浆果状核果，黑色",
+  "confusables": "鹅掌藤（库中P341，掌状复叶）；蓖麻（库中P126，草本、叶盾状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90496-1",
+   "https://plants.ces.ncsu.edu/plants/fatsia-japonica/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 标注对猫、狗、马无毒（宠物标签，不作人体评级）。"
+ },
+ {
+  "id": "P2046",
+  "name_zh": "刺楤（魔鬼手杖）",
+  "name_sci": "Aralia spinosa",
+  "family": "五加科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "茎、叶柄和枝条有粗壮锐刺；叶为二至三回羽状复叶，极大；夏末开花，大型圆锥花序；果紫黑色",
+  "leaf": "二至三回羽状复叶，小叶边缘有齿",
+  "flower": "大型圆锥花序，由伞形花序组成，花白色",
+  "fruit": "浆果状核果，紫黑色",
+  "confusables": "辽东楤木（库中P625，东亚产）；刺楸（库中P617，单叶掌裂）",
+  "caution": "误食可能有轻微毒性，接触可致皮炎；茎叶多刺",
+  "danger": "注意",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:89797-1",
+   "https://plants.ces.ncsu.edu/plants/aralia-spinosa/"
+  ],
+  "notes": "NC State 评为低毒，并标注可致接触性皮炎。"
+ },
+ {
+  "id": "P2047",
+  "name_zh": "总序楤木（美洲土当归）",
+  "name_sci": "Aralia racemosa",
+  "family": "五加科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中北部和东部",
+  "life_form": "多年生草本",
+  "key_features": "茎粗壮，无刺；叶大，三回羽状复叶，小叶心形有锯齿；花序为伞形花序组成的圆锥花序；果紫黑色",
+  "leaf": "大型羽状复叶，小叶宽卵形，基部心形",
+  "flower": "圆锥状花序，花小，白绿色",
+  "fruit": "浆果状，紫黑色",
+  "confusables": "刺楤（库中本阶段，木本有刺）；裸茎楤木（库中本阶段，花序从基部抽出）",
+  "caution": "误食可能有轻微毒性",
+  "danger": "注意",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:89765-1",
+   "https://plants.ces.ncsu.edu/plants/aralia-spinosa/"
+  ],
+  "notes": "毒性评级借自同属的刺楤（Aralia spinosa，NC State 评为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P2048",
+  "name_zh": "裸茎楤木（野生菝葜）",
+  "name_sci": "Aralia nudicaulis",
+  "family": "五加科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚北极美洲至美国北部和东部",
+  "life_form": "多年生草本",
+  "key_features": "具根状茎；单片大叶从地下伸出，三出后再羽状分裂；花葶自基部另生，顶端有数个球形伞形花序，常低于叶片",
+  "leaf": "叶基生，三出二回羽状",
+  "flower": "伞形花序球形，花小，绿白色",
+  "fruit": "浆果，紫黑色",
+  "confusables": "总序楤木（库中本阶段，茎生大型花序）；西洋参（库中本阶段，掌状复叶轮生）",
+  "caution": "误食可能有轻微毒性",
+  "danger": "注意",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:89729-1",
+   "https://plants.ces.ncsu.edu/plants/aralia-spinosa/"
+  ],
+  "notes": "毒性评级借自同属的刺楤（Aralia spinosa，NC State 评为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P2049",
+  "name_zh": "西洋参（花旗参）",
+  "name_sci": "Panax quinquefolius",
+  "family": "五加科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中北部和东部",
+  "life_form": "多年生草本",
+  "key_features": "根肉质纺锤形；茎单生，顶端轮生掌状复叶；伞形花序单生于茎顶；果鲜红色",
+  "leaf": "掌状复叶轮生，小叶倒卵形，有锯齿",
+  "flower": "伞形花序，花小，淡绿白色",
+  "fruit": "浆果状核果，鲜红色，成簇",
+  "confusables": "三七（库中P422，产中国西南）；五叶地锦（库中P1795，攀援藤本）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:300467-2",
+   "https://plants.ces.ncsu.edu/plants/panax-quinquefolius/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。Kew 物种简介称其因过度采挖和生境丧失在野外已少见，商品多来自栽培；NC State 称它在美国受到严格管控。"
+ },
+ {
+  "id": "P2050",
+  "name_zh": "刺五加",
+  "name_sci": "Eleutherococcus senticosus",
+  "family": "五加科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国中部和日本",
+  "life_form": "落叶灌木",
+  "key_features": "茎密生细长针刺；掌状复叶互生，小叶有重锯齿；伞形花序顶生；果黑色",
+  "leaf": "掌状复叶，小叶椭圆状倒卵形",
+  "flower": "伞形花序，花紫黄色",
+  "fruit": "浆果状核果，球形，黑色",
+  "confusables": "辽东楤木（库中P625，羽状复叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90431-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2051",
+  "name_zh": "魔鬼棒（北美刺参）",
+  "name_sci": "Oplopanax horridus",
+  "family": "五加科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "阿拉斯加至美国西北部，安大略（苏必利尔湖岛屿）",
+  "life_form": "落叶灌木",
+  "key_features": "茎、叶柄和叶脉密生黄色锐刺；叶大，掌状浅裂；顶生圆锥花序；果鲜红色",
+  "leaf": "叶互生，大型，掌状浅裂，叶脉有刺",
+  "flower": "顶生圆锥花序，花小，绿白色",
+  "fruit": "浆果状核果，鲜红色",
+  "confusables": "槭树类（库中P053鸡爪槭，叶对生无刺）；刺楤（库中本阶段，羽状复叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:91131-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2052",
+  "name_zh": "树参（三裂树参）",
+  "name_sci": "Dendropanax trifidus",
+  "family": "五加科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "韩国南部，日本中部和南部至台湾兰屿",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶革质，有光泽，幼树叶常3裂，成年叶多不裂；伞形花序顶生；果黑色",
+  "leaf": "叶互生，卵形或3裂，全缘",
+  "flower": "伞形花序，花小，黄绿色",
+  "fruit": "浆果状核果，椭圆形，黑色",
+  "confusables": "八角金盘（库中本阶段，叶掌状深裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90313-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 列 Dendropanax morbiferus 为本种异名。"
+ },
+ {
+  "id": "P2053",
+  "name_zh": "欧洲天胡荽（普通天胡荽）",
+  "name_sci": "Hydrocotyle vulgaris",
+  "family": "五加科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "亚速尔群岛，欧洲至地中海地区",
+  "life_form": "多年生匍匐草本",
+  "key_features": "茎细长匍匐，节上生根；叶圆形盾状，叶柄着生于叶片中央，边缘有圆齿；生于湿地",
+  "leaf": "叶盾状圆形，边缘浅圆齿",
+  "flower": "小伞形花序，花极小，白色或淡红",
+  "fruit": "双悬果，扁圆形",
+  "confusables": "积雪草（库中P1462，叶柄着生于叶缘）；伞花天胡荽（库中本阶段，伞形花序大而多花）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:843768-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2054",
+  "name_zh": "伞花天胡荽（铜钱草）",
+  "name_sci": "Hydrocotyle umbellata",
+  "family": "五加科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美洲",
+  "life_form": "多年生湿生草本",
+  "key_features": "茎匍匐，节上生根；叶圆形盾状，有光泽，边缘浅圆齿；伞形花序多花，花梗长",
+  "leaf": "叶盾状圆形，叶柄长",
+  "flower": "伞形花序，花小，白色",
+  "fruit": "双悬果",
+  "confusables": "欧洲天胡荽（库中本阶段，花序少花）；积雪草（库中P1462）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:843746-1",
+   "https://plants.ces.ncsu.edu/plants/hydrocotyle-umbellata/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称它在部分地区被视为有害杂草或入侵种。"
+ },
+ {
+  "id": "P2055",
+  "name_zh": "土当归（食用楤木）",
+  "name_sci": "Aralia cordata",
+  "family": "五加科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部（至湖北），库页岛至东亚温带",
+  "life_form": "多年生草本",
+  "key_features": "茎粗壮无刺；大型二至三回羽状复叶，小叶卵形，基部心形；圆锥花序顶生和腋生；果紫黑色",
+  "leaf": "二至三回羽状复叶，小叶卵形",
+  "flower": "圆锥花序由伞形花序组成，花白绿色",
+  "fruit": "浆果状，紫黑色",
+  "confusables": "总序楤木（库中本阶段，产北美）",
+  "caution": "误食可能有轻微毒性",
+  "danger": "注意",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:89613-1",
+   "https://plants.ces.ncsu.edu/plants/aralia-spinosa/"
+  ],
+  "notes": "毒性评级借自同属的刺楤（Aralia spinosa，NC State 评为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P2056",
+  "name_zh": "绣球（八仙花）",
+  "name_sci": "Hydrangea macrophylla",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中南部（至伊豆大岛），火山列岛",
+  "life_form": "落叶灌木",
+  "key_features": "叶对生，大而厚，宽卵形，边缘有粗齿，有光泽；伞房状聚伞花序，栽培品种多为全部不育花的球状花序，花色随土壤酸碱度变为蓝或粉红",
+  "leaf": "叶对生，宽卵形至倒卵形，边缘有粗锯齿",
+  "flower": "伞房状聚伞花序，不育花萼片花瓣状",
+  "fruit": "蒴果",
+  "confusables": "粉团（库中P921，荚蒾属，叶脉更明显）；绣球荚蒾（库中P1827）",
+  "caution": "大量误食可致恶心、胃痛、呕吐、出汗",
+  "danger": "注意",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791637-1",
+   "https://plants.ces.ncsu.edu/plants/hydrangea-macrophylla/",
+   "https://plants.ces.ncsu.edu/plants/hydrangea/"
+  ],
+  "notes": "NC State 评为低毒，称大量误食可致恶心、胃痛、呕吐和出汗；有毒成分为绣球苷类氰苷。"
+ },
+ {
+  "id": "P2057",
+  "name_zh": "圆锥绣球",
+  "name_sci": "Hydrangea paniculata",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部，库页岛至日本，台湾",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "叶对生或3叶轮生，卵形；夏末开花，圆锥花序大，白色，后转粉红",
+  "leaf": "叶对生，卵形至椭圆形，边缘有细齿",
+  "flower": "圆锥花序，不育花白色",
+  "fruit": "蒴果",
+  "confusables": "乔木绣球（库中本阶段，伞房状花序）；栎叶绣球（库中P907，叶有裂片）",
+  "caution": "大量误食可致恶心、胃痛、呕吐",
+  "danger": "注意",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791653-1",
+   "https://plants.ces.ncsu.edu/plants/hydrangea/"
+  ],
+  "notes": "毒性评级借自绣球属（NC State 评为低毒，有毒成分为绣球苷类氰苷，大量误食可致恶心、胃痛、呕吐、出汗），非本种专门记录；NC State 同时称属内只有绣球（H. macrophylla）有已知毒性记录。"
+ },
+ {
+  "id": "P2058",
+  "name_zh": "乔木绣球（光滑绣球）",
+  "name_sci": "Hydrangea arborescens",
+  "family": "绣球科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中北部和东部",
+  "life_form": "落叶灌木",
+  "key_features": "叶对生，宽卵形，边缘有锯齿；夏季开白色伞房状聚伞花序，野生型多为可育花，栽培品种为球状",
+  "leaf": "叶对生，宽卵形，薄",
+  "flower": "伞房状聚伞花序，白色",
+  "fruit": "蒴果",
+  "confusables": "圆锥绣球（库中本阶段，圆锥花序）；栎叶绣球（库中P907，叶有裂片）",
+  "caution": "大量误食可致恶心、胃痛、呕吐",
+  "danger": "注意",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30010549-2",
+   "https://plants.ces.ncsu.edu/plants/hydrangea-arborescens/",
+   "https://plants.ces.ncsu.edu/plants/hydrangea/"
+  ],
+  "notes": "毒性评级借自绣球属（NC State 评为低毒，有毒成分为绣球苷类氰苷，大量误食可致恶心、胃痛、呕吐、出汗），非本种专门记录；NC State 同时称属内只有绣球（H. macrophylla）有已知毒性记录。NC State 称切罗基人曾用它作催吐剂。"
+ },
+ {
+  "id": "P2059",
+  "name_zh": "藤绣球（异型绣球）",
+  "name_sci": "Hydrangea anomala",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国中部和南部、缅甸，台湾",
+  "life_form": "落叶攀援灌木或藤本",
+  "key_features": "以气生根攀援；叶对生，卵形，边缘有细齿；伞房状聚伞花序，边缘有少数白色不育花",
+  "leaf": "叶对生，卵形至椭圆形",
+  "flower": "伞房状聚伞花序，外围不育花白色",
+  "fruit": "蒴果",
+  "confusables": "冠盖绣球（库中本阶段，产日韩）",
+  "caution": "大量误食可致恶心、胃痛、呕吐",
+  "danger": "注意",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791541-1",
+   "https://plants.ces.ncsu.edu/plants/hydrangea/"
+  ],
+  "notes": "毒性评级借自绣球属（NC State 评为低毒，有毒成分为绣球苷类氰苷，大量误食可致恶心、胃痛、呕吐、出汗），非本种专门记录；NC State 同时称属内只有绣球（H. macrophylla）有已知毒性记录。"
+ },
+ {
+  "id": "P2060",
+  "name_zh": "山绣球（泽八仙花）",
+  "name_sci": "Hydrangea serrata",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "朝鲜半岛，日本",
+  "life_form": "落叶灌木",
+  "key_features": "植株较绣球矮小；叶对生，较狭，披针状椭圆形，边缘有锯齿；花序多为平顶，中间为可育花，外围为不育花",
+  "leaf": "叶对生，狭卵形至披针形",
+  "flower": "伞房状聚伞花序，外围不育花蓝或粉",
+  "fruit": "蒴果",
+  "confusables": "绣球（库中本阶段，叶更宽厚）",
+  "caution": "大量误食可致恶心、胃痛、呕吐",
+  "danger": "注意",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791682-1",
+   "https://plants.ces.ncsu.edu/plants/hydrangea/"
+  ],
+  "notes": "毒性评级借自绣球属（NC State 评为低毒，有毒成分为绣球苷类氰苷，大量误食可致恶心、胃痛、呕吐、出汗），非本种专门记录；NC State 同时称属内只有绣球（H. macrophylla）有已知毒性记录。"
+ },
+ {
+  "id": "P2061",
+  "name_zh": "马桑绣球（粗叶绣球）",
+  "name_sci": "Hydrangea aspera",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国中部和南部、中南半岛，台湾",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "枝叶密被粗毛；叶大，披针形至卵形，两面粗糙；平顶伞房花序，中央可育花紫蓝色，外围不育花白色或淡紫",
+  "leaf": "叶对生，长卵形，被粗毛",
+  "flower": "伞房状聚伞花序，外围不育花淡紫",
+  "fruit": "蒴果",
+  "confusables": "山绣球（库中本阶段，叶光滑）",
+  "caution": "大量误食可致恶心、胃痛、呕吐",
+  "danger": "注意",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791547-1",
+   "https://plants.ces.ncsu.edu/plants/hydrangea/"
+  ],
+  "notes": "毒性评级借自绣球属（NC State 评为低毒，有毒成分为绣球苷类氰苷，大量误食可致恶心、胃痛、呕吐、出汗），非本种专门记录；NC State 同时称属内只有绣球（H. macrophylla）有已知毒性记录。"
+ },
+ {
+  "id": "P2062",
+  "name_zh": "山梅花（欧洲山梅花）",
+  "name_sci": "Philadelphus coronarius",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其东北部至高加索",
+  "life_form": "落叶灌木",
+  "key_features": "叶对生，卵形，有疏齿，具3–5条基出脉；初夏开白色花，花瓣4，雄蕊多数",
+  "leaf": "叶对生，卵形至椭圆形",
+  "flower": "总状花序，花白色，4瓣",
+  "fruit": "蒴果，4瓣裂",
+  "confusables": "溲疏（库中本阶段，花瓣5、叶粗糙）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792194-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 列 Philadelphus caucasicus 为本种异名。"
+ },
+ {
+  "id": "P2063",
+  "name_zh": "无香山梅花",
+  "name_sci": "Philadelphus inodorus",
+  "family": "绣球科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "西弗吉尼亚至美国东南部",
+  "life_form": "落叶灌木",
+  "key_features": "叶对生，卵形，近全缘；花大，单生或数朵，白色，4瓣",
+  "leaf": "叶对生，卵形，基出脉明显",
+  "flower": "花单生或聚伞状，白色，4瓣",
+  "fruit": "蒴果",
+  "confusables": "山梅花（库中本阶段，原产高加索）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792234-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2064",
+  "name_zh": "刘易斯山梅花",
+  "name_sci": "Philadelphus lewisii",
+  "family": "绣球科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至加利福尼亚中部",
+  "life_form": "落叶灌木",
+  "key_features": "叶对生，卵形，具3条基出脉；初夏开白色花，4瓣，成短总状花序",
+  "leaf": "叶对生，卵形至披针形",
+  "flower": "短总状花序，花白色，4瓣",
+  "fruit": "蒴果",
+  "confusables": "无香山梅花（库中本阶段，产美国东南部）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:317401-2"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 列 Philadelphus cordifolius 为本种异名。"
+ },
+ {
+  "id": "P2065",
+  "name_zh": "溲疏（粗糙溲疏）",
+  "name_sci": "Deutzia scabra",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中东部和南部",
+  "life_form": "落叶灌木",
+  "key_features": "枝皮常剥落；叶对生，表面粗糙，被星状毛，边缘有锯齿；晚春开白色或粉色星形花，组成圆锥花序；蒴果干燥褐色",
+  "leaf": "叶对生，卵状披针形，粗糙",
+  "flower": "圆锥花序，花白色，5瓣",
+  "fruit": "蒴果，褐色",
+  "confusables": "山梅花（库中本阶段，花4瓣）；细梗溲疏（库中本阶段，株矮、叶较光滑）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:790898-1",
+   "https://plants.ces.ncsu.edu/plants/deutzia-scabra/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称美国国家公园管理局曾将其报告为入侵种。"
+ },
+ {
+  "id": "P2066",
+  "name_zh": "细梗溲疏（日本雪花）",
+  "name_sci": "Deutzia gracilis",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中部和南部",
+  "life_form": "落叶小灌木",
+  "key_features": "株形低矮，枝条细长拱垂；叶对生，披针形，边缘有细齿；晚春开白色花，组成直立圆锥花序",
+  "leaf": "叶对生，披针形",
+  "flower": "圆锥花序，花白色，5瓣",
+  "fruit": "蒴果",
+  "confusables": "溲疏（库中本阶段，植株高大、叶粗糙）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:790847-1",
+   "https://plants.ces.ncsu.edu/plants/deutzia-gracilis/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 标注对猫、狗、马无毒（宠物标签，不作人体评级）。"
+ },
+ {
+  "id": "P2067",
+  "name_zh": "黄山梅（掌叶黄山梅）",
+  "name_sci": "Kirengeshoma palmata",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东部（皖南、浙西北），韩国南部，日本中南部和南部",
+  "life_form": "多年生草本",
+  "key_features": "茎直立，紫黑色；叶对生，掌状浅裂；夏末秋初开花，花淡黄色，钟形下垂，花瓣厚",
+  "leaf": "叶对生，宽卵形，掌状浅裂",
+  "flower": "聚伞花序，花淡黄色，钟形",
+  "fruit": "蒴果",
+  "confusables": "八角金盘（库中本阶段，木本常绿）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791768-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2068",
+  "name_zh": "灌木银莲（加州山梅）",
+  "name_sci": "Carpenteria californica",
+  "family": "绣球科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚中北部和中部",
+  "life_form": "常绿灌木",
+  "key_features": "叶对生，披针形，革质，背面灰白；初夏开大型白花，雄蕊多数，黄色",
+  "leaf": "叶对生，狭披针形，全缘",
+  "flower": "聚伞花序，花白色，雄蕊黄色",
+  "fruit": "蒴果",
+  "confusables": "山梅花（库中本阶段，落叶、花4瓣）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:790459-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2069",
+  "name_zh": "冠盖绣球（钻地风）",
+  "name_sci": "Hydrangea hydrangeoides",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "朝鲜半岛（济州岛、郁陵岛），千岛群岛南部至日本",
+  "life_form": "落叶木质藤本",
+  "key_features": "以气生根攀援；叶对生，宽卵形，有粗齿；伞房状聚伞花序，外围不育花只有1枚大型萼片",
+  "leaf": "叶对生，宽卵形，边缘粗齿",
+  "flower": "伞房状聚伞花序，外围不育花单萼片",
+  "fruit": "蒴果",
+  "confusables": "藤绣球（库中本阶段，不育花有4枚萼片）",
+  "caution": "大量误食可致恶心、胃痛、呕吐",
+  "danger": "注意",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60470169-2",
+   "https://plants.ces.ncsu.edu/plants/hydrangea/"
+  ],
+  "notes": "毒性评级借自绣球属（NC State 评为低毒，有毒成分为绣球苷类氰苷，大量误食可致恶心、胃痛、呕吐、出汗），非本种专门记录；NC State 同时称属内只有绣球（H. macrophylla）有已知毒性记录。"
+ },
+ {
+  "id": "P2070",
+  "name_zh": "红茶藨子（红醋栗）",
+  "name_sci": "Ribes rubrum",
+  "family": "茶藨子科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "西欧",
+  "life_form": "落叶灌木",
+  "key_features": "枝无刺；叶互生，掌状3–5浅裂；总状花序下垂，花小，绿色；浆果红色，半透明，成串",
+  "leaf": "叶互生，掌状浅裂，边缘有齿",
+  "flower": "总状花序下垂，花淡绿色",
+  "fruit": "浆果球形，红色，成串",
+  "confusables": "黑茶藨子（库中本阶段，果黑、叶有腺点）；欧洲醋栗（库中本阶段，枝有刺）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792965-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2071",
+  "name_zh": "黑茶藨子（黑加仑）",
+  "name_sci": "Ribes nigrum",
+  "family": "茶藨子科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至俄罗斯远东和中亚",
+  "life_form": "落叶灌木",
+  "key_features": "枝无刺；叶掌状3–5裂，背面有黄色腺点；总状花序，花淡紫绿色；浆果黑色",
+  "leaf": "叶互生，掌状浅裂，背面有腺点",
+  "flower": "总状花序，花钟形",
+  "fruit": "浆果球形，黑色",
+  "confusables": "红茶藨子（库中本阶段，果红色）；美洲黑茶藨子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792873-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2072",
+  "name_zh": "欧洲醋栗（鹅莓）",
+  "name_sci": "Ribes uva-crispa",
+  "family": "茶藨子科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲，非洲西北部，土耳其东北部至伊朗北部",
+  "life_form": "落叶灌木",
+  "key_features": "节上有刺；叶小，掌状3–5裂；花腋生；浆果大，绿色、黄色或红色，常有毛",
+  "leaf": "叶互生，圆形，掌状浅裂",
+  "flower": "花单生或数朵，钟形，淡绿带紫",
+  "fruit": "浆果球形至椭圆形，常有刺毛或光滑",
+  "confusables": "刺果茶藨子（库中本阶段，果密生刺）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:793052-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2073",
+  "name_zh": "高山茶藨子",
+  "name_sci": "Ribes alpinum",
+  "family": "茶藨子科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲，摩洛哥，土耳其东北部至伊朗北部",
+  "life_form": "落叶灌木",
+  "key_features": "枝密集无刺；叶小，3浅裂；雌雄异株；短总状花序直立，花黄绿色；浆果红色",
+  "leaf": "叶互生，小，掌状3裂",
+  "flower": "短总状花序，花黄绿色",
+  "fruit": "浆果球形，红色",
+  "confusables": "红茶藨子（库中本阶段，花序下垂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792549-1",
+   "https://plants.ces.ncsu.edu/plants/ribes-alpinum/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称北卡罗来纳州因白松疱锈病把所有茶藨子属植物列为禁种（属于植物检疫原因，非人体毒性）。"
+ },
+ {
+  "id": "P2074",
+  "name_zh": "血红茶藨子（红花醋栗）",
+  "name_sci": "Ribes sanguineum",
+  "family": "茶藨子科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至加利福尼亚",
+  "life_form": "落叶灌木",
+  "key_features": "早春开花，总状花序下垂，花深红至粉红；叶掌状3–5裂；浆果蓝黑色被白粉",
+  "leaf": "叶互生，掌状浅裂，背面有毛",
+  "flower": "总状花序下垂，花红色",
+  "fruit": "浆果球形，蓝黑色，被白粉",
+  "confusables": "金茶藨子（库中本阶段，花黄色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:317405-2",
+   "https://plants.ces.ncsu.edu/plants/ribes-sanguineum/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称北卡罗来纳州因白松疱锈病把所有茶藨子属植物列为禁种（属于植物检疫原因，非人体毒性）。"
+ },
+ {
+  "id": "P2075",
+  "name_zh": "金茶藨子（黄花醋栗）",
+  "name_sci": "Ribes aureum",
+  "family": "茶藨子科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大至美国西部和中部",
+  "life_form": "落叶灌木",
+  "key_features": "枝无刺；叶3深裂；春季开黄色管状花，组成总状花序；浆果黄色、红色或黑色",
+  "leaf": "叶互生，3裂，裂片有粗齿",
+  "flower": "总状花序，花鲜黄色，管状",
+  "fruit": "浆果球形，黄色至黑色",
+  "confusables": "血红茶藨子（库中本阶段，花红色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:220870-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2076",
+  "name_zh": "美洲黑茶藨子",
+  "name_sci": "Ribes americanum",
+  "family": "茶藨子科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国北部和中部",
+  "life_form": "落叶灌木",
+  "key_features": "枝无刺；叶掌状3–5裂，两面有黄色腺点；总状花序下垂，花黄白色；浆果黑色",
+  "leaf": "叶互生，掌状浅裂，有腺点",
+  "flower": "总状花序下垂，花钟形，黄白色",
+  "fruit": "浆果球形，黑色",
+  "confusables": "黑茶藨子（库中本阶段，产欧亚）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792560-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2077",
+  "name_zh": "刺果茶藨子（狗玫瑰醋栗）",
+  "name_sci": "Ribes cynosbati",
+  "family": "茶藨子科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中北部和东部",
+  "life_form": "落叶灌木",
+  "key_features": "节上有刺；叶掌状浅裂；浆果红紫色，密生长刺",
+  "leaf": "叶互生，圆形，掌状浅裂",
+  "flower": "花钟形，淡绿色",
+  "fruit": "浆果球形，密生刺",
+  "confusables": "欧洲醋栗（库中本阶段，果光滑或有短毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792648-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2078",
+  "name_zh": "倒挂金钟醋栗（华丽茶藨子）",
+  "name_sci": "Ribes speciosum",
+  "family": "茶藨子科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚至墨西哥（北下加利福尼亚）",
+  "life_form": "半常绿灌木",
+  "key_features": "枝密生刺；叶小，有光泽；花深红色，下垂，雄蕊长而伸出；浆果有腺毛",
+  "leaf": "叶互生，小，3浅裂，革质",
+  "flower": "花下垂，深红色，雄蕊伸出",
+  "fruit": "浆果，密生腺毛",
+  "confusables": "血红茶藨子（库中本阶段，花序总状、无刺）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792998-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2079",
+  "name_zh": "岩生茶藨子",
+  "name_sci": "Ribes petraeum",
+  "family": "茶藨子科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至蒙古，阿尔及利亚",
+  "life_form": "落叶灌木",
+  "key_features": "枝无刺；叶较大，3–5裂；总状花序，花淡红色；浆果红色至暗红色",
+  "leaf": "叶互生，掌状浅裂",
+  "flower": "总状花序，花钟形，淡红",
+  "fruit": "浆果球形，红色",
+  "confusables": "红茶藨子（库中本阶段，花绿色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792921-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2080",
+  "name_zh": "穗状茶藨子（北方红醋栗）",
+  "name_sci": "Ribes spicatum",
+  "family": "茶藨子科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚和中国北部",
+  "life_form": "落叶灌木",
+  "key_features": "枝无刺；叶掌状3–5裂；总状花序直立或斜展，花绿色；浆果红色",
+  "leaf": "叶互生，掌状浅裂",
+  "flower": "总状花序，花小，绿色",
+  "fruit": "浆果球形，红色",
+  "confusables": "红茶藨子（库中本阶段，花序下垂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:793001-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2081",
+  "name_zh": "伏生茶藨子（北方野红醋栗）",
+  "name_sci": "Ribes triste",
+  "family": "茶藨子科",
+  "continents": [
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "西伯利亚至朝鲜北部、日本北部和中北部，亚北极美洲至美国北部",
+  "life_form": "落叶矮灌木",
+  "key_features": "茎常匍匐，节上生根；叶掌状3–5裂；总状花序下垂，花紫红色；浆果红色",
+  "leaf": "叶互生，掌状浅裂",
+  "flower": "总状花序下垂，花小，紫红色",
+  "fruit": "浆果球形，红色",
+  "confusables": "红茶藨子（库中本阶段，直立）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:221098-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2082",
+  "name_zh": "东方茶藨子",
+  "name_sci": "Ribes orientale",
+  "family": "茶藨子科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "希腊中部，土耳其至黎巴嫩，中国（四川西部、云南西北部）",
+  "life_form": "落叶灌木",
+  "key_features": "枝无刺，常有腺毛；叶小，3–5浅裂，有黏性腺毛；雌雄异株；浆果红色，有腺毛",
+  "leaf": "叶互生，小，掌状浅裂，有黏性腺毛",
+  "flower": "短总状花序，花淡紫红",
+  "fruit": "浆果球形，红色，有腺毛",
+  "confusables": "高山茶藨子（库中本阶段，叶无腺毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P52",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792893-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
