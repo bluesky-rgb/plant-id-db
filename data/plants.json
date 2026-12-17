@@ -54024,5 +54024,1029 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:153822-3"
   ],
   "notes": "未见本种的毒性评级来源。POWO 称其在留尼汪已灭绝。"
+ },
+ {
+  "id": "P2163",
+  "name_zh": "多枝柽柳",
+  "name_sci": "Tamarix ramosissima",
+  "family": "柽柳科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲东部和东南部至蒙古和喜马拉雅西部",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "鳞片状小叶，枝条细柔；总状花序，花小，粉红至白色；常成丛生长",
+  "leaf": "叶鳞片状，互生",
+  "flower": "总状花序组成圆锥花序，花粉红色",
+  "fruit": "蒴果小，种子有毛",
+  "confusables": "柽柳（库中P489）；法国柽柳（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828206-1",
+   "https://plants.ces.ncsu.edu/plants/tamarix-ramosissima/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 将其列为北卡入侵种。"
+ },
+ {
+  "id": "P2164",
+  "name_zh": "法国柽柳",
+  "name_sci": "Tamarix gallica",
+  "family": "柽柳科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "地中海西部和中部至撒哈拉",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "鳞片状小叶，枝条细柔；总状花序，花小，粉红至白色",
+  "leaf": "叶鳞片状，互生",
+  "flower": "总状花序，花白色至粉红",
+  "fruit": "蒴果，种子有毛",
+  "confusables": "多枝柽柳（库中本阶段）；非洲柽柳（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828110-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 该页的科级导航显示为瓣鳞花科（Frankeniaceae），本库沿用柽柳科。"
+ },
+ {
+  "id": "P2165",
+  "name_zh": "小花柽柳",
+  "name_sci": "Tamarix parviflora",
+  "family": "柽柳科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲东南部至土耳其、以色列",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "鳞片状小叶，枝条细柔；总状花序，花小，粉红至白色；春季在老枝上开花",
+  "leaf": "叶鳞片状，互生",
+  "flower": "总状花序生于老枝，花粉红色",
+  "fruit": "蒴果",
+  "confusables": "多枝柽柳（库中本阶段，在新枝上开花）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828188-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2166",
+  "name_zh": "无叶柽柳（阿拉伯柽柳）",
+  "name_sci": "Tamarix aphylla",
+  "family": "柽柳科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "撒哈拉至印度",
+  "life_form": "常绿乔木",
+  "key_features": "枝条细长下垂，叶退化成鞘状包茎；花白色至淡粉",
+  "leaf": "叶退化，鞘状抱茎",
+  "flower": "总状花序，花白色至淡粉",
+  "fruit": "蒴果",
+  "confusables": "多枝柽柳（库中本阶段，落叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828051-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2167",
+  "name_zh": "非洲柽柳",
+  "name_sci": "Tamarix africana",
+  "family": "柽柳科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "加那利群岛，地中海西部和中部",
+  "life_form": "乔木或灌木",
+  "key_features": "鳞片状小叶；穗状花序较粗，花白色至淡粉",
+  "leaf": "叶鳞片状，互生",
+  "flower": "总状花序，花白色至淡粉",
+  "fruit": "蒴果",
+  "confusables": "法国柽柳（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828035-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 该页的科级导航显示为瓣鳞花科（Frankeniaceae），本库沿用柽柳科。"
+ },
+ {
+  "id": "P2168",
+  "name_zh": "士麦那柽柳",
+  "name_sci": "Tamarix smyrnensis",
+  "family": "柽柳科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲东南部和东部至巴基斯坦",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "鳞片状小叶，枝条细柔；总状花序，花小，粉红至白色",
+  "leaf": "叶鳞片状，互生",
+  "flower": "总状花序，花粉红色",
+  "fruit": "蒴果",
+  "confusables": "多枝柽柳（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828217-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2169",
+  "name_zh": "刚毛柽柳",
+  "name_sci": "Tamarix hispida",
+  "family": "柽柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "伊朗至蒙古和中国北部",
+  "life_form": "灌木或小乔木",
+  "key_features": "枝和叶被短毛；鳞片状小叶；花粉红色",
+  "leaf": "叶鳞片状，被毛",
+  "flower": "总状花序，花粉红色",
+  "fruit": "蒴果",
+  "confusables": "多枝柽柳（库中本阶段，无毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828127-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2170",
+  "name_zh": "尼罗柽柳",
+  "name_sci": "Tamarix nilotica",
+  "family": "柽柳科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "爱琴海岛屿至阿拉伯半岛，非洲东北部和东部热带",
+  "life_form": "乔木或灌木",
+  "key_features": "鳞片状小叶，半抱茎；总状花序，花白色至粉红",
+  "leaf": "叶鳞片状，狭披针形，半抱茎",
+  "flower": "总状花序，花白色至粉红",
+  "fruit": "蒴果",
+  "confusables": "无叶柽柳（库中本阶段，叶退化）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828178-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 列 Tamarix gallica var. nilotica 为本种异名。"
+ },
+ {
+  "id": "P2171",
+  "name_zh": "加那利柽柳",
+  "name_sci": "Tamarix canariensis",
+  "family": "柽柳科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "加那利群岛，佛得角",
+  "life_form": "灌木或乔木",
+  "key_features": "鳞片状小叶，枝条细柔；总状花序，花小，粉红至白色",
+  "leaf": "叶鳞片状，互生",
+  "flower": "总状花序，花粉红色",
+  "fruit": "蒴果",
+  "confusables": "法国柽柳（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828077-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 列 Tamarix gallica var. canariensis 为本种异名。"
+ },
+ {
+  "id": "P2172",
+  "name_zh": "多花柽柳",
+  "name_sci": "Tamarix hohenackeri",
+  "family": "柽柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "叙利亚至蒙古和中国北部",
+  "life_form": "灌木或小乔木",
+  "key_features": "鳞片状小叶，枝条细柔；总状花序，花小，粉红至白色",
+  "leaf": "叶鳞片状，互生",
+  "flower": "总状花序，花粉红色",
+  "fruit": "蒴果",
+  "confusables": "多枝柽柳（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828128-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 该页的科级导航显示为瓣鳞花科（Frankeniaceae），本库沿用柽柳科。"
+ },
+ {
+  "id": "P2173",
+  "name_zh": "细穗柽柳",
+  "name_sci": "Tamarix gracilis",
+  "family": "柽柳科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "乌克兰东南部至土耳其东部和蒙古",
+  "life_form": "灌木或小乔木",
+  "key_features": "鳞片状小叶，枝条细柔；总状花序，花小，粉红至白色；花序细长",
+  "leaf": "叶鳞片状，互生",
+  "flower": "细长总状花序，花粉红色",
+  "fruit": "蒴果",
+  "confusables": "多枝柽柳（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828120-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2174",
+  "name_zh": "德国水柏枝",
+  "name_sci": "Myricaria germanica",
+  "family": "柽柳科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至巴基斯坦",
+  "life_form": "灌木",
+  "key_features": "枝直立，灰绿色；叶鳞片状；顶生总状花序，花粉红至白色",
+  "leaf": "叶鳞片状，灰绿色",
+  "flower": "顶生总状花序，花粉红至白色",
+  "fruit": "蒴果，种子有毛",
+  "confusables": "柽柳属（库中P489等，花序侧生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:827969-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2175",
+  "name_zh": "红砂（琵琶柴）",
+  "name_sci": "Reaumuria songarica",
+  "family": "柽柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中亚至西伯利亚西南部和中国北部",
+  "life_form": "亚灌木",
+  "key_features": "矮小多分枝；叶短，肉质，圆柱形；花小，单生，淡粉白色",
+  "leaf": "叶肉质，短圆柱形",
+  "flower": "花单生枝顶，淡粉白色",
+  "fruit": "蒴果",
+  "confusables": "多枝柽柳（库中本阶段，植株高大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828014-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2176",
+  "name_zh": "粉色西番莲（五月流行果）",
+  "name_sci": "Passiflora incarnata",
+  "family": "西番莲科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部，百慕大",
+  "life_form": "多年生草质藤本",
+  "key_features": "以卷须攀援；叶掌状深三裂；花淡紫色，副花冠丝状；果卵形",
+  "leaf": "叶互生，掌状三裂，边缘有齿",
+  "flower": "花单生叶腋，淡紫色，副花冠丝状",
+  "fruit": "浆果卵形，熟时黄绿",
+  "confusables": "西番莲（库中本阶段，NC State 称常与之混淆）；黄花西番莲（库中本阶段，花小）",
+  "caution": "NC State 评为中毒：叶和茎可致严重恶心、呕吐、嗜睡和心律不齐；勿食叶茎",
+  "danger": "有毒",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:675096-1",
+   "https://plants.ces.ncsu.edu/plants/passiflora-incarnata/"
+  ],
+  "notes": "NC State 称毒性成分为氰苷。"
+ },
+ {
+  "id": "P2177",
+  "name_zh": "西番莲（蓝花西番莲）",
+  "name_sci": "Passiflora caerulea",
+  "family": "西番莲科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "玻利维亚至巴西和阿根廷北部",
+  "life_form": "常绿或半常绿藤本",
+  "key_features": "以卷须攀援；叶掌状深裂；花白色，副花冠蓝紫色带白；果卵形，熟时橙色",
+  "leaf": "叶互生，掌状深裂",
+  "flower": "花单生叶腋，白色，副花冠蓝紫色",
+  "fruit": "浆果卵形，橙色",
+  "confusables": "粉色西番莲（库中本阶段，叶三裂）；鸡蛋果（库中P264，叶三裂、果紫色）",
+  "caution": "NC State 评为中毒，勿食",
+  "danger": "有毒",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:321949-2",
+   "https://plants.ces.ncsu.edu/plants/passiflora-caerulea/"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P2178",
+  "name_zh": "大果西番莲（巨西番莲）",
+  "name_sci": "Passiflora quadrangularis",
+  "family": "西番莲科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "哥伦比亚至巴西",
+  "life_form": "草质藤本",
+  "key_features": "茎四棱，有翅；叶大，卵形全缘；花大，副花冠紫白相间；果大，长椭圆形",
+  "leaf": "叶互生，宽卵形，全缘",
+  "flower": "花单生，副花冠紫白相间",
+  "fruit": "浆果长椭圆形，黄绿色",
+  "confusables": "鸡蛋果（库中P264，叶三裂）",
+  "caution": "NC State 对同属多种评为中毒，有毒部位为叶和茎，可致恶心、呕吐、嗜睡和心律不齐；勿食叶茎",
+  "danger": "有毒",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:675390-1",
+   "https://plants.ces.ncsu.edu/plants/passiflora-caerulea/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-lutea/"
+  ],
+  "notes": "毒性评级借自同属的西番莲（P. caerulea）、粉色西番莲（P. incarnata）和黄花西番莲（P. lutea），NC State 均评为中毒。"
+ },
+ {
+  "id": "P2179",
+  "name_zh": "甜百香果（甜西番莲）",
+  "name_sci": "Passiflora ligularis",
+  "family": "西番莲科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "巴拿马至委内瑞拉和秘鲁",
+  "life_form": "藤本",
+  "key_features": "叶大，心形全缘，叶柄有腺体；花白色，副花冠紫白相间；果卵形，熟时橙黄色",
+  "leaf": "叶互生，心形，全缘",
+  "flower": "花单生，副花冠紫白相间",
+  "fruit": "浆果卵形，橙黄色",
+  "confusables": "鸡蛋果（库中P264，叶三裂、果紫色）",
+  "caution": "NC State 对同属多种评为中毒，有毒部位为叶和茎，可致恶心、呕吐、嗜睡和心律不齐；勿食叶茎",
+  "danger": "有毒",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:675142-1",
+   "https://plants.ces.ncsu.edu/plants/passiflora-caerulea/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-lutea/"
+  ],
+  "notes": "毒性评级借自同属的西番莲（P. caerulea）、粉色西番莲（P. incarnata）和黄花西番莲（P. lutea），NC State 均评为中毒。"
+ },
+ {
+  "id": "P2180",
+  "name_zh": "黄花西番莲",
+  "name_sci": "Passiflora lutea",
+  "family": "西番莲科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "多年生草质藤本",
+  "key_features": "叶宽，浅三裂；花小，淡黄绿色；果小，球形，熟时黑紫色",
+  "leaf": "叶互生，宽，浅三裂",
+  "flower": "花小，淡黄绿色",
+  "fruit": "浆果球形，黑紫色",
+  "confusables": "粉色西番莲（库中本阶段，花大、淡紫）",
+  "caution": "NC State 评为中毒：可致严重恶心、呕吐、嗜睡和心律不齐；勿食",
+  "danger": "有毒",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:675171-1",
+   "https://plants.ces.ncsu.edu/plants/passiflora-lutea/"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P2181",
+  "name_zh": "龙珠果（臭西番莲）",
+  "name_sci": "Passiflora foetida",
+  "family": "西番莲科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带和亚热带美洲",
+  "life_form": "一年生或二年生攀援草本",
+  "key_features": "全株被腺毛；苞片羽状细裂，包裹花和果；花白色至淡紫；果小，熟时黄色",
+  "leaf": "叶互生，三浅裂，被毛",
+  "flower": "花单生，苞片羽状细裂",
+  "fruit": "浆果球形，包于宿存苞片中",
+  "confusables": "西番莲（库中本阶段，无羽裂苞片）",
+  "caution": "NC State 对同属多种评为中毒，有毒部位为叶和茎，可致恶心、呕吐、嗜睡和心律不齐；勿食叶茎",
+  "danger": "有毒",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:321966-2",
+   "https://plants.ces.ncsu.edu/plants/passiflora-caerulea/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-lutea/"
+  ],
+  "notes": "毒性评级借自同属的西番莲（P. caerulea）、粉色西番莲（P. incarnata）和黄花西番莲（P. lutea），NC State 均评为中毒。"
+ },
+ {
+  "id": "P2182",
+  "name_zh": "樟叶西番莲（水柠檬）",
+  "name_sci": "Passiflora laurifolia",
+  "family": "西番莲科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "加勒比至巴西北部和东北部",
+  "life_form": "藤本",
+  "key_features": "叶椭圆形全缘，革质；花白色带紫红斑；果卵形，熟时黄色",
+  "leaf": "叶互生，椭圆形，全缘",
+  "flower": "花单生，白色带紫红斑",
+  "fruit": "浆果卵形，黄色",
+  "confusables": "甜百香果（库中本阶段，叶心形）",
+  "caution": "NC State 对同属多种评为中毒，有毒部位为叶和茎，可致恶心、呕吐、嗜睡和心律不齐；勿食叶茎",
+  "danger": "有毒",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:675132-1",
+   "https://plants.ces.ncsu.edu/plants/passiflora-caerulea/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-lutea/"
+  ],
+  "notes": "毒性评级借自同属的西番莲（P. caerulea）、粉色西番莲（P. incarnata）和黄花西番莲（P. lutea），NC State 均评为中毒。"
+ },
+ {
+  "id": "P2183",
+  "name_zh": "葡萄叶西番莲",
+  "name_sci": "Passiflora vitifolia",
+  "family": "西番莲科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "中美洲和南美洲热带",
+  "life_form": "藤本",
+  "key_features": "叶三裂，被毛；花鲜红色",
+  "leaf": "叶互生，三裂，被毛",
+  "flower": "花单生，鲜红色",
+  "fruit": "浆果卵形",
+  "confusables": "西番莲（库中本阶段，花白蓝）",
+  "caution": "NC State 对同属多种评为中毒，有毒部位为叶和茎，可致恶心、呕吐、嗜睡和心律不齐；勿食叶茎",
+  "danger": "有毒",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30044451-2",
+   "https://plants.ces.ncsu.edu/plants/passiflora-caerulea/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-lutea/"
+  ],
+  "notes": "毒性评级借自同属的西番莲（P. caerulea）、粉色西番莲（P. incarnata）和黄花西番莲（P. lutea），NC State 均评为中毒。"
+ },
+ {
+  "id": "P2184",
+  "name_zh": "香蕉西番莲",
+  "name_sci": "Passiflora tripartita",
+  "family": "西番莲科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "巴拿马至委内瑞拉和玻利维亚",
+  "life_form": "藤本",
+  "key_features": "叶三裂，被毛；花粉红色，花萼筒长；果长椭圆形，熟时黄色",
+  "leaf": "叶互生，三裂",
+  "flower": "花下垂，粉红色，萼筒长",
+  "fruit": "浆果长椭圆形，黄色",
+  "confusables": "鸡蛋果（库中P264，萼筒短）",
+  "caution": "NC State 对同属多种评为中毒，有毒部位为叶和茎，可致恶心、呕吐、嗜睡和心律不齐；勿食叶茎",
+  "danger": "有毒",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:675547-1",
+   "https://plants.ces.ncsu.edu/plants/passiflora-caerulea/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-lutea/"
+  ],
+  "notes": "毒性评级借自同属的西番莲（P. caerulea）、粉色西番莲（P. incarnata）和黄花西番莲（P. lutea），NC State 均评为中毒。"
+ },
+ {
+  "id": "P2185",
+  "name_zh": "细柱西番莲（栓皮西番莲）",
+  "name_sci": "Passiflora suberosa",
+  "family": "西番莲科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带和亚热带美洲",
+  "life_form": "藤本",
+  "key_features": "老茎有木栓质；叶形多变，全缘或三裂；花小，淡绿色；果小，熟时紫黑色",
+  "leaf": "叶互生，全缘或三裂",
+  "flower": "花小，淡绿色",
+  "fruit": "浆果球形，紫黑色",
+  "confusables": "黄花西番莲（库中本阶段）",
+  "caution": "NC State 对同属多种评为中毒，有毒部位为叶和茎，可致恶心、呕吐、嗜睡和心律不齐；勿食叶茎",
+  "danger": "有毒",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:321973-2",
+   "https://plants.ces.ncsu.edu/plants/passiflora-caerulea/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-lutea/"
+  ],
+  "notes": "毒性评级借自同属的西番莲（P. caerulea）、粉色西番莲（P. incarnata）和黄花西番莲（P. lutea），NC State 均评为中毒。"
+ },
+ {
+  "id": "P2186",
+  "name_zh": "椴叶西番莲",
+  "name_sci": "Passiflora tiliifolia",
+  "family": "西番莲科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "巴拿马至委内瑞拉北部和秘鲁",
+  "life_form": "藤本",
+  "key_features": "叶宽卵形；花紫红色",
+  "leaf": "叶互生，宽卵形",
+  "flower": "花单生，紫红色",
+  "fruit": "浆果",
+  "confusables": "甜百香果（库中本阶段）",
+  "caution": "NC State 对同属多种评为中毒，有毒部位为叶和茎，可致恶心、呕吐、嗜睡和心律不齐；勿食叶茎",
+  "danger": "有毒",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:675522-1",
+   "https://plants.ces.ncsu.edu/plants/passiflora-caerulea/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-lutea/"
+  ],
+  "notes": "毒性评级借自同属的西番莲（P. caerulea）、粉色西番莲（P. incarnata）和黄花西番莲（P. lutea），NC State 均评为中毒。"
+ },
+ {
+  "id": "P2187",
+  "name_zh": "蝙蝠西番莲",
+  "name_sci": "Passiflora vespertilio",
+  "family": "西番莲科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "南美洲热带",
+  "life_form": "藤本",
+  "key_features": "叶二裂；花白色",
+  "leaf": "叶互生，二裂",
+  "flower": "花单生，白色",
+  "fruit": "浆果",
+  "confusables": "黄花西番莲（库中本阶段，叶三裂）",
+  "caution": "NC State 对同属多种评为中毒，有毒部位为叶和茎，可致恶心、呕吐、嗜睡和心律不齐；勿食叶茎",
+  "danger": "有毒",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:675584-1",
+   "https://plants.ces.ncsu.edu/plants/passiflora-caerulea/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-lutea/"
+  ],
+  "notes": "毒性评级借自同属的西番莲（P. caerulea）、粉色西番莲（P. incarnata）和黄花西番莲（P. lutea），NC State 均评为中毒。"
+ },
+ {
+  "id": "P2188",
+  "name_zh": "得州西番莲",
+  "name_sci": "Passiflora affinis",
+  "family": "西番莲科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "得克萨斯至墨西哥东北部",
+  "life_form": "草质藤本",
+  "key_features": "叶三浅裂；花小，淡绿白色",
+  "leaf": "叶互生，三浅裂",
+  "flower": "花小，淡绿白色",
+  "fruit": "浆果小，球形",
+  "confusables": "黄花西番莲（库中本阶段）",
+  "caution": "NC State 对同属多种评为中毒，有毒部位为叶和茎，可致恶心、呕吐、嗜睡和心律不齐；勿食叶茎",
+  "danger": "有毒",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:674759-1",
+   "https://plants.ces.ncsu.edu/plants/passiflora-caerulea/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-lutea/"
+  ],
+  "notes": "毒性评级借自同属的西番莲（P. caerulea）、粉色西番莲（P. incarnata）和黄花西番莲（P. lutea），NC State 均评为中毒。"
+ },
+ {
+  "id": "P2189",
+  "name_zh": "时钟花（黄时钟花）",
+  "name_sci": "Turnera ulmifolia",
+  "family": "西番莲科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至中美洲，佛罗里达南部至加勒比",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶卵状披针形，边缘有齿；花黄色",
+  "leaf": "叶互生，卵状披针形，有齿",
+  "flower": "花单生叶腋，黄色",
+  "fruit": "蒴果",
+  "confusables": "黄花西番莲（库中本阶段，藤本）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:836702-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2190",
+  "name_zh": "光叶叶子花（小叶子花）",
+  "name_sci": "Bougainvillea glabra",
+  "family": "紫茉莉科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东部和南部",
+  "life_form": "常绿攀援灌木",
+  "key_features": "枝有弯刺；叶卵形，近无毛；花小，白色，外有色彩鲜艳的苞片",
+  "leaf": "叶互生，卵形，光滑",
+  "flower": "花小，白色，包于彩色苞片中",
+  "fruit": "瘦果",
+  "confusables": "光叶子花（库中P263，NC State 称常与之混淆）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:35444-2",
+   "https://plants.ces.ncsu.edu/plants/bougainvillea-glabra/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称其在墨西哥被用作植物杀虫剂。"
+ },
+ {
+  "id": "P2191",
+  "name_zh": "秘鲁叶子花",
+  "name_sci": "Bougainvillea peruviana",
+  "family": "紫茉莉科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "厄瓜多尔至玻利维亚",
+  "life_form": "藤本",
+  "key_features": "枝有刺；苞片色彩鲜艳；花小，白色",
+  "leaf": "叶互生，卵形",
+  "flower": "花小，包于彩色苞片中",
+  "fruit": "瘦果",
+  "confusables": "光叶叶子花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:604352-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2192",
+  "name_zh": "厚叶叶子花",
+  "name_sci": "Bougainvillea pachyphylla",
+  "family": "紫茉莉科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "秘鲁",
+  "life_form": "蔓生灌木或小乔木",
+  "key_features": "叶较厚；苞片色彩鲜艳；花小",
+  "leaf": "叶互生，较厚",
+  "flower": "花小，包于苞片中",
+  "fruit": "瘦果",
+  "confusables": "秘鲁叶子花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:35458-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2193",
+  "name_zh": "紫茉莉（夜饭花）",
+  "name_sci": "Mirabilis jalapa",
+  "family": "紫茉莉科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至尼加拉瓜",
+  "life_form": "多年生草本，常作一年生栽培",
+  "key_features": "茎节膨大；叶对生，卵形；花漏斗状，紫红、黄、白或杂色，傍晚开放；果球形，黑色有皱纹",
+  "leaf": "叶对生，卵形至卵状三角形",
+  "flower": "花漏斗状，多色，傍晚开放",
+  "fruit": "瘦果球形，黑色，有皱纹",
+  "confusables": "多花紫茉莉（库中本阶段）",
+  "caution": "NC State 评为低毒：根和种子误食可致腹痛、恶心、呕吐、腹泻，接触根可致皮炎；勿食",
+  "danger": "注意",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:162591-2",
+   "https://plants.ces.ncsu.edu/plants/mirabilis-jalapa/"
+  ],
+  "notes": "NC State 称其可大量自播而成杂草。"
+ },
+ {
+  "id": "P2194",
+  "name_zh": "多花紫茉莉",
+  "name_sci": "Mirabilis multiflora",
+  "family": "紫茉莉科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "犹他东南部至墨西哥北部",
+  "life_form": "多年生草本",
+  "key_features": "植株成丛；叶对生，宽卵形；花洋红色，漏斗状，数朵生于总苞内",
+  "leaf": "叶对生，宽卵形",
+  "flower": "花洋红色，漏斗状",
+  "fruit": "瘦果",
+  "confusables": "紫茉莉（库中本阶段，单花）",
+  "caution": "NC State 对同属紫茉莉评为低毒，根和种子误食可致腹痛、恶心、呕吐、腹泻，接触根可致皮炎；勿食",
+  "danger": "注意",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1172078-2",
+   "https://plants.ces.ncsu.edu/plants/mirabilis-jalapa/"
+  ],
+  "notes": "毒性评级借自同属紫茉莉（Mirabilis jalapa），NC State 评为低毒。"
+ },
+ {
+  "id": "P2195",
+  "name_zh": "心叶紫茉莉",
+  "name_sci": "Mirabilis nyctaginea",
+  "family": "紫茉莉科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大至墨西哥",
+  "life_form": "多年生草本",
+  "key_features": "茎多分枝；叶对生，心形；花小，粉紫色，生于宿存的碟状总苞上",
+  "leaf": "叶对生，心形",
+  "flower": "花小，粉紫色",
+  "fruit": "瘦果有棱，总苞宿存",
+  "confusables": "紫茉莉（库中本阶段，花大）",
+  "caution": "NC State 对同属紫茉莉评为低毒，根和种子误食可致腹痛、恶心、呕吐、腹泻，接触根可致皮炎；勿食",
+  "danger": "注意",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1036852-2",
+   "https://plants.ces.ncsu.edu/plants/mirabilis-jalapa/"
+  ],
+  "notes": "毒性评级借自同属紫茉莉（Mirabilis jalapa），NC State 评为低毒。"
+ },
+ {
+  "id": "P2196",
+  "name_zh": "秀丽紫茉莉",
+  "name_sci": "Mirabilis elegans",
+  "family": "紫茉莉科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "秘鲁至智利北部和中部",
+  "life_form": "多年生草本",
+  "key_features": "叶对生；花漏斗状，粉紫色",
+  "leaf": "叶对生，卵形",
+  "flower": "花漏斗状，粉紫色",
+  "fruit": "瘦果",
+  "confusables": "紫茉莉（库中本阶段）",
+  "caution": "NC State 对同属紫茉莉评为低毒，根和种子误食可致腹痛、恶心、呕吐、腹泻，接触根可致皮炎；勿食",
+  "danger": "注意",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:604645-1",
+   "https://plants.ces.ncsu.edu/plants/mirabilis-jalapa/"
+  ],
+  "notes": "毒性评级借自同属紫茉莉（Mirabilis jalapa），NC State 评为低毒。"
+ },
+ {
+  "id": "P2197",
+  "name_zh": "抗风桐（白避霜花）",
+  "name_sci": "Pisonia grandis",
+  "family": "紫茉莉科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "肯尼亚东南部至坦桑尼亚东北部，印度洋至太平洋",
+  "life_form": "常绿乔木或灌木",
+  "key_features": "枝叶无刺；叶大，对生，椭圆形，淡绿色；果有黏性",
+  "leaf": "叶对生，椭圆形，较大",
+  "flower": "聚伞花序，花小，淡绿色",
+  "fruit": "果棒状，具棱，有黏液",
+  "confusables": "胶果木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:604995-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 列 Ceodes grandis 为本种异名。"
+ },
+ {
+  "id": "P2198",
+  "name_zh": "胶果木（伞花腺果藤）",
+  "name_sci": "Ceodes umbellifera",
+  "family": "紫茉莉科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "亚洲热带和亚热带至太平洋",
+  "life_form": "乔木",
+  "key_features": "叶对生，椭圆形；花小，成伞房状聚伞花序；果棒状，有黏液",
+  "leaf": "叶对生，椭圆形",
+  "flower": "伞房状聚伞花序，花小",
+  "fruit": "果棒状，有黏液",
+  "confusables": "抗风桐（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:604437-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 列 Pisonia umbellifera 为本种异名。"
+ },
+ {
+  "id": "P2199",
+  "name_zh": "粉红沙马鞭（海滨沙马鞭）",
+  "name_sci": "Abronia umbellata",
+  "family": "紫茉莉科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚西部至墨西哥下加利福尼亚（另见不列颠哥伦比亚、俄勒冈、华盛顿）",
+  "life_form": "一年生或多年生匍匐草本",
+  "key_features": "茎匍匐于沙地；叶对生，稍肉质；花粉红至洋红色，成头状伞形花序",
+  "leaf": "叶对生，卵形，稍肉质",
+  "flower": "头状伞形花序，花粉红至洋红",
+  "fruit": "具翅瘦果",
+  "confusables": "黄沙马鞭（库中本阶段，花黄色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:326894-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2200",
+  "name_zh": "黄沙马鞭",
+  "name_sci": "Abronia latifolia",
+  "family": "紫茉莉科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西南部至加利福尼亚西部",
+  "life_form": "多年生匍匐草本（亚灌木状）",
+  "key_features": "茎匍匐于海滨沙丘；叶对生，肉质，近圆形；花黄色，成头状伞形花序",
+  "leaf": "叶对生，近圆形，肉质",
+  "flower": "头状伞形花序，花黄色",
+  "fruit": "具翅瘦果",
+  "confusables": "粉红沙马鞭（库中本阶段，花粉红）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:326895-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2201",
+  "name_zh": "黄细心",
+  "name_sci": "Boerhavia diffusa",
+  "family": "紫茉莉科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带和亚热带",
+  "life_form": "一年生草本或亚灌木",
+  "key_features": "茎平卧或斜升；叶对生，卵形，大小不等；花小，粉紫色，成疏散聚伞花序；果有黏腺",
+  "leaf": "叶对生，卵形，背面灰白",
+  "flower": "疏散聚伞花序，花小，粉紫色",
+  "fruit": "瘦果棒状，有黏腺",
+  "confusables": "匍匐黄细心（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:326899-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2202",
+  "name_zh": "匍匐黄细心",
+  "name_sci": "Boerhavia repens",
+  "family": "紫茉莉科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "非洲至太平洋",
+  "life_form": "一年生草本",
+  "key_features": "茎匍匐；叶对生，卵形；花小，粉红色，簇生",
+  "leaf": "叶对生，卵形",
+  "flower": "花小，粉红色，簇生",
+  "fruit": "瘦果棒状，有黏腺",
+  "confusables": "黄细心（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P55",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:604264-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 列 Boerhavia diffusa var. eurepens 为本种异名。"
  }
 ]
