@@ -55048,5 +55048,988 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:604264-1"
   ],
   "notes": "未见本种的毒性评级来源。POWO 列 Boerhavia diffusa var. eurepens 为本种异名。"
+ },
+ {
+  "id": "P2203",
+  "name_zh": "细叶海桐（薄叶海桐）",
+  "name_sci": "Pittosporum tenuifolium",
+  "family": "海桐科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "枝条深色；叶小，椭圆形，边缘波状；花小，暗紫色",
+  "leaf": "叶互生，椭圆形，边缘波状",
+  "flower": "花小，暗紫色，生于叶腋",
+  "fruit": "蒴果球形，熟时开裂，种子有黏液",
+  "confusables": "海桐（库中P066，叶倒卵形、花白色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:684708-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属海桐（库中P066）的 NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P2204",
+  "name_zh": "波叶海桐（维多利亚海桐）",
+  "name_sci": "Pittosporum undulatum",
+  "family": "海桐科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰东南部至维多利亚东部",
+  "life_form": "常绿乔木",
+  "key_features": "叶长椭圆形，边缘波状；花白色，成簇生于枝顶；果橙色",
+  "leaf": "叶互生，长椭圆形，边缘波状",
+  "flower": "伞房花序，花白色",
+  "fruit": "蒴果球形，橙色",
+  "confusables": "海桐（库中P066）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:684734-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属海桐（库中P066）的 NC State 页面未给出毒性评级。POWO 把夏威夷、加那利群岛、亚速尔群岛等列为引种地。"
+ },
+ {
+  "id": "P2205",
+  "name_zh": "厚叶海桐",
+  "name_sci": "Pittosporum crassifolium",
+  "family": "海桐科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "克马德克群岛至新西兰北岛",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶厚革质，倒卵形，背面密被白色或淡黄色绒毛；花暗红色",
+  "leaf": "叶互生，倒卵形，厚革质，背面被毛",
+  "flower": "花暗红色，簇生枝顶",
+  "fruit": "蒴果球形，被毛",
+  "confusables": "海桐（库中P066，叶背无毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:957688-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属海桐（库中P066）的 NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P2206",
+  "name_zh": "柠檬海桐（白海桐）",
+  "name_sci": "Pittosporum eugenioides",
+  "family": "海桐科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰",
+  "life_form": "常绿乔木",
+  "key_features": "叶椭圆形，边缘波状，淡绿色；花淡黄色，成密集花序",
+  "leaf": "叶互生，椭圆形，边缘波状",
+  "flower": "伞房花序，花淡黄色",
+  "fruit": "蒴果卵形",
+  "confusables": "细叶海桐（库中本阶段，叶小）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:684457-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属海桐（库中P066）的 NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P2207",
+  "name_zh": "异叶海桐",
+  "name_sci": "Pittosporum heterophyllum",
+  "family": "海桐科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏东南部至中国（四川、云南北部）",
+  "life_form": "常绿灌木",
+  "key_features": "叶形多变，倒披针形至倒卵形；花淡黄色",
+  "leaf": "叶互生，倒披针形至倒卵形",
+  "flower": "伞形花序，花淡黄色",
+  "fruit": "蒴果",
+  "confusables": "海桐（库中P066）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:684498-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属海桐（库中P066）的 NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P2208",
+  "name_zh": "海金子（崖花海桐）",
+  "name_sci": "Pittosporum illicioides",
+  "family": "海桐科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和东部，日本（本州），台湾",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶簇生枝顶，倒卵状披针形；花黄色，下垂",
+  "leaf": "叶簇生枝顶，倒卵状披针形",
+  "flower": "伞形花序，花黄色，花梗细长",
+  "fruit": "蒴果近圆形",
+  "confusables": "海桐（库中P066，叶较宽）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:684510-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属海桐（库中P066）的 NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P2209",
+  "name_zh": "狭叶海桐（垂枝海桐）",
+  "name_sci": "Pittosporum angustifolium",
+  "family": "海桐科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚",
+  "life_form": "常绿小乔木",
+  "key_features": "枝条下垂；叶狭长；花乳黄色；果橙色",
+  "leaf": "叶互生，狭线形至狭披针形",
+  "flower": "花单生或簇生，乳黄色",
+  "fruit": "蒴果卵形，橙色",
+  "confusables": "波叶海桐（库中本阶段，叶宽）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:684369-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属海桐（库中P066）的 NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P2210",
+  "name_zh": "光叶海桐",
+  "name_sci": "Pittosporum glabratum",
+  "family": "海桐科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿萨姆至中国南部和中南半岛",
+  "life_form": "常绿灌木",
+  "key_features": "叶簇生枝顶，倒卵形至长圆形，无毛；花黄色",
+  "leaf": "叶簇生枝顶，倒卵形",
+  "flower": "伞形花序，花黄色",
+  "fruit": "蒴果椭圆形",
+  "confusables": "海金子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:684485-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属海桐（库中P066）的 NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P2211",
+  "name_zh": "绿花海桐（奶油海桐）",
+  "name_sci": "Pittosporum viridiflorum",
+  "family": "海桐科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "热带和南部非洲，马达加斯加，阿拉伯半岛西南部",
+  "life_form": "常绿乔木",
+  "key_features": "叶倒卵形；花小，淡黄绿色，成顶生花序",
+  "leaf": "叶互生，倒卵形",
+  "flower": "顶生聚伞圆锥花序，花淡黄绿色",
+  "fruit": "蒴果球形",
+  "confusables": "海桐（库中P066）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:684745-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属海桐（库中P066）的 NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P2212",
+  "name_zh": "拉尔夫海桐",
+  "name_sci": "Pittosporum ralphii",
+  "family": "海桐科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰北岛",
+  "life_form": "常绿灌木",
+  "key_features": "叶长椭圆形，背面被白色绒毛；花暗红色",
+  "leaf": "叶互生，长椭圆形，背面被毛",
+  "flower": "花簇生枝顶，暗红色",
+  "fruit": "蒴果",
+  "confusables": "厚叶海桐（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:684659-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属海桐（库中P066）的 NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P2213",
+  "name_zh": "黄花海桐花（澳洲黄花树）",
+  "name_sci": "Hymenosporum flavum",
+  "family": "海桐科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新几内亚东南部至澳大利亚东部",
+  "life_form": "常绿灌木或乔木",
+  "key_features": "叶椭圆形，有光泽；花管状，初开乳白色后转黄色",
+  "leaf": "叶互生，椭圆形，有光泽",
+  "flower": "圆锥花序，花管状，由白转黄",
+  "fruit": "蒴果扁，种子有翅",
+  "confusables": "海桐（库中P066）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:684320-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2214",
+  "name_zh": "蓝钟藤（澳洲蓝钟花）",
+  "name_sci": "Billardiera heterophylla",
+  "family": "海桐科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚西南部",
+  "life_form": "常绿攀援灌木",
+  "key_features": "茎缠绕；叶形多变，狭椭圆形；花钟形，蓝色，下垂",
+  "leaf": "叶互生，狭椭圆形",
+  "flower": "花钟形，蓝色，成簇下垂",
+  "fruit": "浆果圆柱形",
+  "confusables": "攀援海桐花（库中本阶段，花黄绿色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60433393-2"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 列 Sollya heterophylla 为本种异名。"
+ },
+ {
+  "id": "P2215",
+  "name_zh": "攀援海桐花（苹果莓）",
+  "name_sci": "Billardiera scandens",
+  "family": "海桐科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰东南部至维多利亚",
+  "life_form": "攀援亚灌木或灌木",
+  "key_features": "茎缠绕；叶狭长；花管状，黄绿色，下垂；浆果圆柱形",
+  "leaf": "叶互生，狭长圆形",
+  "flower": "花管状，黄绿色，下垂",
+  "fruit": "浆果圆柱形",
+  "confusables": "蓝钟藤（库中本阶段，花蓝色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:684279-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2216",
+  "name_zh": "刺黄杨（澳洲刺海桐）",
+  "name_sci": "Bursaria spinosa",
+  "family": "海桐科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部和东南部",
+  "life_form": "灌木或小乔木",
+  "key_features": "枝有刺；叶小，倒卵形；花小，白色，成大型圆锥花序；蒴果扁平",
+  "leaf": "叶互生或簇生，倒卵形",
+  "flower": "顶生圆锥花序，花小，白色",
+  "fruit": "蒴果扁平，心形",
+  "confusables": "光叶海桐（库中本阶段，无刺）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:684293-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2217",
+  "name_zh": "苦树（苦木）",
+  "name_sci": "Picrasma quassioides",
+  "family": "苦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至东亚温带",
+  "life_form": "落叶乔木或灌木",
+  "key_features": "奇数羽状复叶；花小，黄绿色，成聚伞花序；核果熟时红色至黑色；秋叶黄至红",
+  "leaf": "奇数羽状复叶，小叶卵形，有齿",
+  "flower": "聚伞花序，花小，黄绿色",
+  "fruit": "核果，熟时红色至黑色",
+  "confusables": "臭椿（库中P041，小叶基部有腺齿）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:813963-1",
+   "https://plants.ces.ncsu.edu/plants/picrasma-quassioides/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称其树皮提取物曾用作啤酒酿造中的啤酒花替代品。"
+ },
+ {
+  "id": "P2218",
+  "name_zh": "爪哇苦木",
+  "name_sci": "Picrasma javanica",
+  "family": "苦木科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带亚洲",
+  "life_form": "常绿乔木",
+  "key_features": "奇数羽状复叶，小叶全缘；花小，成聚伞花序；核果",
+  "leaf": "奇数羽状复叶，小叶全缘",
+  "flower": "聚伞花序，花小",
+  "fruit": "核果",
+  "confusables": "苦树（库中本阶段，小叶有齿）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:813957-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2219",
+  "name_zh": "牙买加苦木（苦木树）",
+  "name_sci": "Picrasma excelsa",
+  "family": "苦木科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "中美洲至委内瑞拉和厄瓜多尔，玻利维亚东部，加勒比",
+  "life_form": "乔木",
+  "key_features": "奇数羽状复叶；花小，黄绿色；核果",
+  "leaf": "奇数羽状复叶",
+  "flower": "圆锥状聚伞花序，花小",
+  "fruit": "核果",
+  "confusables": "苦树（库中本阶段，产亚洲）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:813955-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2220",
+  "name_zh": "苦木（苏里南苦木）",
+  "name_sci": "Quassia amara",
+  "family": "苦木科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥中部至南美洲热带和瓜德罗普",
+  "life_form": "灌木或小乔木",
+  "key_features": "奇数羽状复叶，叶轴有翅；花鲜红色，管状，成总状花序",
+  "leaf": "奇数羽状复叶，叶轴具翅",
+  "flower": "总状花序，花鲜红色，管状",
+  "fruit": "核果",
+  "confusables": "牙买加苦木（库中本阶段，叶轴无翅）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:814006-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2221",
+  "name_zh": "海岸苦樗（阔叶苦樗）",
+  "name_sci": "Simarouba glauca",
+  "family": "苦木科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "佛罗里达南部至加勒比，墨西哥至中美洲",
+  "life_form": "常绿乔木",
+  "key_features": "偶数羽状复叶，小叶革质，背面灰白；花小，黄色；核果熟时紫黑色",
+  "leaf": "偶数羽状复叶，小叶长圆形，背面灰白",
+  "flower": "圆锥花序，花小，黄色",
+  "fruit": "核果椭圆形，紫黑色",
+  "confusables": "苦樗（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:814130-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 把印度列为引种地。"
+ },
+ {
+  "id": "P2222",
+  "name_zh": "苦樗（亚马孙苦樗）",
+  "name_sci": "Simarouba amara",
+  "family": "苦木科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至美洲热带",
+  "life_form": "常绿乔木",
+  "key_features": "偶数羽状复叶；花小，淡黄色；核果熟时黑色",
+  "leaf": "偶数羽状复叶，小叶长圆形",
+  "flower": "圆锥花序，花小",
+  "fruit": "核果，黑色",
+  "confusables": "海岸苦樗（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:814124-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2223",
+  "name_zh": "鸦胆子",
+  "name_sci": "Brucea javanica",
+  "family": "苦木科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "亚洲热带和亚热带至澳大利亚北部",
+  "life_form": "灌木或小乔木",
+  "key_features": "全株被毛；奇数羽状复叶；花小，暗紫色；核果小，熟时黑色",
+  "leaf": "奇数羽状复叶，小叶卵状披针形，有粗齿",
+  "flower": "圆锥花序，花小，暗紫色",
+  "fruit": "核果卵形，黑色",
+  "confusables": "臭椿（库中P041，乔木、翅果）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:813610-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2224",
+  "name_zh": "非洲鸦胆子",
+  "name_sci": "Brucea antidysenterica",
+  "family": "苦木科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "热带非洲，也门",
+  "life_form": "小乔木",
+  "key_features": "奇数羽状复叶，小叶被毛；花小，成穗状花序",
+  "leaf": "奇数羽状复叶",
+  "flower": "穗状圆锥花序，花小",
+  "fruit": "核果",
+  "confusables": "鸦胆子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:813601-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2225",
+  "name_zh": "岭南臭椿（白椿）",
+  "name_sci": "Ailanthus triphysa",
+  "family": "苦木科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "亚洲热带和亚热带至昆士兰东北部",
+  "life_form": "常绿乔木",
+  "key_features": "羽状复叶；花小，淡黄绿色；翅果",
+  "leaf": "奇数羽状复叶",
+  "flower": "圆锥花序，花小",
+  "fruit": "翅果长圆形",
+  "confusables": "臭椿（库中P041，落叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:813557-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2226",
+  "name_zh": "印度臭椿（高大臭椿）",
+  "name_sci": "Ailanthus excelsa",
+  "family": "苦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆，安达曼群岛",
+  "life_form": "落叶乔木",
+  "key_features": "羽状复叶，小叶有粗齿；花小；翅果扭曲",
+  "leaf": "奇数羽状复叶，小叶有粗齿",
+  "flower": "圆锥花序，花小，淡黄色",
+  "fruit": "翅果",
+  "confusables": "臭椿（库中P041）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:813527-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2227",
+  "name_zh": "直立卡斯特拉（山羊刺）",
+  "name_sci": "Castela erecta",
+  "family": "苦木科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥，加勒比，委内瑞拉至哥伦比亚",
+  "life_form": "灌木",
+  "key_features": "枝有刺；叶小，单叶，革质；花小，红色至橙色；果红色",
+  "leaf": "单叶互生，长圆形",
+  "flower": "花小，簇生",
+  "fruit": "核果，红色",
+  "confusables": "苦木（库中本阶段，羽状复叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:813657-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2228",
+  "name_zh": "印度苦木（萨马德拉）",
+  "name_sci": "Samadera indica",
+  "family": "苦木科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "坦桑尼亚（奔巴岛），科摩罗，马达加斯加，热带亚洲至加罗林群岛（帕劳）",
+  "life_form": "常绿乔木",
+  "key_features": "单叶，长椭圆形，革质；花淡紫红色；果大，扁平，具翅状边缘",
+  "leaf": "单叶互生，长椭圆形",
+  "flower": "伞形花序，花淡紫红色",
+  "fruit": "核果扁平",
+  "confusables": "苦木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:814069-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 列 Quassia indica 为本种异名。"
+ },
+ {
+  "id": "P2229",
+  "name_zh": "加拿大蝙蝠葛（美洲蝙蝠葛）",
+  "name_sci": "Menispermum canadense",
+  "family": "防己科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中南部和东南部至墨西哥东北部",
+  "life_form": "落叶木质藤本",
+  "key_features": "缠绕茎；叶盾状，宽卵形，常浅裂；花小，绿白色；果成串，熟时黑色，种子新月形",
+  "leaf": "叶互生，盾状，宽卵形，浅裂",
+  "flower": "圆锥花序，花小，绿白色",
+  "fruit": "核果，黑色，成串",
+  "confusables": "葡萄类（库中P1792、P1793、P1794，NC State 称其果串易与野葡萄混淆）",
+  "caution": "NC State 评为高毒：果实含小檗碱等生物碱，可致抽搐，可能致命；勿误作野葡萄采食",
+  "danger": "剧毒",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:581040-1",
+   "https://plants.ces.ncsu.edu/plants/menispermum-canadense/"
+  ],
+  "notes": "雌雄异株。"
+ },
+ {
+  "id": "P2230",
+  "name_zh": "蝙蝠葛",
+  "name_sci": "Menispermum dauricum",
+  "family": "防己科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚南部至中国和日本",
+  "life_form": "落叶木质藤本",
+  "key_features": "缠绕茎；叶盾状，心状扁圆形，浅裂；花小，黄绿色；果熟时黑紫色",
+  "leaf": "叶互生，盾状，心状扁圆形",
+  "flower": "圆锥花序，花小，黄绿色",
+  "fruit": "核果，黑紫色",
+  "confusables": "加拿大蝙蝠葛（库中本阶段）；葡萄（库中P390）",
+  "caution": "NC State 对同属加拿大蝙蝠葛评为高毒，果实可致抽搐、可能致命；勿食",
+  "danger": "剧毒",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:581056-1",
+   "https://plants.ces.ncsu.edu/plants/menispermum-canadense/"
+  ],
+  "notes": "毒性评级借自同属加拿大蝙蝠葛（Menispermum canadense），NC State 评为高毒；POWO 显示本属仅此两种。"
+ },
+ {
+  "id": "P2231",
+  "name_zh": "木防己",
+  "name_sci": "Nephroia orbiculata",
+  "family": "防己科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "喜马拉雅至日本和太平洋中部",
+  "life_form": "木质藤本",
+  "key_features": "茎被柔毛；叶形多变，卵形至三浅裂；花小，淡黄色；核果近球形，熟时蓝黑色",
+  "leaf": "叶互生，卵形或三浅裂",
+  "flower": "聚伞花序，花小，淡黄色",
+  "fruit": "核果近球形，蓝黑色",
+  "confusables": "蝙蝠葛（库中本阶段，叶盾状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77260870-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2232",
+  "name_zh": "毛木防己",
+  "name_sci": "Cocculus hirsutus",
+  "family": "防己科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "西奈至南非，阿拉伯半岛，巴基斯坦东南部至中国南部",
+  "life_form": "木质藤本",
+  "key_features": "全株被毛；叶卵形；花小；核果小，熟时紫黑色",
+  "leaf": "叶互生，卵形，被毛",
+  "flower": "花小，簇生",
+  "fruit": "核果，紫黑色",
+  "confusables": "木防己（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:941634-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2233",
+  "name_zh": "千金藤",
+  "name_sci": "Stephania japonica",
+  "family": "防己科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "亚洲热带和亚热带至南太平洋",
+  "life_form": "草质或木质藤本",
+  "key_features": "缠绕茎；叶盾状，三角状宽卵形；花小，成伞形花序；核果熟时红色",
+  "leaf": "叶互生，盾状，三角状宽卵形",
+  "flower": "复伞形聚伞花序，花小",
+  "fruit": "核果，红色",
+  "confusables": "蝙蝠葛（库中本阶段，果黑色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:581449-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2234",
+  "name_zh": "金线吊乌龟（头花千金藤）",
+  "name_sci": "Stephania cephalantha",
+  "family": "防己科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至越南，台湾",
+  "life_form": "缠绕藤本",
+  "key_features": "具块根；叶盾状，三角状扁圆形；花小，成头状聚伞花序",
+  "leaf": "叶互生，盾状，三角状扁圆形",
+  "flower": "头状聚伞花序，花小",
+  "fruit": "核果，红色",
+  "confusables": "千金藤（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:581404-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2235",
+  "name_zh": "圆叶千金藤（地不容）",
+  "name_sci": "Stephania rotunda",
+  "family": "防己科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至西藏南部和中南半岛",
+  "life_form": "攀援块根植物",
+  "key_features": "块根大，露出地面；叶盾状，近圆形；花小",
+  "leaf": "叶互生，盾状，近圆形",
+  "flower": "伞形聚伞花序，花小",
+  "fruit": "核果",
+  "confusables": "金线吊乌龟（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:581482-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2236",
+  "name_zh": "青风藤（汉防己）",
+  "name_sci": "Sinomenium acutum",
+  "family": "防己科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至日本中南部和南部及泰国北部",
+  "life_form": "落叶木质藤本",
+  "key_features": "缠绕茎；叶宽卵形，全缘或浅裂；花小，淡绿色；核果熟时蓝黑色",
+  "leaf": "叶互生，宽卵形，全缘或浅裂",
+  "flower": "圆锥花序，花小，淡绿色",
+  "fruit": "核果，蓝黑色",
+  "confusables": "蝙蝠葛（库中本阶段，叶盾状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:581373-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2237",
+  "name_zh": "心叶宽筋藤（天竺宽筋藤）",
+  "name_sci": "Tinospora cordifolia",
+  "family": "防己科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中南半岛",
+  "life_form": "落叶木质藤本",
+  "key_features": "茎有疣状皮孔，常生气生根；叶心形；花小，黄色；核果熟时红色",
+  "leaf": "叶互生，心形",
+  "flower": "总状花序，花小，黄色",
+  "fruit": "核果，红色",
+  "confusables": "皱皮宽筋藤（库中本阶段，茎有瘤突）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:907828-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2238",
+  "name_zh": "皱皮宽筋藤（波叶青牛胆）",
+  "name_sci": "Tinospora crispa",
+  "family": "防己科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔中部至中国（云南南部）及马来西亚西部和中部",
+  "life_form": "木质藤本",
+  "key_features": "老茎密生瘤状突起；叶心形；花小，淡黄绿色",
+  "leaf": "叶互生，心形",
+  "flower": "总状花序，花小",
+  "fruit": "核果",
+  "confusables": "心叶宽筋藤（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:581600-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2239",
+  "name_zh": "锡生藤（亚乎奴）",
+  "name_sci": "Cissampelos pareira",
+  "family": "防己科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带和亚热带",
+  "life_form": "草质或木质藤本",
+  "key_features": "缠绕茎，被毛；叶盾状，心状圆形；雌花序具叶状苞片；核果熟时红色",
+  "leaf": "叶互生，盾状，心状圆形",
+  "flower": "雄花成聚伞花序，雌花序具苞片",
+  "fruit": "核果，红色",
+  "confusables": "千金藤（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:59219-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2240",
+  "name_zh": "印防己（大果防己）",
+  "name_sci": "Anamirta cocculus",
+  "family": "防己科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带亚洲",
+  "life_form": "木质藤本",
+  "key_features": "叶大，宽卵形，背面脉腋有毛；花小，成下垂圆锥花序；果成串，熟时紫黑色",
+  "leaf": "叶互生，宽卵形",
+  "flower": "下垂圆锥花序，花小",
+  "fruit": "核果，紫黑色，成串",
+  "confusables": "南美防己（库中P537）",
+  "caution": "PMC 文献称种子含苦味毒（印防己毒素），为致惊厥毒物；勿食",
+  "danger": "注意",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:580121-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8122054/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11212125/"
+  ],
+  "notes": "PMC 文献给出毒性警示但未给评级，故记为注意。"
+ },
+ {
+  "id": "P2241",
+  "name_zh": "轮环藤（盾叶轮环藤）",
+  "name_sci": "Cyclea peltata",
+  "family": "防己科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中南半岛",
+  "life_form": "藤本",
+  "key_features": "叶盾状，三角状卵形；花小，成下垂圆锥花序",
+  "leaf": "叶互生，盾状",
+  "flower": "圆锥花序，花小",
+  "fruit": "核果",
+  "confusables": "千金藤（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:580706-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2242",
+  "name_zh": "天仙藤（黄藤）",
+  "name_sci": "Fibraurea tinctoria",
+  "family": "防己科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度西南部，阿萨姆至马来西亚",
+  "life_form": "木质藤本",
+  "key_features": "茎木质部黄色；叶革质，长圆形，基出三脉；花小",
+  "leaf": "叶互生，长圆形，革质",
+  "flower": "圆锥花序，花小",
+  "fruit": "核果",
+  "confusables": "青风藤（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P56",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:580826-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
