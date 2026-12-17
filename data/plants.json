@@ -53033,5 +53033,996 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:826672-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2123",
+  "name_zh": "黄杨（中华黄杨）",
+  "name_sci": "Buxus sinica",
+  "family": "黄杨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中北部、中南部和东南部，日本，朝鲜半岛，台湾",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "枝叶密集；叶小，对生，革质，倒卵形至椭圆形，有光泽；花小，簇生叶腋",
+  "leaf": "叶对生，倒卵形至椭圆形，革质",
+  "flower": "花小，淡黄绿色，簇生",
+  "fruit": "蒴果近球形，顶端有宿存花柱",
+  "confusables": "锦熟黄杨（库中P231）；齿叶冬青（库中P2005，叶互生、有齿）",
+  "caution": "NC State 评为低毒，勿食",
+  "danger": "注意",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:128704-1",
+   "https://plants.ces.ncsu.edu/plants/buxus-sinica/"
+  ],
+  "notes": "POWO 列 Buxus microphylla var. sinica 为本种异名。"
+ },
+ {
+  "id": "P2124",
+  "name_zh": "日本小叶黄杨",
+  "name_sci": "Buxus microphylla",
+  "family": "黄杨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中部和南部",
+  "life_form": "常绿灌木",
+  "key_features": "枝叶细密；叶小，对生，倒卵形，革质",
+  "leaf": "叶对生，倒卵形，革质",
+  "flower": "花小，簇生叶腋",
+  "fruit": "蒴果近球形",
+  "confusables": "黄杨（库中本阶段）；锦熟黄杨（库中P231）",
+  "caution": "NC State 评为低毒，勿食",
+  "danger": "注意",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:340303-1",
+   "https://plants.ces.ncsu.edu/plants/buxus-microphylla/"
+  ],
+  "notes": ""
+ },
+ {
+  "id": "P2125",
+  "name_zh": "巴利阿里黄杨",
+  "name_sci": "Buxus balearica",
+  "family": "黄杨科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "西班牙南部和东部、巴利阿里群岛、撒丁岛，西北非，土耳其南部",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶对生，较大，椭圆形，革质，有光泽",
+  "leaf": "叶对生，椭圆形，革质",
+  "flower": "花小，簇生叶腋",
+  "fruit": "蒴果",
+  "confusables": "锦熟黄杨（库中P231，叶较小）",
+  "caution": "NC State 评为低毒：误食可致恶心、呕吐、腹泻、头晕，接触汁液可致轻微皮肤刺激，勿食",
+  "danger": "注意",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:340272-1",
+   "https://plants.ces.ncsu.edu/plants/buxus/"
+  ],
+  "notes": "毒性评级借自 NC State 黄杨属（Buxus）属级页面（低毒）。"
+ },
+ {
+  "id": "P2126",
+  "name_zh": "喜马拉雅黄杨",
+  "name_sci": "Buxus wallichiana",
+  "family": "黄杨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿富汗东部至泰国北部",
+  "life_form": "常绿灌木",
+  "key_features": "叶对生，狭长椭圆形，革质",
+  "leaf": "叶对生，狭椭圆形，革质",
+  "flower": "花小，簇生叶腋",
+  "fruit": "蒴果",
+  "confusables": "黄杨（库中本阶段，叶较宽）",
+  "caution": "NC State 评为低毒：误食可致恶心、呕吐、腹泻、头晕，接触汁液可致轻微皮肤刺激，勿食",
+  "danger": "注意",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:340327-1",
+   "https://plants.ces.ncsu.edu/plants/buxus/"
+  ],
+  "notes": "毒性评级借自 NC State 黄杨属（Buxus）属级页面（低毒）。"
+ },
+ {
+  "id": "P2127",
+  "name_zh": "匙叶黄杨",
+  "name_sci": "Buxus harlandii",
+  "family": "黄杨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（广东岛屿、香港）至越南，海南",
+  "life_form": "常绿灌木",
+  "key_features": "叶对生，匙形至狭倒卵形，革质",
+  "leaf": "叶对生，匙形，革质",
+  "flower": "花小，簇生叶腋",
+  "fruit": "蒴果",
+  "confusables": "黄杨（库中本阶段，叶倒卵形）",
+  "caution": "NC State 评为低毒：误食可致恶心、呕吐、腹泻、头晕，接触汁液可致轻微皮肤刺激，勿食",
+  "danger": "注意",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:340293-1",
+   "https://plants.ces.ncsu.edu/plants/buxus/"
+  ],
+  "notes": "毒性评级借自 NC State 黄杨属（Buxus）属级页面（低毒）。"
+ },
+ {
+  "id": "P2128",
+  "name_zh": "大花黄杨",
+  "name_sci": "Buxus henryi",
+  "family": "黄杨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川、贵州、湖北西部）",
+  "life_form": "常绿灌木",
+  "key_features": "叶对生，长圆状披针形，革质",
+  "leaf": "叶对生，长圆状披针形",
+  "flower": "花簇生叶腋",
+  "fruit": "蒴果",
+  "confusables": "黄杨（库中本阶段）",
+  "caution": "NC State 评为低毒：误食可致恶心、呕吐、腹泻、头晕，接触汁液可致轻微皮肤刺激，勿食",
+  "danger": "注意",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:128653-1",
+   "https://plants.ces.ncsu.edu/plants/buxus/"
+  ],
+  "notes": "毒性评级借自 NC State 黄杨属（Buxus）属级页面（低毒）。"
+ },
+ {
+  "id": "P2129",
+  "name_zh": "索马里黄杨",
+  "name_sci": "Buxus hildebrandtii",
+  "family": "黄杨科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "埃塞俄比亚东部至索马里北部，索科特拉岛",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶对生，革质，椭圆形",
+  "leaf": "叶对生，椭圆形，革质",
+  "flower": "花小，簇生",
+  "fruit": "蒴果",
+  "confusables": "巴利阿里黄杨（库中本阶段）",
+  "caution": "NC State 评为低毒：误食可致恶心、呕吐、腹泻、头晕，接触汁液可致轻微皮肤刺激，勿食",
+  "danger": "注意",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:340294-1",
+   "https://plants.ces.ncsu.edu/plants/buxus/"
+  ],
+  "notes": "毒性评级借自 NC State 黄杨属（Buxus）属级页面（低毒）。"
+ },
+ {
+  "id": "P2130",
+  "name_zh": "野扇花",
+  "name_sci": "Sarcococca ruscifolia",
+  "family": "黄杨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶互生，卵形至椭圆形，革质，有光泽；花小，簇生叶腋；核果熟时红色",
+  "leaf": "叶互生，卵形，革质",
+  "flower": "花小，白色，簇生叶腋",
+  "fruit": "核果球形，熟时红色",
+  "confusables": "锦熟黄杨（库中P231，叶对生；NC State 称黄杨常与野扇花属混淆）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:128728-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2131",
+  "name_zh": "柳叶野扇花",
+  "name_sci": "Sarcococca saligna",
+  "family": "黄杨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "巴基斯坦至台湾，马来西亚西部和中部",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶互生，狭披针形，革质",
+  "leaf": "叶互生，狭披针形",
+  "flower": "花小，簇生叶腋",
+  "fruit": "核果",
+  "confusables": "野扇花（库中本阶段，叶较宽）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:355993-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2132",
+  "name_zh": "香野扇花（混淆野扇花）",
+  "name_sci": "Sarcococca confusa",
+  "family": "黄杨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川、湖北）",
+  "life_form": "常绿灌木",
+  "key_features": "叶互生，椭圆形，革质，有光泽，边缘略波状；冬季开乳白色小花；核果由红转黑",
+  "leaf": "叶互生，椭圆形，革质",
+  "flower": "花小，乳白色，簇生叶腋",
+  "fruit": "核果，由红转黑",
+  "confusables": "野扇花（库中本阶段）；锦熟黄杨（库中P231）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:128718-1",
+   "https://plants.ces.ncsu.edu/plants/sarcococca-confusa/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。POWO 把意大利列为引种地。"
+ },
+ {
+  "id": "P2133",
+  "name_zh": "顶花板凳果（富贵草）",
+  "name_sci": "Pachysandra terminalis",
+  "family": "黄杨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和东部，萨哈林岛南部至日本",
+  "life_form": "常绿草本状亚灌木",
+  "key_features": "匍匐成片的地被；叶簇生茎顶，倒卵形，上部有粗齿；穗状花序顶生，花白色",
+  "leaf": "叶互生，集生茎顶，倒卵形，上部有齿",
+  "flower": "顶生穗状花序，花白色",
+  "fruit": "果少见",
+  "confusables": "阿利根尼板凳果（库中本阶段，花序生于茎基）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:353208-1",
+   "https://plants.ces.ncsu.edu/plants/pachysandra-terminalis/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称其蔓延性强、难以清除。"
+ },
+ {
+  "id": "P2134",
+  "name_zh": "阿利根尼板凳果（北美板凳果）",
+  "name_sci": "Pachysandra procumbens",
+  "family": "黄杨科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中东部和东南部",
+  "life_form": "常绿或半常绿多年生草本",
+  "key_features": "叶集生茎顶，宽卵形，新叶有银绿色斑驳；花序生于茎基部",
+  "leaf": "叶互生，宽卵形，有斑驳",
+  "flower": "穗状花序生于茎基，花白色",
+  "fruit": "蒴果",
+  "confusables": "顶花板凳果（库中本阶段，花序顶生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:353207-1",
+   "https://plants.ces.ncsu.edu/plants/pachysandra-procumbens/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称其在北卡为濒危物种。"
+ },
+ {
+  "id": "P2135",
+  "name_zh": "板凳果（腋花板凳果）",
+  "name_sci": "Pachysandra axillaris",
+  "family": "黄杨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川西部、云南）、台湾",
+  "life_form": "常绿亚灌木",
+  "key_features": "叶互生，卵形，边缘有齿；花序生于叶腋",
+  "leaf": "叶互生，卵形，有齿",
+  "flower": "腋生穗状花序，花白色",
+  "fruit": "蒴果",
+  "confusables": "顶花板凳果（库中本阶段，花序顶生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:353204-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2136",
+  "name_zh": "牛奶子（秋胡颓子）",
+  "name_sci": "Elaeagnus umbellata",
+  "family": "胡颓子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿富汗至东亚温带",
+  "life_form": "落叶灌木",
+  "key_features": "枝常有刺；叶背面密被银白色鳞片；花淡黄白色；果小，熟时红色，有银色斑点",
+  "leaf": "叶互生，椭圆形，背面银白",
+  "flower": "花簇生叶腋，淡黄白色",
+  "fruit": "核果状，球形，熟时红色",
+  "confusables": "沙枣（库中本阶段，叶狭长）；木半夏（库中本阶段，果梗长）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927281-1",
+   "https://plants.ces.ncsu.edu/plants/elaeagnus-umbellata/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 页面仅有宠物无毒标签，不用于人类毒性评级。NC State 将其列为北卡入侵种。"
+ },
+ {
+  "id": "P2137",
+  "name_zh": "木半夏",
+  "name_sci": "Elaeagnus multiflora",
+  "family": "胡颓子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至朝鲜半岛，千岛群岛至日本北部和中部",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "叶背面被银白色和褐色鳞片；果椭圆形，熟时红色，果梗细长下垂",
+  "leaf": "叶互生，椭圆形，背面银白带褐",
+  "flower": "花单生叶腋，淡黄白色",
+  "fruit": "核果状，椭圆形，红色，果梗长",
+  "confusables": "牛奶子（库中本阶段，果近球形、梗短）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323763-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2138",
+  "name_zh": "沙枣（俄罗斯橄榄）",
+  "name_sci": "Elaeagnus angustifolia",
+  "family": "胡颓子科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "东欧至亚洲温带",
+  "life_form": "落叶乔木或灌木",
+  "key_features": "枝常有刺；叶狭披针形，两面被银白色鳞片；花黄色；果长圆形，被银色鳞片",
+  "leaf": "叶互生，狭披针形，银白",
+  "flower": "花单生或簇生叶腋，内面黄色",
+  "fruit": "核果状，长圆形，黄色至红褐",
+  "confusables": "牛奶子（库中本阶段，叶较宽）；油橄榄（库中P026）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323646-1",
+   "https://plants.ces.ncsu.edu/plants/elaeagnus-angustifolia/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 页面仅有宠物无毒标签，不用于人类毒性评级。"
+ },
+ {
+  "id": "P2139",
+  "name_zh": "胡颓子（刺胡颓子）",
+  "name_sci": "Elaeagnus pungens",
+  "family": "胡颓子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中东部和东南部，韩国，日本中南部和南部",
+  "life_form": "常绿灌木",
+  "key_features": "长枝蔓延，具刺；叶革质，背面银白色，叶柄和主脉被褐色鳞片；秋冬开银白色花；果红色",
+  "leaf": "叶互生，椭圆形，革质，背面银白带褐鳞",
+  "flower": "花下垂，银白色",
+  "fruit": "核果状，椭圆形，熟时红色",
+  "confusables": "大叶胡颓子（库中本阶段，叶宽）；蔓胡颓子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927283-1",
+   "https://plants.ces.ncsu.edu/plants/elaeagnus-pungens/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称其为入侵性藤状灌木，可攀爬。"
+ },
+ {
+  "id": "P2140",
+  "name_zh": "佘山羊奶子（佘山胡颓子）",
+  "name_sci": "Elaeagnus argyi",
+  "family": "胡颓子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部（至湖北）",
+  "life_form": "落叶或半常绿灌木",
+  "key_features": "叶背面被银白色鳞片；花淡黄色",
+  "leaf": "叶互生，倒卵形至椭圆形，背面银白",
+  "flower": "花簇生",
+  "fruit": "核果状，熟时红色",
+  "confusables": "牛奶子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323655-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2141",
+  "name_zh": "银果胡颓子（银浆果）",
+  "name_sci": "Elaeagnus commutata",
+  "family": "胡颓子科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "育空至魁北克和犹他",
+  "life_form": "落叶灌木或乔木",
+  "key_features": "叶两面银白色；花黄色；果被银白色鳞片",
+  "leaf": "叶互生，椭圆形，两面银白",
+  "flower": "花腋生，黄色",
+  "fruit": "核果状，银白色",
+  "confusables": "沙枣（库中本阶段，枝有刺）；加拿大野牛果（库中本阶段，叶对生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:315523-2"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 列 Elaeagnus argentea Nutt. 为本种异名。"
+ },
+ {
+  "id": "P2142",
+  "name_zh": "蔓胡颓子",
+  "name_sci": "Elaeagnus glabra",
+  "family": "胡颓子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至朝鲜半岛，日本中部和南部，台湾",
+  "life_form": "常绿攀援灌木",
+  "key_features": "枝蔓生；叶革质，背面被褐色鳞片，有光泽",
+  "leaf": "叶互生，椭圆形，背面褐色",
+  "flower": "花下垂，淡白色",
+  "fruit": "核果状，长圆形，熟时红色",
+  "confusables": "胡颓子（库中本阶段，叶背银白）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323707-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 称 E. × reflexa 是本种与胡颓子的杂交种。"
+ },
+ {
+  "id": "P2143",
+  "name_zh": "大叶胡颓子",
+  "name_sci": "Elaeagnus macrophylla",
+  "family": "胡颓子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东部，韩国南部（含济州岛），日本中南部和南部至台湾",
+  "life_form": "常绿蔓生灌木",
+  "key_features": "叶宽卵形，较大，背面银白色",
+  "leaf": "叶互生，宽卵形，背面银白",
+  "flower": "花簇生，银白色",
+  "fruit": "核果状，熟时红色",
+  "confusables": "胡颓子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323750-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 称 E. × submacrophylla 是本种与胡颓子的杂交种。"
+ },
+ {
+  "id": "P2144",
+  "name_zh": "密花胡颓子",
+  "name_sci": "Elaeagnus conferta",
+  "family": "胡颓子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中国（云南、广西）和马来西亚西部",
+  "life_form": "常绿攀援灌木",
+  "key_features": "叶背面被银白色鳞片；花密集簇生；果较大，熟时红色",
+  "leaf": "叶互生，椭圆形，背面银白",
+  "flower": "花密集簇生叶腋",
+  "fruit": "核果状，长圆形，红色",
+  "confusables": "蔓胡颓子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323671-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2145",
+  "name_zh": "吉野胡颓子",
+  "name_sci": "Elaeagnus yoshinoi",
+  "family": "胡颓子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本（本州西南部）",
+  "life_form": "灌木",
+  "key_features": "叶背面被鳞片；果熟时红色",
+  "leaf": "叶互生，椭圆形",
+  "flower": "花腋生",
+  "fruit": "核果状，红色",
+  "confusables": "木半夏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323838-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2146",
+  "name_zh": "西藏沙棘",
+  "name_sci": "Hippophae tibetana",
+  "family": "胡颓子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国（甘肃）",
+  "life_form": "矮小灌木或亚灌木",
+  "key_features": "植株低矮，枝有刺；叶狭线形，被银白色鳞片；果黄褐色",
+  "leaf": "叶互生，线形，银白",
+  "flower": "花小，雌雄异株",
+  "fruit": "核果状，球形至椭圆形",
+  "confusables": "沙棘（库中P668，植株较高）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323855-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2147",
+  "name_zh": "加拿大野牛果（加拿大水牛果）",
+  "name_sci": "Shepherdia canadensis",
+  "family": "胡颓子科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "北美亚北极至美国西部、中部和北部",
+  "life_form": "落叶灌木",
+  "key_features": "叶对生，背面被银白色和褐色鳞片；雌雄异株；果小，红色或黄色",
+  "leaf": "叶对生，卵形，背面有褐色鳞片",
+  "flower": "花小，黄褐色",
+  "fruit": "核果状，红色或黄色",
+  "confusables": "银果胡颓子（库中本阶段，叶互生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323864-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2148",
+  "name_zh": "圆叶野牛果",
+  "name_sci": "Shepherdia rotundifolia",
+  "family": "胡颓子科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "犹他至亚利桑那",
+  "life_form": "常绿灌木",
+  "key_features": "叶近圆形，对生，两面被银灰色鳞片",
+  "leaf": "叶对生，近圆形，银灰",
+  "flower": "花小，腋生",
+  "fruit": "核果状",
+  "confusables": "加拿大野牛果（库中本阶段，落叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323866-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2149",
+  "name_zh": "大萼金丝桃（地被金丝桃）",
+  "name_sci": "Hypericum calycinum",
+  "family": "金丝桃科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "保加利亚东南部至土耳其西北部和北部",
+  "life_form": "亚灌木",
+  "key_features": "以匍匐茎蔓延成片；叶对生，卵形至长圆形；夏季开大型黄色花，雄蕊多数、直立",
+  "leaf": "叶对生，卵形至长圆形",
+  "flower": "花单生枝顶，黄色，雄蕊多数",
+  "fruit": "蒴果",
+  "confusables": "贯叶连翘（库中P435，花小、草本直立）；金丝桃（库中本阶段）",
+  "caution": "NC State 评为高毒，称误食可致严重疾病，严禁食用",
+  "danger": "剧毒",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:433287-1",
+   "https://plants.ces.ncsu.edu/plants/hypericum-calycinum/"
+  ],
+  "notes": "NC State 称毒性成分未明，可能为一种糖苷。"
+ },
+ {
+  "id": "P2150",
+  "name_zh": "浆果金丝桃（Tutsan）",
+  "name_sci": "Hypericum androsaemum",
+  "family": "金丝桃科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲西部和南部至伊朗北部，西北非",
+  "life_form": "半常绿亚灌木或灌木",
+  "key_features": "叶对生，卵形，无柄；花小，黄色；果为浆果状，由红转黑",
+  "leaf": "叶对生，宽卵形",
+  "flower": "花黄色，聚伞花序",
+  "fruit": "浆果状，由红转黑",
+  "confusables": "大萼金丝桃（库中本阶段，花大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:433187-1"
+  ],
+  "notes": "未见本种的毒性评级来源。NC State 的栽培品种页面未给出毒性评级。POWO 称 H. × inodorum 是本种与地中海金丝桃的杂交种。"
+ },
+ {
+  "id": "P2151",
+  "name_zh": "地中海金丝桃",
+  "name_sci": "Hypericum hircinum",
+  "family": "金丝桃科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "地中海至阿拉伯半岛",
+  "life_form": "灌木",
+  "key_features": "叶对生，狭卵形；花黄色，雄蕊长",
+  "leaf": "叶对生，狭卵形",
+  "flower": "花黄色，聚伞花序",
+  "fruit": "蒴果",
+  "confusables": "浆果金丝桃（库中本阶段，果浆果状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:433491-1"
+  ],
+  "notes": "未见本种的毒性评级来源。金丝桃属各种在 NC State 的评级不一（高、中、低均有），不借用。"
+ },
+ {
+  "id": "P2152",
+  "name_zh": "金丝桃",
+  "name_sci": "Hypericum monogynum",
+  "family": "金丝桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部，台湾",
+  "life_form": "半常绿灌木",
+  "key_features": "叶对生，长圆形，无柄；花金黄色，雄蕊长、多数，伸出花外",
+  "leaf": "叶对生，长圆形",
+  "flower": "花金黄色，雄蕊多数",
+  "fruit": "蒴果",
+  "confusables": "金丝梅（库中本阶段，雄蕊较短）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:433618-1"
+  ],
+  "notes": "未见本种的毒性评级来源。金丝桃属各种在 NC State 的评级不一（高、中、低均有），不借用。"
+ },
+ {
+  "id": "P2153",
+  "name_zh": "金丝梅",
+  "name_sci": "Hypericum patulum",
+  "family": "金丝桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川、贵州北部）",
+  "life_form": "半常绿灌木",
+  "key_features": "叶对生，卵形；花金黄色，杯状，雄蕊较短",
+  "leaf": "叶对生，卵形",
+  "flower": "花金黄色，杯状",
+  "fruit": "蒴果",
+  "confusables": "金丝桃（库中本阶段，雄蕊伸出）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927423-1"
+  ],
+  "notes": "未见本种的毒性评级来源。金丝桃属各种在 NC State 的评级不一（高、中、低均有），不借用。"
+ },
+ {
+  "id": "P2154",
+  "name_zh": "胡克金丝桃（短柱金丝桃）",
+  "name_sci": "Hypericum hookerianum",
+  "family": "金丝桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度南部，尼泊尔东部至中南半岛北部",
+  "life_form": "灌木",
+  "key_features": "叶对生，卵形；花黄色，杯状",
+  "leaf": "叶对生，卵形至长圆形",
+  "flower": "花黄色，杯状",
+  "fruit": "蒴果",
+  "confusables": "金丝梅（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:433495-1"
+  ],
+  "notes": "未见本种的毒性评级来源。金丝桃属各种在 NC State 的评级不一（高、中、低均有），不借用。"
+ },
+ {
+  "id": "P2155",
+  "name_zh": "黄海棠（长柱金丝桃）",
+  "name_sci": "Hypericum ascyron",
+  "family": "金丝桃科",
+  "continents": [
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "亚洲温带，加拿大东部至美国中北部和东部",
+  "life_form": "多年生草本",
+  "key_features": "茎直立，有棱；叶对生，抱茎；花大，黄色，花柱长",
+  "leaf": "叶对生，披针形，抱茎",
+  "flower": "花黄色，花柱长",
+  "fruit": "蒴果",
+  "confusables": "贯叶连翘（库中P435，花小）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30453546-2"
+  ],
+  "notes": "未见本种的毒性评级来源。金丝桃属各种在 NC State 的评级不一（高、中、低均有），不借用。"
+ },
+ {
+  "id": "P2156",
+  "name_zh": "毛金丝桃",
+  "name_sci": "Hypericum hirsutum",
+  "family": "金丝桃科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "阿尔及利亚北部，欧洲至新疆和伊朗北部",
+  "life_form": "多年生草本",
+  "key_features": "茎和叶被柔毛；叶对生；花淡黄色",
+  "leaf": "叶对生，椭圆形，被毛",
+  "flower": "圆锥状聚伞花序，花淡黄色",
+  "fruit": "蒴果",
+  "confusables": "贯叶连翘（库中P435，无毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:433492-1"
+  ],
+  "notes": "未见本种的毒性评级来源。金丝桃属各种在 NC State 的评级不一（高、中、低均有），不借用。"
+ },
+ {
+  "id": "P2157",
+  "name_zh": "金叶金丝桃（雪松林金丝桃）",
+  "name_sci": "Hypericum frondosum",
+  "family": "金丝桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部至得克萨斯",
+  "life_form": "半常绿灌木",
+  "key_features": "叶蓝绿色，线形至倒披针形，对生或轮生；花黄色，雄蕊多数",
+  "leaf": "叶对生或轮生，线形至倒披针形，蓝绿",
+  "flower": "花黄色，雄蕊多数",
+  "fruit": "蒴果，可宿存至冬季",
+  "confusables": "灌木金丝桃（库中本阶段，叶深绿）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:433443-1",
+   "https://plants.ces.ncsu.edu/plants/hypericum-frondosum/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P2158",
+  "name_zh": "灌木金丝桃",
+  "name_sci": "Hypericum prolificum",
+  "family": "金丝桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中部和东部",
+  "life_form": "落叶或常绿灌木",
+  "key_features": "株形紧密；叶对生，深绿色；夏季开黄色花，雄蕊多数",
+  "leaf": "叶对生，狭长圆形",
+  "flower": "花黄色，雄蕊多数",
+  "fruit": "蒴果",
+  "confusables": "密花金丝桃（库中本阶段）",
+  "caution": "NC State 评为中毒，勿食",
+  "danger": "有毒",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:433747-1",
+   "https://plants.ces.ncsu.edu/plants/hypericum-prolificum/"
+  ],
+  "notes": "NC State 列 Hypericum spathulatum 为旧名。"
+ },
+ {
+  "id": "P2159",
+  "name_zh": "密花金丝桃",
+  "name_sci": "Hypericum densiflorum",
+  "family": "金丝桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东部",
+  "life_form": "落叶灌木",
+  "key_features": "叶对生，披针形；夏季开花，黄色花密集成簇",
+  "leaf": "叶对生，披针形",
+  "flower": "花黄色，密集成簇",
+  "fruit": "蒴果",
+  "confusables": "灌木金丝桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:433369-1",
+   "https://plants.ces.ncsu.edu/plants/hypericum-densiflorum/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。POWO 列 Hypericum prolificum var. densiflorum 为本种异名。"
+ },
+ {
+  "id": "P2160",
+  "name_zh": "圣安德鲁十字（十字金丝桃）",
+  "name_sci": "Hypericum hypericoides",
+  "family": "金丝桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部至洪都拉斯，加勒比",
+  "life_form": "半常绿小灌木",
+  "key_features": "茎细；叶小，对生；花小，黄色，萼片排成“X”形",
+  "leaf": "叶对生，狭长圆形",
+  "flower": "花小，黄色，萼片呈 X 形",
+  "fruit": "蒴果",
+  "confusables": "密花金丝桃（库中本阶段，花密集）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30080839-2",
+   "https://plants.ces.ncsu.edu/plants/hypericum-hypericoides/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 的亚种 subsp. multicaule 页面评为低毒，但本种页面未评级，故不借用。"
+ },
+ {
+  "id": "P2161",
+  "name_zh": "非洲卷叶金丝桃",
+  "name_sci": "Hypericum revolutum",
+  "family": "金丝桃科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "尼日利亚东南部至比奥科，厄立特里亚至开普省东部，阿拉伯半岛西南部",
+  "life_form": "灌木或小乔木",
+  "key_features": "叶小，对生，密集，边缘外卷；花黄色",
+  "leaf": "叶对生，线状披针形，边缘外卷",
+  "flower": "花黄色，单生枝顶",
+  "fruit": "蒴果",
+  "confusables": "哈伦加木（库中本阶段，乔木、叶大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:433800-1"
+  ],
+  "notes": "未见本种的毒性评级来源。金丝桃属各种在 NC State 的评级不一（高、中、低均有），不借用。"
+ },
+ {
+  "id": "P2162",
+  "name_zh": "哈伦加木",
+  "name_sci": "Harungana madagascariensis",
+  "family": "金丝桃科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带和南部非洲，西印度洋岛屿",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生，卵形，背面被锈色毛；花小，白色，成大型伞房花序",
+  "leaf": "叶对生，卵形，背面锈色",
+  "flower": "伞房状圆锥花序，花小，白色",
+  "fruit": "核果小，熟时橙红色",
+  "confusables": "非洲卷叶金丝桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P54",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:153822-3"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 称其在留尼汪已灭绝。"
  }
 ]
