@@ -64897,5 +64897,972 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:315095-2"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2603",
+  "name_zh": "太平洋四照花",
+  "name_sci": "Cornus nuttallii",
+  "family": "山茱萸科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至美国西部",
+  "life_form": "落叶乔木",
+  "key_features": "头状花序外具大型白色总苞片；果实聚生，红色",
+  "leaf": "叶对生，椭圆形，弧形侧脉明显",
+  "flower": "头状花序，外具白色大型总苞片",
+  "fruit": "核果聚生，红色",
+  "confusables": "大花四照花（库中P243，总苞片先端凹缺）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:66154-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2604",
+  "name_zh": "德拉蒙德梾木",
+  "name_sci": "Cornus drummondii",
+  "family": "山茱萸科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中部和中东部",
+  "life_form": "灌木或小乔木",
+  "key_features": "叶面粗糙；聚伞花序，花白色；果白色",
+  "leaf": "叶对生，卵形，叶面粗糙，弧形侧脉",
+  "flower": "伞房状聚伞花序，花小，白色",
+  "fruit": "核果，白色",
+  "confusables": "灰梾木（库中本阶段，叶面光滑）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271556-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2605",
+  "name_zh": "淡色梾木",
+  "name_sci": "Cornus obliqua",
+  "family": "山茱萸科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中北部和东部",
+  "life_form": "灌木或小乔木",
+  "key_features": "小枝紫红色；叶背淡白色；果蓝色至白色",
+  "leaf": "叶对生，披针形至卵形，背面淡白色",
+  "flower": "伞房状聚伞花序，花白色",
+  "fruit": "核果，蓝色或白色",
+  "confusables": "偃伏梾木（库中P1838）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271624-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 列 Cornus amomum subsp. obliqua 为本种异名。"
+ },
+ {
+  "id": "P2606",
+  "name_zh": "圆叶梾木",
+  "name_sci": "Cornus rugosa",
+  "family": "山茱萸科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中北部和东部",
+  "life_form": "灌木或小乔木",
+  "key_features": "叶近圆形，大；果淡蓝色",
+  "leaf": "叶对生，近圆形，弧形侧脉明显",
+  "flower": "伞房状聚伞花序，花白色",
+  "fruit": "核果，淡蓝色",
+  "confusables": "灰梾木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271659-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载 Cornus × friedlanderi 为灰梾木与本种的杂种。"
+ },
+ {
+  "id": "P2607",
+  "name_zh": "灰梾木",
+  "name_sci": "Cornus racemosa",
+  "family": "山茱萸科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中部和东部",
+  "life_form": "灌木或小乔木",
+  "key_features": "小枝灰色；圆锥状聚伞花序，花白色；果白色，果梗红色",
+  "leaf": "叶对生，披针形至椭圆形",
+  "flower": "圆锥状聚伞花序，花白色",
+  "fruit": "核果，白色，果梗红色",
+  "confusables": "德拉蒙德梾木（库中本阶段，叶面粗糙）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271653-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2608",
+  "name_zh": "沼泽梾木",
+  "name_sci": "Cornus foemina",
+  "family": "山茱萸科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中东部和东南部",
+  "life_form": "灌木或小乔木",
+  "key_features": "叶披针形；聚伞花序，花白色；果蓝色",
+  "leaf": "叶对生，披针形至椭圆形",
+  "flower": "伞房状聚伞花序，花白色",
+  "fruit": "核果，蓝色",
+  "confusables": "淡色梾木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271575-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2609",
+  "name_zh": "光滑梾木",
+  "name_sci": "Cornus glabrata",
+  "family": "山茱萸科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "俄勒冈南部至加利福尼亚",
+  "life_form": "落叶灌木",
+  "key_features": "小枝光滑，紫红色；果白色至淡蓝色",
+  "leaf": "叶对生，披针形，近无毛",
+  "flower": "伞房状聚伞花序，花白色",
+  "fruit": "核果，白色至淡蓝色",
+  "confusables": "偃伏梾木（库中P1838）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271579-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2610",
+  "name_zh": "黑果山茱萸",
+  "name_sci": "Cornus sessilis",
+  "family": "山茱萸科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "俄勒冈南部至加利福尼亚北部",
+  "life_form": "灌木或小乔木",
+  "key_features": "花先叶开放，黄色，具总苞；果黑色",
+  "leaf": "叶对生，卵形至椭圆形",
+  "flower": "伞形花序，花黄色，具总苞片",
+  "fruit": "核果，成熟时黑色",
+  "confusables": "山茱萸（库中P1834）；欧洲山茱萸（库中P1835）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:66176-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2611",
+  "name_zh": "盘花梾木",
+  "name_sci": "Cornus disciflora",
+  "family": "山茱萸科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至中美洲",
+  "life_form": "灌木或乔木",
+  "key_features": "叶革质；圆锥状聚伞花序，花小",
+  "leaf": "叶对生，椭圆形，革质",
+  "flower": "圆锥状聚伞花序，花小，白色至黄绿色",
+  "fruit": "核果",
+  "confusables": "秘鲁梾木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271555-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2612",
+  "name_zh": "秘鲁梾木",
+  "name_sci": "Cornus peruviana",
+  "family": "山茱萸科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "哥斯达黎加至委内瑞拉西北部和玻利维亚",
+  "life_form": "乔木",
+  "key_features": "叶对生；聚伞花序，花白色",
+  "leaf": "叶对生，椭圆形，弧形侧脉",
+  "flower": "聚伞花序，花白色",
+  "fruit": "核果",
+  "confusables": "盘花梾木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:66159-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2613",
+  "name_zh": "西方草茱萸",
+  "name_sci": "Cornus unalaschkensis",
+  "family": "山茱萸科",
+  "continents": [
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "俄罗斯远东，亚北极美洲至美国西部",
+  "life_form": "多年生草本",
+  "key_features": "植株矮小；叶轮生于茎顶；白色总苞片四枚；果红色",
+  "leaf": "叶近轮生于茎顶，椭圆形",
+  "flower": "头状花序，外具白色总苞片",
+  "fruit": "核果，红色",
+  "confusables": "加拿大草茱萸（库中P712）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271698-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2614",
+  "name_zh": "瑞典草茱萸",
+  "name_sci": "Cornus suecica",
+  "family": "山茱萸科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "北半球亚北极至北温带",
+  "life_form": "多年生草本",
+  "key_features": "叶对生于茎上；花序中心花深紫色，外具白色总苞片；果红色",
+  "leaf": "叶对生，卵形，无柄",
+  "flower": "头状花序，花深紫色，外具白色总苞片",
+  "fruit": "核果，红色",
+  "confusables": "加拿大草茱萸（库中P712，叶轮生于茎顶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271681-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载本种在波兰已灭绝。"
+ },
+ {
+  "id": "P2615",
+  "name_zh": "非洲山茱萸",
+  "name_sci": "Cornus volkensii",
+  "family": "山茱萸科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南苏丹至非洲南部热带",
+  "life_form": "乔木",
+  "key_features": "叶对生；聚伞花序，花小",
+  "leaf": "叶对生，椭圆形，弧形侧脉",
+  "flower": "聚伞花序，花小",
+  "fruit": "核果",
+  "confusables": "秘鲁梾木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271704-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2616",
+  "name_zh": "头状四照花",
+  "name_sci": "Cornus capitata",
+  "family": "山茱萸科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "巴基斯坦至中国南部",
+  "life_form": "常绿灌木或乔木",
+  "key_features": "常绿；头状花序外具淡黄白色总苞片；聚合果红色",
+  "leaf": "叶对生，长圆形，革质，被毛",
+  "flower": "头状花序，外具淡黄白色总苞片",
+  "fruit": "聚合果，红色",
+  "confusables": "四照花（库中P900，落叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271525-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载本种已引入新西兰。"
+ },
+ {
+  "id": "P2617",
+  "name_zh": "川鄂山茱萸",
+  "name_sci": "Cornus chinensis",
+  "family": "山茱萸科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏至中国中部和南部",
+  "life_form": "灌木或乔木",
+  "key_features": "花先叶开放，黄色，伞形花序；果紫黑色",
+  "leaf": "叶对生，卵形，被毛",
+  "flower": "伞形花序，花黄色，具总苞片",
+  "fruit": "核果，紫黑色",
+  "confusables": "山茱萸（库中P1834，果红色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271531-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2618",
+  "name_zh": "毛梾",
+  "name_sci": "Cornus walteri",
+  "family": "山茱萸科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至朝鲜半岛",
+  "life_form": "落叶乔木或灌木",
+  "key_features": "树皮黑褐色，纵裂；伞房状聚伞花序，花白色；果黑色",
+  "leaf": "叶对生，椭圆形，被毛",
+  "flower": "伞房状聚伞花序，花白色",
+  "fruit": "核果，黑色",
+  "confusables": "梾木（库中P1841）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271706-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2619",
+  "name_zh": "沙梾",
+  "name_sci": "Cornus bretschneideri",
+  "family": "山茱萸科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国北部和中部",
+  "life_form": "灌木或小乔木",
+  "key_features": "伞房状聚伞花序，花白色；果蓝黑色",
+  "leaf": "叶对生，卵形至椭圆形",
+  "flower": "伞房状聚伞花序，花白色",
+  "fruit": "核果，蓝黑色",
+  "confusables": "红瑞木（库中P1837，果白色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271516-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2620",
+  "name_zh": "光皮梾木",
+  "name_sci": "Cornus wilsoniana",
+  "family": "山茱萸科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部",
+  "life_form": "灌木或乔木",
+  "key_features": "树皮片状剥落，光滑；花白色；果黑色",
+  "leaf": "叶对生，椭圆形，背面灰白色",
+  "flower": "圆锥状聚伞花序，花白色",
+  "fruit": "核果，黑色",
+  "confusables": "毛梾（库中本阶段，树皮纵裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271707-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2621",
+  "name_zh": "香港四照花",
+  "name_sci": "Cornus hongkongensis",
+  "family": "山茱萸科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至中南半岛北部",
+  "life_form": "常绿乔木",
+  "key_features": "常绿；头状花序外具白色总苞片；聚合果红色",
+  "leaf": "叶对生，椭圆形，革质",
+  "flower": "头状花序，外具白色总苞片",
+  "fruit": "聚合果，红色",
+  "confusables": "头状四照花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271589-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2622",
+  "name_zh": "红椋子",
+  "name_sci": "Cornus hemsleyi",
+  "family": "山茱萸科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国",
+  "life_form": "落叶灌木",
+  "key_features": "小枝红紫色；伞房状聚伞花序，花白色；果黑色",
+  "leaf": "叶对生，卵形，背面被毛",
+  "flower": "伞房状聚伞花序，花白色",
+  "fruit": "核果，黑色",
+  "confusables": "沙梾（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271583-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2623",
+  "name_zh": "长圆叶梾木",
+  "name_sci": "Cornus oblonga",
+  "family": "山茱萸科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "巴基斯坦至中国中南部和中南半岛北部",
+  "life_form": "常绿灌木或乔木",
+  "key_features": "常绿；叶长圆形；圆锥状聚伞花序，花白色",
+  "leaf": "叶对生，长圆形，革质",
+  "flower": "圆锥状聚伞花序，花白色",
+  "fruit": "核果",
+  "confusables": "光皮梾木（库中本阶段，落叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:330225-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2624",
+  "name_zh": "艾德梾木",
+  "name_sci": "Cornus eydeana",
+  "family": "山茱萸科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南）",
+  "life_form": "乔木",
+  "key_features": "叶对生；聚伞花序",
+  "leaf": "叶对生，椭圆形",
+  "flower": "聚伞花序，花小",
+  "fruit": "核果",
+  "confusables": "香港四照花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60426919-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2625",
+  "name_zh": "小梾木",
+  "name_sci": "Cornus quinquenervis",
+  "family": "山茱萸科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部",
+  "life_form": "落叶灌木",
+  "key_features": "叶狭，具弧形侧脉；花白色；果黑色",
+  "leaf": "叶对生，狭椭圆形至披针形",
+  "flower": "伞房状聚伞花序，花白色",
+  "fruit": "核果，黑色",
+  "confusables": "红瑞木（库中P1837）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271652-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2626",
+  "name_zh": "瓜木",
+  "name_sci": "Alangium platanifolium",
+  "family": "山茱萸科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东南部至中国、东亚温带",
+  "life_form": "灌木或小乔木",
+  "key_features": "叶近圆形，掌状浅裂；花瓣线形，白色，反卷",
+  "leaf": "叶互生，近圆形，掌状三至五浅裂",
+  "flower": "聚伞花序，花瓣线形，白色，反卷",
+  "fruit": "核果",
+  "confusables": "八角枫（库中P1842）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271428-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2627",
+  "name_zh": "鼠尾草叶八角枫",
+  "name_sci": "Alangium salviifolium",
+  "family": "山茱萸科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "东非热带，科摩罗，印度次大陆",
+  "life_form": "灌木或乔木",
+  "key_features": "叶互生，长圆形；花瓣线形，白色",
+  "leaf": "叶互生，长圆形至披针形",
+  "flower": "花簇生，花瓣线形，白色",
+  "fruit": "核果",
+  "confusables": "瓜木（库中本阶段，叶掌状浅裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271431-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2628",
+  "name_zh": "毛八角枫",
+  "name_sci": "Alangium kurzii",
+  "family": "山茱萸科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "不丹至中国中部和南部、苏门答腊",
+  "life_form": "灌木或乔木",
+  "key_features": "叶背密被毛；花瓣线形，白色",
+  "leaf": "叶互生，卵形，背面密被毛",
+  "flower": "聚伞花序，花瓣线形，白色",
+  "fruit": "核果",
+  "confusables": "八角枫（库中P1842）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271414-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2629",
+  "name_zh": "爪哇八角枫",
+  "name_sci": "Alangium villosum",
+  "family": "山茱萸科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "爪哇",
+  "life_form": "灌木或乔木",
+  "key_features": "叶互生；花瓣线形",
+  "leaf": "叶互生，长圆形，被毛",
+  "flower": "聚伞花序，花瓣线形",
+  "fruit": "核果",
+  "confusables": "毛八角枫（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271438-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2630",
+  "name_zh": "所罗门八角枫",
+  "name_sci": "Alangium solomonense",
+  "family": "山茱萸科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "所罗门群岛至昆士兰北部",
+  "life_form": "乔木",
+  "key_features": "叶互生；花瓣线形",
+  "leaf": "叶互生，椭圆形",
+  "flower": "聚伞花序，花瓣线形",
+  "fruit": "核果",
+  "confusables": "斐济八角枫（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77173745-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2631",
+  "name_zh": "斐济八角枫",
+  "name_sci": "Alangium vitiense",
+  "family": "山茱萸科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "瓦努阿图、新喀里多尼亚、斐济",
+  "life_form": "灌木或乔木",
+  "key_features": "叶互生；花瓣线形",
+  "leaf": "叶互生，椭圆形",
+  "flower": "聚伞花序，花瓣线形",
+  "fruit": "核果",
+  "confusables": "所罗门八角枫（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:98764-3"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2632",
+  "name_zh": "豆腐柴叶八角枫",
+  "name_sci": "Alangium premnifolium",
+  "family": "山茱萸科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部至中南半岛，日本（九州）至南西诸岛",
+  "life_form": "乔木",
+  "key_features": "叶互生；花瓣线形，白色",
+  "leaf": "叶互生，卵形至椭圆形",
+  "flower": "聚伞花序，花瓣线形，白色",
+  "fruit": "核果",
+  "confusables": "八角枫（库中P1842）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:58148-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2633",
+  "name_zh": "水紫树",
+  "name_sci": "Nyssa aquatica",
+  "family": "蓝果树科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东南部",
+  "life_form": "落叶乔木",
+  "key_features": "生于沼泽，树干基部膨大；果紫色",
+  "leaf": "叶互生，卵形，全缘或具疏齿",
+  "flower": "雌雄异株，雄花簇生，雌花单生",
+  "fruit": "核果，紫色",
+  "confusables": "沼泽紫树（库中本阶段）；多花蓝果树（库中P889）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:302695-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2634",
+  "name_zh": "奥吉奇紫树",
+  "name_sci": "Nyssa ogeche",
+  "family": "蓝果树科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国（阿拉巴马南部、佐治亚南部、南卡罗来纳南部、佛罗里达北部）",
+  "life_form": "灌木或乔木",
+  "key_features": "果长圆形，红色",
+  "leaf": "叶互生，长圆形，被毛",
+  "flower": "雌雄异株，花小",
+  "fruit": "核果，红色",
+  "confusables": "水紫树（库中本阶段，果紫色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271947-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2635",
+  "name_zh": "沼泽紫树",
+  "name_sci": "Nyssa biflora",
+  "family": "蓝果树科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "伊利诺伊至新泽西和得克萨斯东部",
+  "life_form": "落叶乔木",
+  "key_features": "生于沼泽；雌花常两朵；果蓝黑色",
+  "leaf": "叶互生，狭倒卵形，全缘",
+  "flower": "雌花常两朵生于花序梗顶端",
+  "fruit": "核果，蓝黑色",
+  "confusables": "多花蓝果树（库中P889）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:171263-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2636",
+  "name_zh": "蓝果树",
+  "name_sci": "Nyssa sinensis",
+  "family": "蓝果树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至中南半岛北部",
+  "life_form": "落叶乔木",
+  "key_features": "秋叶变红；果蓝黑色",
+  "leaf": "叶互生，椭圆形，全缘",
+  "flower": "伞形或短总状花序，花小",
+  "fruit": "核果，蓝黑色",
+  "confusables": "多花蓝果树（库中P889）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271952-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2637",
+  "name_zh": "华南蓝果树",
+  "name_sci": "Nyssa javanica",
+  "family": "蓝果树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅东部至中国南部和马来西亚西部",
+  "life_form": "常绿乔木",
+  "key_features": "叶革质；果椭圆形",
+  "leaf": "叶互生，椭圆形，革质，全缘",
+  "flower": "伞形花序，花小",
+  "fruit": "核果",
+  "confusables": "蓝果树（库中本阶段，落叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271941-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2638",
+  "name_zh": "喜树",
+  "name_sci": "Camptotheca acuminata",
+  "family": "蓝果树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南北部",
+  "life_form": "落叶乔木",
+  "key_features": "头状花序球形；果为多数翅果聚成头状",
+  "leaf": "叶互生，长圆形，弧形侧脉明显",
+  "flower": "头状花序球形，花小",
+  "fruit": "翅果聚生成头状",
+  "confusables": "珙桐（库中P153）",
+  "caution": "PMC 文献称其所含喜树碱有严重毒性；勿误食",
+  "danger": "注意",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271482-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9777303/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3672862/"
+  ],
+  "notes": "PMC 文献称喜树碱因严重毒性（含膀胱毒性）而终止临床试验，给出警示但无评级，记为注意。"
+ },
+ {
+  "id": "P2639",
+  "name_zh": "马蹄参",
+  "name_sci": "Diplopanax stachyanthus",
+  "family": "蓝果树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南北部",
+  "life_form": "常绿乔木",
+  "key_features": "叶革质，簇生枝顶；穗状圆锥花序",
+  "leaf": "叶互生，倒披针形，革质",
+  "flower": "穗状圆锥花序顶生",
+  "fruit": "核果",
+  "confusables": "华南蓝果树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90391-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2640",
+  "name_zh": "印度单室茱萸",
+  "name_sci": "Mastixia arborea",
+  "family": "蓝果树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度西南部，斯里兰卡",
+  "life_form": "常绿乔木",
+  "key_features": "叶革质；圆锥状聚伞花序",
+  "leaf": "叶对生，椭圆形，革质",
+  "flower": "圆锥状聚伞花序，花小",
+  "fruit": "核果",
+  "confusables": "五蕊单室茱萸（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271863-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2641",
+  "name_zh": "卫矛叶单室茱萸",
+  "name_sci": "Mastixia euonymoides",
+  "family": "蓝果树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿萨姆至泰国西北部",
+  "life_form": "常绿乔木",
+  "key_features": "叶革质；聚伞花序",
+  "leaf": "叶对生，椭圆形，革质",
+  "flower": "聚伞花序，花小",
+  "fruit": "核果",
+  "confusables": "印度单室茱萸（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271874-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2642",
+  "name_zh": "五蕊单室茱萸",
+  "name_sci": "Mastixia pentandra",
+  "family": "蓝果树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅东部至中国（云南南部）和马来西亚地区",
+  "life_form": "常绿乔木",
+  "key_features": "叶革质；花五数",
+  "leaf": "叶对生或近对生，椭圆形，革质",
+  "flower": "聚伞花序，花小，五数",
+  "fruit": "核果",
+  "confusables": "卫矛叶单室茱萸（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P66",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271896-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
