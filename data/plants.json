@@ -60006,5 +60006,972 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:704408-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2403",
+  "name_zh": "金缕梅",
+  "name_sci": "Hamamelis mollis",
+  "family": "金缕梅科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "冬末至早春先叶开花；花瓣带状，金黄色；叶背密被绒毛",
+  "leaf": "叶互生，宽倒卵形，基部偏斜，边缘具波状齿，背面密被绒毛",
+  "flower": "花簇生，花瓣带状，金黄色，萼片紫红色",
+  "fruit": "蒴果木质，开裂弹出黑色种子",
+  "confusables": "北美金缕梅（库中P619，秋季开花）；蜡瓣花（库中本阶段，花序下垂、花瓣非带状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430687-1",
+   "https://plants.ces.ncsu.edu/plants/hamamelis-mollis/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称其易与蜡瓣花属和杂种金缕梅混淆。"
+ },
+ {
+  "id": "P2404",
+  "name_zh": "日本金缕梅",
+  "name_sci": "Hamamelis japonica",
+  "family": "金缕梅科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中西部和南部",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "先叶开花；花瓣带状，皱曲，黄色；叶背毛较少",
+  "leaf": "叶互生，宽卵形至倒卵形，边缘具波状齿",
+  "flower": "花簇生，花瓣带状，皱曲，黄色",
+  "fruit": "蒴果木质，开裂弹出种子",
+  "confusables": "金缕梅（库中本阶段，叶背密被绒毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430683-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2405",
+  "name_zh": "春花金缕梅",
+  "name_sci": "Hamamelis vernalis",
+  "family": "金缕梅科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中东部（阿肯色、密苏里、俄克拉何马）",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "冬末早春开花；花小，花瓣带状，黄色至红色；常形成根蘖丛",
+  "leaf": "叶互生，倒卵形，边缘具波状齿",
+  "flower": "花簇生，花瓣带状，黄色、橙色至红色",
+  "fruit": "蒴果木质，开裂弹出种子",
+  "confusables": "北美金缕梅（库中P619，秋季开花）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:117154-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2406",
+  "name_zh": "穗序蜡瓣花",
+  "name_sci": "Corylopsis spicata",
+  "family": "金缕梅科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本南部（高知县）",
+  "life_form": "落叶灌木",
+  "key_features": "先叶开花；总状花序下垂，淡黄色，花药紫红色",
+  "leaf": "叶互生，近圆形至宽卵形，边缘具齿，背面被毛",
+  "flower": "总状花序下垂，花淡黄色，花药紫红色",
+  "fruit": "蒴果木质",
+  "confusables": "少花蜡瓣花（库中本阶段，花序短）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430582-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2407",
+  "name_zh": "少花蜡瓣花",
+  "name_sci": "Corylopsis pauciflora",
+  "family": "金缕梅科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "韩国南部，日本中部，台湾",
+  "life_form": "落叶灌木",
+  "key_features": "枝细密；花序短，花少，淡黄色，先叶开放",
+  "leaf": "叶互生，卵形，较小，边缘具齿",
+  "flower": "短总状花序下垂，花少，淡黄色",
+  "fruit": "蒴果木质",
+  "confusables": "穗序蜡瓣花（库中本阶段，花序较长）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430577-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2408",
+  "name_zh": "光叶蜡瓣花",
+  "name_sci": "Corylopsis glabrescens",
+  "family": "金缕梅科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中南部和南部（纪伊半岛、雾岛山、四国）",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "先叶开花；总状花序下垂，淡黄色；叶背近无毛",
+  "leaf": "叶互生，卵形，边缘具齿，背面近无毛",
+  "flower": "总状花序下垂，淡黄色",
+  "fruit": "蒴果木质",
+  "confusables": "穗序蜡瓣花（库中本阶段，叶背被毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430562-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2409",
+  "name_zh": "后藤蜡瓣花",
+  "name_sci": "Corylopsis gotoana",
+  "family": "金缕梅科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中南部和南部",
+  "life_form": "落叶灌木",
+  "key_features": "先叶开花；总状花序下垂，淡黄色",
+  "leaf": "叶互生，卵形至宽卵形，边缘具齿",
+  "flower": "总状花序下垂，淡黄色",
+  "fruit": "蒴果木质",
+  "confusables": "光叶蜡瓣花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430565-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2410",
+  "name_zh": "蜡瓣花",
+  "name_sci": "Corylopsis sinensis",
+  "family": "金缕梅科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至缅甸北部",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "先叶开花；总状花序下垂，黄色；叶背被毛",
+  "leaf": "叶互生，倒卵形，边缘具锯齿，背面被毛",
+  "flower": "总状花序下垂，花黄色",
+  "fruit": "蒴果木质，近球形",
+  "confusables": "金缕梅（库中本阶段，花瓣带状）；瑞木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430581-1",
+   "https://plants.ces.ncsu.edu/plants/corylopsis-sinensis/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P2411",
+  "name_zh": "朝鲜蜡瓣花",
+  "name_sci": "Corylopsis coreana",
+  "family": "金缕梅科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "韩国中部和南部",
+  "life_form": "落叶灌木",
+  "key_features": "先叶开花；总状花序下垂，淡黄色",
+  "leaf": "叶互生，卵形，边缘具齿",
+  "flower": "总状花序下垂，淡黄色",
+  "fruit": "蒴果木质",
+  "confusables": "少花蜡瓣花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430561-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2412",
+  "name_zh": "瑞木（大果蜡瓣花）",
+  "name_sci": "Corylopsis multiflora",
+  "family": "金缕梅科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部，台湾",
+  "life_form": "落叶或半常绿灌木或小乔木",
+  "key_features": "总状花序，花多，黄色；叶较大，革质",
+  "leaf": "叶互生，倒卵形至宽卵形，边缘具齿",
+  "flower": "总状花序，花多，黄色",
+  "fruit": "蒴果木质，较大",
+  "confusables": "蜡瓣花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430575-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2413",
+  "name_zh": "腺蜡瓣花",
+  "name_sci": "Corylopsis glandulifera",
+  "family": "金缕梅科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（安徽、江西、浙江）",
+  "life_form": "落叶灌木",
+  "key_features": "先叶开花；总状花序下垂，黄色",
+  "leaf": "叶互生，倒卵形，边缘具齿",
+  "flower": "总状花序下垂，黄色",
+  "fruit": "蒴果木质",
+  "confusables": "蜡瓣花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430563-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2414",
+  "name_zh": "蚊母树",
+  "name_sci": "Distylium racemosum",
+  "family": "金缕梅科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中部和南部至海南",
+  "life_form": "常绿乔木或灌木",
+  "key_features": "叶革质，椭圆形；花无花瓣，萼片和雄蕊红色；叶上常有虫瘿",
+  "leaf": "叶互生，椭圆形至倒卵形，革质，全缘",
+  "flower": "总状花序腋生，花无花瓣，雄蕊红色",
+  "fruit": "蒴果木质，被星状毛",
+  "confusables": "小叶蚊母树（库中本阶段，叶小）；水丝梨（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430636-1",
+   "https://plants.ces.ncsu.edu/plants/distylium-racemosum/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称蚊母树属花无花瓣，由鲜色花萼和雄蕊组成。"
+ },
+ {
+  "id": "P2415",
+  "name_zh": "小叶蚊母树",
+  "name_sci": "Distylium buxifolium",
+  "family": "金缕梅科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部",
+  "life_form": "常绿灌木",
+  "key_features": "叶小，倒披针形，革质；花无花瓣，雄蕊红色",
+  "leaf": "叶互生，倒披针形，小，革质",
+  "flower": "花簇生叶腋，无花瓣，雄蕊红色",
+  "fruit": "蒴果木质",
+  "confusables": "蚊母树（库中本阶段，叶较大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430619-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2416",
+  "name_zh": "杨梅叶蚊母树",
+  "name_sci": "Distylium myricoides",
+  "family": "金缕梅科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶长圆形，上部边缘具齿；花无花瓣",
+  "leaf": "叶互生，长圆形至倒披针形，上部具齿，革质",
+  "flower": "总状花序腋生，花无花瓣",
+  "fruit": "蒴果木质",
+  "confusables": "蚊母树（库中本阶段，叶全缘）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430633-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2417",
+  "name_zh": "尖叶水丝梨",
+  "name_sci": "Distyliopsis dunnii",
+  "family": "金缕梅科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中国南部至中南半岛和新几内亚",
+  "life_form": "常绿乔木",
+  "key_features": "叶革质，先端尖；花无花瓣",
+  "leaf": "叶互生，椭圆形，革质，先端尖",
+  "flower": "穗状或总状花序，花无花瓣",
+  "fruit": "蒴果木质",
+  "confusables": "水丝梨（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430613-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2418",
+  "name_zh": "水丝梨",
+  "name_sci": "Sycopsis sinensis",
+  "family": "金缕梅科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部，台湾",
+  "life_form": "常绿乔木",
+  "key_features": "叶革质，上部具齿；花无花瓣，簇生",
+  "leaf": "叶互生，长卵形，革质，上部边缘具齿",
+  "flower": "花簇生，无花瓣",
+  "fruit": "蒴果木质，被星状毛",
+  "confusables": "蚊母树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430773-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2419",
+  "name_zh": "檵木",
+  "name_sci": "Loropetalum chinense",
+  "family": "金缕梅科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿萨姆至中国南部和中南半岛北部，日本（本州、九州），台湾",
+  "life_form": "常绿或半常绿灌木或小乔木",
+  "key_features": "花瓣带状，白色，簇生；叶小，卵形，被星状毛",
+  "leaf": "叶互生，卵形，全缘，被星状毛",
+  "flower": "花簇生，花瓣带状，白色",
+  "fruit": "蒴果木质，卵形",
+  "confusables": "金缕梅（库中本阶段，落叶、花黄色）；大果檵木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430722-1",
+   "https://plants.ces.ncsu.edu/plants/loropetalum-chinense/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。POWO 另收录变种 var. rubrum（红花檵木）。NC State 称其易与杂种金缕梅混淆。"
+ },
+ {
+  "id": "P2420",
+  "name_zh": "大果檵木",
+  "name_sci": "Loropetalum subcordatum",
+  "family": "金缕梅科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（广西西南部至贵州）",
+  "life_form": "常绿乔木",
+  "key_features": "叶较大，基部近心形；花瓣带状，白色",
+  "leaf": "叶互生，卵形，基部近心形",
+  "flower": "花簇生，花瓣带状，白色",
+  "fruit": "蒴果木质，较大",
+  "confusables": "檵木（库中本阶段，灌木、叶小）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430726-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2421",
+  "name_zh": "矮北美瓶刷木",
+  "name_sci": "Fothergilla gardenii",
+  "family": "金缕梅科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "北卡罗来纳至佐治亚",
+  "life_form": "落叶灌木",
+  "key_features": "花无花瓣，白色雄蕊组成瓶刷状穗状花序；秋叶红、橙、黄色",
+  "leaf": "叶互生，倒卵形，上部边缘具齿",
+  "flower": "穗状花序顶生，花无花瓣，雄蕊白色",
+  "fruit": "蒴果木质",
+  "confusables": "阔叶北美瓶刷木（库中P898，植株较大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:105421-2",
+   "https://plants.ces.ncsu.edu/plants/fothergilla-gardenii/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称其在野外生于湿润稀树草原和泥炭沼泽。"
+ },
+ {
+  "id": "P2422",
+  "name_zh": "马蹄荷",
+  "name_sci": "Exbucklandia populnea",
+  "family": "金缕梅科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔东部至中国南部和苏门答腊",
+  "life_form": "常绿乔木",
+  "key_features": "叶宽卵形，掌状脉，托叶大，包被顶芽",
+  "leaf": "叶互生，宽卵形至心形，掌状脉，全缘或浅裂",
+  "flower": "头状花序，花小",
+  "fruit": "蒴果木质，聚生成头状",
+  "confusables": "大果马蹄荷（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430650-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2423",
+  "name_zh": "大果马蹄荷",
+  "name_sci": "Exbucklandia tonkinensis",
+  "family": "金缕梅科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南",
+  "life_form": "常绿乔木",
+  "key_features": "叶宽卵形，托叶包被顶芽；头状果序较大",
+  "leaf": "叶互生，宽卵形，全缘或浅裂",
+  "flower": "头状花序，花小",
+  "fruit": "蒴果木质，聚生成头状",
+  "confusables": "马蹄荷（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430653-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2424",
+  "name_zh": "红花荷",
+  "name_sci": "Rhodoleia championii",
+  "family": "金缕梅科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中南半岛至苏门答腊，海南，台湾",
+  "life_form": "常绿乔木",
+  "key_features": "叶革质，背面灰白色；头状花序下垂，花瓣红色",
+  "leaf": "叶互生，卵形至长圆形，革质，背面灰白色",
+  "flower": "头状花序下垂，花瓣红色",
+  "fruit": "蒴果木质，聚生",
+  "confusables": "檵木（库中本阶段，花白色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430745-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2425",
+  "name_zh": "拟银缕梅",
+  "name_sci": "Parrotiopsis jacquemontiana",
+  "family": "金缕梅科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿富汗东部至喜马拉雅西部",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "头状花序，基部有白色花瓣状苞片；花无花瓣",
+  "leaf": "叶互生，近圆形，边缘具齿",
+  "flower": "头状花序，白色苞片包围，花无花瓣",
+  "fruit": "蒴果木质",
+  "confusables": "波斯铁木（库中P892，无白色苞片）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430744-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2426",
+  "name_zh": "牛鼻栓",
+  "name_sci": "Fortunearia sinensis",
+  "family": "金缕梅科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "叶倒卵形，具齿；总状花序顶生，花小",
+  "leaf": "叶互生，倒卵形，边缘具齿，被星状毛",
+  "flower": "总状花序顶生，花小，黄绿色",
+  "fruit": "蒴果木质，被星状毛",
+  "confusables": "山白树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430654-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2427",
+  "name_zh": "壳菜果（米老排）",
+  "name_sci": "Mytilaria laosensis",
+  "family": "金缕梅科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南东南部、广东西部、广西西部）至中南半岛北部",
+  "life_form": "常绿乔木",
+  "key_features": "叶宽卵形，掌状脉，全缘或三浅裂",
+  "leaf": "叶互生，宽卵形，掌状脉，全缘或三浅裂",
+  "flower": "肉穗状花序，花瓣带状，白色",
+  "fruit": "蒴果木质",
+  "confusables": "马蹄荷（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430736-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2428",
+  "name_zh": "山白树",
+  "name_sci": "Sinowilsonia henryi",
+  "family": "金缕梅科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部（至河南）",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "叶倒卵形，具齿；花无花瓣，总状花序下垂",
+  "leaf": "叶互生，倒卵形，边缘具齿，被星状毛",
+  "flower": "总状花序下垂，花无花瓣",
+  "fruit": "蒴果木质，排成下垂果序",
+  "confusables": "牛鼻栓（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430761-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2429",
+  "name_zh": "山铜材",
+  "name_sci": "Chunia bucklandioides",
+  "family": "金缕梅科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "越南北部，海南南部",
+  "life_form": "常绿乔木",
+  "key_features": "叶宽卵形，掌状脉；肉穗状花序",
+  "leaf": "叶互生，宽卵形，掌状脉，全缘或浅裂",
+  "flower": "肉穗状花序，花无花瓣",
+  "fruit": "蒴果木质，聚生",
+  "confusables": "马蹄荷（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430555-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2430",
+  "name_zh": "南非毛枝木",
+  "name_sci": "Trichocladus crinitus",
+  "family": "金缕梅科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省至夸祖鲁-纳塔尔",
+  "life_form": "灌木或乔木",
+  "key_features": "嫩枝被毛；叶对生；头状花序",
+  "leaf": "叶对生，椭圆形，背面被毛",
+  "flower": "头状花序，花瓣带状",
+  "fruit": "蒴果木质",
+  "confusables": "檵木（库中本阶段，原产亚洲、叶互生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430780-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2431",
+  "name_zh": "锡那罗亚莫林木",
+  "name_sci": "Molinadendron sinaloense",
+  "family": "金缕梅科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（锡那罗亚）",
+  "life_form": "灌木或乔木",
+  "key_features": "叶互生；花小，无花瓣",
+  "leaf": "叶互生，卵形至椭圆形",
+  "flower": "花小，无花瓣",
+  "fruit": "蒴果木质",
+  "confusables": "危地马拉莫林木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:163034-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2432",
+  "name_zh": "危地马拉莫林木",
+  "name_sci": "Molinadendron guatemalense",
+  "family": "金缕梅科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "中美洲",
+  "life_form": "乔木",
+  "key_features": "叶互生；花小，无花瓣",
+  "leaf": "叶互生，椭圆形",
+  "flower": "花小，无花瓣",
+  "fruit": "蒴果木质",
+  "confusables": "锡那罗亚莫林木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:163032-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2433",
+  "name_zh": "无毛殖药木",
+  "name_sci": "Embolanthera glabrescens",
+  "family": "金缕梅科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "越南南部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶互生；花瓣带状",
+  "leaf": "叶互生，椭圆形，近无毛",
+  "flower": "花簇生，花瓣带状",
+  "fruit": "蒴果木质",
+  "confusables": "檵木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430643-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2434",
+  "name_zh": "三脉马图木",
+  "name_sci": "Matudaea trinervia",
+  "family": "金缕梅科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥中部和南部至中美洲",
+  "life_form": "乔木",
+  "key_features": "叶具三出脉；花小",
+  "leaf": "叶互生，卵形至椭圆形，三出脉",
+  "flower": "花小，簇生",
+  "fruit": "蒴果木质",
+  "confusables": "危地马拉莫林木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:154829-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2435",
+  "name_zh": "大叶连香树",
+  "name_sci": "Cercidiphyllum magnificum",
+  "family": "连香树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本（本州北部和中部）",
+  "life_form": "落叶乔木",
+  "key_features": "叶对生，心形至近圆形，较大；秋叶黄色",
+  "leaf": "叶对生，心形至近圆形，边缘具钝齿",
+  "flower": "雌雄异株，花小，无花被，先叶开放",
+  "fruit": "蓇葖果，种子具翅",
+  "confusables": "连香树（库中P158，叶较小）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:163100-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载 Cercidiphyllum japonicum var. magnificum 为本种同名异名；NC State 称连香树属仅含两种。"
+ },
+ {
+  "id": "P2436",
+  "name_zh": "苏合香",
+  "name_sci": "Liquidambar orientalis",
+  "family": "蕈树科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "东爱琴海群岛（罗得岛）至土耳其西部和西南部",
+  "life_form": "落叶乔木",
+  "key_features": "叶掌状五裂；头状果序球形，具刺；树皮可流出树脂",
+  "leaf": "叶互生，掌状深裂，裂片具齿",
+  "flower": "雄花排成总状，雌花头状",
+  "fruit": "头状果序球形，木质，具刺状宿存花柱",
+  "confusables": "北美枫香（库中P245）；枫香（库中P054，叶三裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430714-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2437",
+  "name_zh": "缺萼枫香树",
+  "name_sci": "Liquidambar acalycina",
+  "family": "蕈树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部",
+  "life_form": "落叶乔木",
+  "key_features": "叶掌状三裂；头状果序无萼齿",
+  "leaf": "叶互生，掌状三裂，边缘具齿",
+  "flower": "雄花排成总状，雌花头状",
+  "fruit": "头状果序球形，无萼齿",
+  "confusables": "枫香（库中P054，果序具萼齿）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430700-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2438",
+  "name_zh": "细柄蕈树",
+  "name_sci": "Liquidambar gracilipes",
+  "family": "蕈树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部",
+  "life_form": "常绿乔木",
+  "key_features": "叶卵状披针形，全缘或具钝齿；果序梗细长",
+  "leaf": "叶互生，卵状披针形，革质",
+  "flower": "雄花排成穗状，雌花头状",
+  "fruit": "头状果序，果梗细长",
+  "confusables": "蕈树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77134709-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 将蕈树属并入枫香属。"
+ },
+ {
+  "id": "P2439",
+  "name_zh": "细青皮（高大蕈树）",
+  "name_sci": "Liquidambar excelsa",
+  "family": "蕈树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "不丹至中国（云南东南部）和马来西亚地区西部",
+  "life_form": "常绿大乔木",
+  "key_features": "叶革质，卵形；头状果序",
+  "leaf": "叶互生，卵形至长圆形，革质，边缘具细齿",
+  "flower": "雄花排成穗状，雌花头状",
+  "fruit": "头状果序，木质",
+  "confusables": "蕈树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:58631-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2440",
+  "name_zh": "赤水蕈树",
+  "name_sci": "Liquidambar multinervis",
+  "family": "蕈树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（贵州北部）",
+  "life_form": "常绿乔木",
+  "key_features": "叶革质，侧脉多",
+  "leaf": "叶互生，长圆形，革质，侧脉多",
+  "flower": "雄花排成穗状，雌花头状",
+  "fruit": "头状果序",
+  "confusables": "蕈树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77134710-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2441",
+  "name_zh": "蕈树",
+  "name_sci": "Liquidambar chinensis",
+  "family": "蕈树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南",
+  "life_form": "常绿乔木",
+  "key_features": "叶革质，倒卵状长圆形，具钝齿；头状果序",
+  "leaf": "叶互生，倒卵状长圆形，革质，边缘具钝齿",
+  "flower": "雄花排成穗状，雌花头状",
+  "fruit": "头状果序，木质",
+  "confusables": "枫香（库中P054，落叶、叶掌状裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:430707-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2442",
+  "name_zh": "细柄半枫荷",
+  "name_sci": "Liquidambar chingii",
+  "family": "蕈树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南",
+  "life_form": "常绿或半常绿乔木",
+  "key_features": "叶形多变，不裂或掌状浅裂；头状果序",
+  "leaf": "叶互生，不裂或掌状二至三浅裂",
+  "flower": "雄花排成穗状，雌花头状",
+  "fruit": "头状果序，木质",
+  "confusables": "枫香（库中P054）；蕈树（库中本阶段，叶不裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P61",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77134708-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
