@@ -63918,5 +63918,984 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792759-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2563",
+  "name_zh": "蜡莲绣球",
+  "name_sci": "Hydrangea strigosa",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川至陕西南部和湖南西北部）",
+  "life_form": "落叶灌木",
+  "key_features": "小枝和叶背被糙伏毛；伞房状聚伞花序，边缘具不育花",
+  "leaf": "叶对生，长圆形至披针形，背面被糙伏毛",
+  "flower": "伞房状聚伞花序，孕性花小，边缘不育花萼片大",
+  "fruit": "蒴果",
+  "confusables": "乔木绣球（库中P2058）",
+  "caution": "大量误食可致恶心、胃痛、呕吐",
+  "danger": "注意",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791692-1",
+   "https://plants.ces.ncsu.edu/plants/hydrangea/"
+  ],
+  "notes": "毒性评级借自绣球属（NC State 评为低毒，有毒成分为绣球苷类氰苷，大量误食可致恶心、胃痛、呕吐、出汗），非本种专门记录；NC State 同时称属内只有绣球（H. macrophylla）有已知毒性记录。"
+ },
+ {
+  "id": "P2564",
+  "name_zh": "长柄绣球",
+  "name_sci": "Hydrangea longipes",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和中东部",
+  "life_form": "落叶灌木",
+  "key_features": "叶柄长，叶宽卵形；伞房状聚伞花序白色，具不育花",
+  "leaf": "叶对生，宽卵形至近圆形，叶柄长",
+  "flower": "伞房状聚伞花序，白色，边缘具不育花",
+  "fruit": "蒴果",
+  "confusables": "蜡莲绣球（库中本阶段，叶柄较短、叶背被糙伏毛）",
+  "caution": "大量误食可致恶心、胃痛、呕吐",
+  "danger": "注意",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791634-1",
+   "https://plants.ces.ncsu.edu/plants/hydrangea/"
+  ],
+  "notes": "毒性评级借自绣球属（NC State 评为低毒，有毒成分为绣球苷类氰苷，大量误食可致恶心、胃痛、呕吐、出汗），非本种专门记录；NC State 同时称属内只有绣球（H. macrophylla）有已知毒性记录。"
+ },
+ {
+  "id": "P2565",
+  "name_zh": "微绒绣球",
+  "name_sci": "Hydrangea heteromalla",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国（四川、云南）和中南半岛北部",
+  "life_form": "灌木或小乔木",
+  "key_features": "叶背被微绒毛；伞房状聚伞花序，边缘不育花白色",
+  "leaf": "叶对生，卵形至椭圆形，背面被微绒毛",
+  "flower": "伞房状聚伞花序，边缘不育花白色",
+  "fruit": "蒴果",
+  "confusables": "大果绣球（库中本阶段）",
+  "caution": "大量误食可致恶心、胃痛、呕吐",
+  "danger": "注意",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791600-1",
+   "https://plants.ces.ncsu.edu/plants/hydrangea/"
+  ],
+  "notes": "毒性评级借自绣球属（NC State 评为低毒，有毒成分为绣球苷类氰苷，大量误食可致恶心、胃痛、呕吐、出汗），非本种专门记录；NC State 同时称属内只有绣球（H. macrophylla）有已知毒性记录。"
+ },
+ {
+  "id": "P2566",
+  "name_zh": "大果绣球",
+  "name_sci": "Hydrangea macrocarpa",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川南部、云南北部）",
+  "life_form": "灌木或小乔木",
+  "key_features": "伞房状聚伞花序，边缘具白色不育花；蒴果较大",
+  "leaf": "叶对生，卵形至椭圆形，背面被毛",
+  "flower": "伞房状聚伞花序，边缘具白色不育花",
+  "fruit": "蒴果",
+  "confusables": "微绒绣球（库中本阶段）",
+  "caution": "大量误食可致恶心、胃痛、呕吐",
+  "danger": "注意",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791636-1",
+   "https://plants.ces.ncsu.edu/plants/hydrangea/"
+  ],
+  "notes": "毒性评级借自绣球属（NC State 评为低毒，有毒成分为绣球苷类氰苷，大量误食可致恶心、胃痛、呕吐、出汗），非本种专门记录；NC State 同时称属内只有绣球（H. macrophylla）有已知毒性记录。POWO 列 Hydrangea heteromalla var. mollis 为本种异名。"
+ },
+ {
+  "id": "P2567",
+  "name_zh": "常山",
+  "name_sci": "Hydrangea febrifuga",
+  "family": "绣球科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中国中部和南部至马来西亚地区和新几内亚",
+  "life_form": "亚灌木或灌木",
+  "key_features": "花蓝色或带紫色，无不育花；浆果蓝色",
+  "leaf": "叶对生，椭圆形至披针形，边缘具锯齿",
+  "flower": "伞房状圆锥花序，花蓝色或带紫色",
+  "fruit": "浆果，蓝色",
+  "confusables": "绣球（库中P2056，具大型不育花）",
+  "caution": "PMC 文献称其所含常山碱有强肝毒性并可致剧烈呕吐；勿误食或自行服用",
+  "danger": "注意",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77152127-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2072810/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3059462/",
+   "https://plants.ces.ncsu.edu/plants/hydrangea/"
+  ],
+  "notes": "PMC 文献称常山碱（febrifugine）有强肝毒性、可致剧烈呕吐，给出警示但无评级，记为注意；绣球属在 NC State 也评为低毒（属级）。POWO 显示本种原属常山属（Dichroa）。"
+ },
+ {
+  "id": "P2568",
+  "name_zh": "智利绣球",
+  "name_sci": "Hydrangea serratifolia",
+  "family": "绣球科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "智利中部和南部至阿根廷西南部",
+  "life_form": "常绿木质藤本",
+  "key_features": "以气生根攀援；叶革质；花序白色，无明显不育花",
+  "leaf": "叶对生，革质，椭圆形，边缘具齿",
+  "flower": "圆锥状聚伞花序，花小，白色",
+  "fruit": "蒴果",
+  "confusables": "墨西哥攀援绣球（库中本阶段）",
+  "caution": "大量误食可致恶心、胃痛、呕吐",
+  "danger": "注意",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791683-1",
+   "https://plants.ces.ncsu.edu/plants/hydrangea/"
+  ],
+  "notes": "毒性评级借自绣球属（NC State 评为低毒，有毒成分为绣球苷类氰苷，大量误食可致恶心、胃痛、呕吐、出汗），非本种专门记录；NC State 同时称属内只有绣球（H. macrophylla）有已知毒性记录。"
+ },
+ {
+  "id": "P2569",
+  "name_zh": "墨西哥攀援绣球",
+  "name_sci": "Hydrangea seemannii",
+  "family": "绣球科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥北部（至纳亚里特）",
+  "life_form": "常绿木质藤本",
+  "key_features": "以气生根攀援；叶革质；花序具白色不育花",
+  "leaf": "叶对生，革质，椭圆形",
+  "flower": "伞房状聚伞花序，边缘具白色不育花",
+  "fruit": "蒴果",
+  "confusables": "智利绣球（库中本阶段，无明显不育花）",
+  "caution": "大量误食可致恶心、胃痛、呕吐",
+  "danger": "注意",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:125076-2",
+   "https://plants.ces.ncsu.edu/plants/hydrangea/"
+  ],
+  "notes": "毒性评级借自绣球属（NC State 评为低毒，有毒成分为绣球苷类氰苷，大量误食可致恶心、胃痛、呕吐、出汗），非本种专门记录；NC State 同时称属内只有绣球（H. macrophylla）有已知毒性记录。"
+ },
+ {
+  "id": "P2570",
+  "name_zh": "小绣球（粗毛绣球）",
+  "name_sci": "Hydrangea hirta",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中部和南部",
+  "life_form": "落叶灌木",
+  "key_features": "叶边缘具粗大锯齿，被毛；花序无不育花，花淡蓝色",
+  "leaf": "叶对生，宽卵形，边缘具粗锯齿，被毛",
+  "flower": "伞房状聚伞花序，花小，淡蓝色，无不育花",
+  "fruit": "蒴果",
+  "confusables": "山绣球（库中P2060，具不育花）",
+  "caution": "大量误食可致恶心、胃痛、呕吐",
+  "danger": "注意",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791603-1",
+   "https://plants.ces.ncsu.edu/plants/hydrangea/"
+  ],
+  "notes": "毒性评级借自绣球属（NC State 评为低毒，有毒成分为绣球苷类氰苷，大量误食可致恶心、胃痛、呕吐、出汗），非本种专门记录；NC State 同时称属内只有绣球（H. macrophylla）有已知毒性记录。"
+ },
+ {
+  "id": "P2571",
+  "name_zh": "全缘叶绣球",
+  "name_sci": "Hydrangea integrifolia",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "台湾至菲律宾",
+  "life_form": "常绿攀援灌木",
+  "key_features": "附生攀援；叶全缘，革质；花序具白色不育花",
+  "leaf": "叶对生，革质，椭圆形，全缘",
+  "flower": "伞房状聚伞花序，边缘具白色不育花",
+  "fruit": "蒴果",
+  "confusables": "冠盖绣球（库中P2069）",
+  "caution": "大量误食可致恶心、胃痛、呕吐",
+  "danger": "注意",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791613-1",
+   "https://plants.ces.ncsu.edu/plants/hydrangea/"
+  ],
+  "notes": "毒性评级借自绣球属（NC State 评为低毒，有毒成分为绣球苷类氰苷，大量误食可致恶心、胃痛、呕吐、出汗），非本种专门记录；NC State 同时称属内只有绣球（H. macrophylla）有已知毒性记录。"
+ },
+ {
+  "id": "P2572",
+  "name_zh": "黄脉绣球",
+  "name_sci": "Hydrangea luteovenosa",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中南部和南部",
+  "life_form": "落叶灌木",
+  "key_features": "叶小，叶脉黄色；花序边缘具白色不育花",
+  "leaf": "叶对生，卵形，叶脉带黄色",
+  "flower": "伞房状聚伞花序，边缘具白色不育花",
+  "fruit": "蒴果",
+  "confusables": "小绣球（库中本阶段，无不育花）",
+  "caution": "大量误食可致恶心、胃痛、呕吐",
+  "danger": "注意",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791635-1",
+   "https://plants.ces.ncsu.edu/plants/hydrangea/"
+  ],
+  "notes": "毒性评级借自绣球属（NC State 评为低毒，有毒成分为绣球苷类氰苷，大量误食可致恶心、胃痛、呕吐、出汗），非本种专门记录；NC State 同时称属内只有绣球（H. macrophylla）有已知毒性记录。"
+ },
+ {
+  "id": "P2573",
+  "name_zh": "美洲赤壁木",
+  "name_sci": "Hydrangea barbara",
+  "family": "绣球科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部",
+  "life_form": "木质藤本",
+  "key_features": "以气生根攀援；叶有光泽；花序白色，无不育花",
+  "leaf": "叶对生，卵形至椭圆形，有光泽",
+  "flower": "圆锥状聚伞花序，花小，白色",
+  "fruit": "蒴果",
+  "confusables": "冠盖绣球（库中P2069，具不育花）",
+  "caution": "大量误食可致恶心、胃痛、呕吐",
+  "danger": "注意",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60470170-2",
+   "https://plants.ces.ncsu.edu/plants/hydrangea/"
+  ],
+  "notes": "毒性评级借自绣球属（NC State 评为低毒，有毒成分为绣球苷类氰苷，大量误食可致恶心、胃痛、呕吐、出汗），非本种专门记录；NC State 同时称属内只有绣球（H. macrophylla）有已知毒性记录。POWO 显示本种原属赤壁木属（Decumaria）。"
+ },
+ {
+  "id": "P2574",
+  "name_zh": "蔓性绣球",
+  "name_sci": "Hydrangea scandens",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中部和南部",
+  "life_form": "攀援灌木",
+  "key_features": "枝条细长蔓生；花序边缘具白色不育花",
+  "leaf": "叶对生，长圆形至披针形",
+  "flower": "伞房状聚伞花序，边缘具白色不育花",
+  "fruit": "蒴果",
+  "confusables": "黄脉绣球（库中本阶段）",
+  "caution": "大量误食可致恶心、胃痛、呕吐",
+  "danger": "注意",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791678-1",
+   "https://plants.ces.ncsu.edu/plants/hydrangea/"
+  ],
+  "notes": "毒性评级借自绣球属（NC State 评为低毒，有毒成分为绣球苷类氰苷，大量误食可致恶心、胃痛、呕吐、出汗），非本种专门记录；NC State 同时称属内只有绣球（H. macrophylla）有已知毒性记录。"
+ },
+ {
+  "id": "P2575",
+  "name_zh": "西南绣球",
+  "name_sci": "Hydrangea davidii",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川中南部、贵州中南部、云南）至中南半岛北部",
+  "life_form": "落叶灌木",
+  "key_features": "伞房状聚伞花序，孕性花蓝色，边缘不育花白色",
+  "leaf": "叶对生，长圆形至披针形，边缘具锯齿",
+  "flower": "伞房状聚伞花序，孕性花蓝色，边缘不育花白色",
+  "fruit": "蒴果",
+  "confusables": "常山（库中本阶段，无不育花）",
+  "caution": "大量误食可致恶心、胃痛、呕吐",
+  "danger": "注意",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791576-1",
+   "https://plants.ces.ncsu.edu/plants/hydrangea/"
+  ],
+  "notes": "毒性评级借自绣球属（NC State 评为低毒，有毒成分为绣球苷类氰苷，大量误食可致恶心、胃痛、呕吐、出汗），非本种专门记录；NC State 同时称属内只有绣球（H. macrophylla）有已知毒性记录。"
+ },
+ {
+  "id": "P2576",
+  "name_zh": "挂苦绣球",
+  "name_sci": "Hydrangea xanthoneura",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中南部至缅甸",
+  "life_form": "灌木或小乔木",
+  "key_features": "叶脉带黄色；伞房状聚伞花序，边缘不育花白色",
+  "leaf": "叶对生，椭圆形，叶脉带黄色",
+  "flower": "伞房状聚伞花序，边缘不育花白色",
+  "fruit": "蒴果",
+  "confusables": "圆锥绣球（库中P2057，圆锥花序）",
+  "caution": "大量误食可致恶心、胃痛、呕吐",
+  "danger": "注意",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791714-1",
+   "https://plants.ces.ncsu.edu/plants/hydrangea/"
+  ],
+  "notes": "毒性评级借自绣球属（NC State 评为低毒，有毒成分为绣球苷类氰苷，大量误食可致恶心、胃痛、呕吐、出汗），非本种专门记录；NC State 同时称属内只有绣球（H. macrophylla）有已知毒性记录。"
+ },
+ {
+  "id": "P2577",
+  "name_zh": "粗枝绣球",
+  "name_sci": "Hydrangea robusta",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔东部至中国南部和中南半岛",
+  "life_form": "灌木或小乔木",
+  "key_features": "枝粗壮，被毛；叶大；花序边缘具不育花",
+  "leaf": "叶对生，宽卵形，大，边缘具齿，被毛",
+  "flower": "伞房状聚伞花序，孕性花淡紫色，边缘具不育花",
+  "fruit": "蒴果",
+  "confusables": "马桑绣球（库中P2061）",
+  "caution": "大量误食可致恶心、胃痛、呕吐",
+  "danger": "注意",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791671-1",
+   "https://plants.ces.ncsu.edu/plants/hydrangea/"
+  ],
+  "notes": "毒性评级借自绣球属（NC State 评为低毒，有毒成分为绣球苷类氰苷，大量误食可致恶心、胃痛、呕吐、出汗），非本种专门记录；NC State 同时称属内只有绣球（H. macrophylla）有已知毒性记录。"
+ },
+ {
+  "id": "P2578",
+  "name_zh": "苞叶绣球（玉段花）",
+  "name_sci": "Hydrangea involucrata",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本（本州东部）",
+  "life_form": "落叶灌木",
+  "key_features": "花序幼时被大型苞片包成球形；孕性花淡紫色",
+  "leaf": "叶对生，长圆形，被糙毛",
+  "flower": "伞房状聚伞花序，幼时被苞片包裹，边缘具白色不育花",
+  "fruit": "蒴果",
+  "confusables": "山绣球（库中P2060，无大型苞片）",
+  "caution": "大量误食可致恶心、胃痛、呕吐",
+  "danger": "注意",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791614-1",
+   "https://plants.ces.ncsu.edu/plants/hydrangea/"
+  ],
+  "notes": "毒性评级借自绣球属（NC State 评为低毒，有毒成分为绣球苷类氰苷，大量误食可致恶心、胃痛、呕吐、出汗），非本种专门记录；NC State 同时称属内只有绣球（H. macrophylla）有已知毒性记录。POWO 列 Platycrater involucrata 为本种异名。"
+ },
+ {
+  "id": "P2579",
+  "name_zh": "毛山梅花",
+  "name_sci": "Philadelphus pubescens",
+  "family": "绣球科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东南部",
+  "life_form": "灌木或小乔木",
+  "key_features": "叶背被毛；总状花序，花白色，四瓣",
+  "leaf": "叶对生，卵形，背面被毛",
+  "flower": "总状花序，花白色，四瓣",
+  "fruit": "蒴果",
+  "confusables": "无香山梅花（库中P2063，叶背近无毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:192847-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2580",
+  "name_zh": "小叶山梅花",
+  "name_sci": "Philadelphus microphyllus",
+  "family": "绣球科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中西部和西南部至墨西哥北部",
+  "life_form": "落叶灌木",
+  "key_features": "植株矮小；叶小，披针形；花单生或少数，白色",
+  "leaf": "叶对生，小，披针形至卵形",
+  "flower": "花单生或数朵，白色，四瓣",
+  "fruit": "蒴果",
+  "confusables": "刘易斯山梅花（库中P2064，叶较大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792267-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2581",
+  "name_zh": "墨西哥山梅花",
+  "name_sci": "Philadelphus mexicanus",
+  "family": "绣球科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至中美洲",
+  "life_form": "攀援灌木",
+  "key_features": "枝条蔓生；花常单生，乳白色",
+  "leaf": "叶对生，卵形，边缘具细齿",
+  "flower": "花单生或少数，乳白色",
+  "fruit": "蒴果",
+  "confusables": "小叶山梅花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792266-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2582",
+  "name_zh": "太平花",
+  "name_sci": "Philadelphus pekinensis",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国北部",
+  "life_form": "落叶灌木",
+  "key_features": "叶卵形，具三出脉；总状花序，花白色，四瓣",
+  "leaf": "叶对生，卵形，具三出脉，边缘具齿",
+  "flower": "总状花序，花白色，四瓣",
+  "fruit": "蒴果",
+  "confusables": "山梅花（库中P2062）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792291-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2583",
+  "name_zh": "东北山梅花",
+  "name_sci": "Philadelphus schrenkii",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东南部至中国北部和朝鲜半岛",
+  "life_form": "落叶灌木",
+  "key_features": "总状花序，花白色，四瓣；花柱被毛",
+  "leaf": "叶对生，卵形，边缘具疏齿",
+  "flower": "总状花序，花白色，四瓣",
+  "fruit": "蒴果",
+  "confusables": "薄叶山梅花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792315-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 列 Philadelphus tenuifolius var. schrenkii 为本种异名。"
+ },
+ {
+  "id": "P2584",
+  "name_zh": "薄叶山梅花",
+  "name_sci": "Philadelphus tenuifolius",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至朝鲜半岛",
+  "life_form": "落叶灌木",
+  "key_features": "叶薄，卵形；总状花序，花白色",
+  "leaf": "叶对生，薄，卵形，边缘具疏齿",
+  "flower": "总状花序，花白色，四瓣",
+  "fruit": "蒴果",
+  "confusables": "东北山梅花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792329-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载本种已引入欧俄中部、萨哈林和乌兹别克斯坦。"
+ },
+ {
+  "id": "P2585",
+  "name_zh": "甘肃山梅花",
+  "name_sci": "Philadelphus kansuensis",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "青海至中国（甘肃、陕西）",
+  "life_form": "灌木或小乔木",
+  "key_features": "总状花序，花白色，四瓣",
+  "leaf": "叶对生，卵形至卵状披针形",
+  "flower": "总状花序，花白色，四瓣",
+  "fruit": "蒴果",
+  "confusables": "太平花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792242-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2586",
+  "name_zh": "短序山梅花",
+  "name_sci": "Philadelphus brachybotrys",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部",
+  "life_form": "落叶灌木",
+  "key_features": "总状花序短，花少数，白色",
+  "leaf": "叶对生，卵形至椭圆形",
+  "flower": "总状花序短，花白色，四瓣",
+  "fruit": "蒴果",
+  "confusables": "太平花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792177-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2587",
+  "name_zh": "粗毛山梅花",
+  "name_sci": "Philadelphus hirsutus",
+  "family": "绣球科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部",
+  "life_form": "落叶灌木",
+  "key_features": "叶背被粗毛；花单生或少数，白色",
+  "leaf": "叶对生，卵形，背面被粗毛",
+  "flower": "花单生或数朵，白色，四瓣",
+  "fruit": "蒴果",
+  "confusables": "毛山梅花（库中本阶段，总状花序）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792227-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 列 Philadelphus inodorus var. hirsutus 为本种异名；记载本种已引入马里兰州。"
+ },
+ {
+  "id": "P2588",
+  "name_zh": "日本山梅花",
+  "name_sci": "Philadelphus satsumi",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中南部和南部",
+  "life_form": "落叶灌木",
+  "key_features": "总状花序，花白色，四瓣",
+  "leaf": "叶对生，卵形至椭圆形，边缘具疏齿",
+  "flower": "总状花序，花白色，四瓣",
+  "fruit": "蒴果",
+  "confusables": "山梅花（库中P2062）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792313-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2589",
+  "name_zh": "四川溲疏",
+  "name_sci": "Deutzia setchuenensis",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部",
+  "life_form": "落叶灌木",
+  "key_features": "叶被星状毛；伞房状聚伞花序，花白色",
+  "leaf": "叶对生，卵形至卵状披针形，被星状毛",
+  "flower": "伞房状聚伞花序，花白色，五瓣",
+  "fruit": "蒴果",
+  "confusables": "溲疏（库中P2065，圆锥花序）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:790901-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2590",
+  "name_zh": "齿叶溲疏",
+  "name_sci": "Deutzia crenata",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本",
+  "life_form": "落叶灌木",
+  "key_features": "叶被星状毛，边缘具细齿；圆锥花序，花白色",
+  "leaf": "叶对生，卵状披针形，被星状毛，边缘具细齿",
+  "flower": "圆锥花序，花白色，五瓣",
+  "fruit": "蒴果",
+  "confusables": "溲疏（库中P2065）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:790823-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载本种已引入北美东部、欧洲和亚洲多地。"
+ },
+ {
+  "id": "P2591",
+  "name_zh": "长叶溲疏",
+  "name_sci": "Deutzia longifolia",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部（云南东北部至甘肃）",
+  "life_form": "落叶灌木",
+  "key_features": "叶狭长，被星状毛；花粉红色至淡紫色",
+  "leaf": "叶对生，长圆状披针形，被星状毛",
+  "flower": "伞房状聚伞花序，花粉红色至淡紫色",
+  "fruit": "蒴果",
+  "confusables": "紫花溲疏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:790864-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2592",
+  "name_zh": "紫花溲疏",
+  "name_sci": "Deutzia purpurascens",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏南部至中国（四川、云南）和缅甸北部",
+  "life_form": "落叶灌木",
+  "key_features": "花瓣内面白色，外面带紫色",
+  "leaf": "叶对生，卵状披针形，被星状毛",
+  "flower": "伞房状聚伞花序，花瓣外面带紫色",
+  "fruit": "蒴果",
+  "confusables": "长叶溲疏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:790890-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2593",
+  "name_zh": "大花溲疏",
+  "name_sci": "Deutzia grandiflora",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和东部至朝鲜半岛",
+  "life_form": "落叶灌木",
+  "key_features": "花较大，白色，常一至三朵生于枝顶",
+  "leaf": "叶对生，卵形，被星状毛",
+  "flower": "花一至三朵，白色，五瓣",
+  "fruit": "蒴果",
+  "confusables": "细梗溲疏（库中P2066，花序较多花）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:790848-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2594",
+  "name_zh": "宁波溲疏",
+  "name_sci": "Deutzia ningpoensis",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和东南部",
+  "life_form": "落叶灌木",
+  "key_features": "叶背灰白色，密被星状毛；圆锥花序，花白色",
+  "leaf": "叶对生，卵状长圆形，背面密被星状毛",
+  "flower": "圆锥花序，花白色，五瓣",
+  "fruit": "蒴果",
+  "confusables": "长江溲疏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:790877-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2595",
+  "name_zh": "长江溲疏",
+  "name_sci": "Deutzia schneideriana",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和东南部",
+  "life_form": "落叶灌木",
+  "key_features": "叶被星状毛；圆锥状聚伞花序，花白色",
+  "leaf": "叶对生，卵形至椭圆形，被星状毛",
+  "flower": "圆锥状聚伞花序，花白色，五瓣",
+  "fruit": "蒴果",
+  "confusables": "宁波溲疏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:790899-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2596",
+  "name_zh": "美丽溲疏",
+  "name_sci": "Deutzia pulchra",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "台湾至菲律宾",
+  "life_form": "落叶灌木",
+  "key_features": "总状或圆锥花序下垂，花白色",
+  "leaf": "叶对生，披针形，被星状毛",
+  "flower": "圆锥花序下垂，花白色，五瓣",
+  "fruit": "蒴果",
+  "confusables": "齿叶溲疏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:790889-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2597",
+  "name_zh": "异色溲疏",
+  "name_sci": "Deutzia discolor",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部",
+  "life_form": "落叶灌木",
+  "key_features": "叶两面颜色不同，被星状毛；花白色或带粉红",
+  "leaf": "叶对生，长圆状披针形，被星状毛",
+  "flower": "伞房状聚伞花序，花白色或带粉红色",
+  "fruit": "蒴果",
+  "confusables": "四川溲疏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:790827-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载 Deutzia × wilsonii 为本种与 D. mollis 的杂种。"
+ },
+ {
+  "id": "P2598",
+  "name_zh": "钻瓣溲疏",
+  "name_sci": "Deutzia subulata",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川南部、云南西北部）",
+  "life_form": "落叶灌木",
+  "key_features": "叶被星状毛；花白色",
+  "leaf": "叶对生，披针形，被星状毛",
+  "flower": "聚伞花序，花白色",
+  "fruit": "蒴果",
+  "confusables": "四川溲疏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:790910-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2599",
+  "name_zh": "多辐线溲疏",
+  "name_sci": "Deutzia multiradiata",
+  "family": "绣球科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川东南部）",
+  "life_form": "落叶灌木",
+  "key_features": "叶被星状毛，星状毛辐线多；花白色",
+  "leaf": "叶对生，卵形，被星状毛",
+  "flower": "聚伞花序，花白色",
+  "fruit": "蒴果",
+  "confusables": "四川溲疏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:901923-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2600",
+  "name_zh": "杰美木",
+  "name_sci": "Jamesia americana",
+  "family": "绣球科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中西部至墨西哥东北部",
+  "life_form": "落叶灌木",
+  "key_features": "叶对生，具明显叶脉，被毛；花白色至粉红色，五瓣",
+  "leaf": "叶对生，卵形，边缘具齿，叶脉明显，被毛",
+  "flower": "聚伞花序，花白色至粉红色，五瓣",
+  "fruit": "蒴果",
+  "confusables": "四瓣杰美木（库中本阶段，花四瓣）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:131319-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2601",
+  "name_zh": "四瓣杰美木",
+  "name_sci": "Jamesia tetrapetala",
+  "family": "绣球科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "内华达至犹他",
+  "life_form": "落叶灌木",
+  "key_features": "植株矮小；花四瓣，白色",
+  "leaf": "叶对生，卵形，被毛",
+  "flower": "聚伞花序，花白色，四瓣",
+  "fruit": "蒴果",
+  "confusables": "杰美木（库中本阶段，花五瓣）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:279017-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2602",
+  "name_zh": "岩生芬德勒木",
+  "name_sci": "Fendlera rupicola",
+  "family": "绣球科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "内华达东南部至得克萨斯中南部和墨西哥北部",
+  "life_form": "落叶灌木",
+  "key_features": "叶狭小，对生；花白色，四瓣，花瓣具爪",
+  "leaf": "叶对生，线状披针形，边缘反卷",
+  "flower": "花单生或数朵，白色，四瓣",
+  "fruit": "蒴果",
+  "confusables": "小叶山梅花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P65",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:315095-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
