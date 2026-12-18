@@ -59022,5 +59022,989 @@
    "https://plants.ces.ncsu.edu/plants/calycanthus-chinensis/"
   ],
   "notes": "NC State 页面未给出毒性评级。同属美国蜡梅（库中P879）NC State 评为低毒，但本种页面未给评级，不借用。NC State 记载旧名 Sinocalycanthus chinensis。"
+ },
+ {
+  "id": "P2363",
+  "name_zh": "香睡莲",
+  "name_sci": "Nymphaea odorata",
+  "family": "睡莲科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至尼加拉瓜，巴哈马，古巴",
+  "life_form": "多年生水生草本，具根状茎",
+  "key_features": "叶浮水，近圆形，基部深裂，背面红色至紫色；花浮于水面，白色，雄蕊黄色",
+  "leaf": "浮水叶近圆形，基部深裂，正面亮绿色，背面红色至紫色",
+  "flower": "花单生，浮于水面，白色，杯状，雄蕊黄色",
+  "fruit": "浆果状，在水下成熟",
+  "confusables": "白睡莲（库中P444，原产欧亚）；睡莲（库中P443）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:171201-2",
+   "https://plants.ces.ncsu.edu/plants/nymphaea-odorata/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P2364",
+  "name_zh": "墨西哥黄睡莲",
+  "name_sci": "Nymphaea mexicana",
+  "family": "睡莲科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "俄克拉何马南部至美国东南部和墨西哥",
+  "life_form": "多年生水生草本，具根状茎",
+  "key_features": "叶浮水，近圆形，常有褐色斑纹；花黄色，挺出或浮于水面",
+  "leaf": "浮水叶近圆形，基部深裂，正面常有褐色斑纹",
+  "flower": "花单生，黄色，杯状",
+  "fruit": "浆果状，在水下成熟",
+  "confusables": "香睡莲（库中本阶段，花白色）；美洲萍蓬草（库中本阶段，花球形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:171199-2",
+   "https://plants.ces.ncsu.edu/plants/nymphaea/"
+  ],
+  "notes": "NC State 睡莲属属级页面未给出毒性评级；未见本种的毒性评级来源。POWO 记载 Nymphaea × thiona 为本种与香睡莲的杂交种。"
+ },
+ {
+  "id": "P2365",
+  "name_zh": "美洲白睡莲",
+  "name_sci": "Nymphaea ampla",
+  "family": "睡莲科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带和亚热带美洲",
+  "life_form": "多年生水生草本，具根状茎",
+  "key_features": "叶浮水，近圆形，边缘具齿；花白色，挺出水面",
+  "leaf": "浮水叶近圆形，边缘具齿，背面常带紫色",
+  "flower": "花单生，白色，挺出水面，雄蕊多数",
+  "fruit": "浆果状，在水下成熟",
+  "confusables": "香睡莲（库中本阶段，叶缘全缘）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:605494-1",
+   "https://plants.ces.ncsu.edu/plants/nymphaea/"
+  ],
+  "notes": "NC State 睡莲属属级页面未给出毒性评级；未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2366",
+  "name_zh": "延药睡莲（蓝睡莲）",
+  "name_sci": "Nymphaea nouchali",
+  "family": "睡莲科",
+  "continents": [
+   "亚洲",
+   "非洲",
+   "大洋洲"
+  ],
+  "distribution": "旧世界热带和亚热带至澳大利亚北部",
+  "life_form": "多年生水生草本，具块茎",
+  "key_features": "叶浮水，近圆形，边缘具波状齿；花蓝色、紫色或白色，挺出水面",
+  "leaf": "浮水叶近圆形至卵圆形，边缘具波状齿",
+  "flower": "花单生，挺出水面，蓝色、紫色或白色",
+  "fruit": "浆果状，在水下成熟",
+  "confusables": "齿叶睡莲（库中本阶段，花白色）；睡莲（库中P443）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:605643-1",
+   "https://plants.ces.ncsu.edu/plants/nymphaea/"
+  ],
+  "notes": "NC State 睡莲属属级页面未给出毒性评级；未见本种的毒性评级来源。POWO 将尼罗蓝睡莲作为本种变种 var. caerulea。"
+ },
+ {
+  "id": "P2367",
+  "name_zh": "齿叶睡莲（埃及白睡莲）",
+  "name_sci": "Nymphaea lotus",
+  "family": "睡莲科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "非洲",
+  "life_form": "多年生水生草本，具块茎",
+  "key_features": "叶浮水，近圆形，边缘具尖齿；花白色，挺出水面",
+  "leaf": "浮水叶近圆形，边缘具尖齿",
+  "flower": "花单生，白色，挺出水面",
+  "fruit": "浆果状，在水下成熟",
+  "confusables": "延药睡莲（库中本阶段）；莲（库中P004）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:605604-1",
+   "https://plants.ces.ncsu.edu/plants/nymphaea/"
+  ],
+  "notes": "NC State 睡莲属属级页面未给出毒性评级；未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2368",
+  "name_zh": "克鲁兹王莲",
+  "name_sci": "Victoria cruziana",
+  "family": "睡莲科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西中西部至阿根廷东北部",
+  "life_form": "多年生水生草本，常作一年生栽培",
+  "key_features": "叶巨大，圆形，边缘直立翻起；叶背和叶柄密生尖刺；花夜间开放，初为乳白色，次日转粉红色",
+  "leaf": "叶巨大，圆形，浮水，边缘翻起，背面带红色、具刺",
+  "flower": "花单生，大，杯状，夜间开放，乳白色后转粉红色，开放后沉入水中",
+  "fruit": "浆果，具刺",
+  "confusables": "亚马孙王莲（库中P013）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:605778-1",
+   "https://plants.ces.ncsu.edu/plants/victoria-cruziana/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。同属亚马孙王莲（库中P013）记为注意，但本种页面未给评级，不借用。"
+ },
+ {
+  "id": "P2369",
+  "name_zh": "萍蓬草",
+  "name_sci": "Nuphar pumila",
+  "family": "睡莲科",
+  "continents": [
+   "亚洲",
+   "欧洲"
+  ],
+  "distribution": "欧亚大陆亚北极和温带地区",
+  "life_form": "多年生水生草本，具根状茎",
+  "key_features": "叶浮水，卵形至宽卵形，基部深裂；花黄色，球形，挺出水面",
+  "leaf": "浮水叶卵形，基部深裂，背面被毛",
+  "flower": "花单生，挺出水面，黄色，近球形",
+  "fruit": "浆果卵形，柱头盘宿存",
+  "confusables": "欧亚萍蓬草（库中P454）；小仓萍蓬草（库中本阶段，原产日本）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:605460-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2370",
+  "name_zh": "小仓萍蓬草",
+  "name_sci": "Nuphar oguraensis",
+  "family": "睡莲科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中南部和南部",
+  "life_form": "多年生水生草本，具根状茎",
+  "key_features": "叶浮水，基部深裂；花黄色，挺出水面，柱头盘常带红色",
+  "leaf": "浮水叶卵形，基部深裂",
+  "flower": "花单生，挺出水面，黄色",
+  "fruit": "浆果，柱头盘宿存",
+  "confusables": "萍蓬草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:605453-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载 Nuphar pumila subsp. oguraensis 为本种同名异名。"
+ },
+ {
+  "id": "P2371",
+  "name_zh": "美洲萍蓬草",
+  "name_sci": "Nuphar advena",
+  "family": "睡莲科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至墨西哥东部，古巴",
+  "life_form": "多年生水生草本，具根状茎",
+  "key_features": "叶常挺出水面，宽卵形，基部深裂；花黄色，球形",
+  "leaf": "叶浮水或挺出水面，宽卵形至近圆形，基部深裂",
+  "flower": "花单生，黄色，近球形，半开",
+  "fruit": "浆果卵形，柱头盘宿存",
+  "confusables": "欧亚萍蓬草（库中P454）；墨西哥黄睡莲（库中本阶段，花瓣平展）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30043701-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2372",
+  "name_zh": "新几内亚肉豆蔻",
+  "name_sci": "Myristica argentea",
+  "family": "肉豆蔻科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新几内亚西部",
+  "life_form": "常绿乔木",
+  "key_features": "雌雄异株；叶背银白色；果肉质，熟时开裂露出红色假种皮",
+  "leaf": "叶互生，长圆形，革质，背面银白色",
+  "flower": "花小，聚伞或伞形花序",
+  "fruit": "肉质果，开裂，种子具红色假种皮",
+  "confusables": "肉豆蔻（库中P182，叶背非银白色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:585972-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2373",
+  "name_zh": "马拉巴肉豆蔻",
+  "name_sci": "Myristica malabarica",
+  "family": "肉豆蔻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度西南部，孟加拉至缅甸",
+  "life_form": "常绿乔木",
+  "key_features": "雌雄异株；叶革质，长圆形；果长椭圆形，开裂露出假种皮",
+  "leaf": "叶互生，长圆形至披针形，革质",
+  "flower": "花小，腋生花序",
+  "fruit": "肉质果，长椭圆形，开裂，假种皮红色",
+  "confusables": "肉豆蔻（库中P182，果近球形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:586188-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2374",
+  "name_zh": "小花风吹楠",
+  "name_sci": "Horsfieldia parviflora",
+  "family": "肉豆蔻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "苏拉威西至马鲁古",
+  "life_form": "常绿乔木",
+  "key_features": "雌雄异株；叶互生；花小，圆锥花序；果卵形",
+  "leaf": "叶互生，长圆形，革质",
+  "flower": "圆锥花序腋生，花小",
+  "fruit": "肉质果，卵形，开裂，假种皮包被种子",
+  "confusables": "风吹楠（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:585759-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2375",
+  "name_zh": "风吹楠",
+  "name_sci": "Horsfieldia irya",
+  "family": "肉豆蔻科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "斯里兰卡至加罗林群岛",
+  "life_form": "常绿乔木",
+  "key_features": "叶长圆形；圆锥花序；果卵形",
+  "leaf": "叶互生，长圆状披针形，革质",
+  "flower": "圆锥花序腋生，花小",
+  "fruit": "肉质果，卵形至椭圆形，熟时橙色",
+  "confusables": "小花风吹楠（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:585725-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2376",
+  "name_zh": "苏里南维罗蔻",
+  "name_sci": "Virola surinamensis",
+  "family": "肉豆蔻科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "特立尼达至热带南美洲南部",
+  "life_form": "常绿乔木",
+  "key_features": "树皮渗出红色树液；果开裂露出红色假种皮",
+  "leaf": "叶互生，长圆形，革质，背面被毛",
+  "flower": "圆锥花序，花小",
+  "fruit": "蒴果状，开裂，种子包被红色假种皮",
+  "confusables": "脂维罗蔻（库中本阶段）",
+  "caution": "PMC 文献称维罗蔻属制剂含致幻成分；树皮、树脂勿内服",
+  "danger": "注意",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:267202-2",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7913652/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2879651/"
+  ],
+  "notes": "未见本种评级；PMC 文献称维罗蔻属（Virola）以致幻特性著称，其树皮制剂含 5-甲氧基-二甲基色胺，给出属级警示但无评级，记为注意。"
+ },
+ {
+  "id": "P2377",
+  "name_zh": "脂维罗蔻",
+  "name_sci": "Virola sebifera",
+  "family": "肉豆蔻科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "中美洲至热带南美洲",
+  "life_form": "常绿乔木",
+  "key_features": "叶大，背面被星状毛；果开裂露出红色假种皮",
+  "leaf": "叶互生，长圆形，背面被星状毛",
+  "flower": "圆锥花序，花小",
+  "fruit": "蒴果状，开裂，种子包被红色假种皮",
+  "confusables": "苏里南维罗蔻（库中本阶段）",
+  "caution": "PMC 文献称维罗蔻属制剂含致幻成分；树皮、树脂勿内服",
+  "danger": "注意",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:267199-2",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7913652/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2879651/"
+  ],
+  "notes": "未见本种评级；PMC 文献称维罗蔻属（Virola）以致幻特性著称，其树皮制剂含 5-甲氧基-二甲基色胺，给出属级警示但无评级，记为注意。"
+ },
+ {
+  "id": "P2378",
+  "name_zh": "安哥拉密花蔻",
+  "name_sci": "Pycnanthus angolensis",
+  "family": "肉豆蔻科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲",
+  "life_form": "常绿乔木",
+  "key_features": "树干通直；树皮切口有黏稠黄色或红色汁液；叶大，长圆形",
+  "leaf": "叶互生，长圆形，背面被锈色毛",
+  "flower": "圆锥花序，花小，密集",
+  "fruit": "肉质果，开裂，种子具红色假种皮",
+  "confusables": "新几内亚肉豆蔻（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:586520-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 引用《东非热带植物志》记载其树皮切口有大量黏稠黄色或红色汁液。"
+ },
+ {
+  "id": "P2379",
+  "name_zh": "海岸班克木",
+  "name_sci": "Banksia integrifolia",
+  "family": "山龙眼科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰东南部至澳大利亚东南部",
+  "life_form": "常绿乔木",
+  "key_features": "叶全缘，背面白色；花序圆柱状，淡黄色；木质果序宿存",
+  "leaf": "叶互生或轮生，长圆形，全缘，背面白色",
+  "flower": "圆柱状穗状花序，淡黄色",
+  "fruit": "木质球果状果序，蓇葖果开裂",
+  "confusables": "锯齿班克木（库中P305，叶缘锯齿）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:703118-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载本种在塔斯马尼亚已灭绝。"
+ },
+ {
+  "id": "P2380",
+  "name_zh": "石南叶班克木",
+  "name_sci": "Banksia ericifolia",
+  "family": "山龙眼科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新南威尔士东部",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶细小，针状；花序圆柱状，橙红色",
+  "leaf": "叶互生，线形，细小",
+  "flower": "圆柱状穗状花序，橙红色",
+  "fruit": "木质果序，蓇葖果",
+  "confusables": "细刺班克木（库中本阶段，叶较长、边缘具刺齿）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:703098-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2381",
+  "name_zh": "细刺班克木",
+  "name_sci": "Banksia spinulosa",
+  "family": "山龙眼科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶线形，边缘常具细刺齿；花序圆柱状，金黄色，花柱常深色",
+  "leaf": "叶互生，线形，边缘具细刺齿",
+  "flower": "圆柱状穗状花序，金黄色，花柱深色",
+  "fruit": "木质果序，蓇葖果",
+  "confusables": "石南叶班克木（库中本阶段）；山地班克木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:703190-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2382",
+  "name_zh": "猩红班克木",
+  "name_sci": "Banksia coccinea",
+  "family": "山龙眼科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "西澳大利亚西南部",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶宽，边缘具齿；花序短圆柱状，花柱猩红色，排成横纹",
+  "leaf": "叶互生，宽长圆形，边缘具齿",
+  "flower": "短圆柱状穗状花序，花柱猩红色",
+  "fruit": "木质果序，蓇葖果",
+  "confusables": "海岸班克木（库中本阶段，花淡黄色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:703080-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2383",
+  "name_zh": "山地班克木",
+  "name_sci": "Banksia collina",
+  "family": "山龙眼科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰东南部至新南威尔士东部",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶线形，边缘具齿；花序圆柱状，金黄色",
+  "leaf": "叶互生，线形，边缘具齿",
+  "flower": "圆柱状穗状花序，金黄色",
+  "fruit": "木质果序，蓇葖果",
+  "confusables": "细刺班克木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:703081-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2384",
+  "name_zh": "蜜源海神花",
+  "name_sci": "Protea repens",
+  "family": "山龙眼科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省南部",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶狭长；头状花序杯状，苞片粉红色至乳白色",
+  "leaf": "叶互生，狭倒披针形，革质",
+  "flower": "头状花序杯状，总苞片粉红色或乳白色",
+  "fruit": "瘦果被毛",
+  "confusables": "帝王花（库中P017）；夹竹桃叶海神花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:706086-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2385",
+  "name_zh": "夹竹桃叶海神花",
+  "name_sci": "Protea neriifolia",
+  "family": "山龙眼科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省南部",
+  "life_form": "常绿灌木",
+  "key_features": "叶长圆形；头状花序，苞片粉红色，顶端具黑色毛缘",
+  "leaf": "叶互生，长圆形，革质",
+  "flower": "头状花序，总苞片粉红色，顶端具黑色毛缘",
+  "fruit": "瘦果被毛",
+  "confusables": "蜜源海神花（库中本阶段，苞片无黑色毛缘）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:705974-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2386",
+  "name_zh": "皇后海神花",
+  "name_sci": "Protea magnifica",
+  "family": "山龙眼科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶宽，被白粉；头状花序大，苞片粉红至乳白色，顶端具毛",
+  "leaf": "叶互生，宽长圆形，被白粉，边缘常带红色",
+  "flower": "头状花序大，总苞片粉红色至乳白色，顶端被毛",
+  "fruit": "瘦果被毛",
+  "confusables": "帝王花（库中P017）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:705936-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2387",
+  "name_zh": "银树",
+  "name_sci": "Leucadendron argenteum",
+  "family": "山龙眼科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "常绿乔木",
+  "key_features": "全株叶片密被银白色绢毛，闪光",
+  "leaf": "叶互生，披针形，密被银白色绢毛",
+  "flower": "雌雄异株，头状花序，被苞叶包围",
+  "fruit": "球果状果序，坚果具毛",
+  "confusables": "无柄木百合（库中本阶段，灌木、叶非银白）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:704724-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2388",
+  "name_zh": "无柄木百合",
+  "name_sci": "Leucadendron sessile",
+  "family": "山龙眼科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "常绿灌木",
+  "key_features": "雌雄异株；顶生苞叶黄色或红色，包围花序",
+  "leaf": "叶互生，倒披针形，革质",
+  "flower": "头状花序顶生，苞叶黄色至红色",
+  "fruit": "球果状果序",
+  "confusables": "银树（库中本阶段，乔木、叶银白）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:704941-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2389",
+  "name_zh": "针垫花",
+  "name_sci": "Leucospermum cordifolium",
+  "family": "山龙眼科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "常绿灌木",
+  "key_features": "头状花序球形，橙色至红色，花柱长而伸出",
+  "leaf": "叶互生，卵形至心形，先端具齿",
+  "flower": "头状花序球形，橙色至红色，花柱伸出",
+  "fruit": "瘦果",
+  "confusables": "针垫哈克木（库中本阶段，花序粉红、叶无齿）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:705005-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2390",
+  "name_zh": "蒂罗花（新南威尔士瓦拉塔）",
+  "name_sci": "Telopea speciosissima",
+  "family": "山龙眼科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新南威尔士东部",
+  "life_form": "常绿灌木",
+  "key_features": "头状花序大，鲜红色，基部有红色苞片",
+  "leaf": "叶互生，倒卵形，边缘具粗齿",
+  "flower": "头状花序顶生，大，鲜红色",
+  "fruit": "蓇葖果，木质，种子具翅",
+  "confusables": "智利火焰树（库中本阶段，花排成总状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:706840-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2391",
+  "name_zh": "智利火焰树",
+  "name_sci": "Embothrium coccineum",
+  "family": "山龙眼科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "智利中部和南部至阿根廷南部",
+  "life_form": "常绿灌木或乔木",
+  "key_features": "花鲜红色，管状，簇生成总状花序",
+  "leaf": "叶互生，长圆形至披针形",
+  "flower": "总状花序，花鲜红色，管状",
+  "fruit": "蓇葖果，种子具翅",
+  "confusables": "蒂罗花（库中本阶段，头状花序）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:703489-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2392",
+  "name_zh": "红花银桦",
+  "name_sci": "Grevillea banksii",
+  "family": "山龙眼科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰东部",
+  "life_form": "灌木或小乔木",
+  "key_features": "叶羽状深裂；花序总状，红色或乳白色，花柱伸出",
+  "leaf": "叶互生，羽状深裂，背面被毛",
+  "flower": "总状花序，红色或乳白色，花柱伸出",
+  "fruit": "蓇葖果，木质",
+  "confusables": "银桦（库中P306，乔木、花橙黄色）",
+  "caution": "NC State 银桦属评为低毒，接触可致剧痒、条状红疹和水疱，常延迟出现；修剪时戴手套",
+  "danger": "注意",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:703712-1",
+   "https://plants.ces.ncsu.edu/plants/grevillea/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9064834/"
+  ],
+  "notes": "毒性评级借自 NC State 银桦属（Grevillea）属级页面，评为低毒，可致接触性皮炎（剧痒、条状红疹和水疱，常延迟出现）；PMC 文献称银桦属含长链烷基间苯二酚，可致与毒漆藤类皮炎相似的过敏性接触性皮炎。未见本种评级。"
+ },
+ {
+  "id": "P2393",
+  "name_zh": "刺柏叶银桦",
+  "name_sci": "Grevillea juniperina",
+  "family": "山龙眼科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新南威尔士中东部至昆士兰",
+  "life_form": "常绿灌木",
+  "key_features": "叶针状，顶端尖刺；花簇生，黄色至红色，花柱弯曲",
+  "leaf": "叶互生，针状，顶端具尖刺",
+  "flower": "花簇生枝顶，黄色、橙色或红色",
+  "fruit": "蓇葖果",
+  "confusables": "迷迭香叶银桦（库中本阶段）",
+  "caution": "NC State 银桦属评为低毒，接触可致剧痒、条状红疹和水疱，常延迟出现；修剪时戴手套",
+  "danger": "注意",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:703873-1",
+   "https://plants.ces.ncsu.edu/plants/grevillea/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9064834/"
+  ],
+  "notes": "毒性评级借自 NC State 银桦属（Grevillea）属级页面，评为低毒，可致接触性皮炎（剧痒、条状红疹和水疱，常延迟出现）；PMC 文献称银桦属含长链烷基间苯二酚，可致与毒漆藤类皮炎相似的过敏性接触性皮炎。未见本种评级。"
+ },
+ {
+  "id": "P2394",
+  "name_zh": "迷迭香叶银桦",
+  "name_sci": "Grevillea rosmarinifolia",
+  "family": "山龙眼科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新南威尔士东南部至维多利亚",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶线形，边缘反卷；花簇生，红色至粉红色",
+  "leaf": "叶互生，线形，边缘反卷，背面被毛",
+  "flower": "花簇生枝顶，红色至粉红色，花柱弯曲",
+  "fruit": "蓇葖果",
+  "confusables": "刺柏叶银桦（库中本阶段）；迷迭香（库中P214，唇形科）",
+  "caution": "NC State 银桦属评为低毒，接触可致剧痒、条状红疹和水疱，常延迟出现；修剪时戴手套",
+  "danger": "注意",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:704027-1",
+   "https://plants.ces.ncsu.edu/plants/grevillea/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9064834/"
+  ],
+  "notes": "毒性评级借自 NC State 银桦属（Grevillea）属级页面，评为低毒，可致接触性皮炎（剧痒、条状红疹和水疱，常延迟出现）；PMC 文献称银桦属含长链烷基间苯二酚，可致与毒漆藤类皮炎相似的过敏性接触性皮炎。未见本种评级。"
+ },
+ {
+  "id": "P2395",
+  "name_zh": "针垫哈克木",
+  "name_sci": "Hakea laurina",
+  "family": "山龙眼科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "西澳大利亚西南部",
+  "life_form": "灌木或小乔木",
+  "key_features": "叶宽披针形；头状花序球形，粉红色至红色，花柱乳白色伸出",
+  "leaf": "叶互生，宽披针形，革质",
+  "flower": "头状花序球形，粉红色至红色，花柱乳白色",
+  "fruit": "木质蓇葖果",
+  "confusables": "针垫花（库中本阶段，原产南非）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:704233-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2396",
+  "name_zh": "软木哈克木",
+  "name_sci": "Hakea lorea",
+  "family": "山龙眼科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚",
+  "life_form": "乔木",
+  "key_features": "树皮厚，木栓质；叶细长，下垂；总状花序，乳白色至黄色",
+  "leaf": "叶细长，下垂，线形",
+  "flower": "总状花序，乳白色至淡黄色",
+  "fruit": "木质蓇葖果",
+  "confusables": "针垫哈克木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:704250-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2397",
+  "name_zh": "智利榛（智利坚果）",
+  "name_sci": "Gevuina avellana",
+  "family": "山龙眼科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "智利中部和南部至阿根廷西南部",
+  "life_form": "常绿乔木",
+  "key_features": "叶羽状复叶，有光泽；总状花序，乳白色；果熟时由红转黑",
+  "leaf": "叶互生，羽状复叶，小叶具齿，有光泽",
+  "flower": "总状花序腋生，乳白色",
+  "fruit": "核果状，熟时由红转黑",
+  "confusables": "智利火焰树（库中本阶段，单叶、花红色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:703659-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2398",
+  "name_zh": "火轮树",
+  "name_sci": "Stenocarpus sinuatus",
+  "family": "山龙眼科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新几内亚东南部至澳大利亚东部",
+  "life_form": "常绿乔木",
+  "key_features": "叶深裂或全缘，边缘波状；伞形花序轮状排列，鲜红色",
+  "leaf": "叶互生，深裂或全缘，边缘波状，有光泽",
+  "flower": "伞形花序轮状排列，花鲜红色",
+  "fruit": "蓇葖果，船形",
+  "confusables": "银桦（库中P306）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:706792-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2399",
+  "name_zh": "四叶澳洲坚果",
+  "name_sci": "Macadamia tetraphylla",
+  "family": "山龙眼科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰东南部至新南威尔士东北部",
+  "life_form": "常绿乔木或灌木",
+  "key_features": "叶轮生，边缘具刺齿；总状花序下垂，粉红色；坚果可食",
+  "leaf": "叶轮生，长圆形，边缘具刺齿",
+  "flower": "总状花序下垂，粉红色至乳白色",
+  "fruit": "核果状，种子坚硬，可食",
+  "confusables": "澳洲坚果（库中P313）；小果澳洲坚果（库中本阶段，种仁苦）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:705200-1"
+  ],
+  "notes": "未见本种的毒性评级来源。PMC 文献称本种与澳洲坚果为两个种仁可食的商业栽培种。"
+ },
+ {
+  "id": "P2400",
+  "name_zh": "小果澳洲坚果",
+  "name_sci": "Macadamia ternifolia",
+  "family": "山龙眼科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰东南部",
+  "life_form": "乔木",
+  "key_features": "叶轮生；总状花序；坚果小，种仁苦",
+  "leaf": "叶轮生，长圆形，边缘具齿",
+  "flower": "总状花序，花小",
+  "fruit": "核果状，种子小，种仁苦",
+  "confusables": "澳洲坚果（库中P313，种仁可食）；四叶澳洲坚果（库中本阶段）",
+  "caution": "PMC 文献称其种仁苦、不可食，含高水平生氰糖苷；勿食种子",
+  "danger": "注意",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:705199-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7355489/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9064092/"
+  ],
+  "notes": "未见本种评级；PMC 文献称其种仁苦而不可食，含高水平生氰糖苷，给出警示但无评级，记为注意。"
+ },
+ {
+  "id": "P2401",
+  "name_zh": "大山龙眼",
+  "name_sci": "Helicia excelsa",
+  "family": "山龙眼科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿萨姆至马来西亚地区西部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶长圆形；总状花序腋生；果球形",
+  "leaf": "叶互生，长圆形，革质",
+  "flower": "总状花序腋生，花小，白色至淡黄色",
+  "fruit": "坚果状，球形",
+  "confusables": "锈毛山龙眼（库中本阶段，原产澳大利亚）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:704406-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2402",
+  "name_zh": "锈毛山龙眼",
+  "name_sci": "Helicia ferruginea",
+  "family": "山龙眼科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰东南部至新南威尔士东北部",
+  "life_form": "灌木或乔木",
+  "key_features": "嫩枝和花序被锈色毛；叶边缘具齿",
+  "leaf": "叶互生，长圆形，边缘具齿",
+  "flower": "总状花序，被锈色毛",
+  "fruit": "坚果状，熟时深色",
+  "confusables": "大山龙眼（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P60",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:704408-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
