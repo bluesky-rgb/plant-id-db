@@ -58044,5 +58044,983 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:167766-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2323",
+  "name_zh": "阴香",
+  "name_sci": "Cinnamomum burmanni",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至马来西亚地区西部和中部",
+  "life_form": "常绿乔木",
+  "key_features": "树皮平滑；叶近对生或互生，离基三出脉；圆锥花序，花小，黄绿色；核果卵球形",
+  "leaf": "叶革质，卵形至长圆形，离基三出脉明显",
+  "flower": "圆锥花序腋生，花小，黄绿色",
+  "fruit": "核果卵球形，熟时紫黑色，基部有杯状果托",
+  "confusables": "樟树（库中P003）；锡兰肉桂（库中P396）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:463328-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 将 Cinnamomum cassia（肉桂）列为本种异名。"
+ },
+ {
+  "id": "P2324",
+  "name_zh": "山鸡椒（山苍子）",
+  "name_sci": "Litsea cubeba",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至日本南部和马来西亚地区西部",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "雌雄异株；叶互生，披针形；伞形花序先叶开放；果球形，熟时黑色",
+  "leaf": "叶互生，披针形至长圆形，纸质",
+  "flower": "伞形花序，花小，淡黄色，先叶开放",
+  "fruit": "核果球形，熟时黑色",
+  "confusables": "潺槁木姜子（库中本阶段，常绿）；荜澄茄（库中P2286，胡椒科藤本）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:465621-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2325",
+  "name_zh": "潺槁木姜子",
+  "name_sci": "Litsea glutinosa",
+  "family": "樟科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带亚洲至澳大利亚北部",
+  "life_form": "常绿乔木",
+  "key_features": "树皮灰褐色；叶互生，倒卵形；伞形花序生于叶腋；果球形",
+  "leaf": "叶互生，倒卵形至椭圆形，革质",
+  "flower": "伞形花序腋生，花小，黄白色",
+  "fruit": "核果球形，熟时黑色",
+  "confusables": "山鸡椒（库中本阶段，落叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:465709-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载本种已引入毛里求斯、塞舌尔等地。"
+ },
+ {
+  "id": "P2326",
+  "name_zh": "乌药",
+  "name_sci": "Lindera aggregata",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南，台湾至菲律宾",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "根膨大呈纺锤状；叶互生，革质，三出脉；伞形花序腋生",
+  "leaf": "叶互生，卵形至椭圆形，革质，三出脉，背面灰白色",
+  "flower": "伞形花序腋生，花小，黄绿色",
+  "fruit": "核果卵形，熟时黑色",
+  "confusables": "山胡椒（库中本阶段，落叶、羽状脉）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:465318-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2327",
+  "name_zh": "山胡椒",
+  "name_sci": "Lindera glauca",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至中南半岛，朝鲜半岛，日本中南部和南部，台湾",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "叶互生，羽状脉；枯叶冬季常宿存枝上；伞形花序",
+  "leaf": "叶互生，椭圆形至倒卵形，背面灰白色",
+  "flower": "伞形花序腋生，花小，黄色",
+  "fruit": "核果球形，熟时黑褐色",
+  "confusables": "北美山胡椒（库中P620）；三桠乌药（库中本阶段，叶常三裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:465369-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2328",
+  "name_zh": "三桠乌药",
+  "name_sci": "Lindera obtusiloba",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "不丹至中国和缅甸，朝鲜半岛，日本中南部和南部",
+  "life_form": "落叶灌木或乔木",
+  "key_features": "雌雄异株；叶全缘或上部一至三裂，秋季转金黄色；花先叶开放",
+  "leaf": "叶互生，革质，全缘或一至三裂，秋叶金黄色",
+  "flower": "伞形花序，花小，黄绿色，无花瓣，先叶开放",
+  "fruit": "浆果状核果，熟时红色后转黑色",
+  "confusables": "山胡椒（库中本阶段，叶不裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:465417-1",
+   "https://plants.ces.ncsu.edu/plants/lindera-obtusiloba/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称嫩芽和嫩叶可泡茶。"
+ },
+ {
+  "id": "P2329",
+  "name_zh": "红楠",
+  "name_sci": "Machilus thunbergii",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东部和东南部至越南，韩国南部，日本中南部和南部至台湾",
+  "life_form": "常绿乔木",
+  "key_features": "嫩枝紫红色；叶革质，倒卵形；果球形，果梗红色",
+  "leaf": "叶互生，倒卵形至倒卵状披针形，革质",
+  "flower": "圆锥花序生于新枝基部",
+  "fruit": "核果球形，熟时紫黑色，果梗鲜红色",
+  "confusables": "日本润楠（库中本阶段）；闽楠（库中本阶段，宿存花被片包果）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:466273-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2330",
+  "name_zh": "日本润楠",
+  "name_sci": "Machilus japonicus",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "韩国南部，日本中南部和南部，台湾",
+  "life_form": "常绿乔木",
+  "key_features": "叶革质，长圆状披针形；圆锥花序",
+  "leaf": "叶互生，长圆状披针形，革质",
+  "flower": "圆锥花序",
+  "fruit": "核果球形，熟时黑色",
+  "confusables": "红楠（库中本阶段，叶倒卵形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:466189-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载 Machilus thunbergii var. japonicus 为本种同名异名。"
+ },
+ {
+  "id": "P2331",
+  "name_zh": "楠木（桢楠）",
+  "name_sci": "Phoebe zhennan",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川、湖北西部、贵州西北部）",
+  "life_form": "常绿大乔木",
+  "key_features": "树干通直；叶革质，椭圆形；花被片宿存，紧贴果基部",
+  "leaf": "叶互生，椭圆形至倒披针形，革质",
+  "flower": "聚伞状圆锥花序，花小",
+  "fruit": "核果椭圆形，基部有宿存花被片",
+  "confusables": "闽楠（库中本阶段）；红楠（库中本阶段，果梗红色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:468507-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 引 IUCN 评估为易危（VU）。"
+ },
+ {
+  "id": "P2332",
+  "name_zh": "闽楠",
+  "name_sci": "Phoebe bournei",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至海南",
+  "life_form": "常绿大乔木",
+  "key_features": "树干通直；叶革质，披针形至倒披针形；宿存花被片紧贴果基部",
+  "leaf": "叶互生，披针形至倒披针形，革质",
+  "flower": "圆锥花序，花小",
+  "fruit": "核果椭圆形，基部有宿存花被片",
+  "confusables": "楠木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:468305-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2333",
+  "name_zh": "舟山新木姜子",
+  "name_sci": "Neolitsea sericea",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（浙江），韩国南部，日本中南部和南部至台湾",
+  "life_form": "常绿乔木",
+  "key_features": "嫩叶密被金黄色绢毛，下垂；叶离基三出脉；果球形，熟时红色",
+  "leaf": "叶互生或集生枝顶，椭圆形，革质，离基三出脉，背面粉白色",
+  "flower": "伞形花序簇生叶腋，花小，黄色",
+  "fruit": "浆果状核果，球形，熟时红色",
+  "confusables": "阴香（库中本阶段，嫩叶无金黄色绢毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:467023-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2334",
+  "name_zh": "加州月桂",
+  "name_sci": "Umbellularia californica",
+  "family": "樟科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "俄勒冈西南部至墨西哥（下加利福尼亚北部）",
+  "life_form": "常绿乔木或灌木",
+  "key_features": "叶披针形，有光泽，揉碎有强烈气味；伞形花序；核果熟时紫色",
+  "leaf": "叶互生，披针形，革质，有光泽，全缘",
+  "flower": "伞形花序，花小，乳白色至淡黄色",
+  "fruit": "核果圆形至椭圆形，熟时紫色，种子一枚",
+  "confusables": "月桂（库中P213，叶缘常波状）",
+  "caution": "NC State 称揉碎的叶释放刺激性油，可刺激皮肤，气味可致打喷嚏和头痛，不应作月桂叶烹调；PMC 文献称叶中伞桂酮可诱发头痛",
+  "danger": "注意",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30189264-2",
+   "https://plants.ces.ncsu.edu/plants/umbellularia-californica/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10901286/"
+  ],
+  "notes": "NC State 未给出评级，但给出接触性皮炎和勿作调料的警示；PMC 文献称其气味可诱发偏头痛，记为注意。"
+ },
+ {
+  "id": "P2335",
+  "name_zh": "檫木",
+  "name_sci": "Sassafras tzumu",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南",
+  "life_form": "落叶乔木",
+  "key_features": "叶全缘或二至三裂，集生枝顶；花先叶开放，黄色；果近球形，果梗红色",
+  "leaf": "叶互生，卵形，全缘或二至三浅裂",
+  "flower": "总状花序，花黄色，先叶开放",
+  "fruit": "核果近球形，熟时蓝黑色，果托和果梗红色",
+  "confusables": "北美檫木（库中P618，原产北美）",
+  "caution": "含黄樟素（毒性评级借自同属北美檫木）；勿长期内服",
+  "danger": "注意",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:468639-1",
+   "https://plants.ces.ncsu.edu/plants/sassafras-albidum/"
+  ],
+  "notes": "毒性评级借自同属的北美檫木（库中P618），NC State 评为低毒，毒性成分为黄樟素；未见本种评级。"
+ },
+ {
+  "id": "P2336",
+  "name_zh": "巴尔布桂",
+  "name_sci": "Persea barbujana",
+  "family": "樟科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马德拉群岛（含圣港岛）至加那利群岛",
+  "life_form": "常绿乔木",
+  "key_features": "叶革质，椭圆形，有光泽；花小",
+  "leaf": "叶互生，椭圆形至披针形，革质，有光泽",
+  "flower": "圆锥花序，花小，淡黄色",
+  "fruit": "核果卵形，熟时深色",
+  "confusables": "加那利鳄梨（库中本阶段）；加那利月桂（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77164254-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2337",
+  "name_zh": "加那利鳄梨",
+  "name_sci": "Persea indica",
+  "family": "樟科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马德拉群岛，加那利群岛",
+  "life_form": "常绿乔木",
+  "key_features": "叶大，长圆形；花小；核果卵形",
+  "leaf": "叶互生，长圆形至披针形，革质",
+  "flower": "圆锥花序，花小，淡黄绿色",
+  "fruit": "核果卵形，熟时蓝黑色",
+  "confusables": "鳄梨（库中P257，果大、可食）；巴尔布桂（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:468067-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2338",
+  "name_zh": "塔瓦琼楠",
+  "name_sci": "Beilschmiedia tawa",
+  "family": "樟科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰",
+  "life_form": "常绿乔木",
+  "key_features": "叶狭披针形，下垂；核果卵形，熟时紫黑色",
+  "leaf": "叶对生或近对生，狭披针形",
+  "flower": "圆锥花序，花小，绿色",
+  "fruit": "核果卵形，熟时紫黑色",
+  "confusables": "加那利月桂（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:462962-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2339",
+  "name_zh": "智利厚壳桂",
+  "name_sci": "Cryptocarya alba",
+  "family": "樟科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "智利中部（至洛斯拉各斯北部）",
+  "life_form": "常绿乔木",
+  "key_features": "叶革质，椭圆形，背面灰白色；果球形，熟时红色",
+  "leaf": "叶对生或近对生，椭圆形，革质，背面灰白色",
+  "flower": "圆锥花序，花小，黄绿色",
+  "fruit": "核果球形，熟时红色",
+  "confusables": "塔瓦琼楠（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1125917-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2340",
+  "name_zh": "加那利月桂",
+  "name_sci": "Laurus novocanariensis",
+  "family": "樟科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马德拉群岛，加那利群岛",
+  "life_form": "常绿乔木",
+  "key_features": "叶革质，有光泽；花小，簇生；核果卵形，熟时黑色",
+  "leaf": "叶互生，椭圆形至披针形，革质",
+  "flower": "伞形花序簇生叶腋，花小，淡黄色",
+  "fruit": "核果卵形，熟时黑色",
+  "confusables": "月桂（库中P213，原产地中海）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:20009327-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2341",
+  "name_zh": "天女花（天女木兰）",
+  "name_sci": "Magnolia sieboldii",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部至日本",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "花单生，下垂或平展，白色，雄蕊紫红色；聚合果粉红色，种子红色",
+  "leaf": "叶互生，宽倒卵形至椭圆形",
+  "flower": "花单生，白色，杯状，雄蕊紫红色，与叶同放",
+  "fruit": "聚合蓇葖果，卵形，粉红色，开裂露出红色种子",
+  "confusables": "日本辛夷（库中本阶段，花先叶开放）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554840-1",
+   "https://plants.ces.ncsu.edu/plants/magnolia-sieboldii/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P2342",
+  "name_zh": "日本辛夷",
+  "name_sci": "Magnolia kobus",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "韩国（济州岛），日本",
+  "life_form": "落叶乔木",
+  "key_features": "花先叶开放，白色，基部常带粉红；枝条擦伤后有气味",
+  "leaf": "叶互生，倒卵形",
+  "flower": "花单生枝顶，白色，杯状，先叶开放",
+  "fruit": "聚合蓇葖果，圆柱形，种子红色至橙色",
+  "confusables": "玉兰（库中P046，花被片较多）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:332100-2",
+   "https://plants.ces.ncsu.edu/plants/magnolia-kobus/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称其枝条擦伤后有松节油般气味。"
+ },
+ {
+  "id": "P2343",
+  "name_zh": "紫玉兰（辛夷）",
+  "name_sci": "Magnolia liliiflora",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（湖北、云南、湖南、福建）",
+  "life_form": "落叶灌木",
+  "key_features": "花外面紫红色，内面白色，与叶同放或稍先叶开放",
+  "leaf": "叶互生，椭圆状倒卵形",
+  "flower": "花单生枝顶，外面紫红色、内面白色，瓶状至杯状",
+  "fruit": "聚合蓇葖果，圆柱形",
+  "confusables": "玉兰（库中P046，花白色、乔木）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554759-1",
+   "https://plants.ces.ncsu.edu/plants/magnolia-liliiflora/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称其花和花蕾曾入药，用于治疗鼻窦炎、感冒和鼻炎。"
+ },
+ {
+  "id": "P2344",
+  "name_zh": "渐尖木兰（黄瓜树）",
+  "name_sci": "Magnolia acuminata",
+  "family": "木兰科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "安大略至美国中东部和东部",
+  "life_form": "落叶乔木",
+  "key_features": "树冠塔形；花黄绿色，钟状至杯状；幼果绿色，有疣突",
+  "leaf": "叶互生，卵形至椭圆形，先端渐尖",
+  "flower": "花单生枝顶，黄绿色，钟状至杯状",
+  "fruit": "聚合蓇葖果，幼时绿色有疣突，熟时红色",
+  "confusables": "北美鹅掌楸（库中P236，叶具裂片）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554627-1",
+   "https://plants.ces.ncsu.edu/plants/magnolia-acuminata/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P2345",
+  "name_zh": "弗雷泽木兰",
+  "name_sci": "Magnolia fraseri",
+  "family": "木兰科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "西弗吉尼亚至得克萨斯",
+  "life_form": "落叶乔木",
+  "key_features": "叶大，集生枝顶，基部耳状；花乳白色至淡黄色",
+  "leaf": "叶大，集生枝顶，倒卵形，基部耳状",
+  "flower": "花单生，乳白色至淡黄色",
+  "fruit": "聚合蓇葖果，熟时红色",
+  "confusables": "大叶木兰（库中本阶段，NC State 称二者易混，叶背银白色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30302949-2",
+   "https://plants.ces.ncsu.edu/plants/magnolia-fraseri/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P2346",
+  "name_zh": "弗吉尼亚木兰（甜月桂木兰）",
+  "name_sci": "Magnolia virginiana",
+  "family": "木兰科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东部至得克萨斯，古巴",
+  "life_form": "落叶或半常绿灌木或乔木",
+  "key_features": "叶背银白色；花杯状，乳白色；种子红色，悬于丝上",
+  "leaf": "叶互生，椭圆形，有光泽，背面银白色",
+  "flower": "花单生，杯状，乳白色，蜡质",
+  "fruit": "聚合蓇葖果，熟时开裂，种子鲜红色悬垂",
+  "confusables": "荷花玉兰（库中P045，叶背锈色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30016308-2",
+   "https://plants.ces.ncsu.edu/plants/magnolia-virginiana/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P2347",
+  "name_zh": "黄兰（黄缅桂）",
+  "name_sci": "Magnolia champaca",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度南部至中国中南部和小巽他群岛",
+  "life_form": "常绿乔木",
+  "key_features": "叶披针状长椭圆形；花单生叶腋，橙黄色",
+  "leaf": "叶互生，披针状长椭圆形，托叶痕延至叶柄",
+  "flower": "花单生叶腋，橙黄色",
+  "fruit": "聚合蓇葖果，倒卵状长圆形",
+  "confusables": "含笑（库中本阶段，灌木、花淡黄色）；深山含笑（库中本阶段，花白色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554657-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2348",
+  "name_zh": "滇藏木兰",
+  "name_sci": "Magnolia campbellii",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔东部至中国中南部",
+  "life_form": "落叶乔木",
+  "key_features": "花大，先叶开放，粉红色至白色",
+  "leaf": "叶互生，椭圆形至倒卵形",
+  "flower": "花单生枝顶，大，粉红色至白色，先叶开放",
+  "fruit": "聚合蓇葖果，圆柱形",
+  "confusables": "武当木兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554655-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2349",
+  "name_zh": "武当木兰",
+  "name_sci": "Magnolia sprengeri",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和中东部",
+  "life_form": "落叶乔木",
+  "key_features": "花先叶开放，外面玫瑰红色，内面较淡",
+  "leaf": "叶互生，倒卵形",
+  "flower": "花单生枝顶，杯状，粉红色至玫瑰红色，先叶开放",
+  "fruit": "聚合蓇葖果，圆柱形",
+  "confusables": "紫玉兰（库中本阶段，灌木）；玉兰（库中P046）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554854-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2350",
+  "name_zh": "含笑",
+  "name_sci": "Magnolia figo",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部，韩国（济州岛）",
+  "life_form": "常绿灌木",
+  "key_features": "嫩枝和叶柄被褐色毛；花淡黄色，边缘常带紫红色，花半开",
+  "leaf": "叶互生，倒卵形至倒卵状椭圆形，背面被褐色毛",
+  "flower": "花单生叶腋，淡黄色，杯状",
+  "fruit": "聚合蓇葖果",
+  "confusables": "深山含笑（库中本阶段，乔木、花白色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554702-1",
+   "https://plants.ces.ncsu.edu/plants/magnolia-figo/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P2351",
+  "name_zh": "厚朴",
+  "name_sci": "Magnolia officinalis",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国",
+  "life_form": "落叶乔木",
+  "key_features": "叶大，集生枝顶；花白色；树皮厚",
+  "leaf": "叶大，近革质，集生枝顶，长圆状倒卵形",
+  "flower": "花单生枝顶，白色，与叶同放",
+  "fruit": "聚合蓇葖果，长圆状卵形",
+  "confusables": "日本厚朴（库中本阶段，原产日本）；大叶木兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554787-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2352",
+  "name_zh": "夜香木兰",
+  "name_sci": "Magnolia coco",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南北部，台湾",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶革质；花下垂，白色",
+  "leaf": "叶互生，椭圆形，革质",
+  "flower": "花单生枝顶，下垂，白色，球形",
+  "fruit": "聚合蓇葖果",
+  "confusables": "含笑（库中本阶段，花淡黄色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554663-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2353",
+  "name_zh": "大叶木兰",
+  "name_sci": "Magnolia macrophylla",
+  "family": "木兰科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "俄亥俄至美国东南部",
+  "life_form": "落叶乔木",
+  "key_features": "叶极大，长圆状倒卵形，背面银灰色被毛，基部心形；花大，乳白色，基部带紫红色",
+  "leaf": "叶互生，极大，长圆状倒卵形，基部心形，背面银灰色被毛",
+  "flower": "花单生，大，乳白色，花瓣基部紫红色",
+  "fruit": "聚合蓇葖果，卵形",
+  "confusables": "弗雷泽木兰（库中本阶段，叶背无毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30417720-2",
+   "https://plants.ces.ncsu.edu/plants/magnolia-macrophylla/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P2354",
+  "name_zh": "日本厚朴",
+  "name_sci": "Magnolia obovata",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "千岛群岛南部至日本",
+  "life_form": "落叶乔木",
+  "key_features": "叶大，集生枝顶，背面白色；花大，乳白色",
+  "leaf": "叶大，倒卵形，集生枝顶，背面白色",
+  "flower": "花单生枝顶，乳白色",
+  "fruit": "聚合蓇葖果，长圆形，熟时红色",
+  "confusables": "厚朴（库中本阶段，原产中国）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554784-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载 Houpoea obovata 为本种异名。"
+ },
+ {
+  "id": "P2355",
+  "name_zh": "柳叶木兰",
+  "name_sci": "Magnolia salicifolia",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中部和南部",
+  "life_form": "落叶乔木或灌木",
+  "key_features": "叶狭长，披针形；花先叶开放，白色",
+  "leaf": "叶互生，披针形至狭椭圆形",
+  "flower": "花单生枝顶，白色，先叶开放",
+  "fruit": "聚合蓇葖果",
+  "confusables": "日本辛夷（库中本阶段，叶倒卵形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554831-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2356",
+  "name_zh": "深山含笑",
+  "name_sci": "Magnolia maudiae",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至海南",
+  "life_form": "常绿乔木",
+  "key_features": "全株无毛；叶背被白粉；花白色，生于叶腋",
+  "leaf": "叶互生，长圆状椭圆形，革质，背面灰白色",
+  "flower": "花单生叶腋，白色，花被片外轮倒卵形",
+  "fruit": "聚合蓇葖果",
+  "confusables": "含笑（库中本阶段，灌木、花淡黄色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:20011707-1",
+   "https://plants.ces.ncsu.edu/plants/magnolia-maudiae/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P2357",
+  "name_zh": "光叶木兰",
+  "name_sci": "Magnolia dawsoniana",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川中部和南部、云南北部）",
+  "life_form": "落叶乔木",
+  "key_features": "花先叶开放，白色带粉红；叶背光滑",
+  "leaf": "叶互生，倒卵形",
+  "flower": "花单生枝顶，白色至淡粉红色，先叶开放",
+  "fruit": "聚合蓇葖果，圆柱形",
+  "confusables": "滇藏木兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554673-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2358",
+  "name_zh": "西康木兰（西康玉兰）",
+  "name_sci": "Magnolia wilsonii",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中南部至缅甸东北部",
+  "life_form": "落叶灌木或小乔木",
+  "key_features": "花下垂，白色，雄蕊紫红色",
+  "leaf": "叶互生，椭圆状卵形，背面被毛",
+  "flower": "花单生，下垂，白色，杯状，雄蕊紫红色",
+  "fruit": "聚合蓇葖果，下垂",
+  "confusables": "天女花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554881-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2359",
+  "name_zh": "山蜡梅（亮叶蜡梅）",
+  "name_sci": "Chimonanthus nitens",
+  "family": "蜡梅科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶对生，革质，有光泽；花小，黄白色；果托坛状",
+  "leaf": "叶对生，椭圆形至卵状披针形，革质，有光泽",
+  "flower": "花单生叶腋，小，黄白色",
+  "fruit": "坛状果托，内含瘦果",
+  "confusables": "蜡梅（库中P162，落叶、冬季开花）；柳叶蜡梅（库中本阶段，叶狭长）",
+  "caution": "NC State 对同属蜡梅评为低毒：含夏蜡梅碱，可致抽搐；叶、种子和茎勿食",
+  "danger": "注意",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:139245-1",
+   "https://plants.ces.ncsu.edu/plants/chimonanthus-praecox/"
+  ],
+  "notes": "毒性评级借自同属的蜡梅（Chimonanthus praecox），NC State 评为低毒：含夏蜡梅碱（calycanthine），为中枢神经毒素，可致抽搐，有毒部位为叶、种子和茎。"
+ },
+ {
+  "id": "P2360",
+  "name_zh": "柳叶蜡梅",
+  "name_sci": "Chimonanthus salicifolius",
+  "family": "蜡梅科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（江西、安徽、浙江）",
+  "life_form": "半常绿灌木",
+  "key_features": "叶对生，狭长，披针形；花小，淡黄色",
+  "leaf": "叶对生，披针形至线状披针形",
+  "flower": "花单生叶腋，小，淡黄色",
+  "fruit": "坛状果托，内含瘦果",
+  "confusables": "山蜡梅（库中本阶段，叶较宽）",
+  "caution": "NC State 对同属蜡梅评为低毒：含夏蜡梅碱，可致抽搐；叶、种子和茎勿食",
+  "danger": "注意",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:139249-1",
+   "https://plants.ces.ncsu.edu/plants/chimonanthus-praecox/"
+  ],
+  "notes": "毒性评级借自同属的蜡梅（Chimonanthus praecox），NC State 评为低毒：含夏蜡梅碱（calycanthine），为中枢神经毒素，可致抽搐，有毒部位为叶、种子和茎。POWO 记载 Chimonanthus nitens var. salicifolius 为本种同名异名。"
+ },
+ {
+  "id": "P2361",
+  "name_zh": "加州夏蜡梅",
+  "name_sci": "Calycanthus occidentalis",
+  "family": "蜡梅科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚北部和中部",
+  "life_form": "落叶灌木",
+  "key_features": "叶对生；花红褐色，花被片多数；果托坛状",
+  "leaf": "叶对生，卵形至长圆状披针形",
+  "flower": "花单生枝顶，红褐色，花被片多数",
+  "fruit": "坛状果托，木质，内含瘦果",
+  "confusables": "美国蜡梅（库中P879，原产美国东南部）",
+  "caution": "种子有毒（评级借自同属美国蜡梅）；勿食",
+  "danger": "注意",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:139230-1",
+   "https://plants.ces.ncsu.edu/plants/calycanthus-floridus/"
+  ],
+  "notes": "毒性评级借自同属的美国蜡梅（库中P879），NC State 评为低毒，有毒部位为种子，可引起抽搐；未见本种评级。"
+ },
+ {
+  "id": "P2362",
+  "name_zh": "夏蜡梅",
+  "name_sci": "Calycanthus chinensis",
+  "family": "蜡梅科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（浙江北部）",
+  "life_form": "落叶灌木",
+  "key_features": "叶对生，宽大，有光泽；花大，外轮花被片白色带粉，内轮黄色具紫红色斑；果为陀螺状",
+  "leaf": "叶对生，宽椭圆形至卵圆形，有光泽，叶面略粗糙",
+  "flower": "花单生枝顶，外轮花被片白色至淡粉色，内轮黄色带紫红色斑",
+  "fruit": "陀螺状果托，内含多数大种子",
+  "confusables": "美国蜡梅（库中P879，花红褐色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P59",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77067552-1",
+   "https://plants.ces.ncsu.edu/plants/calycanthus-chinensis/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。同属美国蜡梅（库中P879）NC State 评为低毒，但本种页面未给评级，不借用。NC State 记载旧名 Sinocalycanthus chinensis。"
  }
 ]
