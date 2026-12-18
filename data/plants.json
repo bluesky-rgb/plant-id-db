@@ -62937,5 +62937,986 @@
    "https://plants.ces.ncsu.edu/plants/crassula-arborescens/"
   ],
   "notes": "毒性评级借自同属银元树（库中本阶段）和燕子掌（库中P344），NC State 均评为低毒：误食可致呕吐。未见本种评级。"
+ },
+ {
+  "id": "P2523",
+  "name_zh": "齿瓣虎耳草",
+  "name_sci": "Saxifraga fortunei",
+  "family": "虎耳草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中南部，俄罗斯远东南部至朝鲜半岛、日本",
+  "life_form": "多年生草本",
+  "key_features": "叶基生，圆肾形，边缘浅裂；花瓣白色，下方数枚较长",
+  "leaf": "叶基生，具长柄，圆肾形，掌状浅裂",
+  "flower": "圆锥状聚伞花序，花两侧对称，白色",
+  "fruit": "蒴果",
+  "confusables": "对叶虎耳草（库中P510）；圆锥虎耳草（库中P776）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:793678-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2524",
+  "name_zh": "阴地虎耳草",
+  "name_sci": "Saxifraga umbrosa",
+  "family": "虎耳草科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "比利牛斯山（法国、西班牙）",
+  "life_form": "多年生草本",
+  "key_features": "叶莲座状，革质，倒卵形，边缘具圆齿；花小，白色带红点",
+  "leaf": "叶莲座状排列，倒卵形，革质，边缘具圆齿",
+  "flower": "圆锥花序，花星状，白色，带红色斑点",
+  "fruit": "蒴果",
+  "confusables": "圆叶虎耳草（库中本阶段，叶圆肾形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:794683-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载本种已引入英国、德国、挪威等地。"
+ },
+ {
+  "id": "P2525",
+  "name_zh": "苔状虎耳草",
+  "name_sci": "Saxifraga hypnoides",
+  "family": "虎耳草科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲西北部至法国东北部",
+  "life_form": "垫状亚灌木",
+  "key_features": "植株成松散苔状垫，具匍匐枝；叶分裂为狭裂片；花白色",
+  "leaf": "叶分裂，裂片狭尖",
+  "flower": "花少数，杯状，白色，花蕾常下垂",
+  "fruit": "蒴果",
+  "confusables": "丛生虎耳草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:793841-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2526",
+  "name_zh": "三指虎耳草",
+  "name_sci": "Saxifraga tridactylites",
+  "family": "虎耳草科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至伊朗，北非",
+  "life_form": "一年生草本",
+  "key_features": "植株矮小，常带红色，被腺毛；叶先端三裂；花小，白色",
+  "leaf": "叶匙形，先端常三裂，被腺毛",
+  "flower": "花单生于分枝顶端，白色",
+  "fruit": "蒴果",
+  "confusables": "粒状虎耳草（库中P1865，多年生、具珠芽）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:794664-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载本种已引入北美西北部和东南部。"
+ },
+ {
+  "id": "P2527",
+  "name_zh": "圆叶虎耳草",
+  "name_sci": "Saxifraga rotundifolia",
+  "family": "虎耳草科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲中部和南部至伊朗",
+  "life_form": "多年生草本",
+  "key_features": "叶圆肾形，边缘具粗齿；花白色，带红色或黄色斑点",
+  "leaf": "基生叶圆肾形，具长柄，边缘具粗齿",
+  "flower": "疏散圆锥花序，花星状，白色带斑点",
+  "fruit": "蒴果",
+  "confusables": "阴地虎耳草（库中本阶段，叶革质、莲座状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:794454-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2528",
+  "name_zh": "山羊臭虎耳草",
+  "name_sci": "Saxifraga hirculus",
+  "family": "虎耳草科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "北半球亚北极和亚高山地区",
+  "life_form": "多年生草本",
+  "key_features": "茎直立，被褐色毛；叶全缘，披针形；花黄色",
+  "leaf": "叶互生，披针形至长圆形，全缘",
+  "flower": "花单生或数朵，黄色",
+  "fruit": "蒴果",
+  "confusables": "黄花虎耳草（库中P1867，叶线形、成垫）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:228461-2"
+  ],
+  "notes": "未见本种的毒性评级来源。该中文名中的“臭”为既有中文名用字，库中未记录本种气味。"
+ },
+ {
+  "id": "P2529",
+  "name_zh": "丛生虎耳草",
+  "name_sci": "Saxifraga cespitosa",
+  "family": "虎耳草科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "亚北极地区至美国西部和中西部，缅因州",
+  "life_form": "垫状亚灌木",
+  "key_features": "植株成密垫；叶先端三裂，被腺毛；花白色",
+  "leaf": "叶密集，楔形，先端三裂，被腺毛",
+  "flower": "花少数，杯状，白色",
+  "fruit": "蒴果",
+  "confusables": "苔状虎耳草（库中本阶段，具匍匐枝）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:228334-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2530",
+  "name_zh": "刺叶虎耳草",
+  "name_sci": "Saxifraga bronchialis",
+  "family": "虎耳草科",
+  "continents": [
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "西伯利亚至俄罗斯远东、中国北部、日本，亚北极美洲至美国西北部和中西部",
+  "life_form": "垫状亚灌木",
+  "key_features": "植株成垫；叶线状披针形，边缘具刚毛，先端刺尖；花白色具斑点",
+  "leaf": "叶密集，线状披针形，边缘具刚毛",
+  "flower": "聚伞花序，花白色，带红色或黄色斑点",
+  "fruit": "蒴果",
+  "confusables": "刺柏叶虎耳草（库中本阶段，花黄色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30119902-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2531",
+  "name_zh": "零余虎耳草",
+  "name_sci": "Saxifraga cernua",
+  "family": "虎耳草科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "北半球亚北极和亚高山地区",
+  "life_form": "多年生草本",
+  "key_features": "茎上部叶腋生珠芽；花常单生顶端，白色",
+  "leaf": "基生叶肾形，掌状浅裂",
+  "flower": "花单生茎顶，白色；叶腋具珠芽",
+  "fruit": "蒴果",
+  "confusables": "粒状虎耳草（库中P1865，珠芽生于基部）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:793400-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2532",
+  "name_zh": "溪生虎耳草",
+  "name_sci": "Saxifraga rivularis",
+  "family": "虎耳草科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "亚北极地区至美国新罕布什尔州",
+  "life_form": "多年生草本",
+  "key_features": "植株矮小；叶掌状浅裂；花少数，白色",
+  "leaf": "基生叶肾形，掌状三至五浅裂",
+  "flower": "花少数，白色",
+  "fruit": "蒴果",
+  "confusables": "零余虎耳草（库中本阶段，具珠芽）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30062111-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2533",
+  "name_zh": "刺柏叶虎耳草",
+  "name_sci": "Saxifraga juniperifolia",
+  "family": "虎耳草科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "保加利亚，土耳其东北部至高加索",
+  "life_form": "垫状亚灌木",
+  "key_features": "植株成坚硬垫；叶线形，先端刺尖；花黄色",
+  "leaf": "叶密集，线形，坚硬，先端具刺尖",
+  "flower": "短穗状花序，花黄色",
+  "fruit": "蒴果",
+  "confusables": "刺叶虎耳草（库中本阶段，花白色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:793895-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2534",
+  "name_zh": "布氏虎耳草",
+  "name_sci": "Saxifraga burseriana",
+  "family": "虎耳草科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "阿尔卑斯山东部",
+  "life_form": "垫状亚灌木",
+  "key_features": "植株成坚硬垫；叶灰绿色，先端尖；花大，白色，单生",
+  "leaf": "叶密集，披针形，灰绿色，先端尖",
+  "flower": "花单生于红色花葶顶端，白色",
+  "fruit": "蒴果",
+  "confusables": "长叶虎耳草（库中P763）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:793336-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2535",
+  "name_zh": "球茎虎耳草",
+  "name_sci": "Saxifraga sibirica",
+  "family": "虎耳草科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "保加利亚南部至希腊东北部，东欧至亚洲亚北极和亚高山地区，亚北极美洲",
+  "life_form": "多年生草本",
+  "key_features": "茎基部具珠芽；叶肾形，浅裂；花白色",
+  "leaf": "基生叶肾形，掌状浅裂，具长柄",
+  "flower": "聚伞花序，花白色",
+  "fruit": "蒴果",
+  "confusables": "零余虎耳草（库中本阶段，珠芽生于叶腋）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:794530-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2536",
+  "name_zh": "上升虎耳草",
+  "name_sci": "Saxifraga adscendens",
+  "family": "虎耳草科",
+  "continents": [
+   "北美洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "亚北极美洲至美国西北部和中西部，欧洲至高加索",
+  "life_form": "二年生草本",
+  "key_features": "基生叶莲座状，先端三裂；茎直立被腺毛；花白色",
+  "leaf": "基生叶楔形，先端三裂",
+  "flower": "聚伞花序，花白色",
+  "fruit": "蒴果",
+  "confusables": "三指虎耳草（库中本阶段，一年生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:793150-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2537",
+  "name_zh": "弗吉尼亚虎耳草",
+  "name_sci": "Micranthes virginiensis",
+  "family": "虎耳草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中北部和东部",
+  "life_form": "多年生草本",
+  "key_features": "叶基生，卵形，边缘具齿；花葶直立，花白色",
+  "leaf": "叶基生，卵形至匙形，边缘具齿",
+  "flower": "圆锥状聚伞花序，花白色",
+  "fruit": "蒴果",
+  "confusables": "宾州虎耳草（库中本阶段，叶更大、生于湿地）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:160084-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2538",
+  "name_zh": "宾州虎耳草",
+  "name_sci": "Micranthes pensylvanica",
+  "family": "虎耳草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中北部和东部",
+  "life_form": "多年生草本",
+  "key_features": "叶基生，披针形；花葶高，花小，黄绿色至白色",
+  "leaf": "叶基生，披针形至倒披针形",
+  "flower": "圆锥花序，花小，黄绿色至白色",
+  "fruit": "蒴果",
+  "confusables": "弗吉尼亚虎耳草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30035326-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2539",
+  "name_zh": "星状虎耳草",
+  "name_sci": "Micranthes stellaris",
+  "family": "虎耳草科",
+  "continents": [
+   "北美洲",
+   "欧洲"
+  ],
+  "distribution": "美洲东部亚北极地区，欧洲北部和东北部",
+  "life_form": "多年生草本",
+  "key_features": "叶莲座状，边缘具齿；花白色，基部有黄色斑点",
+  "leaf": "叶莲座状排列，倒卵形，边缘具齿",
+  "flower": "疏散聚伞花序，花星状，白色带黄斑",
+  "fruit": "蒴果",
+  "confusables": "雪虎耳草（库中本阶段，花序密集）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77068348-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2540",
+  "name_zh": "雪虎耳草",
+  "name_sci": "Micranthes nivalis",
+  "family": "虎耳草科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "北半球亚北极和亚高山地区",
+  "life_form": "多年生草本",
+  "key_features": "叶基生，背面常带紫色；花序密集，花白色",
+  "leaf": "叶基生，倒卵形，边缘具齿，背面常带紫色",
+  "flower": "花序头状，花白色",
+  "fruit": "蒴果",
+  "confusables": "星状虎耳草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:160055-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2541",
+  "name_zh": "日本落新妇",
+  "name_sci": "Astilbe japonica",
+  "family": "虎耳草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本（本州西南部、九州）",
+  "life_form": "多年生草本",
+  "key_features": "叶二至三回三出复叶，有光泽；圆锥花序白色",
+  "leaf": "二至三回三出复叶，小叶边缘具重锯齿",
+  "flower": "圆锥花序，花小，白色",
+  "fruit": "蒴果",
+  "confusables": "落新妇（库中P1874，花淡紫至粉红色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:790289-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2542",
+  "name_zh": "通贝里落新妇",
+  "name_sci": "Astilbe thunbergii",
+  "family": "虎耳草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本（本州中南部和南部、四国）",
+  "life_form": "多年生草本",
+  "key_features": "复叶，小叶边缘具齿；圆锥花序分枝开展，花白色",
+  "leaf": "二至三回三出复叶，小叶卵形，具齿",
+  "flower": "圆锥花序，花小，白色",
+  "fruit": "蒴果",
+  "confusables": "日本落新妇（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:790323-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2543",
+  "name_zh": "睫毛岩白菜",
+  "name_sci": "Bergenia ciliata",
+  "family": "虎耳草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅西部至尼泊尔西南部",
+  "life_form": "多年生草本",
+  "key_features": "叶大，近圆形，两面和边缘被毛；花白色至粉红色",
+  "leaf": "叶基生，宽倒卵形至圆形，边缘具睫毛",
+  "flower": "聚伞花序，花白色至粉红色",
+  "fruit": "蒴果",
+  "confusables": "厚叶岩白菜（库中P1875，叶无毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:790356-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2544",
+  "name_zh": "斯氏岩白菜",
+  "name_sci": "Bergenia stracheyi",
+  "family": "虎耳草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿富汗东部至西藏西南部和尼泊尔",
+  "life_form": "多年生草本",
+  "key_features": "叶倒卵形，边缘具睫毛；花序紧密，花白色至粉红色",
+  "leaf": "叶基生，倒卵形，边缘具睫毛",
+  "flower": "聚伞花序，花白色至粉红色",
+  "fruit": "蒴果",
+  "confusables": "睫毛岩白菜（库中本阶段，叶两面被毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:790385-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载本种可药用。"
+ },
+ {
+  "id": "P2545",
+  "name_zh": "理查森矾根",
+  "name_sci": "Heuchera richardsonii",
+  "family": "虎耳草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚北极美洲至美国北部",
+  "life_form": "多年生草本",
+  "key_features": "叶基生，圆心形，浅裂；花葶高，花绿色",
+  "leaf": "叶基生，圆心形，掌状浅裂，具齿",
+  "flower": "狭圆锥花序，花钟形，绿色",
+  "fruit": "蒴果",
+  "confusables": "美洲矾根（库中P1870）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791398-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2546",
+  "name_zh": "圆柱矾根",
+  "name_sci": "Heuchera cylindrica",
+  "family": "虎耳草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至美国西部",
+  "life_form": "多年生草本",
+  "key_features": "叶基生，圆形；花序呈穗状，花奶油色至黄绿色",
+  "leaf": "叶基生，圆形至心形，边缘具圆齿",
+  "flower": "穗状圆锥花序，花钟形，奶油色至黄绿色",
+  "fruit": "蒴果",
+  "confusables": "小花矾根（库中P1869）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30006012-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2547",
+  "name_zh": "黄水枝",
+  "name_sci": "Tiarella polyphylla",
+  "family": "虎耳草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国和缅甸，朝鲜半岛（郁陵岛），日本，台湾",
+  "life_form": "多年生草本",
+  "key_features": "叶心形，浅裂；总状花序，花小，白色",
+  "leaf": "基生叶心形，掌状浅裂，具齿",
+  "flower": "总状花序，花小，白色",
+  "fruit": "蒴果",
+  "confusables": "心叶黄水枝（库中P1871，花序较密）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:794898-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2548",
+  "name_zh": "唢呐草",
+  "name_sci": "Mitella nuda",
+  "family": "虎耳草科",
+  "continents": [
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "西伯利亚至朝鲜半岛北部、日本北部和中部，亚北极美洲至美国北部",
+  "life_form": "多年生草本",
+  "key_features": "叶基生，圆心形；花瓣羽状细裂，黄绿色",
+  "leaf": "叶基生，圆心形，边缘具圆齿",
+  "flower": "总状花序，花瓣羽状分裂，黄绿色",
+  "fruit": "蒴果",
+  "confusables": "双叶唢呐草（库中P1873，花茎具一对叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791967-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2549",
+  "name_zh": "对叶金腰",
+  "name_sci": "Chrysosplenium oppositifolium",
+  "family": "虎耳草科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲",
+  "life_form": "多年生草本",
+  "key_features": "茎匍匐，叶对生，圆形；花小，黄绿色，无花瓣",
+  "leaf": "叶对生，圆形，边缘具圆齿",
+  "flower": "聚伞花序，花小，黄绿色，无花瓣",
+  "fruit": "蒴果",
+  "confusables": "互叶金腰（库中P1881，叶互生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:790635-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2550",
+  "name_zh": "大叶子（山荷叶）",
+  "name_sci": "Astilboides tabularis",
+  "family": "虎耳草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东北至朝鲜半岛北部",
+  "life_form": "多年生草本",
+  "key_features": "叶盾状，近圆形，大而浅裂；圆锥花序白色",
+  "leaf": "基生叶盾状，近圆形，浅裂，边缘具齿",
+  "flower": "圆锥花序，花小，白色",
+  "fruit": "蒴果",
+  "confusables": "雨伞草（库中P1879）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:790325-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载本种已引入奥地利。"
+ },
+ {
+  "id": "P2551",
+  "name_zh": "七叶鬼灯檠",
+  "name_sci": "Rodgersia aesculifolia",
+  "family": "虎耳草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿萨姆至中国和缅甸北部",
+  "life_form": "多年生草本",
+  "key_features": "掌状复叶，小叶倒卵形；圆锥花序，花白色",
+  "leaf": "掌状复叶，小叶倒卵形至倒披针形，具齿",
+  "flower": "圆锥花序，花小，白色",
+  "fruit": "蒴果",
+  "confusables": "鬼灯檠（库中P1878，库中别名亦作七叶鬼灯檠）；羽叶鬼灯檠（库中P1877，羽状复叶）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:793117-1"
+  ],
+  "notes": "未见本种的毒性评级来源。库中P1878（Rodgersia podophylla）的别名也写作“七叶鬼灯檠”，两者学名不同。"
+ },
+ {
+  "id": "P2552",
+  "name_zh": "小花岩星草",
+  "name_sci": "Lithophragma parviflorum",
+  "family": "虎耳草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至美国西部",
+  "life_form": "多年生根茎草本",
+  "key_features": "叶掌状深裂；花瓣三裂，白色至粉红色",
+  "leaf": "基生叶掌状深裂",
+  "flower": "总状花序，花瓣三裂，白色至粉红色",
+  "fruit": "蒴果",
+  "confusables": "流苏花（库中P1872）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1149378-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2553",
+  "name_zh": "涧边草",
+  "name_sci": "Peltoboykinia tellimoides",
+  "family": "虎耳草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（福建北部），日本（本州北部和中部）",
+  "life_form": "多年生草本",
+  "key_features": "叶盾状，掌状浅裂；花淡黄色",
+  "leaf": "基生叶盾状，近圆形，掌状浅裂",
+  "flower": "聚伞花序，花淡黄色",
+  "fruit": "蒴果",
+  "confusables": "大叶子（库中本阶段，花白色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792156-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2554",
+  "name_zh": "叉枝茶藨子",
+  "name_sci": "Ribes divaricatum",
+  "family": "茶藨子科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至俄勒冈",
+  "life_form": "落叶灌木",
+  "key_features": "枝条开展，节上具刺；花下垂，萼片紫红色；浆果黑色",
+  "leaf": "叶互生，掌状浅裂",
+  "flower": "花数朵下垂，萼片反折",
+  "fruit": "浆果",
+  "confusables": "欧洲醋栗（库中P2072）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:284297-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2555",
+  "name_zh": "腺毛茶藨子",
+  "name_sci": "Ribes glandulosum",
+  "family": "茶藨子科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚北极美洲至美国中北部和东部",
+  "life_form": "落叶匍匐灌木",
+  "key_features": "茎匍匐，无刺；花白色至粉红色；浆果红色，具腺毛",
+  "leaf": "叶互生，掌状浅裂",
+  "flower": "总状花序，花白色至粉红色",
+  "fruit": "浆果，具腺毛",
+  "confusables": "伏生茶藨子（库中P2081）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792704-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2556",
+  "name_zh": "湖岸茶藨子",
+  "name_sci": "Ribes lacustre",
+  "family": "茶藨子科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚北极美洲至美国",
+  "life_form": "落叶灌木",
+  "key_features": "茎密生细刺，节上有较长刺；花序下垂；浆果黑色具腺毛",
+  "leaf": "叶互生，掌状深裂",
+  "flower": "总状花序下垂，花淡红色",
+  "fruit": "浆果，黑色，具腺毛",
+  "confusables": "刺果茶藨子（库中P2077）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1126612-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2557",
+  "name_zh": "簇花茶藨子",
+  "name_sci": "Ribes fasciculatum",
+  "family": "茶藨子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和东部至朝鲜半岛，日本中部和南部",
+  "life_form": "落叶灌木",
+  "key_features": "无刺；花簇生，黄绿色；浆果红色",
+  "leaf": "叶互生，近圆形，掌状浅裂",
+  "flower": "花数朵簇生，黄绿色",
+  "fruit": "浆果，红色",
+  "confusables": "东北茶藨子（库中本阶段，总状花序）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792679-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2558",
+  "name_zh": "桂叶茶藨子",
+  "name_sci": "Ribes laurifolium",
+  "family": "茶藨子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川西部、贵州、云南）至缅甸",
+  "life_form": "常绿攀援灌木",
+  "key_features": "叶革质，长圆形，边缘具齿；花黄绿色",
+  "leaf": "叶互生，革质，长圆形至卵形",
+  "flower": "总状花序，花黄绿色",
+  "fruit": "浆果",
+  "confusables": "荚蒾叶茶藨子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792798-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2559",
+  "name_zh": "东北茶藨子",
+  "name_sci": "Ribes mandshuricum",
+  "family": "茶藨子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国北部和中东部、朝鲜半岛",
+  "life_form": "落叶灌木",
+  "key_features": "无刺；叶掌状三裂；总状花序下垂；浆果红色",
+  "leaf": "叶互生，掌状三裂，边缘具齿",
+  "flower": "总状花序下垂，花黄绿色",
+  "fruit": "浆果，红色",
+  "confusables": "红茶藨子（库中P2070）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792833-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2560",
+  "name_zh": "蜡茶藨子",
+  "name_sci": "Ribes cereum",
+  "family": "茶藨子科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至美国西部和中西部，墨西哥（下加利福尼亚北部）",
+  "life_form": "落叶灌木",
+  "key_features": "无刺；叶小，扇形，具腺；花管状，白色至粉红色；浆果红色",
+  "leaf": "叶互生，扇形至圆形，浅裂，具腺点",
+  "flower": "花数朵，管状，白色至粉红色",
+  "fruit": "浆果，红色",
+  "confusables": "金茶藨子（库中P2075，花黄色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30020120-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2561",
+  "name_zh": "荚蒾叶茶藨子",
+  "name_sci": "Ribes viburnifolium",
+  "family": "茶藨子科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚（圣卡塔利娜岛），墨西哥（下加利福尼亚北部）",
+  "life_form": "常绿灌木",
+  "key_features": "茎匍匐或拱垂；叶革质，卵形；花粉红色至紫红色",
+  "leaf": "叶互生，革质，卵形，具腺点",
+  "flower": "短总状花序，花粉红色至紫红色",
+  "fruit": "浆果，红色",
+  "confusables": "桂叶茶藨子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:793059-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2562",
+  "name_zh": "哈德逊茶藨子",
+  "name_sci": "Ribes hudsonianum",
+  "family": "茶藨子科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚北极美洲至美国北部和西部",
+  "life_form": "落叶灌木",
+  "key_features": "无刺；叶背具腺点；总状花序直立，花白色；浆果黑色",
+  "leaf": "叶互生，掌状三至五裂，背面具腺点",
+  "flower": "总状花序直立，花白色",
+  "fruit": "浆果，黑色",
+  "confusables": "美洲黑茶藨子（库中P2076）；黑茶藨子（库中P2071）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P64",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:792759-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
