@@ -60973,5 +60973,973 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77134708-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2443",
+  "name_zh": "交让木",
+  "name_sci": "Daphniphyllum macropodum",
+  "family": "虎皮楠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部，千岛群岛南部至温带东亚",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶聚生枝顶，革质，有光泽，叶柄紫红色；花无花瓣；核果蓝黑色",
+  "leaf": "叶互生，聚生枝顶，长圆形，革质，正面深绿色、中脉带红色，背面灰白色",
+  "flower": "雌雄异株，总状花序腋生，花无花瓣",
+  "fruit": "核果椭圆形，熟时蓝黑色",
+  "confusables": "牛耳枫（库中本阶段）；杜鹃花属植物（NC State 称二者易混）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:344242-1",
+   "https://plants.ces.ncsu.edu/plants/daphniphyllum-macropodum/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称其花有浓烈气味；木材用于制作文具和家具。"
+ },
+ {
+  "id": "P2444",
+  "name_zh": "日本虎皮楠",
+  "name_sci": "Daphniphyllum teijsmannii",
+  "family": "虎皮楠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "韩国（济州岛），日本（本州）至南西诸岛",
+  "life_form": "常绿灌木或乔木",
+  "key_features": "叶革质，聚生枝顶；花无花瓣；核果",
+  "leaf": "叶互生，长圆形，革质，背面灰白色",
+  "flower": "雌雄异株，总状花序，花无花瓣",
+  "fruit": "核果卵形，熟时黑色",
+  "confusables": "交让木（库中本阶段，叶较大、叶柄紫红色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:344265-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2445",
+  "name_zh": "喜马拉雅虎皮楠",
+  "name_sci": "Daphniphyllum himalense",
+  "family": "虎皮楠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国（云南西北部）和缅甸北部",
+  "life_form": "常绿灌木或乔木",
+  "key_features": "叶革质，长圆形；花无花瓣；核果",
+  "leaf": "叶互生，长圆形，革质",
+  "flower": "雌雄异株，总状花序，花无花瓣",
+  "fruit": "核果椭圆形",
+  "confusables": "长序虎皮楠（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60461871-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2446",
+  "name_zh": "虎皮楠",
+  "name_sci": "Daphniphyllum pentandrum",
+  "family": "虎皮楠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至中南半岛，台湾",
+  "life_form": "常绿灌木或乔木",
+  "key_features": "叶革质，长圆形；花无花瓣；核果",
+  "leaf": "叶互生，长圆形至披针形，革质，背面灰白色",
+  "flower": "雌雄异株，总状花序，花无花瓣",
+  "fruit": "核果椭圆形，熟时黑色",
+  "confusables": "交让木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:344255-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2447",
+  "name_zh": "灰虎皮楠",
+  "name_sci": "Daphniphyllum glaucescens",
+  "family": "虎皮楠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "马来西亚地区西部和中部",
+  "life_form": "常绿乔木",
+  "key_features": "叶革质，背面灰白色；花无花瓣",
+  "leaf": "叶互生，长圆形，革质，背面灰白色",
+  "flower": "雌雄异株，总状花序，花无花瓣",
+  "fruit": "核果",
+  "confusables": "虎皮楠（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:344227-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2448",
+  "name_zh": "长序虎皮楠",
+  "name_sci": "Daphniphyllum longeracemosum",
+  "family": "虎皮楠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南东南部、广西南部）至越南北部",
+  "life_form": "常绿乔木",
+  "key_features": "总状花序较长；叶革质；花无花瓣",
+  "leaf": "叶互生，长圆形，革质",
+  "flower": "雌雄异株，总状花序较长，花无花瓣",
+  "fruit": "核果",
+  "confusables": "喜马拉雅虎皮楠（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:344237-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载 Daphniphyllum himalense var. longeracemosum 为本种同名异名。"
+ },
+ {
+  "id": "P2449",
+  "name_zh": "牛耳枫",
+  "name_sci": "Daphniphyllum calycinum",
+  "family": "虎皮楠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部至越南北部",
+  "life_form": "常绿灌木或小乔木",
+  "key_features": "叶宽椭圆形，革质，背面灰白色；花萼宿存；核果",
+  "leaf": "叶互生，宽椭圆形至倒卵形，革质，背面灰白色",
+  "flower": "雌雄异株，总状花序腋生，花无花瓣，花萼宿存",
+  "fruit": "核果卵圆形，被白粉",
+  "confusables": "交让木（库中本阶段）",
+  "caution": "PMC 文献称其提取物含生物碱，有轻度毒性，总生物碱可致肝损伤；勿自行服用",
+  "danger": "注意",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:344216-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6268957/"
+  ],
+  "notes": "未见本种评级；PMC 文献记载本种有轻度毒性，总生物碱对小鼠有肝毒性，给出警示但无评级，记为注意。"
+ },
+ {
+  "id": "P2450",
+  "name_zh": "盾叶虎皮楠",
+  "name_sci": "Daphniphyllum peltatum",
+  "family": "虎皮楠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（广西）",
+  "life_form": "常绿灌木或乔木",
+  "key_features": "叶盾状着生；花无花瓣",
+  "leaf": "叶互生，盾状着生，革质",
+  "flower": "雌雄异株，总状花序，花无花瓣",
+  "fruit": "核果",
+  "confusables": "虎皮楠（库中本阶段，叶非盾状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77210198-1"
+  ],
+  "notes": "未见本种的毒性评级来源。PMC 文献报道同属牛耳枫（库中本阶段）总生物碱有肝毒性，但仅针对该种，未借用。"
+ },
+ {
+  "id": "P2451",
+  "name_zh": "冬青叶鼠刺",
+  "name_sci": "Itea ilicifolia",
+  "family": "鼠刺科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川东部至陕西西南部和广西）",
+  "life_form": "常绿灌木",
+  "key_features": "叶革质，边缘具刺状齿；总状花序细长下垂，花小，淡绿白色",
+  "leaf": "叶互生，宽椭圆形，革质，边缘具刺状齿",
+  "flower": "总状花序细长下垂，花小，淡绿白色",
+  "fruit": "蒴果，细小",
+  "confusables": "弗吉尼亚鼠刺（库中P909，落叶、叶缘无刺）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791732-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2452",
+  "name_zh": "大叶鼠刺",
+  "name_sci": "Itea macrophylla",
+  "family": "鼠刺科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国（云南南部、广西）和马来西亚地区",
+  "life_form": "常绿乔木",
+  "key_features": "叶大，宽卵形，边缘具齿；总状花序",
+  "leaf": "叶互生，宽卵形，边缘具齿",
+  "flower": "总状花序腋生，花小，白色",
+  "fruit": "蒴果",
+  "confusables": "鼠刺（库中本阶段，叶较小）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791739-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2453",
+  "name_zh": "鼠刺",
+  "name_sci": "Itea chinensis",
+  "family": "鼠刺科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国南部和中南半岛",
+  "life_form": "常绿灌木或乔木",
+  "key_features": "叶倒卵形，上部边缘具齿；总状花序腋生，花白色",
+  "leaf": "叶互生，倒卵形至椭圆形，上部边缘具齿",
+  "flower": "总状花序腋生，花小，白色",
+  "fruit": "蒴果，细小",
+  "confusables": "大叶鼠刺（库中本阶段，叶较大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791722-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2454",
+  "name_zh": "日本鼠刺",
+  "name_sci": "Itea japonica",
+  "family": "鼠刺科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中南部和南部",
+  "life_form": "落叶灌木",
+  "key_features": "总状花序直立，花小，白色",
+  "leaf": "叶互生，卵形至椭圆形，边缘具细齿",
+  "flower": "总状花序直立，花小，白色",
+  "fruit": "蒴果，细小",
+  "confusables": "弗吉尼亚鼠刺（库中P909，原产北美）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791735-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2455",
+  "name_zh": "腺鼠刺",
+  "name_sci": "Itea glutinosa",
+  "family": "鼠刺科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部（至贵州）",
+  "life_form": "灌木或乔木",
+  "key_features": "叶革质；总状花序，花序轴具腺毛",
+  "leaf": "叶互生，长圆形，革质，边缘具齿",
+  "flower": "总状花序，被腺毛，花小，白色",
+  "fruit": "蒴果",
+  "confusables": "鼠刺（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:791730-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2456",
+  "name_zh": "药用芍药",
+  "name_sci": "Paeonia officinalis",
+  "family": "芍药科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲中东部和南部",
+  "life_form": "多年生草本",
+  "key_features": "叶二回三出，小叶深裂；花单生，红色",
+  "leaf": "叶互生，二回三出复叶，小叶深裂",
+  "flower": "花单生茎顶，大，红色至粉红色",
+  "fruit": "蓇葖果，被毛",
+  "confusables": "芍药（库中P163，花白色或粉红、多分枝）；细叶芍药（库中P573，叶线形裂片）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:711836-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2457",
+  "name_zh": "雄芍药",
+  "name_sci": "Paeonia mascula",
+  "family": "芍药科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "法国中部至西班牙北部和伊朗西北部",
+  "life_form": "多年生草本",
+  "key_features": "小叶全缘，宽卵形；花单生，粉红色至红紫色",
+  "leaf": "叶互生，二回三出复叶，小叶宽卵形，全缘",
+  "flower": "花单生茎顶，粉红色至红紫色",
+  "fruit": "蓇葖果，被毛",
+  "confusables": "药用芍药（库中本阶段，小叶深裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:711821-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 记载 Paeonia officinalis var. mascula 为本种同名异名。"
+ },
+ {
+  "id": "P2458",
+  "name_zh": "窄叶芍药（新疆芍药）",
+  "name_sci": "Paeonia anomala",
+  "family": "芍药科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲俄罗斯东北部至西伯利亚和新疆",
+  "life_form": "多年生草本",
+  "key_features": "小叶羽状深裂，裂片窄；花单生，红色",
+  "leaf": "叶互生，二回三出复叶，小叶羽状深裂，裂片披针形",
+  "flower": "花单生茎顶，红色至紫红色",
+  "fruit": "蓇葖果，无毛",
+  "confusables": "细叶芍药（库中P573，裂片线形）；块根芍药（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:711738-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2459",
+  "name_zh": "异域芍药",
+  "name_sci": "Paeonia peregrina",
+  "family": "芍药科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "意大利中部至摩尔多瓦和土耳其",
+  "life_form": "多年生草本",
+  "key_features": "小叶深裂，有光泽；花杯状，深红色",
+  "leaf": "叶互生，二回三出复叶，小叶深裂，有光泽",
+  "flower": "花单生，杯状，深红色",
+  "fruit": "蓇葖果，被毛",
+  "confusables": "药用芍药（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:711848-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 记载 Paeonia officinalis var. peregrina 为本种同名异名。"
+ },
+ {
+  "id": "P2460",
+  "name_zh": "大花黄牡丹",
+  "name_sci": "Paeonia ludlowii",
+  "family": "芍药科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏东南部",
+  "life_form": "落叶灌木",
+  "key_features": "高大灌木；叶大，羽状深裂；花黄色",
+  "leaf": "叶互生，二回三出复叶，小叶深裂",
+  "flower": "花数朵生枝顶，黄色",
+  "fruit": "蓇葖果，较大",
+  "confusables": "滇牡丹（库中本阶段，花色多变、植株较矮）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:996196-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2461",
+  "name_zh": "凤丹（杨山牡丹）",
+  "name_sci": "Paeonia ostii",
+  "family": "芍药科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（河南西部至安徽）",
+  "life_form": "落叶灌木",
+  "key_features": "小叶多数，披针形，全缘；花单生，白色",
+  "leaf": "叶互生，二回羽状复叶，小叶披针形，多全缘",
+  "flower": "花单生枝顶，白色，有时带粉红",
+  "fruit": "蓇葖果，密被毛",
+  "confusables": "紫斑牡丹（库中本阶段，花瓣基部有紫斑）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:961293-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 记载 Paeonia × suffruticosa subsp. ostii 为本种同名异名。"
+ },
+ {
+  "id": "P2462",
+  "name_zh": "紫斑牡丹",
+  "name_sci": "Paeonia rockii",
+  "family": "芍药科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国",
+  "life_form": "落叶灌木",
+  "key_features": "花白色，花瓣基部具大型深紫色斑",
+  "leaf": "叶互生，二至三回羽状复叶，小叶多数",
+  "flower": "花单生枝顶，白色，花瓣基部具深紫色斑",
+  "fruit": "蓇葖果，密被毛",
+  "confusables": "凤丹（库中本阶段，花瓣无紫斑）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1005939-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 记载 Paeonia × suffruticosa subsp. rockii 为本种同名异名；POWO 将栽培牡丹 Paeonia × suffruticosa 视为本种与矮牡丹的杂种。"
+ },
+ {
+  "id": "P2463",
+  "name_zh": "滇牡丹（野牡丹）",
+  "name_sci": "Paeonia delavayi",
+  "family": "芍药科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏东部至中国（四川西部、云南）",
+  "life_form": "落叶灌木",
+  "key_features": "叶二回三出，裂片披针形；花色多变，红、紫、黄色",
+  "leaf": "叶互生，二回三出复叶，小叶羽状深裂",
+  "flower": "花数朵生枝顶，红色、紫色或黄色",
+  "fruit": "蓇葖果",
+  "confusables": "大花黄牡丹（库中本阶段，花黄色、植株高大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:711767-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2464",
+  "name_zh": "达乌里芍药",
+  "name_sci": "Paeonia daurica",
+  "family": "芍药科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲东南部，克里米亚，土耳其北部和南部至伊朗北部和黎巴嫩",
+  "life_form": "多年生草本",
+  "key_features": "小叶宽，全缘；花粉红色至黄色",
+  "leaf": "叶互生，二回三出复叶，小叶宽卵形，全缘",
+  "flower": "花单生茎顶，粉红色、红色或黄色",
+  "fruit": "蓇葖果",
+  "confusables": "雄芍药（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:711764-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 将 mlokosewitschii（黄花芍药）作为本种亚种。"
+ },
+ {
+  "id": "P2465",
+  "name_zh": "川赤芍",
+  "name_sci": "Paeonia veitchii",
+  "family": "芍药科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏东部至中国北部和中部",
+  "life_form": "多年生草本",
+  "key_features": "一茎着花数朵；小叶羽状深裂；花紫红色",
+  "leaf": "叶互生，二回三出复叶，小叶羽状深裂",
+  "flower": "花数朵生茎顶和叶腋，紫红色至粉红色",
+  "fruit": "蓇葖果，密被毛",
+  "confusables": "芍药（库中P163）；窄叶芍药（库中本阶段，一茎一花）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:711885-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2466",
+  "name_zh": "草芍药",
+  "name_sci": "Paeonia obovata",
+  "family": "芍药科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至俄罗斯远东和日本",
+  "life_form": "多年生草本",
+  "key_features": "小叶倒卵形，全缘；花单生，白色或紫红色",
+  "leaf": "叶互生，二回三出复叶，小叶倒卵形，全缘",
+  "flower": "花单生茎顶，白色、粉红色或紫红色",
+  "fruit": "蓇葖果",
+  "confusables": "芍药（库中P163，小叶狭）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:711834-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2467",
+  "name_zh": "加州芍药",
+  "name_sci": "Paeonia californica",
+  "family": "芍药科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚南部至墨西哥（下加利福尼亚北部）",
+  "life_form": "多年生草本",
+  "key_features": "花下垂，深红色至深红褐色",
+  "leaf": "叶互生，二回三出复叶，小叶深裂，肉质",
+  "flower": "花单生，下垂，深红褐色",
+  "fruit": "蓇葖果，无毛",
+  "confusables": "布朗芍药（库中本阶段，分布偏北）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:180056-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2468",
+  "name_zh": "巴利阿里芍药",
+  "name_sci": "Paeonia cambessedesii",
+  "family": "芍药科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "巴利阿里群岛",
+  "life_form": "多年生草本",
+  "key_features": "叶背紫红色；花粉红色",
+  "leaf": "叶互生，二回三出复叶，小叶全缘，背面紫红色",
+  "flower": "花单生，粉红色至深粉红",
+  "fruit": "蓇葖果，无毛",
+  "confusables": "科西嘉芍药（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:711752-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2469",
+  "name_zh": "布罗特罗芍药",
+  "name_sci": "Paeonia broteri",
+  "family": "芍药科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "伊比利亚半岛西部、中部和南部",
+  "life_form": "多年生草本",
+  "key_features": "小叶有光泽，无毛；花粉红色",
+  "leaf": "叶互生，二回三出复叶，小叶有光泽",
+  "flower": "花单生，粉红色",
+  "fruit": "蓇葖果，被毛",
+  "confusables": "革叶芍药（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:711748-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2470",
+  "name_zh": "布朗芍药",
+  "name_sci": "Paeonia brownii",
+  "family": "芍药科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国西部",
+  "life_form": "多年生草本",
+  "key_features": "叶肉质，被白粉；花下垂，花瓣深红褐色",
+  "leaf": "叶互生，二回三出复叶，裂片肉质，被白粉",
+  "flower": "花单生，下垂，花瓣深红褐色",
+  "fruit": "蓇葖果，无毛",
+  "confusables": "加州芍药（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30313675-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2471",
+  "name_zh": "矮牡丹（稷山牡丹）",
+  "name_sci": "Paeonia jishanensis",
+  "family": "芍药科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（陕西中部、山西西南部、河南北部）",
+  "life_form": "落叶灌木",
+  "key_features": "小叶多数，卵圆形，浅裂；花白色",
+  "leaf": "叶互生，二至三回羽状复叶，小叶卵圆形，浅裂",
+  "flower": "花单生枝顶，白色，基部有时带粉红",
+  "fruit": "蓇葖果，密被毛",
+  "confusables": "紫斑牡丹（库中本阶段，花瓣基部有紫斑）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:961294-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2472",
+  "name_zh": "卵叶牡丹",
+  "name_sci": "Paeonia qiui",
+  "family": "芍药科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（湖北西部、河南西部）",
+  "life_form": "落叶灌木",
+  "key_features": "小叶卵形，叶面常带紫红色；花粉红色",
+  "leaf": "叶互生，二回三出复叶，小叶卵形，常带紫红色",
+  "flower": "花单生枝顶，粉红色",
+  "fruit": "蓇葖果，密被毛",
+  "confusables": "矮牡丹（库中本阶段，花白色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:982252-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2473",
+  "name_zh": "四川牡丹",
+  "name_sci": "Paeonia decomposita",
+  "family": "芍药科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川西北部）",
+  "life_form": "落叶灌木",
+  "key_features": "叶三至四回羽状复叶，小叶多；花粉红色至紫红色",
+  "leaf": "叶互生，三至四回羽状复叶，小叶裂片多",
+  "flower": "花单生枝顶，粉红色至紫红色",
+  "fruit": "蓇葖果，无毛",
+  "confusables": "滇牡丹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:711765-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2474",
+  "name_zh": "多花芍药",
+  "name_sci": "Paeonia emodi",
+  "family": "芍药科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿富汗东部至中国（新疆西南部）和尼泊尔西部",
+  "life_form": "多年生草本",
+  "key_features": "一茎着花数朵；花白色",
+  "leaf": "叶互生，二回三出复叶，小叶披针形",
+  "flower": "花数朵生茎顶和叶腋，白色",
+  "fruit": "蓇葖果",
+  "confusables": "川赤芍（库中本阶段，花紫红色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:20008210-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2475",
+  "name_zh": "块根芍药",
+  "name_sci": "Paeonia intermedia",
+  "family": "芍药科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿尔泰至新疆北部",
+  "life_form": "多年生草本",
+  "key_features": "根纺锤状；小叶羽状深裂；花红紫色",
+  "leaf": "叶互生，二回三出复叶，小叶羽状深裂",
+  "flower": "花单生茎顶，红紫色",
+  "fruit": "蓇葖果",
+  "confusables": "窄叶芍药（库中本阶段，根不呈纺锤状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:711794-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2476",
+  "name_zh": "美丽芍药",
+  "name_sci": "Paeonia mairei",
+  "family": "芍药科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部",
+  "life_form": "多年生草本",
+  "key_features": "小叶长椭圆形，先端尾尖；花红色",
+  "leaf": "叶互生，二回三出复叶，小叶长椭圆形，先端尾尖",
+  "flower": "花单生茎顶，红色",
+  "fruit": "蓇葖果，被毛",
+  "confusables": "草芍药（库中本阶段，小叶倒卵形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:711816-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2477",
+  "name_zh": "克里特芍药",
+  "name_sci": "Paeonia clusii",
+  "family": "芍药科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "克里特岛，卡尔帕索斯岛，罗得岛",
+  "life_form": "多年生草本",
+  "key_features": "小叶细裂；花白色",
+  "leaf": "叶互生，二回三出复叶，小叶多裂，裂片窄",
+  "flower": "花单生，白色",
+  "fruit": "蓇葖果",
+  "confusables": "布罗特罗芍药（库中本阶段，花粉红）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:711756-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2478",
+  "name_zh": "羊角芍药",
+  "name_sci": "Paeonia arietina",
+  "family": "芍药科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "意大利东北部至土耳其北部",
+  "life_form": "多年生草本",
+  "key_features": "小叶背面被毛；花粉红色至紫红色",
+  "leaf": "叶互生，二回三出复叶，小叶背面被毛",
+  "flower": "花单生，粉红色至紫红色",
+  "fruit": "蓇葖果，被毛",
+  "confusables": "雄芍药（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:711740-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2479",
+  "name_zh": "革叶芍药",
+  "name_sci": "Paeonia coriacea",
+  "family": "芍药科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "西班牙中南部和南部，摩洛哥",
+  "life_form": "多年生草本",
+  "key_features": "小叶革质，无毛；花粉红色",
+  "leaf": "叶互生，二回三出复叶，小叶革质，无毛",
+  "flower": "花单生，粉红色",
+  "fruit": "蓇葖果",
+  "confusables": "布罗特罗芍药（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:711759-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2480",
+  "name_zh": "黎巴嫩芍药",
+  "name_sci": "Paeonia kesrouanensis",
+  "family": "芍药科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其西南部和南部至黎巴嫩",
+  "life_form": "多年生草本",
+  "key_features": "小叶宽，无毛；花粉红色",
+  "leaf": "叶互生，二回三出复叶，小叶宽卵形，无毛",
+  "flower": "花单生，粉红色",
+  "fruit": "蓇葖果",
+  "confusables": "雄芍药（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:711797-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2481",
+  "name_zh": "白花芍药",
+  "name_sci": "Paeonia sterniana",
+  "family": "芍药科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏东南部",
+  "life_form": "多年生草本",
+  "key_features": "小叶羽状深裂；花白色",
+  "leaf": "叶互生，二回三出复叶，小叶羽状深裂",
+  "flower": "花单生茎顶，白色",
+  "fruit": "蓇葖果，无毛",
+  "confusables": "多花芍药（库中本阶段，一茎多花）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:711875-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2482",
+  "name_zh": "科西嘉芍药",
+  "name_sci": "Paeonia corsica",
+  "family": "芍药科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "科西嘉岛，撒丁岛，希腊西部",
+  "life_form": "多年生草本",
+  "key_features": "叶背常带紫红色；花粉红色",
+  "leaf": "叶互生，二回三出复叶，小叶卵形，背面常带紫红色",
+  "flower": "花单生，粉红色",
+  "fruit": "蓇葖果，被毛",
+  "confusables": "巴利阿里芍药（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P62",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:711760-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
