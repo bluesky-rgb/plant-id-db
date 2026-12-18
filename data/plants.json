@@ -61941,5 +61941,1001 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:711760-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2483",
+  "name_zh": "落地生根",
+  "name_sci": "Kalanchoe pinnata",
+  "family": "景天科",
+  "continents": [
+   "非洲",
+   "大洋洲"
+  ],
+  "distribution": "马达加斯加，库克群岛",
+  "life_form": "多肉亚灌木",
+  "key_features": "叶对生，单叶或羽状复叶，叶缘缺刻处可生不定芽；花下垂，钟形，淡红绿色",
+  "leaf": "叶对生，肉质，单叶或羽状复叶，边缘具圆齿",
+  "flower": "圆锥花序顶生，花下垂，花萼膨大成钟形，淡红绿色",
+  "fruit": "蓇葖果",
+  "confusables": "大叶落地生根（库中P1017，叶缘密生不定芽、叶背有斑纹）",
+  "caution": "NC State 伽蓝菜属评为中毒：全株有毒，误食可致恶心、呕吐、腹泻和心律异常；汁液可致皮炎，勿误食",
+  "danger": "有毒",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:274438-1",
+   "https://plants.ces.ncsu.edu/plants/kalanchoe/"
+  ],
+  "notes": "毒性评级借自 NC State 伽蓝菜属（Kalanchoe）属级页面，评为中毒：误食可致恶心、呕吐、腹泻和心律异常，毒性成分为蟾毒内酯类，汁液可致接触性皮炎。未见本种评级。POWO 记载本种已广泛引入热带各地。"
+ },
+ {
+  "id": "P2484",
+  "name_zh": "棒叶落地生根",
+  "name_sci": "Kalanchoe delagoensis",
+  "family": "景天科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马达加斯加中南部和南部",
+  "life_form": "多肉亚灌木",
+  "key_features": "叶近圆柱形，具暗色斑纹，顶端生不定芽；花橙红色，下垂",
+  "leaf": "叶近圆柱形，肉质，具暗色斑纹，顶端有不定芽",
+  "flower": "聚伞花序顶生，花管状，下垂，橙红色",
+  "fruit": "蓇葖果",
+  "confusables": "大叶落地生根（库中P1017，叶扁平宽大）",
+  "caution": "NC State 伽蓝菜属评为中毒：全株有毒，误食可致恶心、呕吐、腹泻和心律异常；汁液可致皮炎，勿误食",
+  "danger": "有毒",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:274320-1",
+   "https://plants.ces.ncsu.edu/plants/kalanchoe-delagoensis/"
+  ],
+  "notes": "NC State 评为中毒：误食对人和宠物有毒，接触可致皮肤刺激。POWO 记载 Kalanchoe × houghtonii 为本种与大叶落地生根的杂种。"
+ },
+ {
+  "id": "P2485",
+  "name_zh": "圆锥伽蓝菜",
+  "name_sci": "Kalanchoe thyrsiflora",
+  "family": "景天科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非",
+  "life_form": "多肉亚灌木",
+  "key_features": "叶大，扁平，圆形，被白粉，边缘常带红色；花序密集，黄色",
+  "leaf": "叶对生，宽倒卵形至圆形，肉质，被白粉",
+  "flower": "圆锥花序密集，花管状，黄色",
+  "fruit": "蓇葖果",
+  "confusables": "唐印（库中本阶段，叶缘红色更明显）",
+  "caution": "NC State 伽蓝菜属评为中毒：全株有毒，误食可致恶心、呕吐、腹泻和心律异常；汁液可致皮炎，勿误食",
+  "danger": "有毒",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:274500-1",
+   "https://plants.ces.ncsu.edu/plants/kalanchoe/"
+  ],
+  "notes": "毒性评级借自 NC State 伽蓝菜属（Kalanchoe）属级页面，评为中毒：误食可致恶心、呕吐、腹泻和心律异常，毒性成分为蟾毒内酯类，汁液可致接触性皮炎。未见本种评级。"
+ },
+ {
+  "id": "P2486",
+  "name_zh": "唐印",
+  "name_sci": "Kalanchoe luciae",
+  "family": "景天科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "非洲南部热带至南非",
+  "life_form": "多肉亚灌木",
+  "key_features": "叶扁平，圆形，对生排成莲座状，被白粉，边缘红色",
+  "leaf": "叶对生，宽圆形，肉质，被白粉，边缘红色",
+  "flower": "圆锥花序，花黄绿色",
+  "fruit": "蓇葖果",
+  "confusables": "圆锥伽蓝菜（库中本阶段）",
+  "caution": "NC State 伽蓝菜属评为中毒：全株有毒，误食可致恶心、呕吐、腹泻和心律异常；汁液可致皮炎，勿误食",
+  "danger": "有毒",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:274396-1",
+   "https://plants.ces.ncsu.edu/plants/kalanchoe/"
+  ],
+  "notes": "毒性评级借自 NC State 伽蓝菜属（Kalanchoe）属级页面，评为中毒：误食可致恶心、呕吐、腹泻和心律异常，毒性成分为蟾毒内酯类，汁液可致接触性皮炎。未见本种评级。"
+ },
+ {
+  "id": "P2487",
+  "name_zh": "江户紫",
+  "name_sci": "Kalanchoe marmorata",
+  "family": "景天科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "厄立特里亚至卢旺达和坦桑尼亚北部",
+  "life_form": "多肉亚灌木",
+  "key_features": "叶倒卵形，被白粉，具紫褐色斑点；花白色，管细长",
+  "leaf": "叶对生，倒卵形，肉质，边缘具圆齿，具紫褐色斑点",
+  "flower": "聚伞花序，花管细长，白色",
+  "fruit": "蓇葖果",
+  "confusables": "长寿花（库中P347，叶无斑点、花色多）",
+  "caution": "NC State 伽蓝菜属评为中毒：全株有毒，误食可致恶心、呕吐、腹泻和心律异常；汁液可致皮炎，勿误食",
+  "danger": "有毒",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:274406-1",
+   "https://plants.ces.ncsu.edu/plants/kalanchoe/"
+  ],
+  "notes": "毒性评级借自 NC State 伽蓝菜属（Kalanchoe）属级页面，评为中毒：误食可致恶心、呕吐、腹泻和心律异常，毒性成分为蟾毒内酯类，汁液可致接触性皮炎。未见本种评级。"
+ },
+ {
+  "id": "P2488",
+  "name_zh": "白姬之舞",
+  "name_sci": "Kalanchoe pumila",
+  "family": "景天科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马达加斯加中东部",
+  "life_form": "附生或岩生多肉草本",
+  "key_features": "植株矮小，叶被白粉，上部边缘具齿；花粉紫色",
+  "leaf": "叶对生，倒卵形，被白粉，上部具齿",
+  "flower": "聚伞花序，花粉紫色",
+  "fruit": "蓇葖果",
+  "confusables": "月兔耳（库中P1018，叶被绒毛）",
+  "caution": "NC State 伽蓝菜属评为中毒：全株有毒，误食可致恶心、呕吐、腹泻和心律异常；汁液可致皮炎，勿误食",
+  "danger": "有毒",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:274450-1",
+   "https://plants.ces.ncsu.edu/plants/kalanchoe/"
+  ],
+  "notes": "毒性评级借自 NC State 伽蓝菜属（Kalanchoe）属级页面，评为中毒：误食可致恶心、呕吐、腹泻和心律异常，毒性成分为蟾毒内酯类，汁液可致接触性皮炎。未见本种评级。"
+ },
+ {
+  "id": "P2489",
+  "name_zh": "铜匙伽蓝菜",
+  "name_sci": "Kalanchoe orgyalis",
+  "family": "景天科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马达加斯加",
+  "life_form": "多肉灌木",
+  "key_features": "叶匙形，正面被铜褐色毛，背面银灰色",
+  "leaf": "叶对生，匙形，被毛，正面铜褐色",
+  "flower": "聚伞花序，花黄色",
+  "fruit": "蓇葖果",
+  "confusables": "仙女之舞（库中P735，植株高大、叶较大）",
+  "caution": "NC State 伽蓝菜属评为中毒：全株有毒，误食可致恶心、呕吐、腹泻和心律异常；汁液可致皮炎，勿误食",
+  "danger": "有毒",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:274427-1",
+   "https://plants.ces.ncsu.edu/plants/kalanchoe/"
+  ],
+  "notes": "毒性评级借自 NC State 伽蓝菜属（Kalanchoe）属级页面，评为中毒：误食可致恶心、呕吐、腹泻和心律异常，毒性成分为蟾毒内酯类，汁液可致接触性皮炎。未见本种评级。"
+ },
+ {
+  "id": "P2490",
+  "name_zh": "细裂伽蓝菜",
+  "name_sci": "Kalanchoe laciniata",
+  "family": "景天科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "厄立特里亚至纳米比亚西北部，阿拉伯半岛",
+  "life_form": "多肉亚灌木或灌木",
+  "key_features": "叶羽状深裂，裂片狭；花黄色至橙色",
+  "leaf": "叶对生，肉质，羽状深裂",
+  "flower": "聚伞花序，花黄色至橙红色",
+  "fruit": "蓇葖果",
+  "confusables": "落地生根（库中本阶段，叶缘生不定芽）",
+  "caution": "NC State 伽蓝菜属评为中毒：全株有毒，误食可致恶心、呕吐、腹泻和心律异常；汁液可致皮炎，勿误食",
+  "danger": "有毒",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:274383-1",
+   "https://plants.ces.ncsu.edu/plants/kalanchoe/"
+  ],
+  "notes": "毒性评级借自 NC State 伽蓝菜属（Kalanchoe）属级页面，评为中毒：误食可致恶心、呕吐、腹泻和心律异常，毒性成分为蟾毒内酯类，汁液可致接触性皮炎。未见本种评级。"
+ },
+ {
+  "id": "P2491",
+  "name_zh": "银元树",
+  "name_sci": "Crassula arborescens",
+  "family": "景天科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省南部",
+  "life_form": "多肉灌木",
+  "key_features": "叶圆形，被白粉，灰绿色，边缘常带红色；花白色至粉红色",
+  "leaf": "叶对生，近圆形，肉质，被白粉，边缘带红色",
+  "flower": "聚伞花序，花星状，白色至粉红色",
+  "fruit": "蓇葖果",
+  "confusables": "燕子掌（库中P344，叶亮绿色、无白粉）",
+  "caution": "NC State 评为低毒：误食可致呕吐；勿误食",
+  "danger": "注意",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:272970-1",
+   "https://plants.ces.ncsu.edu/plants/crassula-arborescens/"
+  ],
+  "notes": "NC State 评为低毒：误食可致呕吐，猫可出现步态不稳，偶见震颤。"
+ },
+ {
+  "id": "P2492",
+  "name_zh": "贯叶青锁龙",
+  "name_sci": "Crassula perfoliata",
+  "family": "景天科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "非洲南部热带至南非",
+  "life_form": "多肉亚灌木",
+  "key_features": "叶镰形或披针形，基部合生，灰绿色；花序密集，红色或白色",
+  "leaf": "叶对生，镰形至披针形，基部合生，肉质",
+  "flower": "伞房状聚伞花序，花红色、粉红色或白色",
+  "fruit": "蓇葖果",
+  "confusables": "银元树（库中本阶段，叶圆形）",
+  "caution": "NC State 对同属银元树和燕子掌评为低毒，误食可致呕吐；勿误食",
+  "danger": "注意",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:273376-1",
+   "https://plants.ces.ncsu.edu/plants/crassula-arborescens/"
+  ],
+  "notes": "毒性评级借自同属银元树（库中本阶段）和燕子掌（库中P344），NC State 均评为低毒：误食可致呕吐。未见本种评级。POWO 另收录变种 var. falcata。"
+ },
+ {
+  "id": "P2493",
+  "name_zh": "青锁龙",
+  "name_sci": "Crassula muscosa",
+  "family": "景天科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非",
+  "life_form": "多肉亚灌木",
+  "key_features": "茎细，叶极小，鳞片状，四列紧密排列",
+  "leaf": "叶对生，极小，鳞片状，紧贴茎排成四列",
+  "flower": "花小，黄绿色，生于叶腋",
+  "fruit": "蓇葖果",
+  "confusables": "星乙女（库中P1019，叶三角形、串连）",
+  "caution": "NC State 对同属银元树和燕子掌评为低毒，误食可致呕吐；勿误食",
+  "danger": "注意",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:273320-1",
+   "https://plants.ces.ncsu.edu/plants/crassula-arborescens/"
+  ],
+  "notes": "毒性评级借自同属银元树（库中本阶段）和燕子掌（库中P344），NC State 均评为低毒：误食可致呕吐。未见本种评级。"
+ },
+ {
+  "id": "P2494",
+  "name_zh": "火祭（头状青锁龙）",
+  "name_sci": "Crassula capitella",
+  "family": "景天科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非",
+  "life_form": "二年生或多肉亚灌木",
+  "key_features": "叶对生，排成四列塔状，光照充足时转红；花白色",
+  "leaf": "叶对生，三角状披针形，肉质，常带红色",
+  "flower": "穗状聚伞花序，花白色",
+  "fruit": "蓇葖果",
+  "confusables": "星乙女（库中P1019）",
+  "caution": "NC State 对同属银元树和燕子掌评为低毒，误食可致呕吐；勿误食",
+  "danger": "注意",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:273027-1",
+   "https://plants.ces.ncsu.edu/plants/crassula-arborescens/"
+  ],
+  "notes": "毒性评级借自同属银元树（库中本阶段）和燕子掌（库中P344），NC State 均评为低毒：误食可致呕吐。未见本种评级。"
+ },
+ {
+  "id": "P2495",
+  "name_zh": "岩生青锁龙",
+  "name_sci": "Crassula rupestris",
+  "family": "景天科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部和南部",
+  "life_form": "多肉亚灌木",
+  "key_features": "叶三角状卵形，对生，基部合生，边缘红褐色",
+  "leaf": "叶对生，三角状卵形，基部合生，肉质，边缘红褐色",
+  "flower": "聚伞花序，花白色至粉红色",
+  "fruit": "蓇葖果",
+  "confusables": "星乙女（库中P1019）",
+  "caution": "NC State 对同属银元树和燕子掌评为低毒，误食可致呕吐；勿误食",
+  "danger": "注意",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:273461-1",
+   "https://plants.ces.ncsu.edu/plants/crassula-arborescens/"
+  ],
+  "notes": "毒性评级借自同属银元树（库中本阶段）和燕子掌（库中P344），NC State 均评为低毒：误食可致呕吐。未见本种评级。"
+ },
+ {
+  "id": "P2496",
+  "name_zh": "多孔青锁龙",
+  "name_sci": "Crassula multicava",
+  "family": "景天科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省南部至夸祖鲁-纳塔尔南部",
+  "life_form": "多肉亚灌木",
+  "key_features": "叶圆形，表面散布小凹点；花序上常生不定芽",
+  "leaf": "叶对生，宽卵形至圆形，肉质，表面有凹点",
+  "flower": "聚伞花序，花星状，白色至粉红色",
+  "fruit": "蓇葖果",
+  "confusables": "银元树（库中本阶段）",
+  "caution": "NC State 对同属银元树和燕子掌评为低毒，误食可致呕吐；勿误食",
+  "danger": "注意",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:273315-1",
+   "https://plants.ces.ncsu.edu/plants/crassula-arborescens/"
+  ],
+  "notes": "毒性评级借自同属银元树（库中本阶段）和燕子掌（库中P344），NC State 均评为低毒：误食可致呕吐。未见本种评级。"
+ },
+ {
+  "id": "P2497",
+  "name_zh": "子叶青锁龙",
+  "name_sci": "Crassula cotyledonis",
+  "family": "景天科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "纳米比亚西南部至南非开普省",
+  "life_form": "多肉亚灌木",
+  "key_features": "叶莲座状，倒卵形，被毛",
+  "leaf": "叶对生，倒卵形，肉质，被毛",
+  "flower": "聚伞花序，花白色至淡黄色",
+  "fruit": "蓇葖果",
+  "confusables": "熊童子（库中本阶段，叶顶具齿）",
+  "caution": "NC State 对同属银元树和燕子掌评为低毒，误食可致呕吐；勿误食",
+  "danger": "注意",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:273073-1",
+   "https://plants.ces.ncsu.edu/plants/crassula-arborescens/"
+  ],
+  "notes": "毒性评级借自同属银元树（库中本阶段）和燕子掌（库中P344），NC State 均评为低毒：误食可致呕吐。未见本种评级。"
+ },
+ {
+  "id": "P2498",
+  "name_zh": "熊童子",
+  "name_sci": "Cotyledon tomentosa",
+  "family": "景天科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省",
+  "life_form": "多肉亚灌木",
+  "key_features": "叶肥厚，密被绒毛，顶端具红褐色齿",
+  "leaf": "叶对生，倒卵形，肥厚，密被白色绒毛，顶端具齿",
+  "flower": "聚伞花序，花钟形，下垂，橙红色",
+  "fruit": "蓇葖果",
+  "confusables": "轮回（库中P1021，叶无毛、被白粉）",
+  "caution": "PMC 文献称本属含累积性神经毒蟾毒内酯；勿误食",
+  "danger": "注意",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:272893-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6273117/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5696496/"
+  ],
+  "notes": "未见本种评级；PMC 文献称南非景天科的银波锦属、阿房宫属和伽蓝菜属含累积性神经毒蟾毒内酯，可致家畜“克林普病”，并对人有潜在风险，给出属级警示但无评级，记为注意。"
+ },
+ {
+  "id": "P2499",
+  "name_zh": "阿房宫",
+  "name_sci": "Tylecodon paniculatus",
+  "family": "景天科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "纳米比亚西南部至南非开普省",
+  "life_form": "多肉灌木",
+  "key_features": "茎粗壮，树皮黄色剥落；夏季落叶；花管状，红色",
+  "leaf": "叶簇生枝顶，倒卵形，肉质，夏季脱落",
+  "flower": "圆锥花序，花管状，下垂，红色至橙红色",
+  "fruit": "蓇葖果",
+  "confusables": "熊童子（库中本阶段，叶被绒毛）",
+  "caution": "PMC 文献称本属含累积性神经毒蟾毒内酯；勿误食",
+  "danger": "注意",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:276916-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6273117/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5696496/"
+  ],
+  "notes": "未见本种评级；PMC 文献称南非景天科的银波锦属、阿房宫属和伽蓝菜属含累积性神经毒蟾毒内酯，可致家畜“克林普病”，并对人有潜在风险，给出属级警示但无评级，记为注意。"
+ },
+ {
+  "id": "P2500",
+  "name_zh": "天锦章",
+  "name_sci": "Adromischus cooperi",
+  "family": "景天科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省",
+  "life_form": "多肉亚灌木",
+  "key_features": "叶棒状，顶端扁平呈波状，具暗紫色斑点",
+  "leaf": "叶互生，棒状，肉质，具暗色斑点",
+  "flower": "穗状花序细长，花管状，淡粉色",
+  "fruit": "蓇葖果",
+  "confusables": "熊童子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:272124-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2501",
+  "name_zh": "七福神",
+  "name_sci": "Echeveria secunda",
+  "family": "景天科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥",
+  "life_form": "多肉亚灌木",
+  "key_features": "莲座状；叶匙形，被白粉，先端具尖头",
+  "leaf": "叶莲座状排列，匙形，肉质，被白粉",
+  "flower": "蝎尾状聚伞花序，花红色，先端黄色",
+  "fruit": "蓇葖果",
+  "confusables": "东云（库中P1020，叶较尖长）；月影（库中P345）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:274039-1",
+   "https://plants.ces.ncsu.edu/plants/echeveria/"
+  ],
+  "notes": "NC State 石莲花属属级页面未给出毒性评级，并标注对猫狗无毒（宠物信息，不作人类毒性依据）。"
+ },
+ {
+  "id": "P2502",
+  "name_zh": "驼峰花石莲",
+  "name_sci": "Echeveria gibbiflora",
+  "family": "景天科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥",
+  "life_form": "多肉亚灌木",
+  "key_features": "植株较大，具茎；叶宽，常带紫红色",
+  "leaf": "叶莲座状排列，宽倒卵形，肉质，常带紫红色",
+  "flower": "圆锥花序，花红色",
+  "fruit": "蓇葖果",
+  "confusables": "七福神（库中本阶段，植株较小）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:273856-1",
+   "https://plants.ces.ncsu.edu/plants/echeveria/"
+  ],
+  "notes": "NC State 石莲花属属级页面未给出毒性评级。"
+ },
+ {
+  "id": "P2503",
+  "name_zh": "锦司晃",
+  "name_sci": "Echeveria setosa",
+  "family": "景天科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（普埃布拉南部、瓦哈卡）",
+  "life_form": "多肉亚灌木",
+  "key_features": "莲座紧密，叶密被白色刚毛",
+  "leaf": "叶莲座状排列，倒披针形，密被白色刚毛",
+  "flower": "花序侧生，花红色，先端黄色",
+  "fruit": "蓇葖果",
+  "confusables": "锦晃星（库中本阶段，具茎、叶被短绒毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:87096-2",
+   "https://plants.ces.ncsu.edu/plants/echeveria/"
+  ],
+  "notes": "NC State 石莲花属属级页面未给出毒性评级。"
+ },
+ {
+  "id": "P2504",
+  "name_zh": "丽娜莲",
+  "name_sci": "Echeveria lilacina",
+  "family": "景天科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（新莱昂）",
+  "life_form": "多肉亚灌木",
+  "key_features": "莲座状；叶宽匙形，被浓白粉，呈淡紫灰色",
+  "leaf": "叶莲座状排列，宽匙形，被浓白粉",
+  "flower": "花序侧生，花粉红色至珊瑚色",
+  "fruit": "蓇葖果",
+  "confusables": "月影（库中P345）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:86992-2",
+   "https://plants.ces.ncsu.edu/plants/echeveria/"
+  ],
+  "notes": "NC State 石莲花属属级页面未给出毒性评级。"
+ },
+ {
+  "id": "P2505",
+  "name_zh": "锦晃星",
+  "name_sci": "Echeveria pulvinata",
+  "family": "景天科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（普埃布拉、瓦哈卡）",
+  "life_form": "多肉亚灌木",
+  "key_features": "具茎；叶被短绒毛，边缘常带红色",
+  "leaf": "叶莲座状排列，倒卵形，密被短绒毛，边缘带红色",
+  "flower": "花序侧生，花红色至橙色",
+  "fruit": "蓇葖果",
+  "confusables": "锦司晃（库中本阶段，无茎、刚毛较长）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:274004-1",
+   "https://plants.ces.ncsu.edu/plants/echeveria/"
+  ],
+  "notes": "NC State 石莲花属属级页面未给出毒性评级。"
+ },
+ {
+  "id": "P2506",
+  "name_zh": "白花景天",
+  "name_sci": "Sedum album",
+  "family": "景天科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至地中海和伊朗西北部",
+  "life_form": "多年生多肉草本",
+  "key_features": "植株匍匐成垫；叶圆柱形，常带红色；花白色",
+  "leaf": "叶互生，近圆柱形，肉质，冬季常转红",
+  "flower": "聚伞花序，花星状，白色",
+  "fruit": "蓇葖果",
+  "confusables": "苔景天（库中P1015，花黄色）；六棱景天（库中本阶段，花黄色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:275022-1",
+   "https://plants.ces.ncsu.edu/plants/sedum-album/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称其嫩茎叶可食，但大量食用可致胃部不适；并标注对猫狗无毒（宠物信息）。"
+ },
+ {
+  "id": "P2507",
+  "name_zh": "六棱景天",
+  "name_sci": "Sedum sexangulare",
+  "family": "景天科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲",
+  "life_form": "多年生多肉草本",
+  "key_features": "植株成垫；叶圆柱形，螺旋状排成六列；花黄色",
+  "leaf": "叶互生，圆柱形，排成六列",
+  "flower": "聚伞花序，花星状，黄色",
+  "fruit": "蓇葖果",
+  "confusables": "苔景天（库中P1015）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:276056-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载 Sedum × fuereri 为本种与苔景天的杂种。"
+ },
+ {
+  "id": "P2508",
+  "name_zh": "蓝豆",
+  "name_sci": "Graptopetalum pachyphyllum",
+  "family": "景天科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥东北部（至哈利斯科）",
+  "life_form": "多肉亚灌木",
+  "key_features": "植株矮小，丛生；叶短棒状，蓝灰色，先端红褐色",
+  "leaf": "叶莲座状排列，短棒状，肉质，被白粉",
+  "flower": "聚伞花序，花星状，白色带红斑",
+  "fruit": "蓇葖果",
+  "confusables": "胧月（库中P1016，植株较大、叶扁平）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:113311-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2509",
+  "name_zh": "星美人",
+  "name_sci": "Pachyphytum oviferum",
+  "family": "景天科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（圣路易斯波托西）",
+  "life_form": "多肉亚灌木",
+  "key_features": "叶卵圆形，肥厚，被浓白粉，淡粉蓝色",
+  "leaf": "叶互生，卵圆形，肥厚，被浓白粉",
+  "flower": "花序下垂，花萼大，花瓣橙红色",
+  "fruit": "蓇葖果",
+  "confusables": "月影（库中P345，叶扁平）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:179911-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2510",
+  "name_zh": "加那利莲花掌",
+  "name_sci": "Aeonium canariense",
+  "family": "景天科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "加那利群岛",
+  "life_form": "多年生多肉草本",
+  "key_features": "莲座大而扁平，叶宽，被短柔毛，黄绿色",
+  "leaf": "叶莲座状排列，宽倒卵形，被短柔毛",
+  "flower": "圆锥花序顶生，花黄色",
+  "fruit": "蓇葖果",
+  "confusables": "莲花掌（库中P751，具茎、叶无毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:272205-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2511",
+  "name_zh": "哈沃斯莲花掌",
+  "name_sci": "Aeonium haworthii",
+  "family": "景天科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "加那利群岛（特内里费岛）",
+  "life_form": "多肉亚灌木",
+  "key_features": "多分枝；莲座小，叶边缘红色具睫毛",
+  "leaf": "叶莲座状排列，倒卵形，边缘红色具细毛",
+  "flower": "圆锥花序，花淡黄色至带粉红",
+  "fruit": "蓇葖果",
+  "confusables": "莲花掌（库中P751，莲座较大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:272228-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载本种已引入加利福尼亚、葡萄牙等地。"
+ },
+ {
+  "id": "P2512",
+  "name_zh": "明镜",
+  "name_sci": "Aeonium tabuliforme",
+  "family": "景天科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "加那利群岛（特内里费岛北部）",
+  "life_form": "多年生多肉草本",
+  "key_features": "莲座极扁平，紧贴地面或岩面；叶边缘具睫毛",
+  "leaf": "叶莲座状紧密排列，扁平，边缘具睫毛",
+  "flower": "圆锥花序，花黄色",
+  "fruit": "蓇葖果",
+  "confusables": "加那利莲花掌（库中本阶段，莲座不贴地）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:272263-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2513",
+  "name_zh": "蛛丝长生草",
+  "name_sci": "Sempervivum arachnoideum",
+  "family": "景天科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "西班牙北部至阿尔卑斯山和亚平宁山脉",
+  "life_form": "多年生多肉草本",
+  "key_features": "莲座小，叶尖之间有白色蛛丝状毛相连",
+  "leaf": "叶莲座状排列，倒卵形，叶尖有蛛丝状白毛",
+  "flower": "聚伞花序，花星状，粉红色至红色",
+  "fruit": "蓇葖果",
+  "confusables": "屋顶长生草（库中P774，无蛛丝毛）",
+  "caution": "NC State 长生草属评为低毒：误食后果未知，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:276315-1",
+   "https://plants.ces.ncsu.edu/plants/sempervivum/"
+  ],
+  "notes": "毒性评级借自 NC State 长生草属（Sempervivum）属级页面，评为低毒：误食后果未知，细胞汁液可致皮肤刺激，毒性成分为生物碱。未见本种评级。"
+ },
+ {
+  "id": "P2514",
+  "name_zh": "瓦松",
+  "name_sci": "Orostachys japonica",
+  "family": "景天科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东部至朝鲜半岛、日本",
+  "life_form": "多年生多肉草本",
+  "key_features": "莲座状叶丛，叶先端具白色软骨质刺尖；花序塔形",
+  "leaf": "叶莲座状排列，线状披针形，先端具刺尖",
+  "flower": "总状或塔形穗状花序，花白色至淡红色",
+  "fruit": "蓇葖果",
+  "confusables": "屋顶长生草（库中P774，叶无刺尖）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:274621-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2515",
+  "name_zh": "紫景天",
+  "name_sci": "Hylotelephium telephium",
+  "family": "景天科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至俄罗斯远东和中国北部",
+  "life_form": "多年生多肉草本",
+  "key_features": "茎直立；叶互生，扁平，边缘具齿；伞房花序紫红色",
+  "leaf": "叶互生，长圆形，肉质，边缘具齿",
+  "flower": "伞房状聚伞花序，花紫红色至粉红色",
+  "fruit": "蓇葖果",
+  "confusables": "八宝景天（库中P1022，叶对生或轮生）；大景天（库中本阶段）",
+  "caution": "NC State 八宝属评为低毒，可能引起胃肠症状；勿误食",
+  "danger": "注意",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:274226-1",
+   "https://plants.ces.ncsu.edu/plants/hylotelephium/"
+  ],
+  "notes": "毒性评级借自 NC State 八宝属（Hylotelephium）属级页面，评为低毒：毒性成分为景天碱等生物碱，可能引起胃肠症状。未见本种评级。"
+ },
+ {
+  "id": "P2516",
+  "name_zh": "玉绪（西博尔德八宝）",
+  "name_sci": "Hylotelephium sieboldii",
+  "family": "景天科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（湖北西南部），日本",
+  "life_form": "多年生多肉草本",
+  "key_features": "茎下垂；叶三枚轮生，近圆形，蓝灰色，边缘带红色",
+  "leaf": "叶三枚轮生，近圆形，肉质，被白粉",
+  "flower": "伞房状聚伞花序，花粉红色",
+  "fruit": "蓇葖果",
+  "confusables": "八宝景天（库中P1022，茎直立）",
+  "caution": "NC State 八宝属评为低毒，可能引起胃肠症状；勿误食",
+  "danger": "注意",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:42577-1",
+   "https://plants.ces.ncsu.edu/plants/hylotelephium/"
+  ],
+  "notes": "毒性评级借自 NC State 八宝属（Hylotelephium）属级页面，评为低毒：毒性成分为景天碱等生物碱，可能引起胃肠症状。未见本种评级。"
+ },
+ {
+  "id": "P2517",
+  "name_zh": "大景天",
+  "name_sci": "Hylotelephium maximum",
+  "family": "景天科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至高加索",
+  "life_form": "多年生多肉草本",
+  "key_features": "茎直立，粗壮；叶对生，宽卵形；花黄绿色至淡黄色",
+  "leaf": "叶对生，宽卵形，肉质，基部抱茎",
+  "flower": "伞房状聚伞花序，花黄绿色至乳白色",
+  "fruit": "蓇葖果",
+  "confusables": "紫景天（库中本阶段，叶互生、花紫红色）",
+  "caution": "NC State 八宝属评为低毒，可能引起胃肠症状；勿误食",
+  "danger": "注意",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:274211-1",
+   "https://plants.ces.ncsu.edu/plants/hylotelephium/"
+  ],
+  "notes": "毒性评级借自 NC State 八宝属（Hylotelephium）属级页面，评为低毒：毒性成分为景天碱等生物碱，可能引起胃肠症状。未见本种评级。"
+ },
+ {
+  "id": "P2518",
+  "name_zh": "费菜",
+  "name_sci": "Phedimus aizoon",
+  "family": "景天科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚至中国，日本北部和中部",
+  "life_form": "多年生多肉草本",
+  "key_features": "茎直立；叶互生，扁平，边缘具齿；花黄色",
+  "leaf": "叶互生，长披针形至倒卵形，边缘具齿",
+  "flower": "聚伞花序顶生，花星状，黄色",
+  "fruit": "蓇葖果，星芒状",
+  "confusables": "堪察加费菜（库中本阶段，茎匍匐）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:986640-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 另收录变种 var. aizoon。"
+ },
+ {
+  "id": "P2519",
+  "name_zh": "高加索景天（龙血景天）",
+  "name_sci": "Phedimus spurius",
+  "family": "景天科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其东北部至伊朗北部",
+  "life_form": "多年生多肉草本",
+  "key_features": "匍匐成垫；叶对生，倒卵形，上部具齿；花粉红色",
+  "leaf": "叶对生，倒卵形，上部边缘具齿",
+  "flower": "伞房状聚伞花序，花粉红色至白色",
+  "fruit": "蓇葖果",
+  "confusables": "费菜（库中本阶段，花黄色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:986636-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2520",
+  "name_zh": "堪察加费菜",
+  "name_sci": "Phedimus kamtschaticus",
+  "family": "景天科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国北部和日本北部",
+  "life_form": "多年生多肉草本",
+  "key_features": "茎匍匐或斜升；叶边缘具齿；花黄色",
+  "leaf": "叶互生，倒披针形至匙形，上部具齿",
+  "flower": "聚伞花序，花星状，黄色",
+  "fruit": "蓇葖果",
+  "confusables": "费菜（库中本阶段，茎直立）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:986644-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载本种已引入欧洲部分地区。"
+ },
+ {
+  "id": "P2521",
+  "name_zh": "布氏仙女杯",
+  "name_sci": "Dudleya brittonii",
+  "family": "景天科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（下加利福尼亚西北部）",
+  "life_form": "多肉亚灌木",
+  "key_features": "莲座大，叶被浓白粉，呈银白色",
+  "leaf": "叶莲座状排列，长披针形，被浓白粉",
+  "flower": "花序侧生，花黄色",
+  "fruit": "蓇葖果",
+  "confusables": "粉叶仙女杯（库中P798）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:85557-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2522",
+  "name_zh": "库珀青锁龙",
+  "name_sci": "Crassula cooperi",
+  "family": "景天科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省东部",
+  "life_form": "多年生多肉草本",
+  "key_features": "植株矮小成垫；叶小，披针形，具暗色斑点",
+  "leaf": "叶对生，披针形，肉质，具暗色斑点",
+  "flower": "聚伞花序，花小，白色至淡粉色",
+  "fruit": "蓇葖果",
+  "confusables": "岩生青锁龙（库中本阶段，叶三角状卵形）",
+  "caution": "NC State 对同属银元树和燕子掌评为低毒，误食可致呕吐；勿误食",
+  "danger": "注意",
+  "phase": "P63",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:273059-1",
+   "https://plants.ces.ncsu.edu/plants/crassula-arborescens/"
+  ],
+  "notes": "毒性评级借自同属银元树（库中本阶段）和燕子掌（库中P344），NC State 均评为低毒：误食可致呕吐。未见本种评级。"
  }
 ]
