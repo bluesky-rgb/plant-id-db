@@ -57044,5 +57044,1005 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:93806-1"
   ],
   "notes": "未见本种的毒性评级来源。马蹄香属仅此一种，不借用细辛属评级。"
+ },
+ {
+  "id": "P2283",
+  "name_zh": "蒌叶",
+  "name_sci": "Piper betle",
+  "family": "胡椒科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中南半岛至马来西亚地区",
+  "life_form": "攀援灌木或木质藤本",
+  "key_features": "茎攀援，节上生根；叶互生，心形；穗状花序与叶对生",
+  "leaf": "叶互生，心形至卵形，基出脉明显",
+  "flower": "穗状花序与叶对生，花小，无花被",
+  "fruit": "浆果小，聚生于肉质穗轴",
+  "confusables": "胡椒（库中P180，叶较窄、果穗下垂）；假蒟（库中本阶段，草本状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:680605-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2284",
+  "name_zh": "卡瓦胡椒",
+  "name_sci": "Piper methysticum",
+  "family": "胡椒科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "圣克鲁斯群岛至瓦努阿图",
+  "life_form": "多年生草本或灌木状，具根状茎",
+  "key_features": "茎直立，节膨大；叶大，心形；根状茎粗壮",
+  "leaf": "叶互生，宽心形",
+  "flower": "穗状花序与叶对生",
+  "fruit": "浆果小",
+  "confusables": "胡椒（库中P180，攀援藤本）",
+  "caution": "PMC 文献称卡瓦制品与肝损伤（含肝炎、肝衰竭）病例相关，多国曾限制销售；勿自行服用卡瓦提取物",
+  "danger": "注意",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:198437-2",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3085297/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5868963/"
+  ],
+  "notes": "未见本种评级；PMC 文献给出肝毒性警示但无评级，记为注意。"
+ },
+ {
+  "id": "P2285",
+  "name_zh": "荜茇",
+  "name_sci": "Piper longum",
+  "family": "胡椒科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "东喜马拉雅至中国云南南部和中南半岛",
+  "life_form": "攀援多年生草本或亚灌木",
+  "key_features": "茎攀援或匍匐；叶卵形至心形；雌穗直立，果穗圆柱状",
+  "leaf": "叶互生，卵形至心形",
+  "flower": "穗状花序与叶对生，直立",
+  "fruit": "浆果小，密集嵌生于圆柱状果穗",
+  "confusables": "假荜茇（库中本阶段）；胡椒（库中P180，果穗下垂、果粒分离）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:682031-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2286",
+  "name_zh": "荜澄茄（尾胡椒）",
+  "name_sci": "Piper cubeba",
+  "family": "胡椒科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中南半岛至马来西亚地区",
+  "life_form": "攀援灌木",
+  "key_features": "茎攀援；叶互生，卵状长圆形；果具柄",
+  "leaf": "叶互生，卵状长圆形",
+  "flower": "穗状花序与叶对生",
+  "fruit": "浆果球形，基部有柄",
+  "confusables": "胡椒（库中P180，果无柄）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:681071-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2287",
+  "name_zh": "钩状胡椒",
+  "name_sci": "Piper aduncum",
+  "family": "胡椒科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带美洲",
+  "life_form": "灌木或小乔木",
+  "key_features": "直立灌木或小乔木，节膨大；叶两侧不对称；穗状花序弯曲",
+  "leaf": "叶互生，披针形至椭圆形，基部偏斜",
+  "flower": "穗状花序与叶对生，常弯曲",
+  "fruit": "浆果小，聚生于穗轴",
+  "confusables": "盾叶胡椒（库中本阶段，叶盾状着生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:680296-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载本种已引入新几内亚等地并成为入侵种。"
+ },
+ {
+  "id": "P2288",
+  "name_zh": "盾叶胡椒",
+  "name_sci": "Piper peltatum",
+  "family": "胡椒科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带美洲",
+  "life_form": "多年生草本或灌木状，具根状茎",
+  "key_features": "叶大，圆形，叶柄盾状着生于叶片背面；花序伞状簇生",
+  "leaf": "叶互生，圆形，盾状着生",
+  "flower": "穗状花序数枚簇生于叶腋",
+  "fruit": "浆果小",
+  "confusables": "钩状胡椒（库中本阶段，叶非盾状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:316334-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2289",
+  "name_zh": "假荜茇",
+  "name_sci": "Piper retrofractum",
+  "family": "胡椒科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "菲律宾",
+  "life_form": "木质藤本",
+  "key_features": "茎攀援，节上生根；叶卵状长圆形；果穗圆柱状，熟时红色",
+  "leaf": "叶互生，卵状长圆形",
+  "flower": "穗状花序与叶对生",
+  "fruit": "浆果嵌生于圆柱状果穗，熟时红色",
+  "confusables": "荜茇（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:683079-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载 Piper longum Blume（非 L.）为本种异名。"
+ },
+ {
+  "id": "P2290",
+  "name_zh": "假蒟",
+  "name_sci": "Piper sarmentosum",
+  "family": "胡椒科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中国南部至中南半岛和澳大利亚北部",
+  "life_form": "匍匐亚灌木",
+  "key_features": "茎匍匐，节上生根，上部直立；叶宽卵形至心形；穗状花序短",
+  "leaf": "叶互生，宽卵形至心形",
+  "flower": "穗状花序与叶对生，短",
+  "fruit": "浆果小，聚生",
+  "confusables": "蒌叶（库中本阶段，攀援藤本）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:683278-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2291",
+  "name_zh": "新西兰胡椒（卡瓦卡瓦）",
+  "name_sci": "Piper excelsum",
+  "family": "胡椒科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰，社会群岛（塔希提）",
+  "life_form": "灌木或小乔木",
+  "key_features": "灌木，节膨大；叶心形；穗状花序直立；果穗熟时橙色",
+  "leaf": "叶对生或互生，宽心形",
+  "flower": "穗状花序直立",
+  "fruit": "浆果小，聚生于肉质穗轴，熟时橙色",
+  "confusables": "卡瓦胡椒（库中本阶段，根状茎粗壮）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:681346-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2292",
+  "name_zh": "西瓜皮椒草",
+  "name_sci": "Peperomia argyraea",
+  "family": "胡椒科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（巴伊亚、里约热内卢、圣保罗）",
+  "life_form": "多年生草本或附生",
+  "key_features": "植株丛生；叶盾状着生，银白色与深绿色相间条纹；叶柄红色",
+  "leaf": "叶盾状着生，宽卵形，肉质，具银色条纹",
+  "flower": "穗状花序细长，乳白色至黄褐色，无花瓣",
+  "fruit": "浆果极小",
+  "confusables": "皱叶椒草（库中本阶段，叶面皱褶）；圆叶椒草（库中P339，叶厚、全绿）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:678020-1",
+   "https://plants.ces.ncsu.edu/plants/peperomia-argyraea/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称其对猫狗无毒（宠物信息，不作人类毒性依据）。"
+ },
+ {
+  "id": "P2293",
+  "name_zh": "皱叶椒草",
+  "name_sci": "Peperomia caperata",
+  "family": "胡椒科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东南部",
+  "life_form": "多年生草本",
+  "key_features": "植株丛生；叶心形，叶面深皱；叶柄粉红至红色；穗状花序细长",
+  "leaf": "叶心形，叶面深皱，有光泽",
+  "flower": "穗状花序细长，乳白色",
+  "fruit": "浆果极小",
+  "confusables": "西瓜皮椒草（库中本阶段，叶具银色条纹）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:678190-1",
+   "https://plants.ces.ncsu.edu/plants/peperomia-caperata/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称其对猫、狗、马无毒（宠物信息，不作人类毒性依据）。"
+ },
+ {
+  "id": "P2294",
+  "name_zh": "草胡椒",
+  "name_sci": "Peperomia pellucida",
+  "family": "胡椒科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "非洲"
+  ],
+  "distribution": "热带和亚热带美洲，热带非洲，马达加斯加",
+  "life_form": "一年生草本或岩生",
+  "key_features": "茎肉质，半透明，多分枝；叶心形，薄而多汁；穗状花序细长",
+  "leaf": "叶互生，心形，薄，肉质",
+  "flower": "穗状花序顶生或与叶对生，细长",
+  "fruit": "浆果极小",
+  "confusables": "西瓜皮椒草（库中本阶段，叶盾状着生、具条纹）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:679378-1",
+   "https://plants.ces.ncsu.edu/plants/peperomia/"
+  ],
+  "notes": "NC State 椒草属（Peperomia）属级页面收录本种，但未给出毒性评级；未见本种的毒性评级来源。POWO 记载本种已引入中国南部、印度等地。"
+ },
+ {
+  "id": "P2295",
+  "name_zh": "雨滴椒草",
+  "name_sci": "Peperomia polybotrya",
+  "family": "胡椒科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "哥伦比亚至秘鲁",
+  "life_form": "多年生草本",
+  "key_features": "植株直立；叶肉质，盾状着生，先端尖；有光泽",
+  "leaf": "叶盾状着生，肉质，先端尖",
+  "flower": "穗状花序多枚",
+  "fruit": "浆果极小",
+  "confusables": "镜面草（Pilea peperomioides，荨麻科；NC State 称二者易混）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:679474-1",
+   "https://plants.ces.ncsu.edu/plants/peperomia/"
+  ],
+  "notes": "NC State 椒草属（Peperomia）属级页面收录本种，但未给出毒性评级；未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2296",
+  "name_zh": "圆叶草胡椒",
+  "name_sci": "Peperomia rotundifolia",
+  "family": "胡椒科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带美洲",
+  "life_form": "附生或岩生草本",
+  "key_features": "茎细，匍匐或下垂；叶小，近圆形，肉质",
+  "leaf": "叶小，近圆形，肉质",
+  "flower": "穗状花序细小",
+  "fruit": "浆果极小",
+  "confusables": "圆叶椒草（库中P339，叶大而直立）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:189588-2",
+   "https://plants.ces.ncsu.edu/plants/peperomia/"
+  ],
+  "notes": "NC State 椒草属（Peperomia）属级页面收录本种，但未给出毒性评级；未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2297",
+  "name_zh": "毛叶番荔枝（秘鲁番荔枝）",
+  "name_sci": "Annona cherimola",
+  "family": "番荔枝科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "南美洲西部（玻利维亚、哥伦比亚、厄瓜多尔、秘鲁）",
+  "life_form": "灌木或乔木",
+  "key_features": "叶背被毛；花下垂，花瓣肉质；聚合果心形，表面具鳞状印痕",
+  "leaf": "叶互生，椭圆形至卵形，背面被毛",
+  "flower": "花单生，下垂，花瓣肉质，黄绿色",
+  "fruit": "聚合浆果，心形至近球形，表面有鳞状印痕",
+  "confusables": "刺果番荔枝（库中P554，果具软刺）；番荔枝（库中本阶段，果具瘤状突起）",
+  "caution": "PMC 文献称番荔枝属植物含神经毒性的番荔枝辛，摄入与非典型帕金森综合征相关；勿大量或长期食用",
+  "danger": "注意",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927235-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5797696/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12287488/"
+  ],
+  "notes": "未见本种评级；PMC 文献称番荔枝属（Annona）植物所含番荔枝辛（annonacin）为线粒体复合体 I 抑制剂，摄入与瓜德罗普非典型帕金森综合征相关，给出属级警示但无评级，记为注意（同库中 P554 刺果番荔枝）。"
+ },
+ {
+  "id": "P2298",
+  "name_zh": "番荔枝",
+  "name_sci": "Annona squamosa",
+  "family": "番荔枝科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至哥伦比亚",
+  "life_form": "灌木或小乔木",
+  "key_features": "落叶小乔木；叶长圆形；聚合果球形，表面瘤状突起明显，熟时易分离",
+  "leaf": "叶互生，长圆形至披针形",
+  "flower": "花单生或簇生，下垂，黄绿色",
+  "fruit": "聚合浆果，球形，表面瘤状突起，心皮易分离",
+  "confusables": "毛叶番荔枝（库中本阶段，果面平滑具鳞痕）；牛心番荔枝（库中本阶段）",
+  "caution": "PMC 文献称番荔枝属植物含神经毒性的番荔枝辛，摄入与非典型帕金森综合征相关；勿大量或长期食用",
+  "danger": "注意",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:72319-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5797696/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12287488/"
+  ],
+  "notes": "未见本种评级；PMC 文献称番荔枝属（Annona）植物所含番荔枝辛（annonacin）为线粒体复合体 I 抑制剂，摄入与瓜德罗普非典型帕金森综合征相关，给出属级警示但无评级，记为注意（同库中 P554 刺果番荔枝）。"
+ },
+ {
+  "id": "P2299",
+  "name_zh": "牛心番荔枝",
+  "name_sci": "Annona reticulata",
+  "family": "番荔枝科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至委内瑞拉东北部",
+  "life_form": "乔木",
+  "key_features": "叶长圆状披针形；聚合果心形，表面较平滑，具网状纹，熟时红褐色",
+  "leaf": "叶互生，长圆状披针形",
+  "flower": "花簇生，下垂，黄绿色",
+  "fruit": "聚合浆果，心形，表面具网纹，熟时红褐色",
+  "confusables": "番荔枝（库中本阶段，果面瘤状突起）",
+  "caution": "PMC 文献称番荔枝属植物含神经毒性的番荔枝辛，摄入与非典型帕金森综合征相关；勿大量或长期食用",
+  "danger": "注意",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:72295-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5797696/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12287488/"
+  ],
+  "notes": "未见本种评级；PMC 文献称番荔枝属（Annona）植物所含番荔枝辛（annonacin）为线粒体复合体 I 抑制剂，摄入与瓜德罗普非典型帕金森综合征相关，给出属级警示但无评级，记为注意（同库中 P554 刺果番荔枝）。"
+ },
+ {
+  "id": "P2300",
+  "name_zh": "圆滑番荔枝（池沼番荔枝）",
+  "name_sci": "Annona glabra",
+  "family": "番荔枝科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "非洲"
+  ],
+  "distribution": "热带和亚热带美洲，西非和中西非热带地区",
+  "life_form": "灌木或乔木",
+  "key_features": "生于湿地；叶革质，有光泽；聚合果卵圆形，表面平滑",
+  "leaf": "叶互生，卵形至椭圆形，革质",
+  "flower": "花单生，下垂，淡黄色",
+  "fruit": "聚合浆果，卵圆形，表面平滑",
+  "confusables": "牛心番荔枝（库中本阶段，果具网纹）",
+  "caution": "PMC 文献称番荔枝属植物含神经毒性的番荔枝辛，摄入与非典型帕金森综合征相关；勿大量或长期食用",
+  "danger": "注意",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:72208-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5797696/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12287488/"
+  ],
+  "notes": "未见本种评级；PMC 文献称番荔枝属（Annona）植物所含番荔枝辛（annonacin）为线粒体复合体 I 抑制剂，摄入与瓜德罗普非典型帕金森综合征相关，给出属级警示但无评级，记为注意（同库中 P554 刺果番荔枝）。"
+ },
+ {
+  "id": "P2301",
+  "name_zh": "黏果番荔枝（罗林果）",
+  "name_sci": "Annona mucosa",
+  "family": "番荔枝科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥中部和南部至热带美洲",
+  "life_form": "乔木",
+  "key_features": "叶大，长圆形；聚合果表面具软质突起；果肉白色",
+  "leaf": "叶互生，长圆形",
+  "flower": "花单生，下垂",
+  "fruit": "聚合浆果，表面密布软质突起，果肉白色",
+  "confusables": "刺果番荔枝（库中P554，果具软刺）",
+  "caution": "PMC 文献称番荔枝属植物含神经毒性的番荔枝辛，摄入与非典型帕金森综合征相关；勿大量或长期食用",
+  "danger": "注意",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:72259-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5797696/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12287488/"
+  ],
+  "notes": "未见本种评级；PMC 文献称番荔枝属（Annona）植物所含番荔枝辛（annonacin）为线粒体复合体 I 抑制剂，摄入与瓜德罗普非典型帕金森综合征相关，给出属级警示但无评级，记为注意（同库中 P554 刺果番荔枝）。POWO 记载 Annona reticulata Sieber ex A.DC.（非 L.）为本种异名。"
+ },
+ {
+  "id": "P2302",
+  "name_zh": "塞内加尔番荔枝",
+  "name_sci": "Annona senegalensis",
+  "family": "番荔枝科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "非洲（含马达加斯加、科摩罗、佛得角）",
+  "life_form": "灌木或乔木",
+  "key_features": "生于季节性干旱热带地区；叶宽椭圆形；聚合果近球形，熟时橙黄色",
+  "leaf": "叶互生，宽椭圆形至卵形",
+  "flower": "花单生或簇生，黄绿色",
+  "fruit": "聚合浆果，近球形，熟时橙黄色",
+  "confusables": "非洲肉豆蔻（库中本阶段）",
+  "caution": "PMC 文献称番荔枝属植物含神经毒性的番荔枝辛，摄入与非典型帕金森综合征相关；勿大量或长期食用",
+  "danger": "注意",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:72309-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5797696/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12287488/"
+  ],
+  "notes": "未见本种评级；PMC 文献称番荔枝属（Annona）植物所含番荔枝辛（annonacin）为线粒体复合体 I 抑制剂，摄入与瓜德罗普非典型帕金森综合征相关，给出属级警示但无评级，记为注意（同库中 P554 刺果番荔枝）。"
+ },
+ {
+  "id": "P2303",
+  "name_zh": "山刺番荔枝",
+  "name_sci": "Annona montana",
+  "family": "番荔枝科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带美洲",
+  "life_form": "灌木或乔木",
+  "key_features": "叶有光泽；聚合果近球形，表面具软刺",
+  "leaf": "叶互生，椭圆形，有光泽",
+  "flower": "花单生，黄色",
+  "fruit": "聚合浆果，近球形，表面具软刺",
+  "confusables": "刺果番荔枝（库中P554）",
+  "caution": "PMC 文献称番荔枝属植物含神经毒性的番荔枝辛，摄入与非典型帕金森综合征相关；勿大量或长期食用",
+  "danger": "注意",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:72257-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5797696/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12287488/"
+  ],
+  "notes": "未见本种评级；PMC 文献称番荔枝属（Annona）植物所含番荔枝辛（annonacin）为线粒体复合体 I 抑制剂，摄入与瓜德罗普非典型帕金森综合征相关，给出属级警示但无评级，记为注意（同库中 P554 刺果番荔枝）。"
+ },
+ {
+  "id": "P2304",
+  "name_zh": "依兰",
+  "name_sci": "Cananga odorata",
+  "family": "番荔枝科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中南半岛南部至昆士兰",
+  "life_form": "乔木",
+  "key_features": "枝下垂；叶长圆形；花黄绿色，花瓣狭长下垂；果簇生，熟时黑色",
+  "leaf": "叶互生，长圆形至卵形",
+  "flower": "花簇生，花瓣狭长，黄绿色，下垂",
+  "fruit": "离生心皮果，簇生，熟时黑色",
+  "confusables": "鹰爪花（库中本阶段，攀援、花梗钩状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:72580-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 另收录变种 var. fruticosa（灌木状）。"
+ },
+ {
+  "id": "P2305",
+  "name_zh": "鹰爪花",
+  "name_sci": "Artabotrys hexapetalus",
+  "family": "番荔枝科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马约特，印度南部，斯里兰卡",
+  "life_form": "攀援灌木或木质藤本",
+  "key_features": "攀援；花梗木质化成钩状；花瓣肉质，淡绿至黄色",
+  "leaf": "叶互生，长圆形至披针形",
+  "flower": "花单生于钩状花梗上，花瓣肉质，淡绿色至黄色",
+  "fruit": "离生心皮果，卵圆形，簇生",
+  "confusables": "依兰（库中本阶段，乔木）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:72395-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载 Artabotrys uncinatus 为本种异名。"
+ },
+ {
+  "id": "P2306",
+  "name_zh": "长叶暗罗（垂枝暗罗）",
+  "name_sci": "Monoon longifolium",
+  "family": "番荔枝科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度南部，斯里兰卡",
+  "life_form": "乔木",
+  "key_features": "树冠窄塔形；叶狭长披针形，边缘波状，下垂",
+  "leaf": "叶互生，狭披针形，边缘波状",
+  "flower": "花簇生，淡绿色",
+  "fruit": "离生心皮果，卵圆形，熟时紫黑色",
+  "confusables": "依兰（库中本阶段，叶较宽）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77123022-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2307",
+  "name_zh": "埃塞俄比亚木瓣树（几内亚胡椒）",
+  "name_sci": "Xylopia aethiopica",
+  "family": "番荔枝科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲",
+  "life_form": "乔木",
+  "key_features": "树干通直；叶长圆形；果为细长荚状离生心皮果，熟时开裂",
+  "leaf": "叶互生，长圆形至披针形",
+  "flower": "花单生或簇生，花瓣狭长",
+  "fruit": "离生心皮果，细长荚状，簇生",
+  "confusables": "芳香木瓣树（库中本阶段，原产美洲）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:76056-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2308",
+  "name_zh": "芳香木瓣树",
+  "name_sci": "Xylopia aromatica",
+  "family": "番荔枝科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带美洲",
+  "life_form": "灌木或乔木",
+  "key_features": "叶小，披针形；离生心皮果簇生，开裂后露出具假种皮的种子",
+  "leaf": "叶互生，披针形",
+  "flower": "花单生或簇生，花瓣狭长",
+  "fruit": "离生心皮果，簇生，开裂",
+  "confusables": "埃塞俄比亚木瓣树（库中本阶段，原产非洲）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:76067-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2309",
+  "name_zh": "非洲肉豆蔻（卡拉巴什肉豆蔻）",
+  "name_sci": "Monodora myristica",
+  "family": "番荔枝科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "西非热带至肯尼亚西南部和安哥拉西北部",
+  "life_form": "乔木",
+  "key_features": "花大，下垂，花瓣具斑点、边缘波状；果大，球形，木质",
+  "leaf": "叶互生，长圆形",
+  "flower": "花单生，下垂，花瓣边缘波状，具斑点",
+  "fruit": "合心皮果，球形，大，果皮木质",
+  "confusables": "塞内加尔番荔枝（库中本阶段，聚合浆果）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:74141-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2310",
+  "name_zh": "小花巴婆",
+  "name_sci": "Asimina parviflora",
+  "family": "番荔枝科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部至得克萨斯",
+  "life_form": "灌木或小乔木",
+  "key_features": "落叶灌木；幼枝和幼叶被锈色毛；花小，褐紫色，先叶开放；果圆柱形",
+  "leaf": "叶互生，倒卵形至倒披针形",
+  "flower": "花单生于叶腋，钟形，褐紫色",
+  "fruit": "浆果圆柱形，黄绿色，熟时深褐色",
+  "confusables": "巴婆果（库中P621，植株与花果均较大；NC State 称二者易混）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:72510-1",
+   "https://plants.ces.ncsu.edu/plants/asimina-parviflora/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称果可生食或煮食；同属巴婆果（库中P621）NC State 评为低毒，但本种页面未给评级，不借用。"
+ },
+ {
+  "id": "P2311",
+  "name_zh": "假鹰爪",
+  "name_sci": "Desmos chinensis",
+  "family": "番荔枝科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至热带亚洲",
+  "life_form": "攀援灌木或木质藤本",
+  "key_features": "攀援或直立；叶长圆形；花下垂，花瓣黄绿色；果念珠状",
+  "leaf": "叶互生，长圆形至椭圆形",
+  "flower": "花单生，下垂，花瓣黄绿色",
+  "fruit": "离生心皮果，念珠状，熟时红色",
+  "confusables": "鹰爪花（库中本阶段，花梗钩状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:72771-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2312",
+  "name_zh": "西非紫玉盘",
+  "name_sci": "Uvaria chamae",
+  "family": "番荔枝科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "西非热带至南苏丹",
+  "life_form": "蔓生灌木",
+  "key_features": "蔓生；全株被星状毛；花单生，红褐色；果簇生，指状",
+  "leaf": "叶互生，倒卵形",
+  "flower": "花单生，花瓣红褐色至紫色",
+  "fruit": "离生心皮果，簇生，指状，熟时黄橙色",
+  "confusables": "紫玉盘（库中本阶段，原产中国至越南）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:75615-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2313",
+  "name_zh": "紫玉盘",
+  "name_sci": "Uvaria microcarpa",
+  "family": "番荔枝科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南东南部至福建）至越南，台湾",
+  "life_form": "攀援灌木或木质藤本",
+  "key_features": "攀援；全株被星状毛；花紫红色；果簇生，熟时暗紫色",
+  "leaf": "叶互生，长倒卵形",
+  "flower": "花单生或簇生，紫红色",
+  "fruit": "离生心皮果，卵圆形，簇生，熟时暗紫色",
+  "confusables": "西非紫玉盘（库中本阶段）；假鹰爪（库中本阶段，果念珠状）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:75822-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2314",
+  "name_zh": "金粟兰（珠兰）",
+  "name_sci": "Chloranthus spicatus",
+  "family": "金粟兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部",
+  "life_form": "灌木",
+  "key_features": "半灌木状；茎节明显；叶对生，边缘具齿；穗状花序组成圆锥花序，花小，黄绿色",
+  "leaf": "叶对生，椭圆形，边缘具圆齿",
+  "flower": "穗状花序排成圆锥状，花小，黄绿色，无花被",
+  "fruit": "核果小",
+  "confusables": "草珊瑚（库中本阶段，果红色）；及己（库中本阶段，草本）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:167824-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2315",
+  "name_zh": "银线草",
+  "name_sci": "Chloranthus quadrifolius",
+  "family": "金粟兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东南部至中国北部和朝鲜半岛，日本中部和南部",
+  "life_form": "多年生草本",
+  "key_features": "茎直立，不分枝；叶常集生于茎顶，轮生状；穗状花序单生，花白色，雄蕊线形",
+  "leaf": "叶集生茎顶，宽椭圆形，边缘具齿",
+  "flower": "穗状花序单生顶端，花白色，雄蕊线状",
+  "fruit": "核果小",
+  "confusables": "及己（库中本阶段，花序常数枚）；丝穗金粟兰（库中本阶段，雄蕊丝状更长）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77142866-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2316",
+  "name_zh": "药用金粟兰",
+  "name_sci": "Chloranthus officinalis",
+  "family": "金粟兰科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "尼泊尔至中国南部和马来西亚地区",
+  "life_form": "亚灌木或灌木",
+  "key_features": "茎节明显；叶对生，边缘具齿；穗状花序顶生",
+  "leaf": "叶对生，椭圆形，边缘具齿",
+  "flower": "穗状花序顶生，花小，无花被",
+  "fruit": "核果",
+  "confusables": "金粟兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:167816-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2317",
+  "name_zh": "丝穗金粟兰",
+  "name_sci": "Chloranthus fortunei",
+  "family": "金粟兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部和东部至朝鲜半岛，日本中西部和南部，台湾",
+  "life_form": "多年生草本",
+  "key_features": "茎直立，不分枝；叶集生茎顶；穗状花序单生，雄蕊白色丝状，较长",
+  "leaf": "叶集生茎顶，宽椭圆形，边缘具齿",
+  "flower": "穗状花序单生，雄蕊白色丝状",
+  "fruit": "核果小",
+  "confusables": "银线草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:167791-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2318",
+  "name_zh": "及己",
+  "name_sci": "Chloranthus serratus",
+  "family": "金粟兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南，韩国南部，千岛群岛南部至日本中部和南部",
+  "life_form": "多年生草本，具根状茎",
+  "key_features": "茎直立，节明显；叶对生，集于茎上部，边缘具锐齿；穗状花序常分枝",
+  "leaf": "叶对生，椭圆形，边缘具锐齿",
+  "flower": "穗状花序顶生，常分枝，花小，白色",
+  "fruit": "核果小",
+  "confusables": "银线草（库中本阶段，花序单生）；宽叶金粟兰（库中本阶段，叶较宽）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:167822-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2319",
+  "name_zh": "宽叶金粟兰",
+  "name_sci": "Chloranthus henryi",
+  "family": "金粟兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部，海南，台湾东部至菲律宾（吕宋）",
+  "life_form": "多年生草本，具根状茎",
+  "key_features": "茎直立；叶宽大，集生茎顶，边缘具齿；穗状花序顶生",
+  "leaf": "叶宽椭圆形至倒卵形，边缘具齿",
+  "flower": "穗状花序顶生，花小，白色",
+  "fruit": "核果",
+  "confusables": "及己（库中本阶段，叶较窄）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:167795-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2320",
+  "name_zh": "全缘金粟兰",
+  "name_sci": "Chloranthus holostegius",
+  "family": "金粟兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中南部（至广西）",
+  "life_form": "多年生草本",
+  "key_features": "茎直立；叶集生茎顶；穗状花序",
+  "leaf": "叶集生茎顶，椭圆形",
+  "flower": "穗状花序顶生，花小",
+  "fruit": "核果",
+  "confusables": "宽叶金粟兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:167796-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2321",
+  "name_zh": "草珊瑚（肿节风）",
+  "name_sci": "Sarcandra glabra",
+  "family": "金粟兰科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带亚洲至日本",
+  "life_form": "常绿灌木",
+  "key_features": "茎节膨大；叶对生，革质，边缘具齿；花小，黄绿色；果簇生，熟时红色",
+  "leaf": "叶对生，革质，椭圆形至卵状披针形，边缘具齿，无毛",
+  "flower": "穗状花序顶生，花小，黄绿色，无花被",
+  "fruit": "核果小，球形，簇生，熟时红色至橙红色",
+  "confusables": "金粟兰（库中本阶段，果非红色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:167899-1",
+   "https://plants.ces.ncsu.edu/plants/sarcandra-glabra/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称种子可烘干焙炒，并记载其在中医中的药用。"
+ },
+ {
+  "id": "P2322",
+  "name_zh": "亮叶穗花木",
+  "name_sci": "Ascarina lucida",
+  "family": "金粟兰科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰，克马德克群岛",
+  "life_form": "灌木或乔木",
+  "key_features": "常绿灌木或小乔木；叶对生，有光泽，边缘具齿；穗状花序",
+  "leaf": "叶对生，有光泽，边缘具齿",
+  "flower": "穗状花序，花小，无花被",
+  "fruit": "核果小",
+  "confusables": "草珊瑚（库中本阶段，原产亚洲）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P58",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:167766-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
