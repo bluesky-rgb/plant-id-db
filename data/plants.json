@@ -80622,5 +80622,1006 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:144130-2"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3243",
+  "name_zh": "罗马荨麻",
+  "name_sci": "Urtica pilulifera",
+  "family": "荨麻科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "地中海至巴基斯坦西部和阿拉伯半岛",
+  "life_form": "一年生草本",
+  "key_features": "茎叶具螫毛；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "异株荨麻（库中P230）",
+  "caution": "刺毛触碰可致刺痛",
+  "danger": "注意",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:857823-1",
+   "https://plants.ces.ncsu.edu/plants/urtica-dioica/"
+  ],
+  "notes": "毒性评级借自同属的异株荨麻（NC State 评为低毒：茎叶刺毛可引起持续数分钟的强烈灼痛和瘙痒），非本种专门记录。"
+ },
+ {
+  "id": "P3244",
+  "name_zh": "暗绿荨麻",
+  "name_sci": "Urtica atrovirens",
+  "family": "荨麻科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "科西嘉、撒丁、意大利（托斯卡纳群岛）",
+  "life_form": "多年生草本",
+  "key_features": "茎叶具螫毛；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "异株荨麻（库中P230）",
+  "caution": "刺毛触碰可致刺痛",
+  "danger": "注意",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:857425-1",
+   "https://plants.ces.ncsu.edu/plants/urtica-dioica/"
+  ],
+  "notes": "毒性评级借自同属的异株荨麻（NC State 评为低毒：茎叶刺毛可引起持续数分钟的强烈灼痛和瘙痒），非本种专门记录。"
+ },
+ {
+  "id": "P3245",
+  "name_zh": "咬人荨麻",
+  "name_sci": "Urtica thunbergiana",
+  "family": "荨麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国北部和中部、韩国南部、日本",
+  "life_form": "多年生草本",
+  "key_features": "茎叶具螫毛；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "裂叶荨麻（库中本阶段）",
+  "caution": "刺毛触碰可致刺痛",
+  "danger": "注意",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:857960-1",
+   "https://plants.ces.ncsu.edu/plants/urtica-dioica/"
+  ],
+  "notes": "毒性评级借自同属的异株荨麻（NC State 评为低毒：茎叶刺毛可引起持续数分钟的强烈灼痛和瘙痒），非本种专门记录。"
+ },
+ {
+  "id": "P3246",
+  "name_zh": "东非荨麻",
+  "name_sci": "Urtica massaica",
+  "family": "荨麻科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "非洲中东部和东部热带",
+  "life_form": "多年生草本",
+  "key_features": "茎叶具螫毛；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "异株荨麻（库中P230）",
+  "caution": "刺毛触碰可致刺痛",
+  "danger": "注意",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:857726-1",
+   "https://plants.ces.ncsu.edu/plants/urtica-dioica/"
+  ],
+  "notes": "毒性评级借自同属的异株荨麻（NC State 评为低毒：茎叶刺毛可引起持续数分钟的强烈灼痛和瘙痒），非本种专门记录。"
+ },
+ {
+  "id": "P3247",
+  "name_zh": "桑叶荨麻",
+  "name_sci": "Urtica morifolia",
+  "family": "荨麻科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "加那利群岛、马德拉",
+  "life_form": "亚灌木",
+  "key_features": "茎叶具螫毛；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "异株荨麻（库中P230）",
+  "caution": "刺毛触碰可致刺痛",
+  "danger": "注意",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:857758-1",
+   "https://plants.ces.ncsu.edu/plants/urtica-dioica/"
+  ],
+  "notes": "毒性评级借自同属的异株荨麻（NC State 评为低毒：茎叶刺毛可引起持续数分钟的强烈灼痛和瘙痒），非本种专门记录。"
+ },
+ {
+  "id": "P3248",
+  "name_zh": "裂叶荨麻",
+  "name_sci": "Urtica fissa",
+  "family": "荨麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至越南东北部、台湾至菲律宾",
+  "life_form": "多年生草本或根状茎地下芽植物",
+  "key_features": "茎叶具螫毛；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "咬人荨麻（库中本阶段）",
+  "caution": "刺毛触碰可致刺痛",
+  "danger": "注意",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:857575-1",
+   "https://plants.ces.ncsu.edu/plants/urtica-dioica/"
+  ],
+  "notes": "毒性评级借自同属的异株荨麻（NC State 评为低毒：茎叶刺毛可引起持续数分钟的强烈灼痛和瘙痒），非本种专门记录。"
+ },
+ {
+  "id": "P3249",
+  "name_zh": "心叶荨麻",
+  "name_sci": "Urtica chamaedryoides",
+  "family": "荨麻科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美国中部和东南部至危地马拉",
+  "life_form": "一年生草本",
+  "key_features": "茎叶具螫毛；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "欧荨麻（库中P1699）",
+  "caution": "刺毛触碰可致皮炎和刺痛",
+  "danger": "注意",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:857483-1",
+   "https://plants.ces.ncsu.edu/plants/urtica-chamaedryoides/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。 该页称本种可引起接触性皮炎、刺痛持续约两天，并列为对儿童有问题的植物；有警示无评级，按警示规则标注意。"
+ },
+ {
+  "id": "P3250",
+  "name_zh": "尖尾艾麻",
+  "name_sci": "Laportea cuspidata",
+  "family": "荨麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏东南部至中国中部和南部、缅甸、韩国南部、日本",
+  "life_form": "多年生草本或块茎地下芽植物",
+  "key_features": "茎叶具螫毛；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "加拿大艾麻（库中P1705）",
+  "caution": "刺毛触碰可致剧痛性皮炎",
+  "danger": "有毒",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:909022-1",
+   "https://plants.ces.ncsu.edu/plants/laportea-canadensis/"
+  ],
+  "notes": "毒性评级借自同属的加拿大艾麻（NC State 评为中毒：地上部分的螫毛可引起疼痛性接触性皮炎），非本种专门记录。"
+ },
+ {
+  "id": "P3251",
+  "name_zh": "珠芽艾麻",
+  "name_sci": "Laportea bulbifera",
+  "family": "荨麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度南部至俄罗斯远东、马来西亚南部",
+  "life_form": "一年生草本",
+  "key_features": "茎叶具螫毛；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "加拿大艾麻（库中P1705）",
+  "caution": "刺毛触碰可致剧痛性皮炎",
+  "danger": "有毒",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:854234-1",
+   "https://plants.ces.ncsu.edu/plants/laportea-canadensis/"
+  ],
+  "notes": "毒性评级借自同属的加拿大艾麻（NC State 评为中毒：地上部分的螫毛可引起疼痛性接触性皮炎），非本种专门记录。"
+ },
+ {
+  "id": "P3252",
+  "name_zh": "火焰艾麻",
+  "name_sci": "Laportea interrupta",
+  "family": "荨麻科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带及南部非洲、阿拉伯半岛南部、热带亚洲至西北太平洋",
+  "life_form": "一年生草本",
+  "key_features": "茎叶具螫毛；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "热带艾麻（库中本阶段）",
+  "caution": "刺毛触碰可致剧痛性皮炎",
+  "danger": "有毒",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:854275-1",
+   "https://plants.ces.ncsu.edu/plants/laportea-canadensis/"
+  ],
+  "notes": "毒性评级借自同属的加拿大艾麻（NC State 评为中毒：地上部分的螫毛可引起疼痛性接触性皮炎），非本种专门记录。"
+ },
+ {
+  "id": "P3253",
+  "name_zh": "热带艾麻",
+  "name_sci": "Laportea aestuans",
+  "family": "荨麻科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "北美洲",
+   "南美洲",
+   "大洋洲"
+  ],
+  "distribution": "热带及亚热带地区",
+  "life_form": "一年生草本",
+  "key_features": "茎叶具螫毛；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "火焰艾麻（库中本阶段）",
+  "caution": "刺毛触碰可致剧痛性皮炎",
+  "danger": "有毒",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:135476-2",
+   "https://plants.ces.ncsu.edu/plants/laportea-canadensis/"
+  ],
+  "notes": "毒性评级借自同属的加拿大艾麻（NC State 评为中毒：地上部分的螫毛可引起疼痛性接触性皮炎），非本种专门记录。"
+ },
+ {
+  "id": "P3254",
+  "name_zh": "翅柄艾麻",
+  "name_sci": "Laportea alatipes",
+  "family": "荨麻科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "比奥科岛、喀麦隆至埃塞俄比亚和南非",
+  "life_form": "一年生或多年生草本",
+  "key_features": "茎叶具螫毛；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "加拿大艾麻（库中P1705）",
+  "caution": "刺毛触碰可致剧痛性皮炎",
+  "danger": "有毒",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:854222-1",
+   "https://plants.ces.ncsu.edu/plants/laportea-canadensis/"
+  ],
+  "notes": "毒性评级借自同属的加拿大艾麻（NC State 评为中毒：地上部分的螫毛可引起疼痛性接触性皮炎），非本种专门记录。"
+ },
+ {
+  "id": "P3255",
+  "name_zh": "火麻树",
+  "name_sci": "Dendrocnide stimulans",
+  "family": "荨麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（广东）、海南、台湾、中南半岛、马来西亚西部和中部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶具螫毛；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "巨型火麻树（库中P1710）",
+  "caution": "切勿触碰，刺毛可致长期剧痛",
+  "danger": "注意",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:851473-1",
+   "https://www.poisonsinfo.health.qld.gov.au/plants-and-mushrooms/stinging-tree-dendrocnide"
+  ],
+  "notes": "警示借自火麻树属：昆士兰卫生部毒物信息中心称接触该属叶或枝条会令中空刺毛扎入皮肤，引起剧烈刺痛，可持续数天甚至数月；未给出评级，按警示规则标注意，非本种专门记录。"
+ },
+ {
+  "id": "P3256",
+  "name_zh": "闪叶火麻树",
+  "name_sci": "Dendrocnide photiniphylla",
+  "family": "荨麻科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部、社会群岛（塔希提）",
+  "life_form": "乔木",
+  "key_features": "叶具螫毛；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "巨型火麻树（库中P1710）",
+  "caution": "切勿触碰，刺毛可致长期剧痛",
+  "danger": "注意",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:851461-1",
+   "https://www.poisonsinfo.health.qld.gov.au/plants-and-mushrooms/stinging-tree-dendrocnide"
+  ],
+  "notes": "警示借自火麻树属：昆士兰卫生部毒物信息中心称接触该属叶或枝条会令中空刺毛扎入皮肤，引起剧烈刺痛，可持续数天甚至数月；未给出评级，按警示规则标注意，非本种专门记录。"
+ },
+ {
+  "id": "P3257",
+  "name_zh": "全缘火麻树",
+  "name_sci": "Dendrocnide sinuata",
+  "family": "荨麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中国南部和马来西亚西部和南部",
+  "life_form": "乔木",
+  "key_features": "叶具螫毛；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "火麻树（库中本阶段）",
+  "caution": "切勿触碰，刺毛可致长期剧痛",
+  "danger": "注意",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:851471-1",
+   "https://www.poisonsinfo.health.qld.gov.au/plants-and-mushrooms/stinging-tree-dendrocnide"
+  ],
+  "notes": "警示借自火麻树属：昆士兰卫生部毒物信息中心称接触该属叶或枝条会令中空刺毛扎入皮肤，引起剧烈刺痛，可持续数天甚至数月；未给出评级，按警示规则标注意，非本种专门记录。"
+ },
+ {
+  "id": "P3258",
+  "name_zh": "圆叶冷水花",
+  "name_sci": "Pilea nummulariifolia",
+  "family": "荨麻科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "中美洲至委内瑞拉北部和秘鲁、加勒比",
+  "life_form": "亚灌木",
+  "key_features": "单叶；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "小叶冷水花（库中P1704）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30268074-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3259",
+  "name_zh": "斯氏冷水花",
+  "name_sci": "Pilea spruceana",
+  "family": "荨麻科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "委内瑞拉安的列斯群岛、厄瓜多尔至秘鲁",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "单叶；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "友谊冷水花（库中P1703）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:855792-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3260",
+  "name_zh": "匍匐冷水花",
+  "name_sci": "Pilea depressa",
+  "family": "荨麻科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "古巴至伊斯帕尼奥拉",
+  "life_form": "亚灌木",
+  "key_features": "单叶；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "圆叶冷水花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:855364-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3261",
+  "name_zh": "透茎冷水花",
+  "name_sci": "Pilea pumila",
+  "family": "荨麻科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中部和东部",
+  "life_form": "一年生草本",
+  "key_features": "单叶；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "细穗苎麻（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:855701-1",
+   "https://plants.ces.ncsu.edu/plants/pilea-pumila/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P3262",
+  "name_zh": "细穗苎麻",
+  "name_sci": "Boehmeria cylindrica",
+  "family": "荨麻科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "加拿大东部至热带及亚热带美洲",
+  "life_form": "亚灌木或灌木",
+  "key_features": "单叶；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "异株荨麻（库中P230）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:850563-1",
+   "https://plants.ces.ncsu.edu/plants/boehmeria-cylindrica/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。 该页称本属植物无螫毛。"
+ },
+ {
+  "id": "P3263",
+  "name_zh": "野线麻",
+  "name_sci": "Boehmeria japonica",
+  "family": "荨麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国、千岛群岛至东亚温带",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "单叶；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "苎麻（库中P1701）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:850638-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3264",
+  "name_zh": "尾叶苎麻",
+  "name_sci": "Boehmeria caudata",
+  "family": "荨麻科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带南美南部",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "苎麻（库中P1701）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:850541-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3265",
+  "name_zh": "楼梯草",
+  "name_sci": "Elatostema involucratum",
+  "family": "荨麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至日本",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "单叶；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "匍匐赤车（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:851938-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3266",
+  "name_zh": "匍匐赤车",
+  "name_sci": "Procris repens",
+  "family": "荨麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南）至热带亚洲",
+  "life_form": "亚灌木",
+  "key_features": "单叶；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "楼梯草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77118256-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 将 Elatostema repens 列为本种异名。"
+ },
+ {
+  "id": "P3267",
+  "name_zh": "伞树",
+  "name_sci": "Musanga cecropioides",
+  "family": "荨麻科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "西部热带非洲至乌干达西南部和安哥拉",
+  "life_form": "乔木",
+  "key_features": "单叶；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "盾叶号角树（库中P529）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:584392-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3268",
+  "name_zh": "葡萄号角树",
+  "name_sci": "Pourouma cecropiifolia",
+  "family": "荨麻科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "洪都拉斯至热带南美南部",
+  "life_form": "乔木",
+  "key_features": "单叶；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "钝叶号角树（库中P1711）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:2856079-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3269",
+  "name_zh": "夏威夷苎麻木",
+  "name_sci": "Pipturus albidus",
+  "family": "荨麻科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "夏威夷群岛",
+  "life_form": "乔木",
+  "key_features": "单叶；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "紫麻（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:855908-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3270",
+  "name_zh": "紫麻",
+  "name_sci": "Oreocnide frutescens",
+  "family": "荨麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "巴基斯坦至东亚温带和马来半岛",
+  "life_form": "灌木",
+  "key_features": "单叶；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "水麻（库中P1702）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:854834-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3271",
+  "name_zh": "长叶水麻",
+  "name_sci": "Debregeasia longifolia",
+  "family": "荨麻科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中国至热带亚洲和瓦努阿图",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "水麻（库中P1702）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:851412-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3272",
+  "name_zh": "银叶号角树",
+  "name_sci": "Cecropia pachystachya",
+  "family": "荨麻科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西至阿根廷东北部",
+  "life_form": "乔木",
+  "key_features": "单叶；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "盾叶号角树（库中P529）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:50908-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3273",
+  "name_zh": "掌叶号角树",
+  "name_sci": "Cecropia palmata",
+  "family": "荨麻科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "南美北部至玻利维亚东北部",
+  "life_form": "乔木",
+  "key_features": "单叶；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "银叶号角树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:850949-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3274",
+  "name_zh": "药用墙草",
+  "name_sci": "Parietaria officinalis",
+  "family": "荨麻科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲中东部和南部至伊朗北部和土库曼斯坦",
+  "life_form": "多年生草本",
+  "key_features": "单叶；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "墙草（库中P786）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:854958-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3275",
+  "name_zh": "葡萄牙墙草",
+  "name_sci": "Parietaria lusitanica",
+  "family": "荨麻科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "地中海至巴基斯坦和阿拉伯半岛",
+  "life_form": "一年生草本",
+  "key_features": "单叶；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "墙草（库中P786）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:854943-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3276",
+  "name_zh": "宾州墙草",
+  "name_sci": "Parietaria pensylvanica",
+  "family": "荨麻科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "北美",
+  "life_form": "一年生草本",
+  "key_features": "单叶；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "墙草（库中P786）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:183216-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3277",
+  "name_zh": "糯米团",
+  "name_sci": "Gonostegia hirta",
+  "family": "荨麻科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带及亚热带亚洲至澳大利亚北部",
+  "life_form": "多年生草本",
+  "key_features": "单叶；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "雾水葛（库中P1708）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:854128-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3278",
+  "name_zh": "混合雾水葛",
+  "name_sci": "Pouzolzia mixta",
+  "family": "荨麻科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "埃塞俄比亚至南非、阿拉伯半岛西南部",
+  "life_form": "灌木",
+  "key_features": "单叶；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "雾水葛（库中P1708）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:856187-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3279",
+  "name_zh": "寄生雾水葛",
+  "name_sci": "Pouzolzia parasitica",
+  "family": "荨麻科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "中美洲至玻利维亚、热带及南部非洲、阿拉伯半岛西南部",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "单叶；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "雾水葛（库中P1708）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:856206-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3280",
+  "name_zh": "秘鲁雾水葛",
+  "name_sci": "Pouzolzia poeppigiana",
+  "family": "荨麻科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "厄瓜多尔至玻利维亚",
+  "life_form": "乔木",
+  "key_features": "单叶；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "寄生雾水葛（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:856218-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3281",
+  "name_zh": "耳叶雾水葛",
+  "name_sci": "Pouzolzia auriculata",
+  "family": "荨麻科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "索科特拉岛、印度、斯里兰卡",
+  "life_form": "灌木",
+  "key_features": "单叶；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "雾水葛（库中P1708）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:856111-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3282",
+  "name_zh": "光叶雾水葛",
+  "name_sci": "Pouzolzia laevigata",
+  "family": "荨麻科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "毛里求斯、留尼汪",
+  "life_form": "亚灌木或灌木",
+  "key_features": "单叶；花小，单性",
+  "leaf": "单叶",
+  "flower": "花小，单性",
+  "fruit": "瘦果或小核果",
+  "confusables": "耳叶雾水葛（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P82",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:856173-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
