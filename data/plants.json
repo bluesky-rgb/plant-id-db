@@ -72814,5 +72814,981 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:292015-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2923",
+  "name_zh": "野牡丹（印度野牡丹）",
+  "name_sci": "Melastoma malabathricum",
+  "family": "野牡丹科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "塞舌尔、热带及亚热带亚洲至澳大利亚北部和东部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "地菍（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:570989-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6268612/"
+  ],
+  "notes": "未见本种的毒性评级来源。 PMC 大鼠急性毒性试验未见提取物相关毒性（动物试验，不作人类评级）。"
+ },
+ {
+  "id": "P2924",
+  "name_zh": "地菍",
+  "name_sci": "Melastoma dodecandrum",
+  "family": "野牡丹科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南",
+  "life_form": "亚灌木",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "野牡丹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:570772-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2925",
+  "name_zh": "毛菍",
+  "name_sci": "Melastoma sanguineum",
+  "family": "野牡丹科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部至马来西亚地区",
+  "life_form": "灌木",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "野牡丹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:571204-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2926",
+  "name_zh": "金锦香",
+  "name_sci": "Osbeckia chinensis",
+  "family": "野牡丹科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带及亚热带亚洲至澳大利亚北部",
+  "life_form": "一年生草本或灌木",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "星毛金锦香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:574035-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2927",
+  "name_zh": "星毛金锦香",
+  "name_sci": "Osbeckia stellata",
+  "family": "野牡丹科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国（四川、云南）和中南半岛",
+  "life_form": "灌木",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "金锦香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:574191-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2928",
+  "name_zh": "巴西野牡丹（荣耀花）",
+  "name_sci": "Pleroma urvilleanum",
+  "family": "野牡丹科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（圣保罗至南里奥格兰德）",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "半十蕊巴西野牡丹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77206410-1",
+   "https://plants.ces.ncsu.edu/plants/tibouchina-urvilleana/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。 NC State 以旧名 Tibouchina urvilleana 收录（POWO 列为异名）。"
+ },
+ {
+  "id": "P2929",
+  "name_zh": "半十蕊巴西野牡丹",
+  "name_sci": "Pleroma semidecandrum",
+  "family": "野牡丹科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（米纳斯吉拉斯、里约热内卢、圣保罗）",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "巴西野牡丹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:574868-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2930",
+  "name_zh": "粒状巴西野牡丹",
+  "name_sci": "Pleroma granulosum",
+  "family": "野牡丹科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "玻利维亚、巴西东南部和南部",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "巴西野牡丹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1028835-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2931",
+  "name_zh": "异毛巴西野牡丹",
+  "name_sci": "Pleroma heteromallum",
+  "family": "野牡丹科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "法属圭亚那至玻利维亚东部和巴西",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "巴西野牡丹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:574812-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2932",
+  "name_zh": "雅致异距野牡丹",
+  "name_sci": "Heterocentron elegans",
+  "family": "野牡丹科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至洪都拉斯",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "多花距药野牡丹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:121047-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2933",
+  "name_zh": "紫叶米氏野牡丹",
+  "name_sci": "Miconia calvescens",
+  "family": "野牡丹科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥南部至热带美洲南部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "多花米氏野牡丹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:326247-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2934",
+  "name_zh": "毛米氏野牡丹",
+  "name_sci": "Miconia crenata",
+  "family": "野牡丹科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带美洲",
+  "life_form": "灌木",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "十二蕊米氏野牡丹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77164247-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2935",
+  "name_zh": "多花米氏野牡丹",
+  "name_sci": "Miconia myriantha",
+  "family": "野牡丹科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "伯利兹、热带南美",
+  "life_form": "乔木",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "紫叶米氏野牡丹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:572818-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2936",
+  "name_zh": "十二蕊米氏野牡丹",
+  "name_sci": "Miconia dodecandra",
+  "family": "野牡丹科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带美洲",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "毛米氏野牡丹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:572411-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2937",
+  "name_zh": "宝莲灯（粉苞酸脚杆）",
+  "name_sci": "Medinilla magnifica",
+  "family": "野牡丹科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "菲律宾（吕宋岛）",
+  "life_form": "半附生灌木或乔木",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "库氏酸脚杆（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:570289-1",
+   "https://plants.ces.ncsu.edu/plants/medinilla/"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 酸脚杆属页面未给出毒性评级。"
+ },
+ {
+  "id": "P2938",
+  "name_zh": "库氏酸脚杆",
+  "name_sci": "Medinilla cumingii",
+  "family": "野牡丹科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "菲律宾（吕宋岛）",
+  "life_form": "附生植物",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "宝莲灯（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:570145-1",
+   "https://plants.ces.ncsu.edu/plants/medinilla/"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 酸脚杆属页面未给出毒性评级。"
+ },
+ {
+  "id": "P2939",
+  "name_zh": "多花酸脚杆",
+  "name_sci": "Medinilla multiflora",
+  "family": "野牡丹科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "菲律宾",
+  "life_form": "附生植物",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "库氏酸脚杆（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:570332-1",
+   "https://plants.ces.ncsu.edu/plants/medinilla/"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 酸脚杆属页面未给出毒性评级。 POWO 将 Medinilla myriantha 列为本种异名。"
+ },
+ {
+  "id": "P2940",
+  "name_zh": "弗吉尼亚草原野牡丹",
+  "name_sci": "Rhexia virginica",
+  "family": "野牡丹科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中部和东部",
+  "life_form": "多年生草本或块茎地下芽植物",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "马里兰草原野牡丹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30028730-2",
+   "https://plants.ces.ncsu.edu/plants/rhexia-virginica/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P2941",
+  "name_zh": "马里兰草原野牡丹",
+  "name_sci": "Rhexia mariana",
+  "family": "野牡丹科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "多年生草本或根状茎地下芽植物",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "弗吉尼亚草原野牡丹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30025289-2",
+   "https://plants.ces.ncsu.edu/plants/rhexia-mariana/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P2942",
+  "name_zh": "睫毛节茎野牡丹",
+  "name_sci": "Arthrostemma ciliatum",
+  "family": "野牡丹科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带美洲",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "雅致异距野牡丹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60465985-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2943",
+  "name_zh": "斑叶贝托野牡丹",
+  "name_sci": "Bertolonia maculata",
+  "family": "野牡丹科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（巴伊亚东南部、圣埃斯皮里图）",
+  "life_form": "多年生草本、岩生或附生植物",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "肉穗草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:566638-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2944",
+  "name_zh": "多花距药野牡丹",
+  "name_sci": "Centradenia floribunda",
+  "family": "野牡丹科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（韦拉克鲁斯、瓦哈卡、恰帕斯）至危地马拉",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "雅致异距野牡丹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30015182-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2945",
+  "name_zh": "棱果花",
+  "name_sci": "Barthea barthei",
+  "family": "野牡丹科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部至越南北部、台湾",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "硬毛野海棠（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:50880183-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2946",
+  "name_zh": "斜心蜂斗草",
+  "name_sci": "Sonerila plagiocardia",
+  "family": "野牡丹科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至中南半岛",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "肉穗草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:575857-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2947",
+  "name_zh": "圆叶异蕊野牡丹",
+  "name_sci": "Heterotis rotundifolia",
+  "family": "野牡丹科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲",
+  "life_form": "亚灌木",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "塞内加尔野牡丹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:908858-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2948",
+  "name_zh": "可食谷木",
+  "name_sci": "Memecylon edule",
+  "family": "野牡丹科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度至马来半岛、婆罗洲",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "谷木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:571520-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2949",
+  "name_zh": "伞花谷木",
+  "name_sci": "Memecylon umbellatum",
+  "family": "野牡丹科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度南部至马来西亚西部",
+  "life_form": "乔木",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "可食谷木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:571880-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2950",
+  "name_zh": "谷木",
+  "name_sci": "Memecylon ligustrifolium",
+  "family": "野牡丹科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "伞花谷木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:571638-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2951",
+  "name_zh": "肉穗草",
+  "name_sci": "Sarcopyramis napalensis",
+  "family": "野牡丹科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中国南部和爪哇",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "斜心蜂斗草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:575639-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2952",
+  "name_zh": "异药花",
+  "name_sci": "Fordiophyton faberi",
+  "family": "野牡丹科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "锦香草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:568703-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2953",
+  "name_zh": "硬毛野海棠",
+  "name_sci": "Bredia hirsuta",
+  "family": "野牡丹科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本（九州、屋久岛）至台湾",
+  "life_form": "灌木",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "棱果花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:566910-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2954",
+  "name_zh": "塞内加尔野牡丹",
+  "name_sci": "Nerophila senegambiensis",
+  "family": "野牡丹科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲",
+  "life_form": "草本（据 Flora Zambesiaca）",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "圆叶异蕊野牡丹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77214908-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 引用的植物志以异名 Dissotis senegambiensis 记载。"
+ },
+ {
+  "id": "P2955",
+  "name_zh": "锦香草",
+  "name_sci": "Phyllagathis cavaleriei",
+  "family": "野牡丹科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "异药花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:574697-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2956",
+  "name_zh": "毛里求斯三蕊野牡丹",
+  "name_sci": "Tristemma mauritianum",
+  "family": "野牡丹科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲、科摩罗、马达加斯加",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "圆叶异蕊野牡丹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:576809-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2957",
+  "name_zh": "团花翅鳞野牡丹",
+  "name_sci": "Pterolepis glomerata",
+  "family": "野牡丹科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带南美（含部分加勒比岛屿）",
+  "life_form": "亚灌木",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "睫毛节茎野牡丹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30048126-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2958",
+  "name_zh": "桃金娘叶单毛野牡丹",
+  "name_sci": "Monochaetum myrtoideum",
+  "family": "野牡丹科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "哥伦比亚至委内瑞拉（塔奇拉）",
+  "life_form": "灌木",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "条纹单毛野牡丹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:573702-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2959",
+  "name_zh": "条纹单毛野牡丹",
+  "name_sci": "Monochaetum lineatum",
+  "family": "野牡丹科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "哥伦比亚至委内瑞拉（塔奇拉）和秘鲁",
+  "life_form": "灌木",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "桃金娘叶单毛野牡丹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:573694-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2960",
+  "name_zh": "美丽单毛野牡丹",
+  "name_sci": "Monochaetum pulchrum",
+  "family": "野牡丹科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "德佩单毛野牡丹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:573714-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2961",
+  "name_zh": "洪堡单毛野牡丹",
+  "name_sci": "Monochaetum humboldtianum",
+  "family": "野牡丹科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "哥伦比亚东北部至委内瑞拉西北部和北部",
+  "life_form": "灌木",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "条纹单毛野牡丹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:573686-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2962",
+  "name_zh": "德佩单毛野牡丹",
+  "name_sci": "Monochaetum deppeanum",
+  "family": "野牡丹科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（韦拉克鲁斯、恰帕斯）至中美洲",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "叶对生",
+  "leaf": "叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "美丽单毛野牡丹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P74",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:573670-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
