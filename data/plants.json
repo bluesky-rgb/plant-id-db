@@ -73790,5 +73790,995 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:573670-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2963",
+  "name_zh": "川黔紫薇",
+  "name_sci": "Lagerstroemia excelsa",
+  "family": "千屈菜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川、湖北、贵州）",
+  "life_form": "乔木",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "紫薇（库中P064）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:912743-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2964",
+  "name_zh": "多花紫薇",
+  "name_sci": "Lagerstroemia floribunda",
+  "family": "千屈菜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中南半岛至马来半岛",
+  "life_form": "乔木",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "大花紫薇（库中P191）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:553564-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2965",
+  "name_zh": "福建紫薇",
+  "name_sci": "Lagerstroemia limii",
+  "family": "千屈菜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（湖北、福建、浙江）",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "紫薇（库中P064）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:553586-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2966",
+  "name_zh": "广东紫薇",
+  "name_sci": "Lagerstroemia fordii",
+  "family": "千屈菜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（香港、福建）",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "紫薇（库中P064）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:553566-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2967",
+  "name_zh": "泰国紫薇",
+  "name_sci": "Lagerstroemia loudonii",
+  "family": "千屈菜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "泰国",
+  "life_form": "乔木",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "大花紫薇（库中P191）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:553587-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2968",
+  "name_zh": "绒毛紫薇",
+  "name_sci": "Lagerstroemia tomentosa",
+  "family": "千屈菜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度西部和南部、中国（云南）至中南半岛",
+  "life_form": "乔木",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "大花紫薇（库中P191）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:553626-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2969",
+  "name_zh": "萼状紫薇",
+  "name_sci": "Lagerstroemia calyculata",
+  "family": "千屈菜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中南半岛至马来半岛（玻璃市）",
+  "life_form": "乔木",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "大花紫薇（库中P191）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:553540-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2970",
+  "name_zh": "毛紫薇",
+  "name_sci": "Lagerstroemia villosa",
+  "family": "千屈菜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南西南部）至中南半岛",
+  "life_form": "乔木",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "大花紫薇（库中P191）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:553631-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2971",
+  "name_zh": "诺氏紫薇",
+  "name_sci": "Lagerstroemia noei",
+  "family": "千屈菜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中南半岛",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "大花紫薇（库中P191）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:553599-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2972",
+  "name_zh": "哥伦比亚萼距花",
+  "name_sci": "Cuphea carthagenensis",
+  "family": "千屈菜科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带美洲",
+  "life_form": "一年生草本或亚灌木",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "细叶萼距花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:72326-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2973",
+  "name_zh": "细叶萼距花",
+  "name_sci": "Cuphea hyssopifolia",
+  "family": "千屈菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至中美洲",
+  "life_form": "亚灌木",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "哥伦比亚萼距花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:553043-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2974",
+  "name_zh": "火红萼距花（雪茄花）",
+  "name_sci": "Cuphea ignea",
+  "family": "千屈菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（瓦哈卡、恰帕斯）",
+  "life_form": "亚灌木或灌木",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "蝙蝠萼距花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:553048-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2975",
+  "name_zh": "等瓣萼距花",
+  "name_sci": "Cuphea aequipetala",
+  "family": "千屈菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至中美洲",
+  "life_form": "亚灌木",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "细叶萼距花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:275405-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2976",
+  "name_zh": "披针叶萼距花",
+  "name_sci": "Cuphea lanceolata",
+  "family": "千屈菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥",
+  "life_form": "一年生草本",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "等瓣萼距花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:275431-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2977",
+  "name_zh": "蝙蝠萼距花",
+  "name_sci": "Cuphea llavea",
+  "family": "千屈菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "火红萼距花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:275433-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2978",
+  "name_zh": "海索草叶千屈菜",
+  "name_sci": "Lythrum hyssopifolia",
+  "family": "千屈菜科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "大洋洲"
+  ],
+  "distribution": "欧洲至中亚和伊朗、北非至萨赫勒和阿拉伯半岛、澳大利亚",
+  "life_form": "一年生草本",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "千屈菜（库中P473）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:147982-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2979",
+  "name_zh": "帚枝千屈菜",
+  "name_sci": "Lythrum virgatum",
+  "family": "千屈菜科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲中东部和东南部至西伯利亚和中国北部",
+  "life_form": "多年生草本或挺水植物",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "千屈菜（库中P473）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:553831-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2980",
+  "name_zh": "灯心千屈菜",
+  "name_sci": "Lythrum junceum",
+  "family": "千屈菜科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "马卡罗尼西亚、地中海至伊朗南部、澳大利亚",
+  "life_form": "多年生草本或挺水植物",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "千屈菜（库中P473）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:553740-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2981",
+  "name_zh": "水马齿千屈菜",
+  "name_sci": "Lythrum portula",
+  "family": "千屈菜科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "亚速尔群岛、欧洲至土耳其西北部、非洲西北部",
+  "life_form": "半水生一年生草本",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "圆叶节节菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:553777-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2982",
+  "name_zh": "翅茎千屈菜",
+  "name_sci": "Lythrum alatum",
+  "family": "千屈菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国北部和东部、墨西哥、古巴至伊斯帕尼奥拉岛",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "千屈菜（库中P473）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:553649-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2983",
+  "name_zh": "轮叶十蕊千屈菜",
+  "name_sci": "Decodon verticillatus",
+  "family": "千屈菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中部和东部",
+  "life_form": "挺水植物",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "千屈菜（库中P473）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30265188-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2984",
+  "name_zh": "柳叶黄薇",
+  "name_sci": "Heimia salicifolia",
+  "family": "千屈菜科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美国得克萨斯东南部至墨西哥、热带南美南部、牙买加",
+  "life_form": "灌木",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "山地黄薇（库中本阶段）",
+  "caution": "PMC 文献将本种列为致幻、镇静的精神活性植物；勿食用",
+  "danger": "注意",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:96613-3",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5068365/"
+  ],
+  "notes": "未见评级；PMC 文献将本种列为具致幻和镇静作用的精神活性植物，按警示记为注意。"
+ },
+ {
+  "id": "P2985",
+  "name_zh": "山地黄薇",
+  "name_sci": "Heimia montana",
+  "family": "千屈菜科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "玻利维亚至阿根廷西北部",
+  "life_form": "灌木",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "柳叶黄薇（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:553482-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属柳叶黄薇的警示为精神活性记录而非毒性评级，未借用。"
+ },
+ {
+  "id": "P2986",
+  "name_zh": "虾子花",
+  "name_sci": "Woodfordia fruticosa",
+  "family": "千屈菜科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "坦桑尼亚东部、科摩罗、马达加斯加、热带及亚热带亚洲",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "火红萼距花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554290-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2987",
+  "name_zh": "水芫花",
+  "name_sci": "Pemphis acidula",
+  "family": "千屈菜科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "索马里至莫桑比克及太平洋岛屿、澳大利亚",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "杯萼海桑（库中P645）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554064-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2988",
+  "name_zh": "海桑",
+  "name_sci": "Sonneratia caseolaris",
+  "family": "千屈菜科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "海南至热带亚洲、西南太平洋、澳大利亚北部",
+  "life_form": "乔木",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "杯萼海桑（库中P645）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:941681-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2989",
+  "name_zh": "无瓣海桑",
+  "name_sci": "Sonneratia apetala",
+  "family": "千屈菜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度至缅甸",
+  "life_form": "乔木",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "海桑（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554266-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 记载本种已引入中国东南部、海南和越南。"
+ },
+ {
+  "id": "P2990",
+  "name_zh": "八宝树",
+  "name_sci": "Duabanga grandiflora",
+  "family": "千屈菜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国（云南南部）和马来半岛",
+  "life_form": "乔木",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "大花紫薇（库中P191）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:553409-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2991",
+  "name_zh": "水苋菜",
+  "name_sci": "Ammannia baccifera",
+  "family": "千屈菜科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "非洲、热带及亚热带亚洲至澳大利亚",
+  "life_form": "一年生草本或挺水植物",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "耳基水苋（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:552663-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2992",
+  "name_zh": "红水苋",
+  "name_sci": "Ammannia coccinea",
+  "family": "千屈菜科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "北美至厄瓜多尔、外高加索至伊朗、澳大利亚北部",
+  "life_form": "一年生草本",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "水苋菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:552672-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2993",
+  "name_zh": "耳基水苋",
+  "name_sci": "Ammannia auriculata",
+  "family": "千屈菜科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "北美洲",
+   "南美洲",
+   "大洋洲"
+  ],
+  "distribution": "热带及亚热带地区",
+  "life_form": "一年生草本",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "水苋菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30030870-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2994",
+  "name_zh": "圆叶节节菜",
+  "name_sci": "Rotala rotundifolia",
+  "family": "千屈菜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度至东亚温带",
+  "life_form": "一年生或多年生草本",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "节节菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554223-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2995",
+  "name_zh": "节节菜",
+  "name_sci": "Rotala indica",
+  "family": "千屈菜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "亚洲",
+  "life_form": "半水生一年生草本",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "圆叶节节菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554186-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2996",
+  "name_zh": "美洲节节菜",
+  "name_sci": "Rotala ramosior",
+  "family": "千屈菜科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美洲",
+  "life_form": "一年生或多年生草本",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "节节菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30048022-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2997",
+  "name_zh": "巴西拉芳木",
+  "name_sci": "Lafoensia pacari",
+  "family": "千屈菜科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西",
+  "life_form": "乔木",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "石榴叶拉芳木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:553517-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2998",
+  "name_zh": "石榴叶拉芳木",
+  "name_sci": "Lafoensia punicifolia",
+  "family": "千屈菜科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥南部至热带南美南部",
+  "life_form": "乔木",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "巴西拉芳木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:553519-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2999",
+  "name_zh": "南非盖尔木",
+  "name_sci": "Galpinia transvaalica",
+  "family": "千屈菜科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "津巴布韦南部至南非",
+  "life_form": "乔木",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "虾子花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:553442-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3000",
+  "name_zh": "索科特拉石榴",
+  "name_sci": "Punica protopunica",
+  "family": "千屈菜科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "索科特拉岛",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "石榴（库中P060）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554132-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3001",
+  "name_zh": "糙萼木",
+  "name_sci": "Physocalymma scaberrimum",
+  "family": "千屈菜科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "厄瓜多尔至玻利维亚和巴西",
+  "life_form": "乔木",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "大花紫薇（库中P191）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554105-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3002",
+  "name_zh": "指甲花（散沫花）",
+  "name_sci": "Lawsonia inermis",
+  "family": "千屈菜科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "东北热带非洲、阿拉伯半岛、巴基斯坦南部至印度",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶，多对生",
+  "leaf": "单叶全缘",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "虾子花（库中本阶段）",
+  "caution": "PMC 文献报告 G6PD 缺乏者（尤其婴幼儿）外用或内服后可发生溶血；勿内服",
+  "danger": "注意",
+  "phase": "P75",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:553638-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4387693/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6822647/"
+  ],
+  "notes": "未见评级；PMC 文献报告 G6PD 缺乏者外用可致危及生命的溶血，内服后亦有溶血和急性肾衰竭病例，按警示记为注意。POWO 的“用作毒物”标注不作评级依据。"
  }
 ]
