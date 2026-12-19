@@ -70834,5 +70834,1006 @@
    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12135688/"
   ],
   "notes": "未见本种评级；PMC 文献称腺蔓属部分种含致命毒素（2 型核糖体失活蛋白），给出属级警示但无评级，记为注意。"
+ },
+ {
+  "id": "P2843",
+  "name_zh": "星叶秋海棠",
+  "name_sci": "Begonia heracleifolia",
+  "family": "秋海棠科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至洪都拉斯",
+  "life_form": "附生植物",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "蟆叶秋海棠（库中P352）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:104828-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。 POWO 记载本种已引入加勒比部分地区。"
+ },
+ {
+  "id": "P2844",
+  "name_zh": "贝叶秋海棠",
+  "name_sci": "Begonia conchifolia",
+  "family": "秋海棠科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "中美洲（哥斯达黎加、萨尔瓦多、巴拿马）",
+  "life_form": "附生植物",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "蟆叶秋海棠（库中P352）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:104446-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2845",
+  "name_zh": "条纹秋海棠",
+  "name_sci": "Begonia listada",
+  "family": "秋海棠科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴拉圭",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "斑叶竹节秋海棠（库中P1857）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30710-2",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2846",
+  "name_zh": "眉毛秋海棠",
+  "name_sci": "Begonia bowerae",
+  "family": "秋海棠科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（瓦哈卡、恰帕斯）",
+  "life_form": "根状茎地下芽植物",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "铁十字秋海棠（库中P789）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30424-2",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2847",
+  "name_zh": "二色秋海棠",
+  "name_sci": "Begonia dichroa",
+  "family": "秋海棠科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（里约热内卢）",
+  "life_form": "亚灌木",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "红花竹节秋海棠（库中P1858）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30505-2",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2848",
+  "name_zh": "蕨叶秋海棠",
+  "name_sci": "Begonia foliosa",
+  "family": "秋海棠科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "哥伦比亚至委内瑞拉西北部和秘鲁北部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "红花竹节秋海棠（库中P1858）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:104692-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2849",
+  "name_zh": "毛盾叶秋海棠",
+  "name_sci": "Begonia peltata",
+  "family": "秋海棠科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥南部至洪都拉斯",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "蟆叶秋海棠（库中P352）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:105392-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2850",
+  "name_zh": "脉叶秋海棠",
+  "name_sci": "Begonia venosa",
+  "family": "秋海棠科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东部",
+  "life_form": "亚灌木",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "红花竹节秋海棠（库中P1858）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30995-2",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2851",
+  "name_zh": "莲叶秋海棠",
+  "name_sci": "Begonia nelumbiifolia",
+  "family": "秋海棠科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至哥伦比亚",
+  "life_form": "多年生草本",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "蟆叶秋海棠（库中P352）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:273181-2",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。 POWO 记载本种已引入古巴、多米尼加和波多黎各。"
+ },
+ {
+  "id": "P2852",
+  "name_zh": "金属秋海棠",
+  "name_sci": "Begonia metallica",
+  "family": "秋海棠科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（巴伊亚）",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "红花竹节秋海棠（库中P1858）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:105191-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2853",
+  "name_zh": "肉色秋海棠",
+  "name_sci": "Begonia incarnata",
+  "family": "秋海棠科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥",
+  "life_form": "蔓性亚灌木",
+  "key_features": "叶面具金属光泽；叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "红花竹节秋海棠（库中P1858）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:104901-1",
+   "https://plants.ces.ncsu.edu/plants/begonia-incarnata/"
+  ],
+  "notes": "NC State 评为低毒：毒性成分为可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤。"
+ },
+ {
+  "id": "P2854",
+  "name_zh": "沙夫秋海棠",
+  "name_sci": "Begonia scharffiana",
+  "family": "秋海棠科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（圣卡塔琳娜）",
+  "life_form": "亚灌木",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "红花竹节秋海棠（库中P1858）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30886-2",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2855",
+  "name_zh": "卡罗琳秋海棠",
+  "name_sci": "Begonia carolineifolia",
+  "family": "秋海棠科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥中部和南部至洪都拉斯",
+  "life_form": "附生亚灌木",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "蟆叶秋海棠（库中P352）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:104377-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2856",
+  "name_zh": "阿塞托秋海棠",
+  "name_sci": "Begonia acetosa",
+  "family": "秋海棠科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东南部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "蟆叶秋海棠（库中P352）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:104109-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2857",
+  "name_zh": "近抱茎秋海棠",
+  "name_sci": "Begonia subperfoliata",
+  "family": "秋海棠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南西南部）至中南半岛",
+  "life_form": "块茎地下芽植物",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "秋海棠（库中P1855）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:105821-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2858",
+  "name_zh": "索科特拉秋海棠",
+  "name_sci": "Begonia socotrana",
+  "family": "秋海棠科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "索科特拉岛中北部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "玻利维亚秋海棠（库中P1859）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:105750-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2859",
+  "name_zh": "维奇秋海棠",
+  "name_sci": "Begonia veitchii",
+  "family": "秋海棠科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "秘鲁至阿根廷西北部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "玻利维亚秋海棠（库中P1859）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:105964-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2860",
+  "name_zh": "皮尔斯秋海棠",
+  "name_sci": "Begonia pearcei",
+  "family": "秋海棠科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "玻利维亚南部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "玻利维亚秋海棠（库中P1859）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:105383-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2861",
+  "name_zh": "朱红秋海棠",
+  "name_sci": "Begonia cinnabarina",
+  "family": "秋海棠科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "玻利维亚中南部和南部至阿根廷（萨尔塔）",
+  "life_form": "块茎地下芽或岩生植物",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "玻利维亚秋海棠（库中P1859）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:104418-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2862",
+  "name_zh": "掌裂叶秋海棠",
+  "name_sci": "Begonia pedatifida",
+  "family": "秋海棠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至中南半岛北部",
+  "life_form": "根状茎地下芽植物",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "掌裂秋海棠（库中P1863）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:105385-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2863",
+  "name_zh": "粗喙秋海棠",
+  "name_sci": "Begonia longifolia",
+  "family": "秋海棠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "不丹至中国南部和马来西亚地区",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "秋海棠（库中P1855）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:105081-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2864",
+  "name_zh": "香花秋海棠",
+  "name_sci": "Begonia handelii",
+  "family": "秋海棠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿鲁纳恰尔邦至中国南部和中南半岛",
+  "life_form": "多年生草本或根状茎地下芽植物",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "紫背天葵（库中P1861）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:104806-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2865",
+  "name_zh": "食用秋海棠",
+  "name_sci": "Begonia edulis",
+  "family": "秋海棠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南",
+  "life_form": "根状茎地下芽植物",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "掌裂叶秋海棠（库中本阶段）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:104596-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2866",
+  "name_zh": "花叶秋海棠",
+  "name_sci": "Begonia cathayana",
+  "family": "秋海棠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南东南部、广西南部）至越南",
+  "life_form": "亚灌木",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "蟆叶秋海棠（库中P352）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:104386-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2867",
+  "name_zh": "南投秋海棠",
+  "name_sci": "Begonia nantoensis",
+  "family": "秋海棠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "台湾（南投）",
+  "life_form": "根状茎地下芽植物",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "水鸭脚（库中本阶段）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1016138-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2868",
+  "name_zh": "水鸭脚",
+  "name_sci": "Begonia formosana",
+  "family": "秋海棠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "琉球至台湾北部和东部",
+  "life_form": "根状茎地下芽植物",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "南投秋海棠（库中本阶段）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60457881-2",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2869",
+  "name_zh": "掌叶秋海棠",
+  "name_sci": "Begonia hemsleyana",
+  "family": "秋海棠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南东南部、广西西南部）至中南半岛北部",
+  "life_form": "根状茎地下芽植物",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "掌裂秋海棠（库中P1863）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:104825-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2870",
+  "name_zh": "变色秋海棠",
+  "name_sci": "Begonia versicolor",
+  "family": "秋海棠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南东南部）至越南",
+  "life_form": "根状茎地下芽植物",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "蟆叶秋海棠（库中P352）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:20011639-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2871",
+  "name_zh": "榆叶秋海棠",
+  "name_sci": "Begonia ulmifolia",
+  "family": "秋海棠科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "特立尼达和多巴哥至南美北部、秘鲁北部、巴西东部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "红花竹节秋海棠（库中P1858）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:105927-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。 POWO 记载本种已引入毛里求斯、留尼汪和塞舌尔。"
+ },
+ {
+  "id": "P2872",
+  "name_zh": "蒂姆秋海棠",
+  "name_sci": "Begonia thiemei",
+  "family": "秋海棠科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥南部至洪都拉斯",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "星叶秋海棠（库中本阶段）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30943-2",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2873",
+  "name_zh": "袖领秋海棠",
+  "name_sci": "Begonia manicata",
+  "family": "秋海棠科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至中美洲",
+  "life_form": "根状茎地下芽植物",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "星叶秋海棠（库中本阶段）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:105149-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2874",
+  "name_zh": "王冠秋海棠",
+  "name_sci": "Begonia diadema",
+  "family": "秋海棠科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "哥斯达黎加",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "斑叶竹节秋海棠（库中P1857）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77236969-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2875",
+  "name_zh": "帝王秋海棠",
+  "name_sci": "Begonia imperialis",
+  "family": "秋海棠科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（韦拉克鲁斯、瓦哈卡、恰帕斯）至危地马拉",
+  "life_form": "多年生草本或根状茎地下芽植物",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "蟆叶秋海棠（库中P352）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:104896-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2876",
+  "name_zh": "奥尔比亚秋海棠",
+  "name_sci": "Begonia olbia",
+  "family": "秋海棠科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东南部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "红花竹节秋海棠（库中P1858）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:105310-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2877",
+  "name_zh": "棱果秋海棠",
+  "name_sci": "Begonia prismatocarpa",
+  "family": "秋海棠科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "利比里亚至科特迪瓦、喀麦隆西部、比奥科岛",
+  "life_form": "多年生草本或根状茎地下芽植物",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "萨瑟兰秋海棠（库中P1860）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:105490-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2878",
+  "name_zh": "绿斑秋海棠",
+  "name_sci": "Begonia chlorosticta",
+  "family": "秋海棠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "婆罗洲（砂拉越）",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "蟆叶秋海棠（库中P352）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:899311-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2879",
+  "name_zh": "双尖秋海棠",
+  "name_sci": "Begonia amphioxus",
+  "family": "秋海棠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "婆罗洲（沙巴）",
+  "life_form": "亚灌木",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "斑叶竹节秋海棠（库中P1857）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:939486-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2880",
+  "name_zh": "博格纳秋海棠",
+  "name_sci": "Begonia bogneri",
+  "family": "秋海棠科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马达加斯加东部（马索拉半岛）",
+  "life_form": "块茎地下芽植物",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "萨瑟兰秋海棠（库中P1860）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:104287-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2881",
+  "name_zh": "黑武士秋海棠",
+  "name_sci": "Begonia darthvaderiana",
+  "family": "秋海棠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "婆罗洲（砂拉越）",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "蟆叶秋海棠（库中P352）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77144449-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2882",
+  "name_zh": "岩生秋海棠",
+  "name_sci": "Begonia ravenii",
+  "family": "秋海棠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "台湾西部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "叶基部歪斜；花单性，雌雄同株；蒴果常具翅",
+  "leaf": "叶互生，基部歪斜",
+  "flower": "聚伞花序，花单性，雌雄同株",
+  "fruit": "蒴果，常具三翅",
+  "confusables": "水鸭脚（库中本阶段）",
+  "caution": "NC State 秋海棠属评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤；勿误食",
+  "danger": "注意",
+  "phase": "P72",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:936567-1",
+   "https://plants.ces.ncsu.edu/plants/begonia/"
+  ],
+  "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
  }
 ]
