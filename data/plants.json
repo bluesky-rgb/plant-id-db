@@ -79648,5 +79648,979 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295677-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3203",
+  "name_zh": "黑榆",
+  "name_sci": "Ulmus davidiana",
+  "family": "榆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国北部和中东部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "翅果",
+  "confusables": "榆树（库中P038）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:856844-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3204",
+  "name_zh": "多脉榆",
+  "name_sci": "Ulmus castaneifolia",
+  "family": "榆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "翅果",
+  "confusables": "杭州榆（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:856831-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3205",
+  "name_zh": "常绿榆",
+  "name_sci": "Ulmus lanceifolia",
+  "family": "榆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国（云南、广西）和中南半岛、苏门答腊、弗洛勒斯、苏拉威西",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "翅果",
+  "confusables": "榔榆（库中P910）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60458505-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3206",
+  "name_zh": "大果榆",
+  "name_sci": "Ulmus macrocarpa",
+  "family": "榆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚东南部至朝鲜半岛和青海东部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "翅果",
+  "confusables": "黑榆（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:856885-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3207",
+  "name_zh": "墨西哥榆",
+  "name_sci": "Ulmus mexicana",
+  "family": "榆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至中美洲",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "翅果",
+  "confusables": "美国榆（库中P1951）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:856888-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3208",
+  "name_zh": "喜马拉雅榆",
+  "name_sci": "Ulmus wallichiana",
+  "family": "榆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿富汗东部至尼泊尔",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "翅果",
+  "confusables": "欧洲山榆（库中P1953）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:856961-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3209",
+  "name_zh": "杭州榆",
+  "name_sci": "Ulmus changii",
+  "family": "榆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "翅果",
+  "confusables": "多脉榆（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:837123-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3210",
+  "name_zh": "兴山榆",
+  "name_sci": "Ulmus bergmanniana",
+  "family": "榆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿鲁纳恰尔邦至中国中部和南部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "翅果",
+  "confusables": "裂叶榆（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:837115-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3211",
+  "name_zh": "旱榆",
+  "name_sci": "Ulmus glaucescens",
+  "family": "榆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "翅果",
+  "confusables": "榆树（库中P038）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:856866-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3212",
+  "name_zh": "琅琊榆",
+  "name_sci": "Ulmus chenmoui",
+  "family": "榆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（安徽、江苏）",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "翅果",
+  "confusables": "杭州榆（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77099084-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3213",
+  "name_zh": "阿里山榆",
+  "name_sci": "Ulmus uyematsui",
+  "family": "榆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "台湾中部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "翅果",
+  "confusables": "榔榆（库中P910）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:837180-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3214",
+  "name_zh": "裂叶榆",
+  "name_sci": "Ulmus laciniata",
+  "family": "榆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国和日本",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "翅果",
+  "confusables": "兴山榆（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:837147-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3215",
+  "name_zh": "大果榉",
+  "name_sci": "Zelkova sinica",
+  "family": "榆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和中东部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "核果",
+  "confusables": "榉树（库中P908）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:837190-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3216",
+  "name_zh": "西西里榉",
+  "name_sci": "Zelkova sicula",
+  "family": "榆科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "西西里岛东南部",
+  "life_form": "灌木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "核果",
+  "confusables": "克里特榉（库中P760）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:961554-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3217",
+  "name_zh": "大叶榉树",
+  "name_sci": "Zelkova schneideriana",
+  "family": "榆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏东南部至中国中部和南部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "核果",
+  "confusables": "榉树（库中P908）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:837189-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3218",
+  "name_zh": "中美糙榆",
+  "name_sci": "Ampelocera hottlei",
+  "family": "榆科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥中部至哥伦比亚北部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "核果",
+  "confusables": "墨西哥榆（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:11469-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3219",
+  "name_zh": "鼠李叶翅果榆",
+  "name_sci": "Phyllostylon rhamnoides",
+  "family": "榆科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带美洲",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "翅果",
+  "confusables": "中美糙榆（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:855199-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3220",
+  "name_zh": "紫弹树",
+  "name_sci": "Celtis biondii",
+  "family": "大麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至东亚温带",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "核果",
+  "confusables": "珊瑚朴（库中P1717）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:836949-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3221",
+  "name_zh": "美洲刺朴",
+  "name_sci": "Celtis iguanaea",
+  "family": "大麻科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "佛罗里达南部至加勒比、墨西哥至南美北部",
+  "life_form": "攀援灌木或乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "核果",
+  "confusables": "灰白朴（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1213898-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3222",
+  "name_zh": "假玉桂",
+  "name_sci": "Celtis timorensis",
+  "family": "大麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至马来西亚西部和中部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "核果",
+  "confusables": "四蕊朴（库中P1719）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:851190-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3223",
+  "name_zh": "非洲朴",
+  "name_sci": "Celtis africana",
+  "family": "大麻科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "热带及南部非洲、阿拉伯半岛西南部、科摩罗、马达加斯加",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "核果",
+  "confusables": "米氏朴（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:850978-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3224",
+  "name_zh": "大叶朴",
+  "name_sci": "Celtis koraiensis",
+  "family": "大麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东部至朝鲜半岛",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "核果",
+  "confusables": "黑弹树（库中P1718）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:836992-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3225",
+  "name_zh": "菲律宾朴",
+  "name_sci": "Celtis philippensis",
+  "family": "大麻科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带及亚热带亚洲至澳大利亚北部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "核果",
+  "confusables": "假玉桂（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:56400-3"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3226",
+  "name_zh": "网脉朴",
+  "name_sci": "Celtis reticulata",
+  "family": "大麻科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国西部和中部至墨西哥",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "核果",
+  "confusables": "糖朴（库中P1716）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:851150-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3227",
+  "name_zh": "米氏朴",
+  "name_sci": "Celtis mildbraedii",
+  "family": "大麻科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带及南部非洲、西印度洋岛屿",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "核果",
+  "confusables": "非洲朴（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:837002-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3228",
+  "name_zh": "东方朴",
+  "name_sci": "Celtis tournefortii",
+  "family": "大麻科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "巴尔干半岛至伊朗西北部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "核果",
+  "confusables": "南欧朴（库中P1715）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:851192-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3229",
+  "name_zh": "高加索朴",
+  "name_sci": "Celtis caucasica",
+  "family": "大麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其至中亚和阿萨姆",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "核果",
+  "confusables": "南欧朴（库中P1715）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:851016-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3230",
+  "name_zh": "阔叶朴",
+  "name_sci": "Celtis latifolia",
+  "family": "大麻科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "菲律宾（巴拉望）、马鲁古至圣克鲁斯群岛",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "核果",
+  "confusables": "菲律宾朴（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:851096-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3231",
+  "name_zh": "灰白朴",
+  "name_sci": "Celtis pallida",
+  "family": "大麻科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美国南部至墨西哥、加勒比、巴西至阿根廷北部",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "核果",
+  "confusables": "网脉朴（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:51204-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3232",
+  "name_zh": "虾夷朴",
+  "name_sci": "Celtis jessoensis",
+  "family": "大麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "朝鲜半岛、日本",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "核果",
+  "confusables": "大叶朴（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:836988-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3233",
+  "name_zh": "曾克朴",
+  "name_sci": "Celtis zenkeri",
+  "family": "大麻科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "西部热带非洲至埃塞俄比亚西南部和安哥拉",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "核果",
+  "confusables": "米氏朴（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:851204-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3234",
+  "name_zh": "白颜树",
+  "name_sci": "Gironniera subaequalis",
+  "family": "大麻科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中国南部至中南半岛和新几内亚",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "核果",
+  "confusables": "脉叶白颜树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:854119-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3235",
+  "name_zh": "脉叶白颜树",
+  "name_sci": "Gironniera nervosa",
+  "family": "大麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "泰国至马来西亚西部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "核果",
+  "confusables": "白颜树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:854113-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3236",
+  "name_zh": "美洲山黄麻",
+  "name_sci": "Trema micranthum",
+  "family": "大麻科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带及亚热带美洲",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "核果",
+  "confusables": "山黄麻（库中P1721）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1018059-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3237",
+  "name_zh": "毛山黄麻",
+  "name_sci": "Trema tomentosum",
+  "family": "大麻科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带及亚热带亚洲至西南太平洋",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "核果",
+  "confusables": "山黄麻（库中P1721）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:837105-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3238",
+  "name_zh": "光叶山黄麻",
+  "name_sci": "Trema cannabina",
+  "family": "大麻科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带及亚热带亚洲至西太平洋",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "核果",
+  "confusables": "毛山黄麻（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:856736-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3239",
+  "name_zh": "滇糙叶树",
+  "name_sci": "Aphananthe cuspidata",
+  "family": "大麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南南部、广东南部）至热带亚洲",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "核果",
+  "confusables": "糙叶树（库中P1722）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:850349-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3240",
+  "name_zh": "菲律宾糙叶树",
+  "name_sci": "Aphananthe philippinensis",
+  "family": "大麻科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "菲律宾（吕宋）、新几内亚至澳大利亚东部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "核果",
+  "confusables": "糙叶树（库中P1722）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:850350-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3241",
+  "name_zh": "刺芒朴",
+  "name_sci": "Chaetachme aristata",
+  "family": "大麻科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带及南部非洲、马达加斯加",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "核果",
+  "confusables": "非洲朴（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:851209-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3242",
+  "name_zh": "对叶洛桑木",
+  "name_sci": "Lozanella enantiophylla",
+  "family": "大麻科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至委内瑞拉西北部和玻利维亚",
+  "life_form": "乔木",
+  "key_features": "单叶互生，基部常偏斜",
+  "leaf": "单叶互生，边缘常具齿",
+  "flower": "花小，单性或两性",
+  "fruit": "核果",
+  "confusables": "美洲山黄麻（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P81",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:144130-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
