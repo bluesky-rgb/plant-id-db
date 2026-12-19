@@ -69809,5 +69809,1030 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:428981-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2803",
+  "name_zh": "东北堇菜",
+  "name_sci": "Viola mandshurica",
+  "family": "堇菜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国北部和东部、日本",
+  "life_form": "多年生草本",
+  "key_features": "无地上茎；叶基生，长圆形，叶柄具翅；花紫堇色",
+  "leaf": "叶基生，长圆形至披针形，叶柄上部具翅",
+  "flower": "花单生，紫堇色，具距",
+  "fruit": "蒴果，三裂",
+  "confusables": "紫花地丁（库中P107，叶较狭）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:868618-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2804",
+  "name_zh": "早开堇菜",
+  "name_sci": "Viola prionantha",
+  "family": "堇菜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国",
+  "life_form": "多年生草本",
+  "key_features": "早春开花；叶基生，边缘具钝锯齿；花淡紫色",
+  "leaf": "叶基生，长圆状卵形，边缘具钝齿",
+  "flower": "花单生，淡紫色至紫堇色，具距",
+  "fruit": "蒴果，三裂",
+  "confusables": "紫花地丁（库中P107）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:869009-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2805",
+  "name_zh": "深山堇菜",
+  "name_sci": "Viola selkirkii",
+  "family": "堇菜科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "欧洲北部至日本，亚北极美洲至美国北部和中西部",
+  "life_form": "多年生草本",
+  "key_features": "叶心形，基部深凹；花淡紫色",
+  "leaf": "叶基生，心形，边缘具钝齿",
+  "flower": "花单生，淡紫色，具距",
+  "fruit": "蒴果",
+  "confusables": "加拿大堇菜（库中P1847，具地上茎）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:325433-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2806",
+  "name_zh": "戟叶堇菜",
+  "name_sci": "Viola betonicifolia",
+  "family": "堇菜科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "阿富汗东部至日本，澳大利亚东部和东南部",
+  "life_form": "多年生草本",
+  "key_features": "叶狭，基部戟形或截形；花紫色",
+  "leaf": "叶基生，狭披针形，基部截形或戟形",
+  "flower": "花单生，紫色至淡紫色，具距",
+  "fruit": "蒴果",
+  "confusables": "紫花地丁（库中P107）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:867740-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2807",
+  "name_zh": "沼生堇菜",
+  "name_sci": "Viola palustris",
+  "family": "堇菜科",
+  "continents": [
+   "北美洲",
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "亚北极美洲至美国西部和北部，摩洛哥，欧洲至西伯利亚西部",
+  "life_form": "多年生草本",
+  "key_features": "生于沼泽；具匍匐根状茎；叶肾形；花淡紫色带紫纹",
+  "leaf": "叶基生，肾形至圆心形",
+  "flower": "花单生，淡紫色，具紫色条纹",
+  "fruit": "蒴果",
+  "confusables": "犬堇菜（库中P1854）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:868891-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2808",
+  "name_zh": "长萼堇菜",
+  "name_sci": "Viola inconspicua",
+  "family": "堇菜科",
+  "continents": [
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马斯克林群岛，喜马拉雅至日本和马来西亚西部、中北部",
+  "life_form": "多年生草本",
+  "key_features": "叶三角状卵形，基部宽心形；萼片附属物长",
+  "leaf": "叶基生，三角状卵形，基部垂片开展",
+  "flower": "花单生，淡紫色，具距",
+  "fruit": "蒴果",
+  "confusables": "戟叶堇菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:868371-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载本种已引入美国东南部等地。"
+ },
+ {
+  "id": "P2809",
+  "name_zh": "七星莲（蔓茎堇菜）",
+  "name_sci": "Viola diffusa",
+  "family": "堇菜科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "尼泊尔至日本（九州）和中南半岛北部、菲律宾（吕宋）",
+  "life_form": "一年生或多年生草本",
+  "key_features": "具匍匐枝，先端生莲座状叶丛；全株被毛；花淡紫色或白色",
+  "leaf": "叶基生，卵形，被毛",
+  "flower": "花单生，淡紫色或白色",
+  "fruit": "蒴果",
+  "confusables": "长萼堇菜（库中本阶段，无匍匐枝）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:868041-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2810",
+  "name_zh": "钩距堇菜",
+  "name_sci": "Viola adunca",
+  "family": "堇菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚北极美洲至墨西哥（索诺拉、奇瓦瓦）",
+  "life_form": "多年生草本",
+  "key_features": "具地上茎；距末端钩状；花紫色",
+  "leaf": "叶互生和基生，卵形",
+  "flower": "花单生叶腋，紫色，距末端弯钩",
+  "fruit": "蒴果",
+  "confusables": "拉布拉多堇菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:265687-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2811",
+  "name_zh": "拉布拉多堇菜",
+  "name_sci": "Viola labradorica",
+  "family": "堇菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚北极美洲至美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "植株矮小，具地上茎；叶常带紫色；花淡紫色",
+  "leaf": "叶心形，常带紫色",
+  "flower": "花单生叶腋，淡紫色",
+  "fruit": "蒴果",
+  "confusables": "钩距堇菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:868477-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2812",
+  "name_zh": "条纹堇菜",
+  "name_sci": "Viola striata",
+  "family": "堇菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中北部和东部",
+  "life_form": "多年生草本",
+  "key_features": "具地上茎；花奶白色，下瓣具紫色条纹",
+  "leaf": "叶互生，心形，托叶大而具齿",
+  "flower": "花单生叶腋，奶白色，具紫色条纹",
+  "fruit": "蒴果",
+  "confusables": "加拿大堇菜（库中P1847）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:869308-1",
+   "https://plants.ces.ncsu.edu/plants/viola-striata/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P2813",
+  "name_zh": "距花堇菜",
+  "name_sci": "Viola calcarata",
+  "family": "堇菜科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "法国东部（汝拉山南部）至阿尔卑斯山",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "高山植物；花大，蓝紫色，距细长",
+  "leaf": "叶卵形至披针形",
+  "flower": "花单生，蓝紫色或黄色，距细长",
+  "fruit": "蒴果",
+  "confusables": "角堇（库中P1852）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:867819-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2814",
+  "name_zh": "山地三色堇（黄堇菜）",
+  "name_sci": "Viola lutea",
+  "family": "堇菜科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲西部和中西部",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "花黄色、紫色或杂色，扁平",
+  "leaf": "叶卵形至披针形，托叶羽裂",
+  "flower": "花单生，黄色或紫色",
+  "fruit": "蒴果",
+  "confusables": "三色堇（库中P1843）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:868582-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2815",
+  "name_zh": "毛堇菜",
+  "name_sci": "Viola hirta",
+  "family": "堇菜科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚和新疆",
+  "life_form": "多年生草本",
+  "key_features": "全株被毛；无匍匐枝；花淡紫色",
+  "leaf": "叶基生，心形，被毛",
+  "flower": "花单生，淡紫色，具距",
+  "fruit": "蒴果",
+  "confusables": "香堇菜（库中P1844，具匍匐枝）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:868309-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2816",
+  "name_zh": "早花林堇菜",
+  "name_sci": "Viola reichenbachiana",
+  "family": "堇菜科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至伊朗北部，非洲西北部",
+  "life_form": "多年生草本",
+  "key_features": "具地上茎；花淡紫色，距深紫色",
+  "leaf": "叶心形",
+  "flower": "花单生叶腋，淡紫色，距深紫色",
+  "fruit": "蒴果",
+  "confusables": "里文堇菜（库中P1849，距淡色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:869090-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载 Viola × bavarica 为本种与里文堇菜的杂种。"
+ },
+ {
+  "id": "P2817",
+  "name_zh": "奇异堇菜",
+  "name_sci": "Viola mirabilis",
+  "family": "堇菜科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧亚温带",
+  "life_form": "多年生草本",
+  "key_features": "春季花有瓣，夏季生闭锁花；叶肾形",
+  "leaf": "叶肾形至心形",
+  "flower": "花单生，淡紫色",
+  "fruit": "蒴果",
+  "confusables": "毛堇菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:868689-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2818",
+  "name_zh": "石生堇菜",
+  "name_sci": "Viola rupestris",
+  "family": "堇菜科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧亚温带",
+  "life_form": "多年生草本",
+  "key_features": "植株矮小，被细毛；花淡紫色",
+  "leaf": "叶卵形至肾形，被细毛",
+  "flower": "花单生，淡紫色",
+  "fruit": "蒴果",
+  "confusables": "犬堇菜（库中P1854）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:869158-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2819",
+  "name_zh": "球果堇菜",
+  "name_sci": "Viola collina",
+  "family": "堇菜科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧亚温带",
+  "life_form": "多年生草本",
+  "key_features": "全株被毛；花淡紫色；果实球形，被毛",
+  "leaf": "叶基生，心形，被毛",
+  "flower": "花单生，淡紫色",
+  "fruit": "蒴果，球形，被毛",
+  "confusables": "毛堇菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:867910-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2820",
+  "name_zh": "鸡腿堇菜",
+  "name_sci": "Viola acuminata",
+  "family": "堇菜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚至中国和日本北部、中部",
+  "life_form": "多年生草本或根状茎地下芽植物",
+  "key_features": "具直立地上茎；托叶羽状深裂；花白色或淡紫色",
+  "leaf": "叶互生，心形，托叶羽状深裂",
+  "flower": "花单生叶腋，白色或淡紫色",
+  "fruit": "蒴果",
+  "confusables": "加拿大堇菜（库中P1847）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:867555-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2821",
+  "name_zh": "如意草（日本堇菜）",
+  "name_sci": "Viola keiskei",
+  "family": "堇菜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "朝鲜半岛北部、日本",
+  "life_form": "多年生草本",
+  "key_features": "叶心形；花白色带紫纹",
+  "leaf": "叶基生，心形",
+  "flower": "花单生，白色，具紫色条纹",
+  "fruit": "蒴果",
+  "confusables": "球果堇菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:868436-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2822",
+  "name_zh": "九籽非洲鼠鞭草",
+  "name_sci": "Afrohybanthus enneaspermus",
+  "family": "堇菜科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带非洲、马达加斯加、热带和亚热带亚洲至澳大利亚",
+  "life_form": "一年生草本或亚灌木",
+  "key_features": "花两侧对称，下瓣大，粉紫色",
+  "leaf": "叶互生，线状披针形",
+  "flower": "花单生叶腋，粉紫色",
+  "fruit": "蒴果",
+  "confusables": "紫花地丁（库中P107，花具距）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77150392-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2823",
+  "name_zh": "新西兰白木",
+  "name_sci": "Melicytus ramiflorus",
+  "family": "堇菜科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰、克马德克群岛、诺福克岛",
+  "life_form": "乔木",
+  "key_features": "花小，簇生于枝上；果紫色",
+  "leaf": "叶互生，长圆形，边缘具锯齿",
+  "flower": "花小，簇生老枝，黄绿色",
+  "fruit": "浆果，紫色",
+  "confusables": "高山新西兰白木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:866981-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2824",
+  "name_zh": "高山新西兰白木",
+  "name_sci": "Melicytus alpinus",
+  "family": "堇菜科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰南岛",
+  "life_form": "亚灌木",
+  "key_features": "枝刚硬，多刺；叶小",
+  "leaf": "叶小，簇生",
+  "flower": "花小，悬垂",
+  "fruit": "浆果",
+  "confusables": "新西兰白木（库中本阶段，乔木）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:944759-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2825",
+  "name_zh": "蛇形三角车",
+  "name_sci": "Rinorea anguifera",
+  "family": "堇菜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中南半岛至马来西亚西部",
+  "life_form": "灌木",
+  "key_features": "叶互生；花小，白色",
+  "leaf": "叶互生，椭圆形",
+  "flower": "总状或圆锥花序，花小",
+  "fruit": "蒴果",
+  "confusables": "新西兰白木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:867085-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2826",
+  "name_zh": "翅茎西番莲",
+  "name_sci": "Passiflora alata",
+  "family": "西番莲科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "厄瓜多尔至巴西和阿根廷东北部",
+  "life_form": "草质或木质藤本",
+  "key_features": "茎具四翅；花大，红色，副花冠具紫白相间条带",
+  "leaf": "叶互生，卵形，全缘",
+  "flower": "花单生，大，红色",
+  "fruit": "浆果，黄色",
+  "confusables": "大果西番莲（库中P2178）",
+  "caution": "NC State 对同属多种评为中毒，有毒部位为叶和茎，可致恶心、呕吐、嗜睡和心律不齐；勿食叶茎",
+  "danger": "有毒",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:321312-2",
+   "https://plants.ces.ncsu.edu/plants/passiflora-caerulea/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-lutea/"
+  ],
+  "notes": "毒性评级借自同属的西番莲（库中P2177）、粉色西番莲（库中P2176）和黄花西番莲（库中P2180），NC State 均评为中毒，非本种专门记录。"
+ },
+ {
+  "id": "P2827",
+  "name_zh": "总花西番莲",
+  "name_sci": "Passiflora princeps",
+  "family": "西番莲科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东南部",
+  "life_form": "草质或木质藤本",
+  "key_features": "花红色，排成下垂总状花序",
+  "leaf": "叶互生，三裂",
+  "flower": "总状花序下垂，花红色",
+  "fruit": "浆果",
+  "confusables": "洋红西番莲（库中本阶段，花单生）",
+  "caution": "NC State 对同属多种评为中毒，有毒部位为叶和茎，可致恶心、呕吐、嗜睡和心律不齐；勿食叶茎",
+  "danger": "有毒",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:675370-1",
+   "https://plants.ces.ncsu.edu/plants/passiflora-caerulea/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-lutea/"
+  ],
+  "notes": "毒性评级借自同属的西番莲（库中P2177）、粉色西番莲（库中P2176）和黄花西番莲（库中P2180），NC State 均评为中毒，非本种专门记录。 Kew 物种简介称 Passiflora racemosa 与本种为同一植物的两个名称。"
+ },
+ {
+  "id": "P2828",
+  "name_zh": "洋红西番莲",
+  "name_sci": "Passiflora coccinea",
+  "family": "西番莲科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "南美热带",
+  "life_form": "草质或木质藤本",
+  "key_features": "花大，猩红色；叶缘具齿",
+  "leaf": "叶互生，长圆形，边缘具齿",
+  "flower": "花单生，猩红色",
+  "fruit": "浆果",
+  "confusables": "总花西番莲（库中本阶段，花序下垂）",
+  "caution": "NC State 对同属多种评为中毒，有毒部位为叶和茎，可致恶心、呕吐、嗜睡和心律不齐；勿食叶茎",
+  "danger": "有毒",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:674909-1",
+   "https://plants.ces.ncsu.edu/plants/passiflora-caerulea/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-lutea/"
+  ],
+  "notes": "毒性评级借自同属的西番莲（库中P2177）、粉色西番莲（库中P2176）和黄花西番莲（库中P2180），NC State 均评为中毒，非本种专门记录。"
+ },
+ {
+  "id": "P2829",
+  "name_zh": "苹果西番莲",
+  "name_sci": "Passiflora maliformis",
+  "family": "西番莲科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "加勒比地区、哥伦比亚至委内瑞拉",
+  "life_form": "草质或木质藤本",
+  "key_features": "果球形，果皮坚硬",
+  "leaf": "叶互生，卵形，全缘",
+  "flower": "花单生，白色带紫斑",
+  "fruit": "浆果，果皮坚硬",
+  "confusables": "鸡蛋果（库中P264）",
+  "caution": "NC State 对同属多种评为中毒，有毒部位为叶和茎，可致恶心、呕吐、嗜睡和心律不齐；勿食叶茎",
+  "danger": "有毒",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:324148-2",
+   "https://plants.ces.ncsu.edu/plants/passiflora-caerulea/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-lutea/"
+  ],
+  "notes": "毒性评级借自同属的西番莲（库中P2177）、粉色西番莲（库中P2176）和黄花西番莲（库中P2180），NC State 均评为中毒，非本种专门记录。"
+ },
+ {
+  "id": "P2830",
+  "name_zh": "袖萼西番莲",
+  "name_sci": "Passiflora manicata",
+  "family": "西番莲科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "哥伦比亚至委内瑞拉西北部和秘鲁西北部",
+  "life_form": "草质或木质藤本",
+  "key_features": "花猩红色，副花冠蓝色",
+  "leaf": "叶互生，三裂",
+  "flower": "花单生，猩红色",
+  "fruit": "浆果",
+  "confusables": "洋红西番莲（库中本阶段）",
+  "caution": "NC State 对同属多种评为中毒，有毒部位为叶和茎，可致恶心、呕吐、嗜睡和心律不齐；勿食叶茎",
+  "danger": "有毒",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:675190-1",
+   "https://plants.ces.ncsu.edu/plants/passiflora-caerulea/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-lutea/"
+  ],
+  "notes": "毒性评级借自同属的西番莲（库中P2177）、粉色西番莲（库中P2176）和黄花西番莲（库中P2180），NC State 均评为中毒，非本种专门记录。"
+ },
+ {
+  "id": "P2831",
+  "name_zh": "卷须西番莲",
+  "name_sci": "Passiflora cincinnata",
+  "family": "西番莲科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "南美热带",
+  "life_form": "草质或木质藤本",
+  "key_features": "花紫色，副花冠丝状，具环纹",
+  "leaf": "叶互生，掌状五深裂",
+  "flower": "花单生，紫色",
+  "fruit": "浆果",
+  "confusables": "西番莲（库中P2177）",
+  "caution": "NC State 对同属多种评为中毒，有毒部位为叶和茎，可致恶心、呕吐、嗜睡和心律不齐；勿食叶茎",
+  "danger": "有毒",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:321963-2",
+   "https://plants.ces.ncsu.edu/plants/passiflora-caerulea/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-lutea/"
+  ],
+  "notes": "毒性评级借自同属的西番莲（库中P2177）、粉色西番莲（库中P2176）和黄花西番莲（库中P2180），NC State 均评为中毒，非本种专门记录。"
+ },
+ {
+  "id": "P2832",
+  "name_zh": "蛇王藤",
+  "name_sci": "Passiflora cochinchinensis",
+  "family": "西番莲科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（广西、广东）至中南半岛，爪哇至小巽他群岛",
+  "life_form": "草质或木质藤本",
+  "key_features": "叶狭长，全缘；花白色",
+  "leaf": "叶互生，长圆状披针形",
+  "flower": "花单生或成对，白色",
+  "fruit": "浆果",
+  "confusables": "龙珠果（库中P2181）",
+  "caution": "NC State 对同属多种评为中毒，有毒部位为叶和茎，可致恶心、呕吐、嗜睡和心律不齐；勿食叶茎",
+  "danger": "有毒",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:674910-1",
+   "https://plants.ces.ncsu.edu/plants/passiflora-caerulea/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-lutea/"
+  ],
+  "notes": "毒性评级借自同属的西番莲（库中P2177）、粉色西番莲（库中P2176）和黄花西番莲（库中P2180），NC State 均评为中毒，非本种专门记录。"
+ },
+ {
+  "id": "P2833",
+  "name_zh": "橙花西番莲",
+  "name_sci": "Passiflora aurantia",
+  "family": "西番莲科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "苏拉威西中西部、巴布亚新几内亚至西南太平洋、澳大利亚东部",
+  "life_form": "草质或木质藤本",
+  "key_features": "花由淡粉转橙红色",
+  "leaf": "叶互生，三浅裂",
+  "flower": "花单生，淡粉色至橙红色",
+  "fruit": "浆果",
+  "confusables": "赫伯特西番莲（库中本阶段）",
+  "caution": "NC State 对同属多种评为中毒，有毒部位为叶和茎，可致恶心、呕吐、嗜睡和心律不齐；勿食叶茎",
+  "danger": "有毒",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:674803-1",
+   "https://plants.ces.ncsu.edu/plants/passiflora-caerulea/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-lutea/"
+  ],
+  "notes": "毒性评级借自同属的西番莲（库中P2177）、粉色西番莲（库中P2176）和黄花西番莲（库中P2180），NC State 均评为中毒，非本种专门记录。"
+ },
+ {
+  "id": "P2834",
+  "name_zh": "赫伯特西番莲",
+  "name_sci": "Passiflora herbertiana",
+  "family": "西番莲科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部",
+  "life_form": "草质或木质藤本",
+  "key_features": "花淡黄色至橙色，萼片狭长",
+  "leaf": "叶互生，三浅裂",
+  "flower": "花单生，淡黄色至橙色",
+  "fruit": "浆果，绿色",
+  "confusables": "橙花西番莲（库中本阶段）",
+  "caution": "NC State 对同属多种评为中毒，有毒部位为叶和茎，可致恶心、呕吐、嗜睡和心律不齐；勿食叶茎",
+  "danger": "有毒",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:675062-1",
+   "https://plants.ces.ncsu.edu/plants/passiflora-caerulea/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-lutea/"
+  ],
+  "notes": "毒性评级借自同属的西番莲（库中P2177）、粉色西番莲（库中P2176）和黄花西番莲（库中P2180），NC State 均评为中毒，非本种专门记录。"
+ },
+ {
+  "id": "P2835",
+  "name_zh": "香蕉百香果（塔米尼西番莲）",
+  "name_sci": "Passiflora tarminiana",
+  "family": "西番莲科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥南部至委内瑞拉和秘鲁",
+  "life_form": "草质或木质藤本",
+  "key_features": "花粉红色，花萼筒长；果长椭圆形",
+  "leaf": "叶互生，三裂",
+  "flower": "花单生，下垂，粉红色，花萼筒长",
+  "fruit": "浆果，长椭圆形，黄色",
+  "confusables": "香蕉西番莲（库中P2184）",
+  "caution": "NC State 对同属多种评为中毒，有毒部位为叶和茎，可致恶心、呕吐、嗜睡和心律不齐；勿食叶茎",
+  "danger": "有毒",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:321062-2",
+   "https://plants.ces.ncsu.edu/plants/passiflora-caerulea/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-lutea/"
+  ],
+  "notes": "毒性评级借自同属的西番莲（库中P2177）、粉色西番莲（库中P2176）和黄花西番莲（库中P2180），NC State 均评为中毒，非本种专门记录。 POWO 记载本种已引入夏威夷、加利福尼亚、马卡罗尼西亚等地。"
+ },
+ {
+  "id": "P2836",
+  "name_zh": "混杂西番莲",
+  "name_sci": "Passiflora mixta",
+  "family": "西番莲科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "南美西部至委内瑞拉",
+  "life_form": "草质或木质藤本",
+  "key_features": "花粉红色至橙红色，花萼筒长",
+  "leaf": "叶互生，三裂",
+  "flower": "花单生，下垂，粉红色",
+  "fruit": "浆果",
+  "confusables": "香蕉百香果（库中本阶段）",
+  "caution": "NC State 对同属多种评为中毒，有毒部位为叶和茎，可致恶心、呕吐、嗜睡和心律不齐；勿食叶茎",
+  "danger": "有毒",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:675224-1",
+   "https://plants.ces.ncsu.edu/plants/passiflora-caerulea/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-lutea/"
+  ],
+  "notes": "毒性评级借自同属的西番莲（库中P2177）、粉色西番莲（库中P2176）和黄花西番莲（库中P2180），NC State 均评为中毒，非本种专门记录。"
+ },
+ {
+  "id": "P2837",
+  "name_zh": "辐射西番莲",
+  "name_sci": "Passiflora actinia",
+  "family": "西番莲科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东南部和南部",
+  "life_form": "草质或木质藤本",
+  "key_features": "副花冠丝状，具紫白相间环纹",
+  "leaf": "叶互生，卵形，全缘",
+  "flower": "花单生，白色",
+  "fruit": "浆果",
+  "confusables": "西番莲（库中P2177）",
+  "caution": "NC State 对同属多种评为中毒，有毒部位为叶和茎，可致恶心、呕吐、嗜睡和心律不齐；勿食叶茎",
+  "danger": "有毒",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:324146-2",
+   "https://plants.ces.ncsu.edu/plants/passiflora-caerulea/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/passiflora-lutea/"
+  ],
+  "notes": "毒性评级借自同属的西番莲（库中P2177）、粉色西番莲（库中P2176）和黄花西番莲（库中P2180），NC State 均评为中毒，非本种专门记录。"
+ },
+ {
+  "id": "P2838",
+  "name_zh": "钻叶时钟花（白时钟花）",
+  "name_sci": "Turnera subulata",
+  "family": "西番莲科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "向风群岛至南美热带",
+  "life_form": "亚灌木或灌木",
+  "key_features": "花白色至淡黄色，喉部暗紫色",
+  "leaf": "叶互生，长圆形，边缘具齿",
+  "flower": "花单生叶腋，白色，喉部暗紫色",
+  "fruit": "蒴果",
+  "confusables": "时钟花（库中P2189，花黄色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:836689-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 的“用作毒药”标签未作为评级依据；POWO 记载本种已引入南亚、东南亚和佛罗里达。"
+ },
+ {
+  "id": "P2839",
+  "name_zh": "掌叶腺蔓",
+  "name_sci": "Adenia digitata",
+  "family": "西番莲科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "坦桑尼亚至南非",
+  "life_form": "攀援块根植物",
+  "key_features": "块根膨大；茎细长攀援；叶掌状分裂",
+  "leaf": "叶互生，掌状深裂",
+  "flower": "花小，黄绿色",
+  "fruit": "蒴果",
+  "confusables": "球腺蔓（库中本阶段）",
+  "caution": "PMC 文献称腺蔓属部分种含致命毒素（核糖体失活蛋白）；勿误食",
+  "danger": "注意",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:674071-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6273060/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12135688/"
+  ],
+  "notes": "PMC 文献称本种所含莫德辛（modeccin）为剧毒凝集素，可抑制蛋白质合成并致器官损伤，给出警示但无评级，记为注意。"
+ },
+ {
+  "id": "P2840",
+  "name_zh": "球腺蔓",
+  "name_sci": "Adenia globosa",
+  "family": "西番莲科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "埃塞俄比亚南部至索马里南部，肯尼亚南部至坦桑尼亚北部",
+  "life_form": "攀援块根植物",
+  "key_features": "茎基膨大成球形；枝绿色，具刺",
+  "leaf": "叶小，早落",
+  "flower": "花小，簇生",
+  "fruit": "蒴果",
+  "confusables": "掌叶腺蔓（库中本阶段）",
+  "caution": "PMC 文献称腺蔓属部分种含致命毒素（核糖体失活蛋白）；勿误食",
+  "danger": "注意",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:674086-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10820617/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12135688/"
+  ],
+  "notes": "未见本种评级；PMC 文献称腺蔓属部分种含致命毒素（2 型核糖体失活蛋白），给出属级警示但无评级，记为注意。"
+ },
+ {
+  "id": "P2841",
+  "name_zh": "灰绿腺蔓",
+  "name_sci": "Adenia glauca",
+  "family": "西番莲科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "博茨瓦纳东南部至南非北部省",
+  "life_form": "攀援块根植物",
+  "key_features": "茎基膨大，灰绿色；枝细长",
+  "leaf": "叶互生，掌状深裂，灰绿色",
+  "flower": "花小，淡黄色",
+  "fruit": "蒴果",
+  "confusables": "掌叶腺蔓（库中本阶段）",
+  "caution": "PMC 文献称腺蔓属部分种含致命毒素（核糖体失活蛋白）；勿误食",
+  "danger": "注意",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:674085-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10820617/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12135688/"
+  ],
+  "notes": "未见本种评级；PMC 文献称腺蔓属部分种含致命毒素（2 型核糖体失活蛋白），给出属级警示但无评级，记为注意。"
+ },
+ {
+  "id": "P2842",
+  "name_zh": "巴氏腺蔓",
+  "name_sci": "Adenia ballyi",
+  "family": "西番莲科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "索马里",
+  "life_form": "攀援块根植物",
+  "key_features": "茎基膨大，灰绿色",
+  "leaf": "叶小",
+  "flower": "花小",
+  "fruit": "蒴果",
+  "confusables": "球腺蔓（库中本阶段）",
+  "caution": "PMC 文献称腺蔓属部分种含致命毒素（核糖体失活蛋白）；勿误食",
+  "danger": "注意",
+  "phase": "P71",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:674048-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10820617/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12135688/"
+  ],
+  "notes": "未见本种评级；PMC 文献称腺蔓属部分种含致命毒素（2 型核糖体失活蛋白），给出属级警示但无评级，记为注意。"
  }
 ]
