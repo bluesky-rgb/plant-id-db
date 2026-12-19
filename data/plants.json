@@ -75772,5 +75772,975 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:613307-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3043",
+  "name_zh": "诃子",
+  "name_sci": "Terminalia chebula",
+  "family": "使君子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中国（云南西部）和中南半岛",
+  "life_form": "乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "毗黎勒（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:171037-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3044",
+  "name_zh": "毗黎勒",
+  "name_sci": "Terminalia bellirica",
+  "family": "使君子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中国（云南南部）和马来西亚地区",
+  "life_form": "乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "诃子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:170982-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3045",
+  "name_zh": "阿江榄仁",
+  "name_sci": "Terminalia arjuna",
+  "family": "使君子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至缅甸",
+  "life_form": "乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "榄仁树（库中P670）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:170962-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3046",
+  "name_zh": "象牙海岸榄仁",
+  "name_sci": "Terminalia ivorensis",
+  "family": "使君子科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "西部热带非洲至喀麦隆",
+  "life_form": "乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "非洲榄仁（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:171174-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3047",
+  "name_zh": "非洲榄仁",
+  "name_sci": "Terminalia superba",
+  "family": "使君子科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "西部热带非洲至安哥拉",
+  "life_form": "乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "象牙海岸榄仁（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:171417-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3048",
+  "name_zh": "小叶榄仁",
+  "name_sci": "Terminalia mantaly",
+  "family": "使君子科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马达加斯加",
+  "life_form": "乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "榄仁树（库中P670）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:171229-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3049",
+  "name_zh": "银叶榄仁",
+  "name_sci": "Terminalia sericea",
+  "family": "使君子科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "坦桑尼亚至南非",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "李叶榄仁（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:171387-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3050",
+  "name_zh": "李叶榄仁",
+  "name_sci": "Terminalia prunioides",
+  "family": "使君子科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "埃塞俄比亚东部和南部至南非",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "银叶榄仁（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:171334-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3051",
+  "name_zh": "椭圆叶榄仁",
+  "name_sci": "Terminalia elliptica",
+  "family": "使君子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中南半岛",
+  "life_form": "乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "阿江榄仁（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:171100-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3052",
+  "name_zh": "米氏榄仁",
+  "name_sci": "Terminalia muelleri",
+  "family": "使君子科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚北领地北部、昆士兰北部和东部",
+  "life_form": "乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "榄仁树（库中P670）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:171262-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3053",
+  "name_zh": "牛角榄仁",
+  "name_sci": "Terminalia buceras",
+  "family": "使君子科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥中部至哥伦比亚（圣安德烈斯岛）、加勒比",
+  "life_form": "乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "莫氏榄仁（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:171012-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3054",
+  "name_zh": "莫氏榄仁",
+  "name_sci": "Terminalia molinetii",
+  "family": "使君子科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥南部至伯利兹、佛罗里达东南部、古巴至伊斯帕尼奥拉南部",
+  "life_form": "乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "牛角榄仁（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:288901-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3055",
+  "name_zh": "海榄仁",
+  "name_sci": "Terminalia avicennioides",
+  "family": "使君子科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "西部热带非洲至乍得",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "疏花榄仁（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:170970-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3056",
+  "name_zh": "疏花榄仁",
+  "name_sci": "Terminalia laxiflora",
+  "family": "使君子科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "西部热带非洲至埃塞俄比亚和乌干达北部",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "海榄仁（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:171199-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3057",
+  "name_zh": "千果榄仁",
+  "name_sci": "Terminalia myriocarpa",
+  "family": "使君子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国（云南、广西西南部）和苏门答腊北部",
+  "life_form": "乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "诃子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:171264-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3058",
+  "name_zh": "卡卡杜李",
+  "name_sci": "Terminalia ferdinandiana",
+  "family": "使君子科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚北部",
+  "life_form": "乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "米氏榄仁（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:171116-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3059",
+  "name_zh": "滇榄仁",
+  "name_sci": "Terminalia franchetii",
+  "family": "使君子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川西南部、云南、广西西北部）至泰国北部",
+  "life_form": "乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "千果榄仁（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:171126-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3060",
+  "name_zh": "宽叶榆绿木",
+  "name_sci": "Terminalia anogeissiana",
+  "family": "使君子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆",
+  "life_form": "乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "光果榄仁（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77164537-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 将 Anogeissus latifolia 列为本种同模式异名。"
+ },
+ {
+  "id": "P3061",
+  "name_zh": "光果榄仁",
+  "name_sci": "Terminalia leiocarpa",
+  "family": "使君子科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "西部热带非洲至厄立特里亚",
+  "life_form": "乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "宽叶榆绿木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:171202-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3062",
+  "name_zh": "四叶榄仁",
+  "name_sci": "Terminalia tetraphylla",
+  "family": "使君子科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带美洲",
+  "life_form": "乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "牛角榄仁（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77164595-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3063",
+  "name_zh": "布朗榄仁",
+  "name_sci": "Terminalia brownii",
+  "family": "使君子科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "尼日利亚至厄立特里亚和坦桑尼亚、阿拉伯半岛西南部",
+  "life_form": "乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "疏花榄仁（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:171010-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3064",
+  "name_zh": "使君子",
+  "name_sci": "Combretum indicum",
+  "family": "使君子科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "坦桑尼亚、热带及亚热带亚洲至澳大利亚北部",
+  "life_form": "攀援植物",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "阔叶风车子（库中本阶段）",
+  "caution": "PMC 综述指出种子过量食用可能有害，幼儿尤需注意；勿过量食用种子",
+  "danger": "注意",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77101543-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11565029/"
+  ],
+  "notes": "未见评级；PMC 综述指出本种种子含过量摄入可能有害的物质，幼儿尤甚，按警示记为注意。POWO 的“用作毒物”标注不作评级依据。"
+ },
+ {
+  "id": "P3065",
+  "name_zh": "红叶风车子",
+  "name_sci": "Combretum erythrophyllum",
+  "family": "使君子科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南部热带及南部非洲",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "柔毛风车子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:170067-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3066",
+  "name_zh": "尖叶风车子",
+  "name_sci": "Combretum apiculatum",
+  "family": "使君子科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "肯尼亚至南非",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "泽氏风车子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:169913-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3067",
+  "name_zh": "泽氏风车子",
+  "name_sci": "Combretum zeyheri",
+  "family": "使君子科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "肯尼亚至南非",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "尖叶风车子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:170592-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3068",
+  "name_zh": "柔毛风车子",
+  "name_sci": "Combretum molle",
+  "family": "使君子科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "热带及南部非洲、阿拉伯半岛",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "红叶风车子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:170290-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3069",
+  "name_zh": "铅木风车子",
+  "name_sci": "Combretum imberbe",
+  "family": "使君子科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "坦桑尼亚至南非",
+  "life_form": "乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "柔毛风车子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:170163-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3070",
+  "name_zh": "鼠耳风车子",
+  "name_sci": "Combretum hereroense",
+  "family": "使君子科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "肯尼亚至南非",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "尖叶风车子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:170145-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3071",
+  "name_zh": "黏叶风车子",
+  "name_sci": "Combretum glutinosum",
+  "family": "使君子科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "西部热带非洲至乌干达西北部",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "小花风车子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:170119-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3072",
+  "name_zh": "美洲风车子",
+  "name_sci": "Combretum fruticosum",
+  "family": "使君子科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带美洲",
+  "life_form": "攀援灌木或乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "圆叶风车子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:63788-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3073",
+  "name_zh": "小花风车子",
+  "name_sci": "Combretum micranthum",
+  "family": "使君子科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "西部热带非洲至中非共和国",
+  "life_form": "攀援灌木或乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "黏叶风车子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:170278-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3074",
+  "name_zh": "圆锥风车子",
+  "name_sci": "Combretum paniculatum",
+  "family": "使君子科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲至林波波",
+  "life_form": "攀援乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "大花风车子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:170347-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3075",
+  "name_zh": "丘陵风车子",
+  "name_sci": "Combretum collinum",
+  "family": "使君子科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带及南部非洲",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "柔毛风车子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:170004-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3076",
+  "name_zh": "大花风车子",
+  "name_sci": "Combretum grandiflorum",
+  "family": "使君子科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "西部热带非洲",
+  "life_form": "攀援植物",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "圆锥风车子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:170129-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3077",
+  "name_zh": "阔叶风车子",
+  "name_sci": "Combretum latifolium",
+  "family": "使君子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南南部）至热带亚洲",
+  "life_form": "木质藤本",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "使君子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:170206-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3078",
+  "name_zh": "圆叶风车子",
+  "name_sci": "Combretum rotundifolium",
+  "family": "使君子科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "热带南美",
+  "life_form": "攀援灌木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "美洲风车子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:170434-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3079",
+  "name_zh": "塞内加尔圭拉木",
+  "name_sci": "Guiera senegalensis",
+  "family": "使君子科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "西部热带非洲至苏丹",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "黏叶风车子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:20011770-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3080",
+  "name_zh": "榄李",
+  "name_sci": "Lumnitzera racemosa",
+  "family": "使君子科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "肯尼亚东南部至夸祖鲁-纳塔尔、西印度洋岛屿、热带及亚热带亚洲至西南太平洋、澳大利亚",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "红榄李（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:170681-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3081",
+  "name_zh": "红榄李",
+  "name_sci": "Lumnitzera littorea",
+  "family": "使君子科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "斯里兰卡至海南南部和西太平洋",
+  "life_form": "乔木",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "榄李（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:170675-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3082",
+  "name_zh": "萼翅藤",
+  "name_sci": "Getonia floribunda",
+  "family": "使君子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度至中国（云南西部）和马来半岛",
+  "life_form": "攀援植物",
+  "key_features": "单叶",
+  "leaf": "单叶",
+  "flower": "花常两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "使君子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P77",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:170625-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
