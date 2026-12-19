@@ -74780,5 +74780,997 @@
    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6822647/"
   ],
   "notes": "未见评级；PMC 文献报告 G6PD 缺乏者外用可致危及生命的溶血，内服后亦有溶血和急性肾衰竭病例，按警示记为注意。POWO 的“用作毒物”标注不作评级依据。"
+ },
+ {
+  "id": "P3003",
+  "name_zh": "月见草（待宵草）",
+  "name_sci": "Oenothera biennis",
+  "family": "柳叶菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大至墨西哥中部",
+  "life_form": "二年生草本",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "小花月见草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:172755-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3004",
+  "name_zh": "灌木月见草",
+  "name_sci": "Oenothera fruticosa",
+  "family": "柳叶菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中东部和东部",
+  "life_form": "多年生草本",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "月见草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:172975-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3005",
+  "name_zh": "粉花月见草",
+  "name_sci": "Oenothera rosea",
+  "family": "柳叶菜科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美国加利福尼亚南部至得克萨斯南部、南美西部和南部、古巴、牙买加",
+  "life_form": "多年生草本",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "美丽月见草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:173348-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3006",
+  "name_zh": "美丽月见草",
+  "name_sci": "Oenothera speciosa",
+  "family": "柳叶菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部至墨西哥北部和中部",
+  "life_form": "多年生草本或根状茎地下芽植物",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "粉花月见草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:173411-2",
+   "https://plants.ces.ncsu.edu/plants/oenothera-speciosa/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P3007",
+  "name_zh": "大果月见草",
+  "name_sci": "Oenothera macrocarpa",
+  "family": "柳叶菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部至墨西哥（科阿韦拉）",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "月见草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:173157-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3008",
+  "name_zh": "山桃草",
+  "name_sci": "Oenothera lindheimeri",
+  "family": "柳叶菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国得克萨斯东南部至路易斯安那西南部",
+  "life_form": "多年生草本",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "小花山桃草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77092955-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3009",
+  "name_zh": "三裂月见草",
+  "name_sci": "Oenothera triloba",
+  "family": "柳叶菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国亚利桑那至密苏里和墨西哥北部",
+  "life_form": "一年生或二年生草本",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "月见草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:614152-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3010",
+  "name_zh": "海滨月见草",
+  "name_sci": "Oenothera drummondii",
+  "family": "柳叶菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部至墨西哥",
+  "life_form": "多年生草本",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "月见草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:294786-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3011",
+  "name_zh": "裂叶月见草",
+  "name_sci": "Oenothera laciniata",
+  "family": "柳叶菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部至危地马拉",
+  "life_form": "一年生草本",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "三裂月见草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:613817-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3012",
+  "name_zh": "智利月见草",
+  "name_sci": "Oenothera stricta",
+  "family": "柳叶菜科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "德斯文图拉达斯群岛、智利至阿根廷南部",
+  "life_form": "一年生或二年生草本",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "月见草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:614101-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3013",
+  "name_zh": "小花山桃草",
+  "name_sci": "Oenothera curtiflora",
+  "family": "柳叶菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中西部和中东部至墨西哥中部",
+  "life_form": "一年生或二年生草本",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "山桃草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77092903-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3014",
+  "name_zh": "四翅月见草",
+  "name_sci": "Oenothera tetraptera",
+  "family": "柳叶菜科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美国得克萨斯南部至委内瑞拉西北部和玻利维亚",
+  "life_form": "多年生草本",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "粉花月见草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:614141-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3015",
+  "name_zh": "小花月见草",
+  "name_sci": "Oenothera parviflora",
+  "family": "柳叶菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中北部和东部",
+  "life_form": "二年生草本",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "月见草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:294779-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3016",
+  "name_zh": "丛生月见草",
+  "name_sci": "Oenothera cespitosa",
+  "family": "柳叶菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中西部和中部至墨西哥北部",
+  "life_form": "多年生草本",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "苍白月见草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:613583-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3017",
+  "name_zh": "苍白月见草",
+  "name_sci": "Oenothera pallida",
+  "family": "柳叶菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至墨西哥北部",
+  "life_form": "地下芽植物",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "丛生月见草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:173245-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3018",
+  "name_zh": "三叶倒挂金钟",
+  "name_sci": "Fuchsia triphylla",
+  "family": "柳叶菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "伊斯帕尼奥拉岛",
+  "life_form": "亚灌木或灌木",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "短筒倒挂金钟（库中P277）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:106297-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3019",
+  "name_zh": "矮倒挂金钟",
+  "name_sci": "Fuchsia nana",
+  "family": "柳叶菜科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "玻利维亚（科恰班巴）",
+  "life_form": "亚灌木",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "短筒倒挂金钟（库中P277）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:277272-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3020",
+  "name_zh": "新西兰倒挂金钟",
+  "name_sci": "Fuchsia excorticata",
+  "family": "柳叶菜科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰",
+  "life_form": "乔木",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "短筒倒挂金钟（库中P277）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:612519-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3021",
+  "name_zh": "王倒挂金钟",
+  "name_sci": "Fuchsia regia",
+  "family": "柳叶菜科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东部和南部",
+  "life_form": "附生植物",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "短筒倒挂金钟（库中P277）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:106266-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3022",
+  "name_zh": "乔木倒挂金钟",
+  "name_sci": "Fuchsia arborescens",
+  "family": "柳叶菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至危地马拉",
+  "life_form": "半附生乔木",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "圆锥倒挂金钟（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:106136-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3023",
+  "name_zh": "圆锥倒挂金钟",
+  "name_sci": "Fuchsia paniculata",
+  "family": "柳叶菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥中部至中美洲",
+  "life_form": "灌木或乔木",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "乔木倒挂金钟（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:106252-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3024",
+  "name_zh": "细齿倒挂金钟",
+  "name_sci": "Fuchsia denticulata",
+  "family": "柳叶菜科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "秘鲁至玻利维亚",
+  "life_form": "攀援灌木",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "短筒倒挂金钟（库中P277）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:612511-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3025",
+  "name_zh": "柳叶菜",
+  "name_sci": "Epilobium hirsutum",
+  "family": "柳叶菜科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "温带欧亚大陆至非洲",
+  "life_form": "多年生草本",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "柳兰（库中P717）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:611919-1",
+   "https://plants.ces.ncsu.edu/plants/epilobium-hirsutum/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P3026",
+  "name_zh": "小花柳叶菜",
+  "name_sci": "Epilobium parviflorum",
+  "family": "柳叶菜科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "温带欧亚大陆",
+  "life_form": "多年生草本",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "柳叶菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:612163-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3027",
+  "name_zh": "山柳叶菜",
+  "name_sci": "Epilobium montanum",
+  "family": "柳叶菜科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚和伊朗、萨哈林至日本",
+  "life_form": "多年生草本",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "柳叶菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:612070-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3028",
+  "name_zh": "弗氏柳叶菜",
+  "name_sci": "Epilobium fleischeri",
+  "family": "柳叶菜科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "阿尔卑斯山",
+  "life_form": "多年生草本",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "柳兰（库中P717）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:611839-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3029",
+  "name_zh": "迷迭香叶柳叶菜",
+  "name_sci": "Epilobium dodonaei",
+  "family": "柳叶菜科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至伊朗西北部",
+  "life_form": "多年生草本",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "弗氏柳叶菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:611790-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3030",
+  "name_zh": "缘毛柳叶菜",
+  "name_sci": "Epilobium ciliatum",
+  "family": "柳叶菜科",
+  "continents": [
+   "亚洲",
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "俄罗斯远东、北美至危地马拉、南美南部",
+  "life_form": "多年生草本",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "沼生柳叶菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:611725-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3031",
+  "name_zh": "沼生柳叶菜",
+  "name_sci": "Epilobium palustre",
+  "family": "柳叶菜科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "北半球温带",
+  "life_form": "多年生草本",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "缘毛柳叶菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:612155-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3032",
+  "name_zh": "加州倒挂柳叶菜",
+  "name_sci": "Epilobium canum",
+  "family": "柳叶菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国西部和中西部至墨西哥北部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "短筒倒挂金钟（库中P277）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:92449-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3033",
+  "name_zh": "细齿柳叶菜",
+  "name_sci": "Epilobium denticulatum",
+  "family": "柳叶菜科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥、哥斯达黎加、委内瑞拉西北部至阿根廷中北部",
+  "life_form": "多年生草本",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "缘毛柳叶菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:611783-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3034",
+  "name_zh": "古代稀",
+  "name_sci": "Clarkia amoena",
+  "family": "柳叶菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西南部至美国西部",
+  "life_form": "一年生草本",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "美丽克拉花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:59701-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3035",
+  "name_zh": "美丽克拉花",
+  "name_sci": "Clarkia pulchella",
+  "family": "柳叶菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西南部至美国南达科他",
+  "life_form": "一年生草本",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "古代稀（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:59746-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3036",
+  "name_zh": "欧露珠草",
+  "name_sci": "Circaea lutetiana",
+  "family": "柳叶菜科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至哈萨克斯坦、地中海至伊朗",
+  "life_form": "多年生草本",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "高山露珠草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:611469-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3037",
+  "name_zh": "高山露珠草",
+  "name_sci": "Circaea alpina",
+  "family": "柳叶菜科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "北半球温带",
+  "life_form": "多年生草本",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "欧露珠草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:58893-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3038",
+  "name_zh": "毛草龙",
+  "name_sci": "Ludwigia octovalvis",
+  "family": "柳叶菜科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "北美洲",
+   "南美洲",
+   "大洋洲"
+  ],
+  "distribution": "热带及亚热带地区",
+  "life_form": "半水生亚灌木",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "草龙（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:144385-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3039",
+  "name_zh": "水龙",
+  "name_sci": "Ludwigia adscendens",
+  "family": "柳叶菜科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "北美洲",
+   "大洋洲"
+  ],
+  "distribution": "热带及亚热带地区",
+  "life_form": "水生亚灌木",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "毛草龙（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:144324-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3040",
+  "name_zh": "草龙",
+  "name_sci": "Ludwigia hyssopifolia",
+  "family": "柳叶菜科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "大洋洲"
+  ],
+  "distribution": "墨西哥南部至热带美洲、澳大利亚北部",
+  "life_form": "一年生草本、亚灌木或灌木",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "毛草龙（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:613360-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3041",
+  "name_zh": "沼生丁香蓼",
+  "name_sci": "Ludwigia palustris",
+  "family": "柳叶菜科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲",
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "欧洲至地中海和伊朗、索科特拉岛、刚果（金）至南部非洲、北美至委内瑞拉、加勒比",
+  "life_form": "亚灌木",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "互叶丁香蓼（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30031106-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3042",
+  "name_zh": "互叶丁香蓼",
+  "name_sci": "Ludwigia alternifolia",
+  "family": "柳叶菜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "花常四数，子房下位",
+  "leaf": "单叶",
+  "flower": "花常四数",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "沼生丁香蓼（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P76",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:613307-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
