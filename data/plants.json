@@ -76742,5 +76742,979 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:170625-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3083",
+  "name_zh": "红树",
+  "name_sci": "Rhizophora apiculata",
+  "family": "红树科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中国（广西南部）至热带亚洲和西太平洋、澳大利亚北部至昆士兰东北部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生",
+  "leaf": "单叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "红茄苳（库中P643）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:719801-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3084",
+  "name_zh": "红海榄",
+  "name_sci": "Rhizophora stylosa",
+  "family": "红树科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中国（广西南部、广东南部）至中南半岛和太平洋岛屿",
+  "life_form": "乔木",
+  "key_features": "叶对生",
+  "leaf": "单叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "红茄苳（库中P643）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:719845-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3085",
+  "name_zh": "萨摩亚红树",
+  "name_sci": "Rhizophora samoensis",
+  "family": "红树科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "西南太平洋",
+  "life_form": "乔木",
+  "key_features": "叶对生",
+  "leaf": "单叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "美洲红树（库中P475）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:219399-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3086",
+  "name_zh": "总花红树",
+  "name_sci": "Rhizophora racemosa",
+  "family": "红树科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "非洲"
+  ],
+  "distribution": "中美洲及热带南美、特立尼达、西部热带非洲至安哥拉",
+  "life_form": "乔木",
+  "key_features": "叶对生",
+  "leaf": "单叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "美洲红树（库中P475）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:719838-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3087",
+  "name_zh": "印度秋茄",
+  "name_sci": "Kandelia candel",
+  "family": "红树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度至马来西亚西部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生",
+  "leaf": "单叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "秋茄（库中P187）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:719761-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3088",
+  "name_zh": "柱果木榄",
+  "name_sci": "Bruguiera cylindrica",
+  "family": "红树科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "印度次大陆至海南和昆士兰北部",
+  "life_form": "乔木",
+  "key_features": "叶对生",
+  "leaf": "单叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "木榄（库中P477）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:719525-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3089",
+  "name_zh": "海莲",
+  "name_sci": "Bruguiera sexangula",
+  "family": "红树科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "印度至海南和俾斯麦群岛、澳大利亚北领地北部至昆士兰",
+  "life_form": "乔木",
+  "key_features": "叶对生",
+  "leaf": "单叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "木榄（库中P477）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:719546-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3090",
+  "name_zh": "小花木榄",
+  "name_sci": "Bruguiera parviflora",
+  "family": "红树科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "印度至瓦努阿图、西澳大利亚北部至昆士兰东部",
+  "life_form": "乔木",
+  "key_features": "叶对生",
+  "leaf": "单叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "柱果木榄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:719542-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3091",
+  "name_zh": "十蕊角果木",
+  "name_sci": "Ceriops decandra",
+  "family": "红树科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带亚洲、澳大利亚北领地北部至昆士兰",
+  "life_form": "乔木",
+  "key_features": "叶对生",
+  "leaf": "单叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "角果木（库中P651）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:941633-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3092",
+  "name_zh": "澳洲角果木",
+  "name_sci": "Ceriops australis",
+  "family": "红树科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "苏门答腊（勿里洞）至澳大利亚北部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生",
+  "leaf": "单叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "角果木（库中P651）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:946850-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3093",
+  "name_zh": "拟十蕊角果木",
+  "name_sci": "Ceriops pseudodecandra",
+  "family": "红树科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新几内亚至澳大利亚北部",
+  "life_form": "乔木",
+  "key_features": "叶对生",
+  "leaf": "单叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "十蕊角果木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77105663-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3094",
+  "name_zh": "竹节树",
+  "name_sci": "Carallia brachiata",
+  "family": "红树科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "马达加斯加、印度至中国中部和所罗门群岛、西澳大利亚北部至昆士兰东部",
+  "life_form": "乔木",
+  "key_features": "叶对生",
+  "leaf": "单叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "山红树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:719554-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3095",
+  "name_zh": "腋花山红树",
+  "name_sci": "Pellacalyx axillaris",
+  "family": "红树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "马来西亚西部至菲律宾（棉兰老岛）",
+  "life_form": "乔木",
+  "key_features": "叶对生",
+  "leaf": "单叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "竹节树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:719787-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3096",
+  "name_zh": "山红树",
+  "name_sci": "Pellacalyx saccardianus",
+  "family": "红树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "泰国半岛至马来半岛",
+  "life_form": "乔木",
+  "key_features": "叶对生",
+  "leaf": "单叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "腋花山红树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:719792-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3097",
+  "name_zh": "腋花苞枝树",
+  "name_sci": "Gynotroches axillaris",
+  "family": "红树科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中南半岛至昆士兰和加罗林群岛（波纳佩）",
+  "life_form": "乔木",
+  "key_features": "叶对生",
+  "leaf": "单叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "竹节树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:719749-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3098",
+  "name_zh": "马洛萨卡西木",
+  "name_sci": "Cassipourea malosana",
+  "family": "红树科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "喀麦隆至厄立特里亚和南非",
+  "life_form": "乔木",
+  "key_features": "叶对生",
+  "leaf": "单叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "刚果卡西木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:719654-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3099",
+  "name_zh": "刚果卡西木",
+  "name_sci": "Cassipourea congoensis",
+  "family": "红树科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "西部热带非洲至乌干达西南部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生",
+  "leaf": "单叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "马洛萨卡西木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60458944-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3100",
+  "name_zh": "圭亚那卡西木",
+  "name_sci": "Cassipourea guianensis",
+  "family": "红树科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "哥伦比亚东北部至特立尼达和巴西北部及东北部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生",
+  "leaf": "单叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "椭圆叶卡西木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:719636-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3101",
+  "name_zh": "椭圆叶卡西木",
+  "name_sci": "Cassipourea elliptica",
+  "family": "红树科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥东部至巴西北部、加勒比",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生",
+  "leaf": "单叶对生",
+  "flower": "花两性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "圭亚那卡西木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:719623-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3102",
+  "name_zh": "牙买加胡桃",
+  "name_sci": "Juglans jamaicensis",
+  "family": "胡桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "古巴至波多黎各",
+  "life_form": "乔木",
+  "key_features": "羽状复叶",
+  "leaf": "羽状复叶",
+  "flower": "雄花常成柔荑花序",
+  "fruit": "坚果或具翅坚果",
+  "confusables": "黑胡桃（库中P241）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:442376-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 胡桃属所含胡桃醌为化感作用（抑制其他植物），不作人类毒性依据。"
+ },
+ {
+  "id": "P3103",
+  "name_zh": "安第斯胡桃",
+  "name_sci": "Juglans neotropica",
+  "family": "胡桃科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "南美西部至委内瑞拉北部和西北部",
+  "life_form": "乔木",
+  "key_features": "羽状复叶",
+  "leaf": "羽状复叶",
+  "flower": "雄花常成柔荑花序",
+  "fruit": "坚果或具翅坚果",
+  "confusables": "黑胡桃（库中P241）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:131772-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 胡桃属所含胡桃醌为化感作用（抑制其他植物），不作人类毒性依据。"
+ },
+ {
+  "id": "P3104",
+  "name_zh": "泡核桃",
+  "name_sci": "Juglans sigillata",
+  "family": "胡桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "东喜马拉雅至中国中南部和缅甸北部",
+  "life_form": "乔木",
+  "key_features": "羽状复叶",
+  "leaf": "羽状复叶",
+  "flower": "雄花常成柔荑花序",
+  "fruit": "坚果或具翅坚果",
+  "confusables": "胡桃（库中P393）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:442436-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 胡桃属所含胡桃醌为化感作用（抑制其他植物），不作人类毒性依据。"
+ },
+ {
+  "id": "P3105",
+  "name_zh": "南方胡桃",
+  "name_sci": "Juglans australis",
+  "family": "胡桃科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "玻利维亚至阿根廷西北部",
+  "life_form": "乔木",
+  "key_features": "羽状复叶",
+  "leaf": "羽状复叶",
+  "flower": "雄花常成柔荑花序",
+  "fruit": "坚果或具翅坚果",
+  "confusables": "安第斯胡桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:442323-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 胡桃属所含胡桃醌为化感作用（抑制其他植物），不作人类毒性依据。"
+ },
+ {
+  "id": "P3106",
+  "name_zh": "委内瑞拉胡桃",
+  "name_sci": "Juglans venezuelensis",
+  "family": "胡桃科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "委内瑞拉北部",
+  "life_form": "乔木",
+  "key_features": "羽状复叶",
+  "leaf": "羽状复叶",
+  "flower": "雄花常成柔荑花序",
+  "fruit": "坚果或具翅坚果",
+  "confusables": "安第斯胡桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:131794-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 胡桃属所含胡桃醌为化感作用（抑制其他植物），不作人类毒性依据。"
+ },
+ {
+  "id": "P3107",
+  "name_zh": "毛胡桃",
+  "name_sci": "Juglans hirsuta",
+  "family": "胡桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥",
+  "life_form": "乔木",
+  "key_features": "羽状复叶",
+  "leaf": "羽状复叶",
+  "flower": "雄花常成柔荑花序",
+  "fruit": "坚果或具翅坚果",
+  "confusables": "柔毛胡桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:131758-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 胡桃属所含胡桃醌为化感作用（抑制其他植物），不作人类毒性依据。"
+ },
+ {
+  "id": "P3108",
+  "name_zh": "柔毛胡桃",
+  "name_sci": "Juglans mollis",
+  "family": "胡桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥",
+  "life_form": "乔木",
+  "key_features": "羽状复叶",
+  "leaf": "羽状复叶",
+  "flower": "雄花常成柔荑花序",
+  "fruit": "坚果或具翅坚果",
+  "confusables": "毛胡桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:442393-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 胡桃属所含胡桃醌为化感作用（抑制其他植物），不作人类毒性依据。"
+ },
+ {
+  "id": "P3109",
+  "name_zh": "水山核桃",
+  "name_sci": "Carya aquatica",
+  "family": "胡桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东南部",
+  "life_form": "乔木",
+  "key_features": "羽状复叶",
+  "leaf": "羽状复叶",
+  "flower": "雄花常成柔荑花序",
+  "fruit": "坚果或具翅坚果",
+  "confusables": "美国山核桃（库中P242）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:47778-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3110",
+  "name_zh": "帕尔默山核桃",
+  "name_sci": "Carya palmeri",
+  "family": "胡桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（新莱昂至瓦哈卡）",
+  "life_form": "乔木",
+  "key_features": "羽状复叶",
+  "leaf": "羽状复叶",
+  "flower": "雄花常成柔荑花序",
+  "fruit": "坚果或具翅坚果",
+  "confusables": "美国山核桃（库中P242）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:47838-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3111",
+  "name_zh": "肉豆蔻山核桃",
+  "name_sci": "Carya myristiciformis",
+  "family": "胡桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国俄克拉何马至亚拉巴马、墨西哥东北部",
+  "life_form": "乔木",
+  "key_features": "羽状复叶",
+  "leaf": "羽状复叶",
+  "flower": "雄花常成柔荑花序",
+  "fruit": "坚果或具翅坚果",
+  "confusables": "苦味山核桃（库中P1929）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:47809-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3112",
+  "name_zh": "佛罗里达山核桃",
+  "name_sci": "Carya floridana",
+  "family": "胡桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国佛罗里达",
+  "life_form": "乔木",
+  "key_features": "羽状复叶",
+  "leaf": "羽状复叶",
+  "flower": "雄花常成柔荑花序",
+  "fruit": "坚果或具翅坚果",
+  "confusables": "光皮山核桃（库中P1927）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:47794-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3113",
+  "name_zh": "沙山核桃",
+  "name_sci": "Carya pallida",
+  "family": "胡桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国伊利诺伊南部至东部",
+  "life_form": "乔木",
+  "key_features": "羽状复叶",
+  "leaf": "羽状复叶",
+  "flower": "雄花常成柔荑花序",
+  "fruit": "坚果或具翅坚果",
+  "confusables": "毛山核桃（库中P1928）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:47834-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3114",
+  "name_zh": "湖南山核桃",
+  "name_sci": "Carya hunanensis",
+  "family": "胡桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（贵州、广西、湖南）",
+  "life_form": "乔木",
+  "key_features": "羽状复叶",
+  "leaf": "羽状复叶",
+  "flower": "雄花常成柔荑花序",
+  "fruit": "坚果或具翅坚果",
+  "confusables": "山核桃（库中P1931）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:442166-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3115",
+  "name_zh": "越南山核桃",
+  "name_sci": "Carya tonkinensis",
+  "family": "胡桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿萨姆至中国（云南、广西）和中南半岛北部",
+  "life_form": "乔木",
+  "key_features": "羽状复叶",
+  "leaf": "羽状复叶",
+  "flower": "雄花常成柔荑花序",
+  "fruit": "坚果或具翅坚果",
+  "confusables": "湖南山核桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:442204-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3116",
+  "name_zh": "湖北枫杨",
+  "name_sci": "Pterocarya hupehensis",
+  "family": "胡桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（陕西南部至浙江）",
+  "life_form": "乔木",
+  "key_features": "羽状复叶",
+  "leaf": "羽状复叶",
+  "flower": "雄花常成柔荑花序",
+  "fruit": "坚果或具翅坚果",
+  "confusables": "枫杨（库中P917）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:442472-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3117",
+  "name_zh": "越南枫杨",
+  "name_sci": "Pterocarya tonkinensis",
+  "family": "胡桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南南部）至中南半岛",
+  "life_form": "乔木",
+  "key_features": "羽状复叶",
+  "leaf": "羽状复叶",
+  "flower": "雄花常成柔荑花序",
+  "fruit": "坚果或具翅坚果",
+  "confusables": "枫杨（库中P917）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:442490-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3118",
+  "name_zh": "水胡桃",
+  "name_sci": "Pterocarya rhoifolia",
+  "family": "胡桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（山东东部）、韩国南部、日本",
+  "life_form": "乔木",
+  "key_features": "羽状复叶",
+  "leaf": "羽状复叶",
+  "flower": "雄花常成柔荑花序",
+  "fruit": "坚果或具翅坚果",
+  "confusables": "枫杨（库中P917）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:442483-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3119",
+  "name_zh": "黄杞",
+  "name_sci": "Engelhardia roxburghiana",
+  "family": "胡桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "东喜马拉雅至中国南部和马来西亚西部",
+  "life_form": "乔木",
+  "key_features": "羽状复叶",
+  "leaf": "羽状复叶",
+  "flower": "雄花常成柔荑花序",
+  "fruit": "坚果或具翅坚果",
+  "confusables": "化香树（库中P1933）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:442229-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3120",
+  "name_zh": "墨西哥山黄杞",
+  "name_sci": "Oreomunnea mexicana",
+  "family": "胡桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥南部至中美洲",
+  "life_form": "乔木",
+  "key_features": "羽状复叶",
+  "leaf": "羽状复叶",
+  "flower": "雄花常成柔荑花序",
+  "fruit": "坚果或具翅坚果",
+  "confusables": "黄杞（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:176145-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3121",
+  "name_zh": "哥斯达黎加阿尔法胡桃",
+  "name_sci": "Alfaroa costaricensis",
+  "family": "胡桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥南部至巴拿马",
+  "life_form": "乔木",
+  "key_features": "羽状复叶",
+  "leaf": "羽状复叶",
+  "flower": "雄花常成柔荑花序",
+  "fruit": "坚果或具翅坚果",
+  "confusables": "墨西哥山黄杞（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:8330-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3122",
+  "name_zh": "马尾树",
+  "name_sci": "Rhoiptelea chiliantha",
+  "family": "胡桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南东南部、贵州南部、广西西部和北部）至越南北部",
+  "life_form": "乔木",
+  "key_features": "羽状复叶",
+  "leaf": "羽状复叶",
+  "flower": "雄花常成柔荑花序",
+  "fruit": "坚果或具翅坚果",
+  "confusables": "化香树（库中P1933）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P78",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:719917-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
