@@ -67824,5 +67824,1015 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828020-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2723",
+  "name_zh": "瑞香",
+  "name_sci": "Daphne odora",
+  "family": "瑞香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南、台湾",
+  "life_form": "常绿灌木",
+  "key_features": "叶革质，有光泽；头状花序顶生，花白色至淡紫红色",
+  "leaf": "叶互生，长圆形，革质，全缘",
+  "flower": "头状花序顶生，花被筒状，四裂，白色至淡紫红色",
+  "fruit": "核果",
+  "confusables": "欧亚瑞香（库中P626，落叶、先花后叶）；结香（库中本阶段，花黄色）",
+  "caution": "NC State 评为高毒：全株有毒，可致接触性皮炎；勿误食",
+  "danger": "剧毒",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:831309-1",
+   "https://plants.ces.ncsu.edu/plants/daphne-odora/"
+  ],
+  "notes": "NC State 评为高毒，毒性成分疑为瑞香素类二萜（mezerein），可致接触性皮炎。NC State 对斑叶栽培品种 'Marginata' 评为中毒，此处以本种页面为准。"
+ },
+ {
+  "id": "P2724",
+  "name_zh": "芫花",
+  "name_sci": "Daphne genkwa",
+  "family": "瑞香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至东亚温带",
+  "life_form": "灌木",
+  "key_features": "先花后叶；花淡紫色，簇生于去年枝",
+  "leaf": "叶对生，长圆形，幼时被毛",
+  "flower": "花簇生叶腋，淡紫色或紫红色",
+  "fruit": "核果，白色",
+  "confusables": "瑞香（库中本阶段，常绿）",
+  "caution": "NC State 评为高毒：误食可致死；接触可致严重皮肤刺激",
+  "danger": "剧毒",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:831227-1",
+   "https://plants.ces.ncsu.edu/plants/daphne-genkwa/"
+  ],
+  "notes": "NC State 评为高毒：全株有毒，误食浆果可致死，可致口腔、食管和胃溃疡、呕吐、血性腹泻、心律失常等；毒性成分为瑞香毒素和瑞香素。"
+ },
+ {
+  "id": "P2725",
+  "name_zh": "长白瑞香",
+  "name_sci": "Daphne pseudomezereum",
+  "family": "瑞香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东北至朝鲜半岛，日本中部和南部",
+  "life_form": "灌木",
+  "key_features": "夏季落叶；冬末开黄绿色花",
+  "leaf": "叶互生，倒披针形",
+  "flower": "花簇生，黄绿色",
+  "fruit": "核果，红色",
+  "confusables": "欧亚瑞香（库中P626，花粉紫色）",
+  "caution": "NC State 评为高毒：全株误食有毒，汁液可致皮肤刺激",
+  "danger": "剧毒",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:831337-1",
+   "https://plants.ces.ncsu.edu/plants/daphne-pseudomezereum/"
+  ],
+  "notes": "NC State 评为高毒：全株误食有毒，处理时应戴手套，汁液可致皮肤刺激。"
+ },
+ {
+  "id": "P2726",
+  "name_zh": "花环瑞香",
+  "name_sci": "Daphne cneorum",
+  "family": "瑞香科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲",
+  "life_form": "亚灌木",
+  "key_features": "植株低矮匍匐；花粉红色，簇生枝顶",
+  "leaf": "叶互生，狭倒披针形",
+  "flower": "头状花序顶生，花粉红色",
+  "fruit": "核果",
+  "confusables": "石生瑞香（库中P770）",
+  "caution": "全株剧毒，果实尤甚；汁液可致皮炎，勿误食",
+  "danger": "剧毒",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:831193-1",
+   "https://plants.ces.ncsu.edu/plants/daphne-mezereum/",
+   "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+   "https://plants.ces.ncsu.edu/plants/daphne-genkwa/"
+  ],
+  "notes": "毒性评级借自 NC State 对同属欧亚瑞香（库中P626）、瑞香和芫花的记录（均为高毒），非本种专门记录。"
+ },
+ {
+  "id": "P2727",
+  "name_zh": "桂叶瑞香",
+  "name_sci": "Daphne laureola",
+  "family": "瑞香科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "亚速尔群岛、欧洲、非洲西北部",
+  "life_form": "常绿灌木",
+  "key_features": "叶簇生枝顶，革质有光泽；花黄绿色",
+  "leaf": "叶互生，簇生枝顶，倒披针形，革质",
+  "flower": "短总状花序腋生，花黄绿色",
+  "fruit": "核果，黑色",
+  "confusables": "欧亚瑞香（库中P626，落叶、花粉紫色）",
+  "caution": "全株剧毒，果实尤甚；汁液可致皮炎，勿误食",
+  "danger": "剧毒",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:831270-1",
+   "https://plants.ces.ncsu.edu/plants/daphne-mezereum/",
+   "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+   "https://plants.ces.ncsu.edu/plants/daphne-genkwa/"
+  ],
+  "notes": "毒性评级借自 NC State 对同属欧亚瑞香（库中P626）、瑞香和芫花的记录（均为高毒），非本种专门记录。 POWO 记载本种已引入北美西北部、新西兰等地。"
+ },
+ {
+  "id": "P2728",
+  "name_zh": "地中海瑞香",
+  "name_sci": "Daphne gnidium",
+  "family": "瑞香科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "加那利群岛、地中海地区",
+  "life_form": "灌木",
+  "key_features": "枝细长；花白色，圆锥状排列；果红色",
+  "leaf": "叶互生，线状披针形",
+  "flower": "圆锥花序顶生，花白色",
+  "fruit": "核果，红色",
+  "confusables": "桂叶瑞香（库中本阶段）",
+  "caution": "全株剧毒，果实尤甚；汁液可致皮炎，勿误食",
+  "danger": "剧毒",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:831233-1",
+   "https://plants.ces.ncsu.edu/plants/daphne-mezereum/",
+   "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+   "https://plants.ces.ncsu.edu/plants/daphne-genkwa/"
+  ],
+  "notes": "毒性评级借自 NC State 对同属欧亚瑞香（库中P626）、瑞香和芫花的记录（均为高毒），非本种专门记录。"
+ },
+ {
+  "id": "P2729",
+  "name_zh": "类地中海瑞香",
+  "name_sci": "Daphne gnidioides",
+  "family": "瑞香科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "意大利南部、爱琴海诸岛至土耳其西部和南部",
+  "life_form": "灌木",
+  "key_features": "叶狭，灰绿色；花粉红色至白色",
+  "leaf": "叶互生，线状披针形",
+  "flower": "花簇生枝顶，粉红色至白色",
+  "fruit": "核果",
+  "confusables": "地中海瑞香（库中本阶段）",
+  "caution": "全株剧毒，果实尤甚；汁液可致皮炎，勿误食",
+  "danger": "剧毒",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:831232-1",
+   "https://plants.ces.ncsu.edu/plants/daphne-mezereum/",
+   "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+   "https://plants.ces.ncsu.edu/plants/daphne-genkwa/"
+  ],
+  "notes": "毒性评级借自 NC State 对同属欧亚瑞香（库中P626）、瑞香和芫花的记录（均为高毒），非本种专门记录。"
+ },
+ {
+  "id": "P2730",
+  "name_zh": "唐古特瑞香",
+  "name_sci": "Daphne tangutica",
+  "family": "瑞香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国西部和中部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "花白色带紫红色，簇生枝顶；果红色",
+  "leaf": "叶互生，倒披针形，革质",
+  "flower": "头状花序顶生，花白色带紫红色",
+  "fruit": "核果，红色",
+  "confusables": "凹叶瑞香（库中本阶段）",
+  "caution": "全株剧毒，果实尤甚；汁液可致皮炎，勿误食",
+  "danger": "剧毒",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:831368-1",
+   "https://plants.ces.ncsu.edu/plants/daphne-mezereum/",
+   "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+   "https://plants.ces.ncsu.edu/plants/daphne-genkwa/"
+  ],
+  "notes": "毒性评级借自 NC State 对同属欧亚瑞香（库中P626）、瑞香和芫花的记录（均为高毒），非本种专门记录。"
+ },
+ {
+  "id": "P2731",
+  "name_zh": "凹叶瑞香",
+  "name_sci": "Daphne retusa",
+  "family": "瑞香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国西部和中部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶先端微凹；花白色带紫红色",
+  "leaf": "叶互生，长圆形，先端微凹",
+  "flower": "头状花序顶生，花白色带紫红色",
+  "fruit": "核果，红色",
+  "confusables": "唐古特瑞香（库中本阶段）",
+  "caution": "全株剧毒，果实尤甚；汁液可致皮炎，勿误食",
+  "danger": "剧毒",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:831343-1",
+   "https://plants.ces.ncsu.edu/plants/daphne-mezereum/",
+   "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+   "https://plants.ces.ncsu.edu/plants/daphne-genkwa/"
+  ],
+  "notes": "毒性评级借自 NC State 对同属欧亚瑞香（库中P626）、瑞香和芫花的记录（均为高毒），非本种专门记录。"
+ },
+ {
+  "id": "P2732",
+  "name_zh": "高山瑞香",
+  "name_sci": "Daphne alpina",
+  "family": "瑞香科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲中南部",
+  "life_form": "亚灌木",
+  "key_features": "植株低矮；花白色，簇生枝顶",
+  "leaf": "叶互生，倒披针形，被毛",
+  "flower": "花簇生枝顶，白色",
+  "fruit": "核果，红色",
+  "confusables": "花环瑞香（库中本阶段，花粉红色）",
+  "caution": "全株剧毒，果实尤甚；汁液可致皮炎，勿误食",
+  "danger": "剧毒",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:831134-1",
+   "https://plants.ces.ncsu.edu/plants/daphne-mezereum/",
+   "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+   "https://plants.ces.ncsu.edu/plants/daphne-genkwa/"
+  ],
+  "notes": "毒性评级借自 NC State 对同属欧亚瑞香（库中P626）、瑞香和芫花的记录（均为高毒），非本种专门记录。"
+ },
+ {
+  "id": "P2733",
+  "name_zh": "橄榄叶瑞香",
+  "name_sci": "Daphne oleoides",
+  "family": "瑞香科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "地中海地区",
+  "life_form": "亚灌木",
+  "key_features": "叶革质，灰绿色；花白色至淡粉色",
+  "leaf": "叶互生，倒卵形，革质",
+  "flower": "花簇生枝顶，白色至淡粉色",
+  "fruit": "核果，红色",
+  "confusables": "高山瑞香（库中本阶段）",
+  "caution": "全株剧毒，果实尤甚；汁液可致皮炎，勿误食",
+  "danger": "剧毒",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:831316-1",
+   "https://plants.ces.ncsu.edu/plants/daphne-mezereum/",
+   "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+   "https://plants.ces.ncsu.edu/plants/daphne-genkwa/"
+  ],
+  "notes": "毒性评级借自 NC State 对同属欧亚瑞香（库中P626）、瑞香和芫花的记录（均为高毒），非本种专门记录。"
+ },
+ {
+  "id": "P2734",
+  "name_zh": "黄瑞香",
+  "name_sci": "Daphne giraldii",
+  "family": "瑞香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国北部和中部",
+  "life_form": "灌木",
+  "key_features": "花黄色，簇生枝顶；果红色",
+  "leaf": "叶互生，倒披针形",
+  "flower": "花簇生枝顶，黄色",
+  "fruit": "核果，红色",
+  "confusables": "长白瑞香（库中本阶段）",
+  "caution": "全株剧毒，果实尤甚；汁液可致皮炎，勿误食",
+  "danger": "剧毒",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:831228-1",
+   "https://plants.ces.ncsu.edu/plants/daphne-mezereum/",
+   "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+   "https://plants.ces.ncsu.edu/plants/daphne-genkwa/"
+  ],
+  "notes": "毒性评级借自 NC State 对同属欧亚瑞香（库中P626）、瑞香和芫花的记录（均为高毒），非本种专门记录。"
+ },
+ {
+  "id": "P2735",
+  "name_zh": "九州瑞香",
+  "name_sci": "Daphne kiusiana",
+  "family": "瑞香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部、朝鲜半岛南部、日本中南部至台湾",
+  "life_form": "常绿灌木",
+  "key_features": "叶革质；花白色，簇生枝顶",
+  "leaf": "叶互生，椭圆形，革质",
+  "flower": "头状花序顶生，花白色",
+  "fruit": "核果，红色",
+  "confusables": "瑞香（库中本阶段）",
+  "caution": "全株剧毒，果实尤甚；汁液可致皮炎，勿误食",
+  "danger": "剧毒",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:831259-1",
+   "https://plants.ces.ncsu.edu/plants/daphne-mezereum/",
+   "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+   "https://plants.ces.ncsu.edu/plants/daphne-genkwa/"
+  ],
+  "notes": "毒性评级借自 NC State 对同属欧亚瑞香（库中P626）、瑞香和芫花的记录（均为高毒），非本种专门记录。"
+ },
+ {
+  "id": "P2736",
+  "name_zh": "尖瓣瑞香",
+  "name_sci": "Daphne acutiloba",
+  "family": "瑞香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中南部",
+  "life_form": "常绿灌木",
+  "key_features": "花白色，裂片尖",
+  "leaf": "叶互生，长圆状披针形，革质",
+  "flower": "头状花序顶生，花白色，裂片先端尖",
+  "fruit": "核果，红色",
+  "confusables": "瑞香（库中本阶段）",
+  "caution": "全株剧毒，果实尤甚；汁液可致皮炎，勿误食",
+  "danger": "剧毒",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:831130-1",
+   "https://plants.ces.ncsu.edu/plants/daphne-mezereum/",
+   "https://plants.ces.ncsu.edu/plants/daphne-odora/",
+   "https://plants.ces.ncsu.edu/plants/daphne-genkwa/"
+  ],
+  "notes": "毒性评级借自 NC State 对同属欧亚瑞香（库中P626）、瑞香和芫花的记录（均为高毒），非本种专门记录。 POWO 列 Daphne odora subsp. acutiloba 为本种异名。"
+ },
+ {
+  "id": "P2737",
+  "name_zh": "结香",
+  "name_sci": "Edgeworthia chrysantha",
+  "family": "瑞香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至缅甸北部",
+  "life_form": "落叶灌木",
+  "key_features": "枝条柔韧，三叉分枝；先花后叶，头状花序下垂，黄色",
+  "leaf": "叶互生，簇生枝顶，长圆状披针形",
+  "flower": "头状花序下垂，花黄色，外被绢毛",
+  "fruit": "核果",
+  "confusables": "瑞香（库中本阶段，常绿）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:831625-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载本种已引入日本和朝鲜半岛。"
+ },
+ {
+  "id": "P2738",
+  "name_zh": "滇结香",
+  "name_sci": "Edgeworthia gardneri",
+  "family": "瑞香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅中部至中国（云南西北部）和中南半岛北部",
+  "life_form": "灌木或小乔木",
+  "key_features": "头状花序，花黄色",
+  "leaf": "叶互生，椭圆状披针形",
+  "flower": "头状花序，花黄色，外被绢毛",
+  "fruit": "核果",
+  "confusables": "结香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:831626-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2739",
+  "name_zh": "了哥王",
+  "name_sci": "Wikstroemia indica",
+  "family": "瑞香科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带亚洲至西南太平洋、澳大利亚",
+  "life_form": "灌木",
+  "key_features": "小枝红褐色；花黄绿色；果红色",
+  "leaf": "叶对生，倒卵形至椭圆形",
+  "flower": "短总状花序顶生，花黄绿色",
+  "fruit": "核果，红色",
+  "confusables": "河朔荛花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:833115-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 列 Daphne indica 为本种异名。"
+ },
+ {
+  "id": "P2740",
+  "name_zh": "四国荛花",
+  "name_sci": "Wikstroemia sikokiana",
+  "family": "瑞香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中部和南部",
+  "life_form": "灌木",
+  "key_features": "花黄色，簇生",
+  "leaf": "叶对生，卵状披针形",
+  "flower": "花簇生，黄色",
+  "fruit": "核果",
+  "confusables": "了哥王（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:833189-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2741",
+  "name_zh": "河朔荛花",
+  "name_sci": "Wikstroemia chamaedaphne",
+  "family": "瑞香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和中东部",
+  "life_form": "灌木",
+  "key_features": "枝细长；花黄色",
+  "leaf": "叶对生，线状披针形",
+  "flower": "穗状或圆锥花序顶生，花黄色",
+  "fruit": "核果",
+  "confusables": "了哥王（库中本阶段）",
+  "caution": "PMC 文献称其为有毒灌木；勿误食",
+  "danger": "注意",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:833066-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6268896/"
+  ],
+  "notes": "PMC 文献称本种为中国特有的有毒灌木，给出警示但无评级，记为注意。"
+ },
+ {
+  "id": "P2742",
+  "name_zh": "亚麻叶稻花",
+  "name_sci": "Pimelea linifolia",
+  "family": "瑞香科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部和东南部",
+  "life_form": "灌木",
+  "key_features": "叶狭；头状花序顶生，花白色，外具苞片",
+  "leaf": "叶对生，线形至狭椭圆形",
+  "flower": "头状花序顶生，花白色，具苞片",
+  "fruit": "核果",
+  "confusables": "粉红稻花（库中本阶段，花粉红色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:832611-1"
+  ],
+  "notes": "未见本种的毒性评级来源。PMC 文献称稻花属中的 P. trichostachya、P. simplex 等种含 simplexin，可致牛中毒；这是牲畜信息，且非本种，未作为人类毒性评级依据。"
+ },
+ {
+  "id": "P2743",
+  "name_zh": "锈色稻花",
+  "name_sci": "Pimelea ferruginea",
+  "family": "瑞香科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚西南部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶小，排列紧密；头状花序粉红色",
+  "leaf": "叶对生，卵形，边缘反卷",
+  "flower": "头状花序顶生，花粉红色",
+  "fruit": "核果",
+  "confusables": "粉红稻花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:832563-1"
+  ],
+  "notes": "未见本种的毒性评级来源。PMC 文献称稻花属中的 P. trichostachya、P. simplex 等种含 simplexin，可致牛中毒；这是牲畜信息，且非本种，未作为人类毒性评级依据。"
+ },
+ {
+  "id": "P2744",
+  "name_zh": "粉红稻花",
+  "name_sci": "Pimelea rosea",
+  "family": "瑞香科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚西南部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "头状花序粉红色",
+  "leaf": "叶对生，线状披针形",
+  "flower": "头状花序顶生，花粉红色",
+  "fruit": "核果",
+  "confusables": "锈色稻花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:832672-1"
+  ],
+  "notes": "未见本种的毒性评级来源。PMC 文献称稻花属中的 P. trichostachya、P. simplex 等种含 simplexin，可致牛中毒；这是牲畜信息，且非本种，未作为人类毒性评级依据。"
+ },
+ {
+  "id": "P2745",
+  "name_zh": "白花稻花",
+  "name_sci": "Pimelea leucantha",
+  "family": "瑞香科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "西澳大利亚西部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "头状花序白色",
+  "leaf": "叶对生，狭",
+  "flower": "头状花序顶生，花白色",
+  "fruit": "核果",
+  "confusables": "亚麻叶稻花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:832606-1"
+  ],
+  "notes": "未见本种的毒性评级来源。PMC 文献称稻花属中的 P. trichostachya、P. simplex 等种含 simplexin，可致牛中毒；这是牲畜信息，且非本种，未作为人类毒性评级依据。POWO 列 Pimelea rosea var. calocephala 为本种异名。"
+ },
+ {
+  "id": "P2746",
+  "name_zh": "新西兰稻花",
+  "name_sci": "Pimelea gnidia",
+  "family": "瑞香科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰（北岛南部、南岛北部和西部）",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶对生；头状花序白色",
+  "leaf": "叶对生，长圆形",
+  "flower": "头状花序顶生，花白色",
+  "fruit": "核果",
+  "confusables": "亚麻叶稻花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77166352-1"
+  ],
+  "notes": "未见本种的毒性评级来源。PMC 文献称稻花属中的 P. trichostachya、P. simplex 等种含 simplexin，可致牛中毒；这是牲畜信息，且非本种，未作为人类毒性评级依据。"
+ },
+ {
+  "id": "P2747",
+  "name_zh": "革木",
+  "name_sci": "Dirca palustris",
+  "family": "瑞香科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中北部和东部",
+  "life_form": "落叶灌木",
+  "key_features": "枝条柔韧；早春先叶开花，花黄色，钟状",
+  "leaf": "叶互生，卵形至椭圆形",
+  "flower": "花数朵簇生，黄色，钟状",
+  "fruit": "核果",
+  "confusables": "西部革木（库中本阶段）",
+  "caution": "NC State 评为低毒：果实和根略有毒性，树皮可致部分人皮肤反应",
+  "danger": "注意",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:319178-2",
+   "https://plants.ces.ncsu.edu/plants/dirca-palustris/"
+  ],
+  "notes": "NC State 评为低毒：果实和根略有毒性，部分人接触树皮后皮肤会有反应。"
+ },
+ {
+  "id": "P2748",
+  "name_zh": "西部革木",
+  "name_sci": "Dirca occidentalis",
+  "family": "瑞香科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚中西部",
+  "life_form": "落叶灌木",
+  "key_features": "早春先叶开花，花黄色",
+  "leaf": "叶互生，椭圆形",
+  "flower": "花数朵簇生，黄色",
+  "fruit": "核果",
+  "confusables": "革木（库中本阶段）",
+  "caution": "NC State 对同属革木评为低毒；勿误食",
+  "danger": "注意",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:324555-2",
+   "https://plants.ces.ncsu.edu/plants/dirca-palustris/"
+  ],
+  "notes": "毒性评级借自同属革木（库中本阶段，NC State 评为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P2749",
+  "name_zh": "毛欧瑞香",
+  "name_sci": "Thymelaea hirsuta",
+  "family": "瑞香科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "地中海地区",
+  "life_form": "亚灌木或灌木",
+  "key_features": "枝条下垂，被白毛；叶小，肉质，覆瓦状",
+  "leaf": "叶互生，小，鳞片状，覆瓦状排列",
+  "flower": "花簇生叶腋，黄色",
+  "fruit": "核果",
+  "confusables": "雀欧瑞香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:832995-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2750",
+  "name_zh": "雀欧瑞香",
+  "name_sci": "Thymelaea passerina",
+  "family": "瑞香科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至新疆和喜马拉雅西部",
+  "life_form": "一年生草本或亚灌木",
+  "key_features": "茎细，直立；叶线形；花小，绿色",
+  "leaf": "叶互生，线形",
+  "flower": "花小，腋生，绿色",
+  "fruit": "核果",
+  "confusables": "毛欧瑞香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77085178-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载本种已引入北美和南澳大利亚。"
+ },
+ {
+  "id": "P2751",
+  "name_zh": "摩洛哥欧瑞香",
+  "name_sci": "Thymelaea lythroides",
+  "family": "瑞香科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "摩洛哥",
+  "life_form": "灌木",
+  "key_features": "叶小；花簇生",
+  "leaf": "叶互生，小",
+  "flower": "花簇生叶腋",
+  "fruit": "核果",
+  "confusables": "毛欧瑞香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:832999-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2752",
+  "name_zh": "柬埔寨沉香",
+  "name_sci": "Aquilaria crassna",
+  "family": "瑞香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中南半岛",
+  "life_form": "乔木",
+  "key_features": "叶革质；伞形花序，花黄绿色",
+  "leaf": "叶互生，椭圆形，革质",
+  "flower": "伞形花序，花黄绿色",
+  "fruit": "蒴果",
+  "confusables": "马来沉香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:830826-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2753",
+  "name_zh": "马来沉香",
+  "name_sci": "Aquilaria malaccensis",
+  "family": "瑞香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "孟加拉国至马来西亚西部和中部",
+  "life_form": "乔木",
+  "key_features": "叶革质，长圆形；伞形花序，花黄绿色",
+  "leaf": "叶互生，长圆形，革质",
+  "flower": "伞形花序，花黄绿色",
+  "fruit": "蒴果",
+  "confusables": "柬埔寨沉香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:830835-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2754",
+  "name_zh": "皇冠果",
+  "name_sci": "Phaleria macrocarpa",
+  "family": "瑞香科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "尼科巴群岛南部、新几内亚西部",
+  "life_form": "灌木或乔木",
+  "key_features": "花白色，簇生；果大，红色",
+  "leaf": "叶对生，椭圆形",
+  "flower": "花簇生，白色，筒状",
+  "fruit": "核果，红色",
+  "confusables": "马来沉香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:832478-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2755",
+  "name_zh": "多穗格尼迪木",
+  "name_sci": "Gnidia polystachya",
+  "family": "瑞香科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省至自由邦和夸祖鲁-纳塔尔",
+  "life_form": "灌木",
+  "key_features": "枝细；花黄色，排成穗状",
+  "leaf": "叶互生，线形",
+  "flower": "穗状花序，花黄色",
+  "fruit": "核果",
+  "confusables": "雀欧瑞香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:831860-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2756",
+  "name_zh": "披针叶胡颓子",
+  "name_sci": "Elaeagnus lanceolata",
+  "family": "胡颓子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部",
+  "life_form": "灌木或小乔木",
+  "key_features": "叶背银白色，具褐色鳞片；花淡黄白色；果红色",
+  "leaf": "叶互生，披针形，背面被银白色和褐色鳞片",
+  "flower": "花数朵生叶腋，淡黄白色",
+  "fruit": "核果状，红色",
+  "confusables": "胡颓子（库中P2139）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323735-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2757",
+  "name_zh": "鸡柏紫藤（宽叶胡颓子）",
+  "name_sci": "Elaeagnus latifolia",
+  "family": "胡颓子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度南部、斯里兰卡、尼泊尔至中南半岛",
+  "life_form": "蔓性灌木或乔木",
+  "key_features": "枝蔓生；叶宽，背面被鳞片；果长圆形，红色",
+  "leaf": "叶互生，宽椭圆形，背面被银白色鳞片",
+  "flower": "花簇生叶腋，淡黄白色",
+  "fruit": "核果状，红色",
+  "confusables": "大叶胡颓子（库中P2143）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323739-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2758",
+  "name_zh": "三花胡颓子",
+  "name_sci": "Elaeagnus triflora",
+  "family": "胡颓子科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "台湾（兰屿）、马来西亚地区至昆士兰",
+  "life_form": "攀援灌木",
+  "key_features": "攀援；叶背被鳞片；果红色",
+  "leaf": "叶互生，椭圆形，背面被鳞片",
+  "flower": "花数朵簇生叶腋",
+  "fruit": "核果状，红色",
+  "confusables": "蔓胡颓子（库中P2142）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323824-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2759",
+  "name_zh": "福建胡颓子",
+  "name_sci": "Elaeagnus oldhamii",
+  "family": "胡颓子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部、台湾",
+  "life_form": "灌木或小乔木",
+  "key_features": "枝具刺；叶小，背面被银白色鳞片",
+  "leaf": "叶互生，倒卵形，背面被银白色鳞片",
+  "flower": "花簇生叶腋，淡白色",
+  "fruit": "核果状，红色",
+  "confusables": "胡颓子（库中P2139）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323774-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2760",
+  "name_zh": "角花胡颓子",
+  "name_sci": "Elaeagnus gonyanthes",
+  "family": "胡颓子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至中南半岛",
+  "life_form": "攀援灌木或小乔木",
+  "key_features": "攀援；花被筒四棱形",
+  "leaf": "叶互生，椭圆形，背面被鳞片",
+  "flower": "花单生或数朵，花被筒具棱",
+  "fruit": "核果状，红色",
+  "confusables": "蔓胡颓子（库中P2142）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323709-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2761",
+  "name_zh": "长叶胡颓子",
+  "name_sci": "Elaeagnus bockii",
+  "family": "胡颓子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部",
+  "life_form": "灌木或小乔木",
+  "key_features": "叶狭长，背面被银白色鳞片",
+  "leaf": "叶互生，长圆状披针形，背面被鳞片",
+  "flower": "花数朵簇生，白色",
+  "fruit": "核果状，红色",
+  "confusables": "披针叶胡颓子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323660-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2762",
+  "name_zh": "梨果胡颓子",
+  "name_sci": "Elaeagnus pyriformis",
+  "family": "胡颓子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅东部至阿萨姆",
+  "life_form": "灌木或小乔木",
+  "key_features": "果梨形",
+  "leaf": "叶互生，椭圆形，背面被鳞片",
+  "flower": "花簇生叶腋",
+  "fruit": "核果状，梨形",
+  "confusables": "鸡柏紫藤（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P69",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323789-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
