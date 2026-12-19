@@ -77716,5 +77716,973 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:719917-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3123",
+  "name_zh": "杨梅",
+  "name_sci": "Myrica rubra",
+  "family": "杨梅科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至东亚温带和菲律宾",
+  "life_form": "乔木",
+  "key_features": "单叶互生",
+  "leaf": "单叶互生",
+  "flower": "葇荑花序",
+  "fruit": "核果或小坚果",
+  "confusables": "矮杨梅（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:585602-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 列 Morella rubra 为本种同模式异名。"
+ },
+ {
+  "id": "P3124",
+  "name_zh": "矮杨梅",
+  "name_sci": "Myrica nana",
+  "family": "杨梅科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南北部和中部、贵州西部）",
+  "life_form": "灌木",
+  "key_features": "单叶互生",
+  "leaf": "单叶互生",
+  "flower": "葇荑花序",
+  "fruit": "核果或小坚果",
+  "confusables": "杨梅（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:585572-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3125",
+  "name_zh": "加州杨梅",
+  "name_sci": "Myrica californica",
+  "family": "杨梅科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西南部至加利福尼亚西部",
+  "life_form": "灌木",
+  "key_features": "单叶互生",
+  "leaf": "单叶互生",
+  "flower": "葇荑花序",
+  "fruit": "核果或小坚果",
+  "confusables": "蜡杨梅（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:303885-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3126",
+  "name_zh": "柳叶杨梅",
+  "name_sci": "Myrica salicifolia",
+  "family": "杨梅科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "喀麦隆、厄立特里亚至布隆迪、马达加斯加、阿拉伯半岛西南部",
+  "life_form": "乔木",
+  "key_features": "单叶互生",
+  "leaf": "单叶互生",
+  "flower": "葇荑花序",
+  "fruit": "核果或小坚果",
+  "confusables": "杨梅（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:585605-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3127",
+  "name_zh": "心叶杨梅",
+  "name_sci": "Myrica cordifolia",
+  "family": "杨梅科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省南部",
+  "life_form": "灌木",
+  "key_features": "单叶互生",
+  "leaf": "单叶互生",
+  "flower": "葇荑花序",
+  "fruit": "核果或小坚果",
+  "confusables": "全缘杨梅（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:585507-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3128",
+  "name_zh": "全缘杨梅",
+  "name_sci": "Myrica integra",
+  "family": "杨梅科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶互生",
+  "leaf": "单叶互生",
+  "flower": "葇荑花序",
+  "fruit": "核果或小坚果",
+  "confusables": "心叶杨梅（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:585538-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3129",
+  "name_zh": "香杨梅（甜杨梅）",
+  "name_sci": "Myrica gale",
+  "family": "杨梅科",
+  "continents": [
+   "亚洲",
+   "北美洲",
+   "欧洲"
+  ],
+  "distribution": "俄罗斯远东至日本北部和中北部、亚北极美洲至美国北部和中东部、欧洲西部和北部",
+  "life_form": "灌木",
+  "key_features": "单叶互生",
+  "leaf": "单叶互生",
+  "flower": "葇荑花序",
+  "fruit": "核果或小坚果",
+  "confusables": "北美杨梅（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:300581-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3130",
+  "name_zh": "卡罗来纳杨梅",
+  "name_sci": "Myrica caroliniensis",
+  "family": "杨梅科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国宾夕法尼亚至得克萨斯东部",
+  "life_form": "灌木",
+  "key_features": "单叶互生",
+  "leaf": "单叶互生",
+  "flower": "葇荑花序",
+  "fruit": "核果或小坚果",
+  "confusables": "蜡杨梅（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:585499-1",
+   "https://plants.ces.ncsu.edu/plants/myrica-caroliniensis/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P3131",
+  "name_zh": "哈特杨梅",
+  "name_sci": "Myrica hartwegii",
+  "family": "杨梅科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国加利福尼亚中部",
+  "life_form": "灌木",
+  "key_features": "单叶互生",
+  "leaf": "单叶互生",
+  "flower": "葇荑花序",
+  "fruit": "核果或小坚果",
+  "confusables": "加州杨梅（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:585528-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3132",
+  "name_zh": "无香杨梅",
+  "name_sci": "Myrica inodora",
+  "family": "杨梅科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶互生",
+  "leaf": "单叶互生",
+  "flower": "葇荑花序",
+  "fruit": "核果或小坚果",
+  "confusables": "蜡杨梅（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:166240-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3133",
+  "name_zh": "蜡杨梅",
+  "name_sci": "Myrica cerifera",
+  "family": "杨梅科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国新泽西至中美洲、加勒比",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶互生",
+  "leaf": "单叶互生",
+  "flower": "葇荑花序",
+  "fruit": "核果或小坚果",
+  "confusables": "北美杨梅（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:166220-2",
+   "https://plants.ces.ncsu.edu/plants/myrica-cerifera/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。 NC State 以旧名 Morella cerifera 列为曾用名。"
+ },
+ {
+  "id": "P3134",
+  "name_zh": "北美杨梅",
+  "name_sci": "Myrica pensylvanica",
+  "family": "杨梅科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国东部",
+  "life_form": "灌木",
+  "key_features": "单叶互生",
+  "leaf": "单叶互生",
+  "flower": "葇荑花序",
+  "fruit": "核果或小坚果",
+  "confusables": "蜡杨梅（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:166255-2",
+   "https://plants.ces.ncsu.edu/plants/myrica-pensylvanica/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P3135",
+  "name_zh": "香蕨木",
+  "name_sci": "Comptonia peregrina",
+  "family": "杨梅科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中北部和东部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "单叶互生",
+  "leaf": "单叶互生",
+  "flower": "葇荑花序",
+  "fruit": "核果或小坚果",
+  "confusables": "北美杨梅（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:64014-2",
+   "https://plants.ces.ncsu.edu/plants/comptonia-peregrina/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P3136",
+  "name_zh": "新喀杨梅",
+  "name_sci": "Canacomyrica monticola",
+  "family": "杨梅科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新喀里多尼亚南部",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶互生",
+  "leaf": "单叶互生",
+  "flower": "葇荑花序",
+  "fruit": "核果或小坚果",
+  "confusables": "杨梅（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:585446-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3137",
+  "name_zh": "细枝木麻黄",
+  "name_sci": "Casuarina cunninghamiana",
+  "family": "木麻黄科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新几内亚东南部至澳大利亚北部和东部",
+  "life_form": "乔木",
+  "key_features": "小枝细长具节，叶退化成鳞片状轮生",
+  "leaf": "叶退化成鳞片状，轮生于小枝节上",
+  "flower": "花单性",
+  "fruit": "木质球果状果序",
+  "confusables": "木麻黄（库中P309）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:159845-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3138",
+  "name_zh": "爪哇木麻黄",
+  "name_sci": "Casuarina junghuhniana",
+  "family": "木麻黄科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "爪哇至小巽他群岛",
+  "life_form": "乔木",
+  "key_features": "小枝细长具节，叶退化成鳞片状轮生",
+  "leaf": "叶退化成鳞片状，轮生于小枝节上",
+  "flower": "花单性",
+  "fruit": "木质球果状果序",
+  "confusables": "木麻黄（库中P309）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:159877-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3139",
+  "name_zh": "新几内亚木麻黄",
+  "name_sci": "Casuarina oligodon",
+  "family": "木麻黄科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新几内亚",
+  "life_form": "乔木",
+  "key_features": "小枝细长具节，叶退化成鳞片状轮生",
+  "leaf": "叶退化成鳞片状，轮生于小枝节上",
+  "flower": "花单性",
+  "fruit": "木质球果状果序",
+  "confusables": "木麻黄（库中P309）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:899428-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3140",
+  "name_zh": "冠状木麻黄",
+  "name_sci": "Casuarina cristata",
+  "family": "木麻黄科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部",
+  "life_form": "乔木",
+  "key_features": "小枝细长具节，叶退化成鳞片状轮生",
+  "leaf": "叶退化成鳞片状，轮生于小枝节上",
+  "flower": "花单性",
+  "fruit": "木质球果状果序",
+  "confusables": "粗枝木麻黄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:159844-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3141",
+  "name_zh": "沼泽木麻黄",
+  "name_sci": "Casuarina obesa",
+  "family": "木麻黄科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "西澳大利亚西南部、维多利亚、新南威尔士西南部",
+  "life_form": "乔木",
+  "key_features": "小枝细长具节，叶退化成鳞片状轮生",
+  "leaf": "叶退化成鳞片状，轮生于小枝节上",
+  "flower": "花单性",
+  "fruit": "木质球果状果序",
+  "confusables": "粗枝木麻黄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:159905-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3142",
+  "name_zh": "粗枝木麻黄",
+  "name_sci": "Casuarina glauca",
+  "family": "木麻黄科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部",
+  "life_form": "乔木",
+  "key_features": "小枝细长具节，叶退化成鳞片状轮生",
+  "leaf": "叶退化成鳞片状，轮生于小枝节上",
+  "flower": "花单性",
+  "fruit": "木质球果状果序",
+  "confusables": "木麻黄（库中P309）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:52191-3"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3143",
+  "name_zh": "垂枝异木麻黄",
+  "name_sci": "Allocasuarina verticillata",
+  "family": "木麻黄科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东南部",
+  "life_form": "乔木",
+  "key_features": "小枝细长具节，叶退化成鳞片状轮生",
+  "leaf": "叶退化成鳞片状，轮生于小枝节上",
+  "flower": "花单性",
+  "fruit": "木质球果状果序",
+  "confusables": "滨海异木麻黄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:909970-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3144",
+  "name_zh": "吕氏异木麻黄",
+  "name_sci": "Allocasuarina luehmannii",
+  "family": "木麻黄科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部和东南部",
+  "life_form": "乔木",
+  "key_features": "小枝细长具节，叶退化成鳞片状轮生",
+  "leaf": "叶退化成鳞片状，轮生于小枝节上",
+  "flower": "花单性",
+  "fruit": "木质球果状果序",
+  "confusables": "垂枝异木麻黄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:909952-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3145",
+  "name_zh": "弗氏异木麻黄",
+  "name_sci": "Allocasuarina fraseriana",
+  "family": "木麻黄科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚西南部",
+  "life_form": "乔木",
+  "key_features": "小枝细长具节，叶退化成鳞片状轮生",
+  "leaf": "叶退化成鳞片状，轮生于小枝节上",
+  "flower": "花单性",
+  "fruit": "木质球果状果序",
+  "confusables": "莱曼异木麻黄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:909944-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3146",
+  "name_zh": "沙漠异木麻黄",
+  "name_sci": "Allocasuarina decaisneana",
+  "family": "木麻黄科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚中部",
+  "life_form": "乔木",
+  "key_features": "小枝细长具节，叶退化成鳞片状轮生",
+  "leaf": "叶退化成鳞片状，轮生于小枝节上",
+  "flower": "花单性",
+  "fruit": "木质球果状果序",
+  "confusables": "吕氏异木麻黄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:909938-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3147",
+  "name_zh": "森林异木麻黄",
+  "name_sci": "Allocasuarina torulosa",
+  "family": "木麻黄科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部",
+  "life_form": "乔木",
+  "key_features": "小枝细长具节，叶退化成鳞片状轮生",
+  "leaf": "叶退化成鳞片状，轮生于小枝节上",
+  "flower": "花单性",
+  "fruit": "木质球果状果序",
+  "confusables": "滨海异木麻黄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:909968-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3148",
+  "name_zh": "莱曼异木麻黄",
+  "name_sci": "Allocasuarina lehmanniana",
+  "family": "木麻黄科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚西南部",
+  "life_form": "灌木或乔木",
+  "key_features": "小枝细长具节，叶退化成鳞片状轮生",
+  "leaf": "叶退化成鳞片状，轮生于小枝节上",
+  "flower": "花单性",
+  "fruit": "木质球果状果序",
+  "confusables": "弗氏异木麻黄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:909950-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3149",
+  "name_zh": "双穗异木麻黄",
+  "name_sci": "Allocasuarina distyla",
+  "family": "木麻黄科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新南威尔士东部",
+  "life_form": "灌木",
+  "key_features": "小枝细长具节，叶退化成鳞片状轮生",
+  "leaf": "叶退化成鳞片状，轮生于小枝节上",
+  "flower": "花单性",
+  "fruit": "木质球果状果序",
+  "confusables": "矮异木麻黄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:909941-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3150",
+  "name_zh": "矮异木麻黄",
+  "name_sci": "Allocasuarina nana",
+  "family": "木麻黄科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新南威尔士东部至维多利亚东北部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "小枝细长具节，叶退化成鳞片状轮生",
+  "leaf": "叶退化成鳞片状，轮生于小枝节上",
+  "flower": "花单性",
+  "fruit": "木质球果状果序",
+  "confusables": "双穗异木麻黄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:909956-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3151",
+  "name_zh": "滨海异木麻黄",
+  "name_sci": "Allocasuarina littoralis",
+  "family": "木麻黄科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部和东南部",
+  "life_form": "乔木",
+  "key_features": "小枝细长具节，叶退化成鳞片状轮生",
+  "leaf": "叶退化成鳞片状，轮生于小枝节上",
+  "flower": "花单性",
+  "fruit": "木质球果状果序",
+  "confusables": "森林异木麻黄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:909951-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3152",
+  "name_zh": "沼生异木麻黄",
+  "name_sci": "Allocasuarina paludosa",
+  "family": "木麻黄科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东南部",
+  "life_form": "灌木",
+  "key_features": "小枝细长具节，叶退化成鳞片状轮生",
+  "leaf": "叶退化成鳞片状，轮生于小枝节上",
+  "flower": "花单性",
+  "fruit": "木质球果状果序",
+  "confusables": "矮异木麻黄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:909957-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3153",
+  "name_zh": "岩生异木麻黄",
+  "name_sci": "Allocasuarina rupicola",
+  "family": "木麻黄科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰东南部至新南威尔士东北部",
+  "life_form": "灌木或乔木",
+  "key_features": "小枝细长具节，叶退化成鳞片状轮生",
+  "leaf": "叶退化成鳞片状，轮生于小枝节上",
+  "flower": "花单性",
+  "fruit": "木质球果状果序",
+  "confusables": "森林异木麻黄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:937342-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3154",
+  "name_zh": "低矮异木麻黄",
+  "name_sci": "Allocasuarina humilis",
+  "family": "木麻黄科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚西南部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "小枝细长具节，叶退化成鳞片状轮生",
+  "leaf": "叶退化成鳞片状，轮生于小枝节上",
+  "flower": "花单性",
+  "fruit": "木质球果状果序",
+  "confusables": "矮异木麻黄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:909948-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3155",
+  "name_zh": "苏门答腊裸孔木麻黄",
+  "name_sci": "Gymnostoma sumatranum",
+  "family": "木麻黄科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "苏门答腊",
+  "life_form": "乔木",
+  "key_features": "小枝细长具节，叶退化成鳞片状轮生",
+  "leaf": "叶退化成鳞片状，轮生于小枝节上",
+  "flower": "花单性",
+  "fruit": "木质球果状果序",
+  "confusables": "婆罗洲裸孔木麻黄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:910721-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3156",
+  "name_zh": "澳洲裸孔木麻黄",
+  "name_sci": "Gymnostoma australianum",
+  "family": "木麻黄科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰东北部",
+  "life_form": "乔木",
+  "key_features": "小枝细长具节，叶退化成鳞片状轮生",
+  "leaf": "叶退化成鳞片状，轮生于小枝节上",
+  "flower": "花单性",
+  "fruit": "木质球果状果序",
+  "confusables": "新几内亚裸孔木麻黄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:937347-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3157",
+  "name_zh": "新几内亚裸孔木麻黄",
+  "name_sci": "Gymnostoma papuanum",
+  "family": "木麻黄科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新几内亚",
+  "life_form": "乔木",
+  "key_features": "小枝细长具节，叶退化成鳞片状轮生",
+  "leaf": "叶退化成鳞片状，轮生于小枝节上",
+  "flower": "花单性",
+  "fruit": "木质球果状果序",
+  "confusables": "澳洲裸孔木麻黄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:910718-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3158",
+  "name_zh": "新喀裸孔木麻黄",
+  "name_sci": "Gymnostoma deplancheanum",
+  "family": "木麻黄科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新喀里多尼亚",
+  "life_form": "乔木",
+  "key_features": "小枝细长具节，叶退化成鳞片状轮生",
+  "leaf": "叶退化成鳞片状，轮生于小枝节上",
+  "flower": "花单性",
+  "fruit": "木质球果状果序",
+  "confusables": "新几内亚裸孔木麻黄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:910713-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3159",
+  "name_zh": "婆罗洲裸孔木麻黄",
+  "name_sci": "Gymnostoma nobile",
+  "family": "木麻黄科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "婆罗洲北部",
+  "life_form": "乔木",
+  "key_features": "小枝细长具节，叶退化成鳞片状轮生",
+  "leaf": "叶退化成鳞片状，轮生于小枝节上",
+  "flower": "花单性",
+  "fruit": "木质球果状果序",
+  "confusables": "苏门答腊裸孔木麻黄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:910717-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3160",
+  "name_zh": "马鲁古裸孔木麻黄",
+  "name_sci": "Gymnostoma rumphianum",
+  "family": "木麻黄科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "马鲁古群岛",
+  "life_form": "乔木",
+  "key_features": "小枝细长具节，叶退化成鳞片状轮生",
+  "leaf": "叶退化成鳞片状，轮生于小枝节上",
+  "flower": "花单性",
+  "fruit": "木质球果状果序",
+  "confusables": "苏门答腊裸孔木麻黄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:910720-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3161",
+  "name_zh": "顶生隐孔木麻黄",
+  "name_sci": "Ceuthostoma terminale",
+  "family": "木麻黄科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "婆罗洲北部、新几内亚西部",
+  "life_form": "乔木",
+  "key_features": "小枝细长具节，叶退化成鳞片状轮生",
+  "leaf": "叶退化成鳞片状，轮生于小枝节上",
+  "flower": "花单性",
+  "fruit": "木质球果状果序",
+  "confusables": "巴拉望隐孔木麻黄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:935295-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3162",
+  "name_zh": "巴拉望隐孔木麻黄",
+  "name_sci": "Ceuthostoma palawanense",
+  "family": "木麻黄科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "菲律宾",
+  "life_form": "乔木",
+  "key_features": "小枝细长具节，叶退化成鳞片状轮生",
+  "leaf": "叶退化成鳞片状，轮生于小枝节上",
+  "flower": "花单性",
+  "fruit": "木质球果状果序",
+  "confusables": "顶生隐孔木麻黄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P79",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:935296-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
