@@ -66838,5 +66838,991 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:142920-2"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2683",
+  "name_zh": "蓝花丹",
+  "name_sci": "Plumbago auriculata",
+  "family": "白花丹科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "莫桑比克至南非",
+  "life_form": "蔓性灌木",
+  "key_features": "枝条蔓生；花高脚碟状，淡蓝色；花萼具黏腺毛",
+  "leaf": "叶互生，匙形至长圆形，基部具耳状附属物",
+  "flower": "短穗状花序顶生，花高脚碟状，淡蓝色",
+  "fruit": "蒴果，花萼宿存具黏毛",
+  "confusables": "白花丹（库中本阶段，花白色）；蓝雪花（库中本阶段，草本）",
+  "caution": "NC State 评为中毒：接触可致严重皮肤刺激、发红和起疱；修剪时戴手套，勿误食",
+  "danger": "有毒",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:687056-1",
+   "https://plants.ces.ncsu.edu/plants/plumbago-auriculata/"
+  ],
+  "notes": "NC State 评为中毒：接触可致严重皮肤刺激、发红和起疱。POWO 的“用作毒药”标签未作为评级依据。"
+ },
+ {
+  "id": "P2684",
+  "name_zh": "白花丹",
+  "name_sci": "Plumbago zeylanica",
+  "family": "白花丹科",
+  "continents": [
+   "亚洲",
+   "非洲",
+   "北美洲",
+   "南美洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带地区",
+  "life_form": "蔓性灌木",
+  "key_features": "枝条蔓生；花白色，高脚碟状；花萼具黏腺毛",
+  "leaf": "叶互生，卵形，基部抱茎",
+  "flower": "穗状花序，花白色，高脚碟状",
+  "fruit": "蒴果，花萼宿存具黏毛",
+  "confusables": "蓝花丹（库中本阶段，花淡蓝色）；紫花丹（库中本阶段，花红色）",
+  "caution": "NC State 白花丹属评为中毒：接触可致皮肤发红、起疱；修剪时戴手套，勿误食",
+  "danger": "有毒",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:687109-1",
+   "https://plants.ces.ncsu.edu/plants/plumbago/"
+  ],
+  "notes": "毒性评级借自 NC State 白花丹属（Plumbago）属级页面，评为中毒：接触后可致皮肤刺激、发红和起疱，毒性成分为白花丹素（一种醌类）。未见本种评级。"
+ },
+ {
+  "id": "P2685",
+  "name_zh": "紫花丹（红花丹）",
+  "name_sci": "Plumbago indica",
+  "family": "白花丹科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中国（云南南部和东南部）和马来西亚地区",
+  "life_form": "蔓性亚灌木",
+  "key_features": "花红色至紫红色，高脚碟状；花萼具黏腺毛",
+  "leaf": "叶互生，卵形至椭圆形",
+  "flower": "穗状花序，花红色至紫红色",
+  "fruit": "蒴果",
+  "confusables": "白花丹（库中本阶段，花白色）",
+  "caution": "NC State 白花丹属评为中毒：接触可致皮肤发红、起疱；修剪时戴手套，勿误食",
+  "danger": "有毒",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:687077-1",
+   "https://plants.ces.ncsu.edu/plants/plumbago/"
+  ],
+  "notes": "毒性评级借自 NC State 白花丹属（Plumbago）属级页面，评为中毒：接触后可致皮肤刺激、发红和起疱，毒性成分为白花丹素（一种醌类）。未见本种评级。"
+ },
+ {
+  "id": "P2686",
+  "name_zh": "欧洲白花丹",
+  "name_sci": "Plumbago europaea",
+  "family": "白花丹科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "地中海至伊朗和土库曼斯坦",
+  "life_form": "多年生草本",
+  "key_features": "茎多分枝；花小，粉紫色；花萼具黏腺毛",
+  "leaf": "叶互生，下部叶具柄，上部叶抱茎",
+  "flower": "穗状花序，花小，粉紫色",
+  "fruit": "蒴果",
+  "confusables": "蓝花丹（库中本阶段）",
+  "caution": "NC State 白花丹属评为中毒：接触可致皮肤发红、起疱；修剪时戴手套，勿误食",
+  "danger": "有毒",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:687068-1",
+   "https://plants.ces.ncsu.edu/plants/plumbago/"
+  ],
+  "notes": "毒性评级借自 NC State 白花丹属（Plumbago）属级页面，评为中毒：接触后可致皮肤刺激、发红和起疱，毒性成分为白花丹素（一种醌类）。未见本种评级。"
+ },
+ {
+  "id": "P2687",
+  "name_zh": "蓝雪花",
+  "name_sci": "Ceratostigma plumbaginoides",
+  "family": "白花丹科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中北部和中东部",
+  "life_form": "多年生草本或根状茎地下芽植物",
+  "key_features": "匍匐成丛；花深蓝色，秋叶变红",
+  "leaf": "叶互生，倒卵形，边缘具睫毛",
+  "flower": "头状聚伞花序，花高脚碟状，深蓝色",
+  "fruit": "蒴果",
+  "confusables": "蓝花丹（库中本阶段，蔓性灌木）；岷江蓝雪花（库中本阶段，灌木）",
+  "caution": "NC State 称接触可致部分人接触性皮炎；修剪时戴手套",
+  "danger": "注意",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:686555-1",
+   "https://plants.ces.ncsu.edu/plants/ceratostigma-plumbaginoides/"
+  ],
+  "notes": "NC State 页面未给出毒性评级，但称接触本种可致部分人出现接触性皮炎，记为注意；同时标注对猫狗无毒（宠物信息）。未借用白花丹属评级（跨属）。"
+ },
+ {
+  "id": "P2688",
+  "name_zh": "岷江蓝雪花",
+  "name_sci": "Ceratostigma willmottianum",
+  "family": "白花丹科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏东南部至中国中部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "枝被毛；花蓝色，高脚碟状",
+  "leaf": "叶互生，菱状卵形，被毛",
+  "flower": "头状花序，花蓝色",
+  "fruit": "蒴果",
+  "confusables": "蓝雪花（库中本阶段，草本）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:686560-1",
+   "https://plants.ces.ncsu.edu/plants/ceratostigma-willmottianum/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。同时标注对猫狗无毒（宠物信息）。"
+ },
+ {
+  "id": "P2689",
+  "name_zh": "刺鳞蓝雪花",
+  "name_sci": "Ceratostigma griffithii",
+  "family": "白花丹科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏西南部、不丹、缅甸北部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶边缘具刺毛；花蓝紫色",
+  "leaf": "叶互生，倒卵形，边缘具刺毛",
+  "flower": "头状花序，花蓝紫色",
+  "fruit": "蒴果",
+  "confusables": "岷江蓝雪花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:686552-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2690",
+  "name_zh": "深波叶补血草（勿忘我）",
+  "name_sci": "Limonium sinuatum",
+  "family": "白花丹科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚、地中海至西撒哈拉和高加索西部",
+  "life_form": "一年生或多年生草本",
+  "key_features": "叶基生，羽状深波状裂；花茎具翅；花萼干膜质，蓝紫、粉、白、黄色",
+  "leaf": "基生叶莲座状，羽状深波状分裂",
+  "flower": "伞房状聚伞花序，花萼干膜质，色多样，花冠白色或淡黄色",
+  "fruit": "蒴果",
+  "confusables": "欧洲补血草（库中P665，叶全缘）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:686979-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2691",
+  "name_zh": "补血草（中华补血草）",
+  "name_sci": "Limonium sinense",
+  "family": "白花丹科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东部和东南部至越南，琉球南部至台湾",
+  "life_form": "多年生草本",
+  "key_features": "叶基生；花序伞房状，花萼白色，花冠黄色",
+  "leaf": "基生叶莲座状，倒卵状长圆形",
+  "flower": "伞房状圆锥花序，花萼白色，花冠黄色",
+  "fruit": "蒴果",
+  "confusables": "欧洲补血草（库中P665）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:686978-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2692",
+  "name_zh": "佩氏补血草",
+  "name_sci": "Limonium perezii",
+  "family": "白花丹科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "加那利群岛（特内里费岛）",
+  "life_form": "多年生草本",
+  "key_features": "叶大，基生；花萼蓝紫色，花冠白色",
+  "leaf": "基生叶宽卵形，具长柄",
+  "flower": "圆锥花序，花萼蓝紫色，花冠白色",
+  "fruit": "蒴果",
+  "confusables": "深波叶补血草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:686918-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载本种已引入加利福尼亚和墨西哥西北部。"
+ },
+ {
+  "id": "P2693",
+  "name_zh": "大叶补血草",
+  "name_sci": "Limonium gmelini",
+  "family": "白花丹科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲中东部和东南部至西伯利亚和伊朗",
+  "life_form": "多年生草本",
+  "key_features": "叶大，基生；圆锥花序大，花淡紫色",
+  "leaf": "基生叶椭圆形，革质",
+  "flower": "大型圆锥花序，花淡紫色",
+  "fruit": "蒴果",
+  "confusables": "欧洲补血草（库中P665）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:686792-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2694",
+  "name_zh": "耳叶补血草",
+  "name_sci": "Limonium otolepis",
+  "family": "白花丹科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿富汗至中亚和中国（甘肃）",
+  "life_form": "多年生草本",
+  "key_features": "茎生叶退化为抱茎耳状鳞片；花淡紫色",
+  "leaf": "基生叶倒卵形，茎上具耳状抱茎鳞片",
+  "flower": "圆锥花序，花小，淡紫色",
+  "fruit": "蒴果",
+  "confusables": "大叶补血草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:686902-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2695",
+  "name_zh": "卡罗来纳补血草",
+  "name_sci": "Limonium carolinianum",
+  "family": "白花丹科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至墨西哥（塔毛利帕斯）、百慕大",
+  "life_form": "多年生草本",
+  "key_features": "生于盐沼；花小，淡紫色",
+  "leaf": "基生叶倒披针形",
+  "flower": "圆锥花序，花小，淡紫色",
+  "fruit": "蒴果",
+  "confusables": "欧洲补血草（库中P665）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:140342-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2696",
+  "name_zh": "黄花补血草",
+  "name_sci": "Limonium aureum",
+  "family": "白花丹科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚南部至中国北部",
+  "life_form": "多年生草本",
+  "key_features": "花萼和花冠均为金黄色",
+  "leaf": "基生叶匙形，常早枯",
+  "flower": "圆锥花序，花萼和花冠金黄色",
+  "fruit": "蒴果",
+  "confusables": "补血草（库中本阶段，花萼白色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:686651-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2697",
+  "name_zh": "四角补血草",
+  "name_sci": "Limonium tetragonum",
+  "family": "白花丹科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "朝鲜半岛南部、俄罗斯远东南部、日本中南部至琉球北部，新喀里多尼亚",
+  "life_form": "二年生草本",
+  "key_features": "生于海边；花萼白色，花冠黄色",
+  "leaf": "基生叶莲座状，匙形",
+  "flower": "圆锥花序，花萼白色，花冠黄色",
+  "fruit": "蒴果",
+  "confusables": "补血草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:687010-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2698",
+  "name_zh": "鞑靼角萼补血草",
+  "name_sci": "Goniolimon tataricum",
+  "family": "白花丹科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲东南部至哈萨克斯坦和高加索，阿尔及利亚至突尼斯",
+  "life_form": "多年生草本",
+  "key_features": "花茎具翅；花萼白色，花冠粉紫色",
+  "leaf": "基生叶莲座状，倒披针形，革质",
+  "flower": "伞房状圆锥花序，花萼白色，花冠粉紫色",
+  "fruit": "蒴果",
+  "confusables": "大叶补血草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:686600-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2699",
+  "name_zh": "颖苞刺叶石竹",
+  "name_sci": "Acantholimon glumaceum",
+  "family": "白花丹科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其东部至高加索",
+  "life_form": "垫状亚灌木",
+  "key_features": "植株成坚硬垫，叶针状刺尖；花粉红色",
+  "leaf": "叶密集，针状，先端刺尖",
+  "flower": "穗状花序，花粉红色",
+  "fruit": "蒴果",
+  "confusables": "海石竹（库中P664，叶柔软）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:685991-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2700",
+  "name_zh": "葱叶海石竹",
+  "name_sci": "Armeria alliacea",
+  "family": "白花丹科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "西班牙中东部和东部",
+  "life_form": "多年生草本",
+  "key_features": "叶线形；头状花序，花粉红色",
+  "leaf": "基生叶线形",
+  "flower": "头状花序，具干膜质苞片，花粉红色",
+  "fruit": "蒴果",
+  "confusables": "海石竹（库中P664）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:686211-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2701",
+  "name_zh": "宽叶海石竹",
+  "name_sci": "Armeria pseudarmeria",
+  "family": "白花丹科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "葡萄牙中西部（罗卡角一带）",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶较宽，带状；头状花序大，花白色至粉红色",
+  "leaf": "叶簇生，带状披针形",
+  "flower": "头状花序，花白色至粉红色",
+  "fruit": "蒴果",
+  "confusables": "海石竹（库中P664，叶线形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:686386-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2702",
+  "name_zh": "苏氏穗花补血草（鼠尾补血草）",
+  "name_sci": "Psylliostachys suworowii",
+  "family": "白花丹科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中亚至阿富汗",
+  "life_form": "一年生草本",
+  "key_features": "穗状花序细长，粉红色",
+  "leaf": "基生叶莲座状，羽状浅裂",
+  "flower": "穗状花序细长，花粉红色",
+  "fruit": "蒴果",
+  "confusables": "深波叶补血草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:687122-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 列 Limonium suworowii 为本种异名。"
+ },
+ {
+  "id": "P2703",
+  "name_zh": "鸡娃草",
+  "name_sci": "Plumbagella micrantha",
+  "family": "白花丹科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中亚至西伯利亚南部和中国西部、北部",
+  "life_form": "一年生草本",
+  "key_features": "茎具棱，棱上具小皮刺；花小，淡蓝紫色",
+  "leaf": "叶互生，基部抱茎",
+  "flower": "短穗状花序，花小，淡蓝紫色",
+  "fruit": "蒴果",
+  "confusables": "欧洲白花丹（库中本阶段，多年生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:687047-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 列 Plumbago micrantha 为本种异名。"
+ },
+ {
+  "id": "P2704",
+  "name_zh": "地中海补血木",
+  "name_sci": "Limoniastrum monopetalum",
+  "family": "白花丹科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "地中海地区",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶肉质，灰绿色；花粉紫色",
+  "leaf": "叶互生，肉质，线状匙形",
+  "flower": "穗状花序，花粉紫色",
+  "fruit": "蒴果",
+  "confusables": "佩氏补血草（库中本阶段，草本）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:686612-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2705",
+  "name_zh": "甘蒙柽柳",
+  "name_sci": "Tamarix austromongolica",
+  "family": "柽柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国北部（至河南）",
+  "life_form": "灌木或小乔木",
+  "key_features": "枝条细长，叶鳞片状；总状花序，花小，粉红色至白色",
+  "leaf": "叶鳞片状，互生",
+  "flower": "总状花序，花小，粉红色",
+  "fruit": "蒴果",
+  "confusables": "柽柳（库中P489）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828065-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2706",
+  "name_zh": "密花柽柳",
+  "name_sci": "Tamarix arceuthoides",
+  "family": "柽柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中亚至蒙古和喜马拉雅西部",
+  "life_form": "灌木或小乔木",
+  "key_features": "枝条细长，叶鳞片状；总状花序，花小，粉红色至白色",
+  "leaf": "叶鳞片状，互生",
+  "flower": "总状花序，花小，粉红色至白色",
+  "fruit": "蒴果",
+  "confusables": "多枝柽柳（库中P2163）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828057-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2707",
+  "name_zh": "长穗柽柳",
+  "name_sci": "Tamarix elongata",
+  "family": "柽柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中亚至蒙古和中国北部",
+  "life_form": "灌木或小乔木",
+  "key_features": "花序长，春季先叶开花",
+  "leaf": "叶鳞片状，互生",
+  "flower": "总状花序长，花粉红色",
+  "fruit": "蒴果",
+  "confusables": "多枝柽柳（库中P2163）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828098-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2708",
+  "name_zh": "四蕊柽柳",
+  "name_sci": "Tamarix tetrandra",
+  "family": "柽柳科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲东南部至叙利亚和阿富汗，克里米亚",
+  "life_form": "灌木或小乔木",
+  "key_features": "花四数，雄蕊四枚；春季开花",
+  "leaf": "叶鳞片状，互生",
+  "flower": "总状花序，花四数，粉红色",
+  "fruit": "蒴果",
+  "confusables": "小花柽柳（库中P2165）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828239-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载本种已引入阿尔巴尼亚、德国、匈牙利和罗马尼亚。"
+ },
+ {
+  "id": "P2709",
+  "name_zh": "塔克拉玛干柽柳",
+  "name_sci": "Tamarix taklamakanensis",
+  "family": "柽柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "新疆至中国（甘肃）",
+  "life_form": "乔木",
+  "key_features": "枝条细长，叶鳞片状；总状花序，花小，粉红色至白色",
+  "leaf": "叶鳞片状，互生",
+  "flower": "总状花序，花小，粉红色",
+  "fruit": "蒴果",
+  "confusables": "多枝柽柳（库中P2163）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828229-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2710",
+  "name_zh": "异株柽柳",
+  "name_sci": "Tamarix dioica",
+  "family": "柽柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "伊朗南部和东部至缅甸",
+  "life_form": "乔木",
+  "key_features": "雌雄异株；花紫红色",
+  "leaf": "叶鳞片状，互生",
+  "flower": "总状花序，花紫红色，雌雄异株",
+  "fruit": "蒴果",
+  "confusables": "无叶柽柳（库中P2166）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60459427-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2711",
+  "name_zh": "短穗柽柳",
+  "name_sci": "Tamarix laxa",
+  "family": "柽柳科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧俄南部至西伯利亚西南部和中国北部",
+  "life_form": "灌木或小乔木",
+  "key_features": "花序短而疏，春季开花",
+  "leaf": "叶鳞片状，互生",
+  "flower": "总状花序短，花粉红色",
+  "fruit": "蒴果",
+  "confusables": "刚毛柽柳（库中P2169）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828146-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2712",
+  "name_zh": "抱茎柽柳",
+  "name_sci": "Tamarix amplexicaulis",
+  "family": "柽柳科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "撒哈拉至叙利亚和阿拉伯半岛",
+  "life_form": "灌木",
+  "key_features": "叶基部抱茎",
+  "leaf": "叶鳞片状，基部抱茎",
+  "flower": "总状花序，花小，粉红色",
+  "fruit": "蒴果",
+  "confusables": "尼罗柽柳（库中P2170）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828041-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2713",
+  "name_zh": "塞内加尔柽柳",
+  "name_sci": "Tamarix senegalensis",
+  "family": "柽柳科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "佛得角至阿拉伯半岛，叙利亚至巴基斯坦",
+  "life_form": "灌木或小乔木",
+  "key_features": "生于海岸和干旱沙地",
+  "leaf": "枝条细长，叶鳞片状",
+  "flower": "总状花序，花小，粉红色至白色",
+  "fruit": "蒴果",
+  "confusables": "尼罗柽柳（库中P2170）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828214-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2714",
+  "name_zh": "南非柽柳",
+  "name_sci": "Tamarix usneoides",
+  "family": "柽柳科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "安哥拉至南非开普省",
+  "life_form": "灌木或小乔木",
+  "key_features": "枝条下垂；叶鳞片状",
+  "leaf": "叶鳞片状，互生",
+  "flower": "总状花序，花小，白色至淡粉色",
+  "fruit": "蒴果",
+  "confusables": "非洲柽柳（库中P2167）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828247-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2715",
+  "name_zh": "马斯喀特柽柳",
+  "name_sci": "Tamarix mascatensis",
+  "family": "柽柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿拉伯半岛至巴基斯坦西南部",
+  "life_form": "乔木",
+  "key_features": "枝条细长，叶鳞片状；总状花序，花小，粉红色至白色",
+  "leaf": "叶鳞片状，互生",
+  "flower": "总状花序，花小，粉红色",
+  "fruit": "蒴果",
+  "confusables": "无叶柽柳（库中P2166）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828164-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2716",
+  "name_zh": "具鳞水柏枝",
+  "name_sci": "Myricaria squamosa",
+  "family": "柽柳科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "克里米亚、高加索至中亚和中国",
+  "life_form": "灌木",
+  "key_features": "枝条直立；总状花序侧生，花粉红色",
+  "leaf": "叶鳞片状，披针形",
+  "flower": "总状花序侧生，花粉红色",
+  "fruit": "蒴果，种子顶端具芒柱",
+  "confusables": "德国水柏枝（库中P2174）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:827981-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2717",
+  "name_zh": "宽苞水柏枝",
+  "name_sci": "Myricaria bracteata",
+  "family": "柽柳科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "克里米亚至西伯利亚西南部和中国西部、北部",
+  "life_form": "灌木",
+  "key_features": "苞片宽大；总状花序顶生，花粉红色",
+  "leaf": "叶鳞片状，披针形",
+  "flower": "总状花序顶生，苞片宽大，花粉红色",
+  "fruit": "蒴果，种子顶端具芒柱",
+  "confusables": "具鳞水柏枝（库中本阶段，花序侧生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:827964-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2718",
+  "name_zh": "疏花水柏枝",
+  "name_sci": "Myricaria laxiflora",
+  "family": "柽柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川、湖北）",
+  "life_form": "灌木",
+  "key_features": "生于河岸；花序疏散，花粉红色",
+  "leaf": "叶鳞片状，披针形",
+  "flower": "总状花序疏散，花粉红色",
+  "fruit": "蒴果",
+  "confusables": "宽苞水柏枝（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:914249-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2719",
+  "name_zh": "秀丽水柏枝",
+  "name_sci": "Myrtama elegans",
+  "family": "柽柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中亚至巴基斯坦和中国西部",
+  "life_form": "灌木或小乔木",
+  "key_features": "总状花序，花较大，粉红色",
+  "leaf": "叶鳞片状，长圆形",
+  "flower": "总状花序，花粉红色",
+  "fruit": "蒴果",
+  "confusables": "宽苞水柏枝（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:827984-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2720",
+  "name_zh": "黄花红砂",
+  "name_sci": "Reaumuria trigyna",
+  "family": "柽柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国北部",
+  "life_form": "亚灌木",
+  "key_features": "叶肉质，圆柱形；花单生，黄白色",
+  "leaf": "叶肉质，圆柱形，簇生",
+  "flower": "花单生叶腋，花瓣黄白色",
+  "fruit": "蒴果",
+  "confusables": "红砂（库中P2175）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828019-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2721",
+  "name_zh": "毛红砂",
+  "name_sci": "Reaumuria hirtella",
+  "family": "柽柳科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "利比亚至阿拉伯半岛",
+  "life_form": "亚灌木",
+  "key_features": "枝叶被毛；花粉红色至白色",
+  "leaf": "叶肉质，线形，被毛",
+  "flower": "花单生，粉红色至白色",
+  "fruit": "蒴果",
+  "confusables": "红砂（库中P2175）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:827998-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2722",
+  "name_zh": "突厥红砂",
+  "name_sci": "Reaumuria turkestanica",
+  "family": "柽柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "外高加索东部至中亚和阿富汗",
+  "life_form": "亚灌木",
+  "key_features": "叶肉质；花单生",
+  "leaf": "叶肉质，线形",
+  "flower": "花单生，粉红色至白色",
+  "fruit": "蒴果",
+  "confusables": "红砂（库中P2175）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P68",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828020-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
