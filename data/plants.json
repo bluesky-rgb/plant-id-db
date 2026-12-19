@@ -68834,5 +68834,980 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323789-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2763",
+  "name_zh": "地耳草",
+  "name_sci": "Hypericum japonicum",
+  "family": "金丝桃科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "印度次大陆至千岛群岛和澳大拉西亚",
+  "life_form": "一年生草本",
+  "key_features": "植株矮小；叶小，抱茎；花小，黄色",
+  "leaf": "叶对生，卵形，基部抱茎，具透明腺点",
+  "flower": "聚伞花序，花小，黄色",
+  "fruit": "蒴果",
+  "confusables": "元宝草（库中本阶段，叶基部合生贯穿）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323251-2"
+  ],
+  "notes": "未见本种的毒性评级来源。同属记录不一致（库中大萼金丝桃为剧毒、贯叶连翘和灌木金丝桃为有毒、多数为无），故不借用。"
+ },
+ {
+  "id": "P2764",
+  "name_zh": "元宝草",
+  "name_sci": "Hypericum sampsonii",
+  "family": "金丝桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本南部、台湾、中国中部和南部至中南半岛北部",
+  "life_form": "多年生草本",
+  "key_features": "对生叶基部合生，茎贯穿其中",
+  "leaf": "叶对生，基部合生成一体，茎贯穿，具黑色腺点",
+  "flower": "伞房状聚伞花序，花黄色",
+  "fruit": "蒴果",
+  "confusables": "贯叶连翘（库中P435，叶不合生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:433828-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属记录不一致（库中大萼金丝桃为剧毒、贯叶连翘和灌木金丝桃为有毒、多数为无），故不借用。"
+ },
+ {
+  "id": "P2765",
+  "name_zh": "无孔金丝桃",
+  "name_sci": "Hypericum maculatum",
+  "family": "金丝桃科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚中部",
+  "life_form": "多年生草本",
+  "key_features": "茎四棱；叶无透明腺点；花黄色，具黑色腺点",
+  "leaf": "叶对生，卵形至椭圆形",
+  "flower": "聚伞花序，花黄色，花瓣具黑色腺点",
+  "fruit": "蒴果",
+  "confusables": "贯叶连翘（库中P435，茎具两棱、叶具透明腺点）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:325096-2"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载 Hypericum × desetangsii 为本种与贯叶连翘的杂种。同属记录不一致（库中大萼金丝桃为剧毒、贯叶连翘和灌木金丝桃为有毒、多数为无），故不借用。"
+ },
+ {
+  "id": "P2766",
+  "name_zh": "四翅金丝桃",
+  "name_sci": "Hypericum tetrapterum",
+  "family": "金丝桃科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至高加索，地中海至伊朗",
+  "life_form": "多年生草本",
+  "key_features": "茎具四翅；生于湿地；花淡黄色",
+  "leaf": "叶对生，卵形，具透明腺点",
+  "flower": "聚伞花序，花小，淡黄色",
+  "fruit": "蒴果",
+  "confusables": "无孔金丝桃（库中本阶段，茎具棱无翅）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:433905-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属记录不一致（库中大萼金丝桃为剧毒、贯叶连翘和灌木金丝桃为有毒、多数为无），故不借用。"
+ },
+ {
+  "id": "P2767",
+  "name_zh": "奥林匹斯金丝桃",
+  "name_sci": "Hypericum olympicum",
+  "family": "金丝桃科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "巴尔干半岛北部和中部至土耳其西北部",
+  "life_form": "亚灌木",
+  "key_features": "植株低矮丛生；叶灰绿色；花大，金黄色",
+  "leaf": "叶对生，狭椭圆形，灰绿色",
+  "flower": "聚伞花序，花大，金黄色",
+  "fruit": "蒴果",
+  "confusables": "大萼金丝桃（库中P2149）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:433682-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属记录不一致（库中大萼金丝桃为剧毒、贯叶连翘和灌木金丝桃为有毒、多数为无），故不借用。"
+ },
+ {
+  "id": "P2768",
+  "name_zh": "山地金丝桃",
+  "name_sci": "Hypericum montanum",
+  "family": "金丝桃科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至高加索西部，非洲西北部",
+  "life_form": "多年生草本",
+  "key_features": "叶缘具黑色腺点；花淡黄色，排成紧密花序",
+  "leaf": "叶对生，卵形，抱茎，边缘具黑色腺点",
+  "flower": "聚伞花序紧密，花淡黄色",
+  "fruit": "蒴果",
+  "confusables": "毛金丝桃（库中P2156，植株被毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:433620-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属记录不一致（库中大萼金丝桃为剧毒、贯叶连翘和灌木金丝桃为有毒、多数为无），故不借用。"
+ },
+ {
+  "id": "P2769",
+  "name_zh": "秀丽金丝桃",
+  "name_sci": "Hypericum pulchrum",
+  "family": "金丝桃科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲西北部和西部至克罗地亚西北部",
+  "life_form": "多年生草本",
+  "key_features": "茎细，常带红色；花蕾红色，花黄色",
+  "leaf": "叶对生，卵状心形，抱茎",
+  "flower": "聚伞花序，花黄色，花蕾带红色",
+  "fruit": "蒴果",
+  "confusables": "山地金丝桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:433764-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属记录不一致（库中大萼金丝桃为剧毒、贯叶连翘和灌木金丝桃为有毒、多数为无），故不借用。"
+ },
+ {
+  "id": "P2770",
+  "name_zh": "沼生金丝桃",
+  "name_sci": "Hypericum elodes",
+  "family": "金丝桃科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "亚速尔群岛、欧洲西部和西南部",
+  "life_form": "多年生草本",
+  "key_features": "生于沼泽；全株被灰白色绒毛；花黄色，不完全开放",
+  "leaf": "叶对生，圆形，被绒毛",
+  "flower": "聚伞花序，花黄色",
+  "fruit": "蒴果",
+  "confusables": "四翅金丝桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:433400-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属记录不一致（库中大萼金丝桃为剧毒、贯叶连翘和灌木金丝桃为有毒、多数为无），故不借用。"
+ },
+ {
+  "id": "P2771",
+  "name_zh": "四瓣金丝桃",
+  "name_sci": "Hypericum tetrapetalum",
+  "family": "金丝桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "阿拉巴马至佛罗里达南部，古巴西部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "花四瓣，黄色；萼片宽大",
+  "leaf": "叶对生，卵形，抱茎",
+  "flower": "花单生或数朵，四瓣，黄色",
+  "fruit": "蒴果",
+  "confusables": "圣安德鲁十字（库中P2160）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:433904-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属记录不一致（库中大萼金丝桃为剧毒、贯叶连翘和灌木金丝桃为有毒、多数为无），故不借用。"
+ },
+ {
+  "id": "P2772",
+  "name_zh": "卡尔姆金丝桃",
+  "name_sci": "Hypericum kalmianum",
+  "family": "金丝桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中北部和东北部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶狭，灰绿色；花亮黄色",
+  "leaf": "叶对生，线状长圆形",
+  "flower": "聚伞花序，花亮黄色",
+  "fruit": "蒴果",
+  "confusables": "灌木金丝桃（库中P2158）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:433528-1",
+   "https://plants.ces.ncsu.edu/plants/hypericum-kalmianum/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。NC State 称其叶对家畜有毒（光敏性），属牲畜信息，未作为人类毒性依据。同属记录不一致（库中大萼金丝桃为剧毒、贯叶连翘和灌木金丝桃为有毒、多数为无），故不借用。"
+ },
+ {
+  "id": "P2773",
+  "name_zh": "小花金丝桃",
+  "name_sci": "Hypericum mutilum",
+  "family": "金丝桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至墨西哥东部",
+  "life_form": "一年生或多年生草本",
+  "key_features": "植株纤细；花极小，黄色",
+  "leaf": "叶对生，卵形，抱茎",
+  "flower": "聚伞花序，花极小，黄色",
+  "fruit": "蒴果",
+  "confusables": "地耳草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:126289-2"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载本种已引入南美、欧洲部分地区等。同属记录不一致（库中大萼金丝桃为剧毒、贯叶连翘和灌木金丝桃为有毒、多数为无），故不借用。"
+ },
+ {
+  "id": "P2774",
+  "name_zh": "川滇金丝桃",
+  "name_sci": "Hypericum forrestii",
+  "family": "金丝桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川中西部、云南北部和西南部）至缅甸东北部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "花大，碗状，金黄色；秋叶变红",
+  "leaf": "叶对生，卵形",
+  "flower": "花单生或数朵，碗状，金黄色",
+  "fruit": "蒴果",
+  "confusables": "金丝梅（库中P2153）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:433440-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属记录不一致（库中大萼金丝桃为剧毒、贯叶连翘和灌木金丝桃为有毒、多数为无），故不借用。"
+ },
+ {
+  "id": "P2775",
+  "name_zh": "栽秧花",
+  "name_sci": "Hypericum beanii",
+  "family": "金丝桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南中东部和东南部、贵州东南部）",
+  "life_form": "灌木",
+  "key_features": "花大，星状至碗状，金黄色",
+  "leaf": "叶对生，狭椭圆形",
+  "flower": "聚伞花序，花金黄色",
+  "fruit": "蒴果",
+  "confusables": "金丝桃（库中P2152）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:433246-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属记录不一致（库中大萼金丝桃为剧毒、贯叶连翘和灌木金丝桃为有毒、多数为无），故不借用。"
+ },
+ {
+  "id": "P2776",
+  "name_zh": "龙胆状金丝桃",
+  "name_sci": "Hypericum gentianoides",
+  "family": "金丝桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中部和东部",
+  "life_form": "一年生草本",
+  "key_features": "茎多分枝，丝状；叶退化为鳞片；花极小，黄色",
+  "leaf": "叶极小，鳞片状，贴茎",
+  "flower": "花极小，黄色，生于枝顶",
+  "fruit": "蒴果",
+  "confusables": "小花金丝桃（库中本阶段，叶正常）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:126230-2"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载本种已引入巴西南部、法国等地。同属记录不一致（库中大萼金丝桃为剧毒、贯叶连翘和灌木金丝桃为有毒、多数为无），故不借用。"
+ },
+ {
+  "id": "P2777",
+  "name_zh": "斑点金丝桃",
+  "name_sci": "Hypericum punctatum",
+  "family": "金丝桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "茎、叶和花瓣密布黑色腺点；花黄色",
+  "leaf": "叶对生，长圆形，密布黑色腺点",
+  "flower": "聚伞花序，花黄色，花瓣具黑点",
+  "fruit": "蒴果",
+  "confusables": "贯叶连翘（库中P435）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30020021-2"
+  ],
+  "notes": "未见本种的毒性评级来源。同属记录不一致（库中大萼金丝桃为剧毒、贯叶连翘和灌木金丝桃为有毒、多数为无），故不借用。"
+ },
+ {
+  "id": "P2778",
+  "name_zh": "巴利阿里金丝桃",
+  "name_sci": "Hypericum balearicum",
+  "family": "金丝桃科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "巴利阿里群岛",
+  "life_form": "灌木",
+  "key_features": "叶小，边缘波状，具瘤状腺体；花黄色",
+  "leaf": "叶对生，小，边缘波状",
+  "flower": "花单生，黄色",
+  "fruit": "蒴果",
+  "confusables": "加那利金丝桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:433238-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属记录不一致（库中大萼金丝桃为剧毒、贯叶连翘和灌木金丝桃为有毒、多数为无），故不借用。"
+ },
+ {
+  "id": "P2779",
+  "name_zh": "加那利金丝桃",
+  "name_sci": "Hypericum canariense",
+  "family": "金丝桃科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马德拉群岛、加那利群岛",
+  "life_form": "灌木或小乔木",
+  "key_features": "叶狭；圆锥状聚伞花序，花黄色",
+  "leaf": "叶对生，披针形",
+  "flower": "聚伞花序，花黄色",
+  "fruit": "蒴果",
+  "confusables": "巴利阿里金丝桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:433294-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载本种已引入加利福尼亚、夏威夷和爱尔兰。同属记录不一致（库中大萼金丝桃为剧毒、贯叶连翘和灌木金丝桃为有毒、多数为无），故不借用。"
+ },
+ {
+  "id": "P2780",
+  "name_zh": "贵州金丝桃",
+  "name_sci": "Hypericum kouytchense",
+  "family": "金丝桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（贵州、广西）",
+  "life_form": "灌木",
+  "key_features": "枝拱垂；花大，星状，金黄色；雄蕊长",
+  "leaf": "叶对生，卵形",
+  "flower": "花单生或数朵，星状，金黄色",
+  "fruit": "蒴果",
+  "confusables": "金丝桃（库中P2152）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:433539-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载本种已引入夏威夷和新西兰南岛。同属记录不一致（库中大萼金丝桃为剧毒、贯叶连翘和灌木金丝桃为有毒、多数为无），故不借用。"
+ },
+ {
+  "id": "P2781",
+  "name_zh": "多叶金丝桃",
+  "name_sci": "Hypericum polyphyllum",
+  "family": "金丝桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其南部至叙利亚西北部",
+  "life_form": "亚灌木",
+  "key_features": "植株低矮；叶小，密集；花黄色",
+  "leaf": "叶对生，小，线状长圆形，密集",
+  "flower": "聚伞花序，花黄色",
+  "fruit": "蒴果",
+  "confusables": "奥林匹斯金丝桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:433739-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属记录不一致（库中大萼金丝桃为剧毒、贯叶连翘和灌木金丝桃为有毒、多数为无），故不借用。"
+ },
+ {
+  "id": "P2782",
+  "name_zh": "展萼金丝桃",
+  "name_sci": "Hypericum lancasteri",
+  "family": "金丝桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川西南部、云南西部和中北部、贵州中部）",
+  "life_form": "亚灌木或灌木",
+  "key_features": "萼片展开；花金黄色",
+  "leaf": "叶对生，披针形",
+  "flower": "花数朵，金黄色，萼片展开",
+  "fruit": "蒴果",
+  "confusables": "川滇金丝桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:906358-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属记录不一致（库中大萼金丝桃为剧毒、贯叶连翘和灌木金丝桃为有毒、多数为无），故不借用。"
+ },
+ {
+  "id": "P2783",
+  "name_zh": "卷耳状金丝桃",
+  "name_sci": "Hypericum cerastoides",
+  "family": "金丝桃科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "北马其顿至土耳其西北部",
+  "life_form": "亚灌木",
+  "key_features": "植株低矮，被毛；花大，黄色",
+  "leaf": "叶对生，长圆形，被毛",
+  "flower": "花数朵，黄色",
+  "fruit": "蒴果",
+  "confusables": "奥林匹斯金丝桃（库中本阶段，无毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:433309-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属记录不一致（库中大萼金丝桃为剧毒、贯叶连翘和灌木金丝桃为有毒、多数为无），故不借用。"
+ },
+ {
+  "id": "P2784",
+  "name_zh": "黄牛木",
+  "name_sci": "Cratoxylum cochinchinense",
+  "family": "金丝桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "孟加拉国至中国（云南南部至广东南部）和马来西亚西部、中部",
+  "life_form": "灌木或乔木",
+  "key_features": "树皮片状剥落；花粉红色至深红色",
+  "leaf": "叶对生，椭圆形，背面具腺点",
+  "flower": "聚伞花序，花粉红色至深红色",
+  "fruit": "蒴果",
+  "confusables": "红芽木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:433054-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2785",
+  "name_zh": "红芽木",
+  "name_sci": "Cratoxylum formosum",
+  "family": "金丝桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿萨姆至中国南部和马来西亚西部、中部",
+  "life_form": "乔木",
+  "key_features": "嫩叶红色；花粉红色",
+  "leaf": "叶对生，椭圆形",
+  "flower": "花簇生，粉红色",
+  "fruit": "蒴果",
+  "confusables": "黄牛木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:433057-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2786",
+  "name_zh": "圭亚那维斯木",
+  "name_sci": "Vismia guianensis",
+  "family": "金丝桃科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "特立尼达至南美热带",
+  "life_form": "灌木或乔木",
+  "key_features": "叶背被锈色毛；花黄绿色",
+  "leaf": "叶对生，卵形，背面被锈色毛",
+  "flower": "圆锥花序，花黄绿色",
+  "fruit": "浆果",
+  "confusables": "哈伦加木（库中P2162）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30051774-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2787",
+  "name_zh": "退热疮籽木",
+  "name_sci": "Psorospermum febrifugum",
+  "family": "金丝桃科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲",
+  "life_form": "灌木或乔木",
+  "key_features": "叶背具腺点；花白色至淡黄色",
+  "leaf": "叶对生，椭圆形，具腺点",
+  "flower": "聚伞花序，花白色至淡黄色",
+  "fruit": "浆果",
+  "confusables": "哈伦加木（库中P2162）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:434030-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2788",
+  "name_zh": "大叶藤黄",
+  "name_sci": "Garcinia xanthochymus",
+  "family": "藤黄科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中国（云南、广西西南部）和中南半岛",
+  "life_form": "乔木",
+  "key_features": "叶大，革质；果球形，成熟时黄色",
+  "leaf": "叶对生，长圆形，革质",
+  "flower": "花簇生，白色至淡黄色",
+  "fruit": "浆果，球形，黄色",
+  "confusables": "山竹（库中P172，果紫黑色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1164363-2"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载本种已引入东南亚、大洋洲和美洲部分地区。"
+ },
+ {
+  "id": "P2789",
+  "name_zh": "藤黄果（马拉巴罗望子）",
+  "name_sci": "Garcinia gummi-gutta",
+  "family": "藤黄科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度西部",
+  "life_form": "乔木",
+  "key_features": "果具纵棱，成熟时黄色至橙红色",
+  "leaf": "叶对生，椭圆形，革质",
+  "flower": "花簇生，淡黄色",
+  "fruit": "浆果，具纵棱",
+  "confusables": "印度藤黄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:427982-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2790",
+  "name_zh": "爪哇凤果",
+  "name_sci": "Garcinia dulcis",
+  "family": "藤黄科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "阿萨姆至昆士兰北部",
+  "life_form": "乔木",
+  "key_features": "叶大，革质；果球形，橙黄色",
+  "leaf": "叶对生，长圆形，革质",
+  "flower": "花簇生，黄白色",
+  "fruit": "浆果，橙黄色",
+  "confusables": "大叶藤黄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:427931-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2791",
+  "name_zh": "印度藤黄（可可姆）",
+  "name_sci": "Garcinia indica",
+  "family": "藤黄科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度西部和西南部",
+  "life_form": "乔木",
+  "key_features": "果球形，成熟时深紫色",
+  "leaf": "叶对生，长圆形",
+  "flower": "花簇生",
+  "fruit": "浆果，深紫色",
+  "confusables": "山竹（库中P172）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:428006-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2792",
+  "name_zh": "岭南山竹子",
+  "name_sci": "Garcinia oblongifolia",
+  "family": "藤黄科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（广西、广东）至中南半岛北部",
+  "life_form": "乔木",
+  "key_features": "叶革质；果卵球形，黄色",
+  "leaf": "叶对生，长圆形，革质",
+  "flower": "花单生或簇生，橙黄色",
+  "fruit": "浆果，黄色",
+  "confusables": "木竹子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:428130-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2793",
+  "name_zh": "木竹子（多花山竹子）",
+  "name_sci": "Garcinia multiflora",
+  "family": "藤黄科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至中南半岛北部、台湾南部",
+  "life_form": "乔木",
+  "key_features": "花多，橙黄色；果球形",
+  "leaf": "叶对生，卵形，革质",
+  "flower": "聚伞花序，花橙黄色",
+  "fruit": "浆果，球形",
+  "confusables": "岭南山竹子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:428109-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2794",
+  "name_zh": "非洲山竹",
+  "name_sci": "Garcinia livingstonei",
+  "family": "藤黄科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带和南部非洲、科摩罗",
+  "life_form": "乔木",
+  "key_features": "叶常三枚轮生；果小，橙色",
+  "leaf": "叶轮生，长圆形，革质",
+  "flower": "花簇生，淡黄绿色",
+  "fruit": "浆果，橙色",
+  "confusables": "山竹（库中P172）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:428049-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2795",
+  "name_zh": "马德罗诺",
+  "name_sci": "Garcinia madruno",
+  "family": "藤黄科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "特立尼达至中美洲和南美热带",
+  "life_form": "乔木",
+  "key_features": "果表面具瘤状突起，黄色",
+  "leaf": "叶对生，长圆形，革质",
+  "flower": "花簇生，白色",
+  "fruit": "浆果，黄色，具瘤",
+  "confusables": "中美山竹（库中本阶段，果面光滑）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:277321-2"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 列 Calophyllum madruno 为本种异名。"
+ },
+ {
+  "id": "P2796",
+  "name_zh": "福木（菲岛福木）",
+  "name_sci": "Garcinia subelliptica",
+  "family": "藤黄科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "琉球、台湾南部至菲律宾、爪哇",
+  "life_form": "灌木或乔木",
+  "key_features": "叶厚革质，对生；果球形，黄色",
+  "leaf": "叶对生，椭圆形，厚革质",
+  "flower": "花簇生，黄白色",
+  "fruit": "浆果，黄色",
+  "confusables": "大叶藤黄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:428254-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2797",
+  "name_zh": "中美山竹",
+  "name_sci": "Garcinia intermedia",
+  "family": "藤黄科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥中部至厄瓜多尔",
+  "life_form": "乔木",
+  "key_features": "果小，椭圆形，黄色至橙色",
+  "leaf": "叶对生，椭圆形",
+  "flower": "花簇生，白色",
+  "fruit": "浆果，黄色至橙色",
+  "confusables": "马德罗诺（库中本阶段，果具瘤）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:277320-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2798",
+  "name_zh": "书带木（猪胶树）",
+  "name_sci": "Clusia rosea",
+  "family": "藤黄科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "佛罗里达至委内瑞拉和厄瓜多尔",
+  "life_form": "乔木或半附生",
+  "key_features": "叶厚，倒卵形；花大，白色至粉红色",
+  "leaf": "叶对生，倒卵形，厚革质",
+  "flower": "花单生，白色至粉红色",
+  "fruit": "蒴果",
+  "confusables": "大叶书带木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:61583-2"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载本种已引入巴西东北部、夏威夷等地。"
+ },
+ {
+  "id": "P2799",
+  "name_zh": "大叶书带木",
+  "name_sci": "Clusia major",
+  "family": "藤黄科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "小安的列斯群岛至特立尼达",
+  "life_form": "乔木",
+  "key_features": "叶厚，倒卵形；花白色",
+  "leaf": "叶对生，倒卵形，厚革质",
+  "flower": "花单生，白色",
+  "fruit": "蒴果",
+  "confusables": "书带木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:315123-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2800",
+  "name_zh": "巴库里果",
+  "name_sci": "Platonia insignis",
+  "family": "藤黄科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "委内瑞拉南部至圭亚那地区和巴西北部、东北部",
+  "life_form": "乔木",
+  "key_features": "花大，粉红色；果大，黄色",
+  "leaf": "叶对生，椭圆形，革质",
+  "flower": "花单生，粉红色",
+  "fruit": "浆果，黄色",
+  "confusables": "山竹（库中P172）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:326389-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2801",
+  "name_zh": "球花森氏藤黄",
+  "name_sci": "Symphonia globulifera",
+  "family": "藤黄科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "非洲"
+  ],
+  "distribution": "墨西哥南部至热带美洲，西非热带至乍得和坦桑尼亚",
+  "life_form": "乔木",
+  "key_features": "花深红色，球形",
+  "leaf": "叶对生，披针形，革质",
+  "flower": "花簇生，深红色，球形",
+  "fruit": "浆果",
+  "confusables": "巴库里果（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:429281-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2802",
+  "name_zh": "非洲五蕊藤黄",
+  "name_sci": "Pentadesma butyracea",
+  "family": "藤黄科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "非洲西部和中西部热带",
+  "life_form": "乔木",
+  "key_features": "果大，浆果状",
+  "leaf": "叶对生，长圆形，革质",
+  "flower": "聚伞花序，花大",
+  "fruit": "浆果",
+  "confusables": "非洲山竹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P70",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:428981-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
