@@ -65864,5 +65864,979 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271896-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2643",
+  "name_zh": "凤仙花",
+  "name_sci": "Impatiens balsamina",
+  "family": "凤仙花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度西部和南部，斯里兰卡",
+  "life_form": "一年生草本",
+  "key_features": "茎肉质；花腋生，具距，色多样；蒴果被毛，弹裂",
+  "leaf": "叶互生，披针形，边缘具锯齿",
+  "flower": "花单生或簇生叶腋，具弯距，粉红、紫、白等色",
+  "fruit": "蒴果，被毛，成熟后弹裂",
+  "confusables": "华凤仙（库中本阶段）",
+  "caution": "NC State 评为低毒；勿误食",
+  "danger": "注意",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:373978-1",
+   "https://plants.ces.ncsu.edu/plants/impatiens-balsamina/"
+  ],
+  "notes": "NC State 评为低毒，毒性成分为草酸钙，可能含皂苷；同时标注对猫狗无毒（宠物信息）。POWO 记载本种已广泛引入各地。"
+ },
+ {
+  "id": "P2644",
+  "name_zh": "非洲凤仙（苏丹凤仙花）",
+  "name_sci": "Impatiens walleriana",
+  "family": "凤仙花科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "肯尼亚东南部至非洲南部热带",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "茎肉质；花扁平，具细长距，色多样",
+  "leaf": "叶互生或上部近轮生，卵形，边缘具齿",
+  "flower": "花单生或数朵，扁平，具细长距",
+  "fruit": "蒴果，成熟后弹裂",
+  "confusables": "新几内亚凤仙（库中本阶段，叶常具彩斑）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:374419-1",
+   "https://plants.ces.ncsu.edu/plants/impatiens-walleriana/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。同时标注对猫狗无毒（宠物信息）。POWO 记载本种已广泛引入各地。"
+ },
+ {
+  "id": "P2645",
+  "name_zh": "新几内亚凤仙",
+  "name_sci": "Impatiens hawkeri",
+  "family": "凤仙花科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新几内亚、俾斯麦群岛、所罗门群岛",
+  "life_form": "多年生草本",
+  "key_features": "叶轮生，常具彩色斑纹；花大，扁平，具距",
+  "leaf": "叶轮生，披针形，常具彩斑",
+  "flower": "花大，扁平，具细长距",
+  "fruit": "蒴果，成熟后弹裂",
+  "confusables": "非洲凤仙（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:374127-1",
+   "https://plants.ces.ncsu.edu/plants/impatiens-hawkeri/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P2646",
+  "name_zh": "喜马拉雅凤仙花",
+  "name_sci": "Impatiens glandulifera",
+  "family": "凤仙花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "巴基斯坦北部至尼泊尔",
+  "life_form": "一年生草本",
+  "key_features": "植株高大，茎中空带红色；叶柄具腺体；花粉红至紫红色，盔状",
+  "leaf": "叶对生或轮生，披针形，边缘具齿，叶柄具腺体",
+  "flower": "总状花序，花盔状，粉红至紫红色",
+  "fruit": "蒴果，成熟后弹裂",
+  "confusables": "水金凤（库中本阶段，花黄色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30221088-2"
+  ],
+  "notes": "未见本种的毒性评级来源。同属中 NC State 对凤仙花和北美橙凤仙评为低毒，但对非洲凤仙、新几内亚凤仙、北美黄凤仙页面未给评级，同属记录不一致，故不借用。"
+ },
+ {
+  "id": "P2647",
+  "name_zh": "北美橙凤仙",
+  "name_sci": "Impatiens capensis",
+  "family": "凤仙花科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大至美国北部、中部和东部",
+  "life_form": "一年生草本",
+  "key_features": "花橙色，具红褐色斑点；距向下弯曲",
+  "leaf": "叶互生，卵形，边缘具粗齿",
+  "flower": "花下垂，橙色，具斑点，距弯曲",
+  "fruit": "蒴果，成熟后弹裂",
+  "confusables": "北美黄凤仙（库中本阶段，花淡黄色）",
+  "caution": "NC State 评为低毒；勿误食",
+  "danger": "注意",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30008241-2",
+   "https://plants.ces.ncsu.edu/plants/impatiens-capensis/"
+  ],
+  "notes": "NC State 评为低毒；并称本种 2018 年被华盛顿州列为有害杂草（非毒性信息）。POWO 记载 Impatiens × pacifica 为本种与 I. ecornuta 的杂种。"
+ },
+ {
+  "id": "P2648",
+  "name_zh": "北美黄凤仙",
+  "name_sci": "Impatiens pallida",
+  "family": "凤仙花科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中部和东部",
+  "life_form": "一年生草本",
+  "key_features": "花淡黄色，具细斑点；距短",
+  "leaf": "叶互生，卵形，边缘具粗齿",
+  "flower": "花下垂，淡黄色，距短",
+  "fruit": "蒴果，成熟后弹裂",
+  "confusables": "北美橙凤仙（库中本阶段，花橙色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30051366-2",
+   "https://plants.ces.ncsu.edu/plants/impatiens-pallida/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。同时标注对猫狗无毒（宠物信息）。"
+ },
+ {
+  "id": "P2649",
+  "name_zh": "水金凤",
+  "name_sci": "Impatiens noli-tangere",
+  "family": "凤仙花科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "欧亚温带，阿拉斯加至加拿大中部和华盛顿州",
+  "life_form": "一年生草本",
+  "key_features": "花黄色，下垂，具弯距",
+  "leaf": "叶互生，卵形，边缘具粗齿",
+  "flower": "总状花序，花黄色，下垂，距弯曲",
+  "fruit": "蒴果，成熟后弹裂",
+  "confusables": "北美黄凤仙（库中本阶段）；野凤仙花（库中本阶段，花紫红色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30208246-2"
+  ],
+  "notes": "未见本种的毒性评级来源。同属中 NC State 对凤仙花和北美橙凤仙评为低毒，但对非洲凤仙、新几内亚凤仙、北美黄凤仙页面未给评级，同属记录不一致，故不借用。"
+ },
+ {
+  "id": "P2650",
+  "name_zh": "小花凤仙花",
+  "name_sci": "Impatiens parviflora",
+  "family": "凤仙花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中亚至西伯利亚西南部和蒙古",
+  "life_form": "一年生草本",
+  "key_features": "花小，淡黄色，距直",
+  "leaf": "叶互生，卵形，边缘具齿",
+  "flower": "总状花序，花小，淡黄色，距短直",
+  "fruit": "蒴果，成熟后弹裂",
+  "confusables": "水金凤（库中本阶段，花较大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:374266-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属中 NC State 对凤仙花和北美橙凤仙评为低毒，但对非洲凤仙、新几内亚凤仙、北美黄凤仙页面未给评级，同属记录不一致，故不借用。"
+ },
+ {
+  "id": "P2651",
+  "name_zh": "鹦鹉凤仙",
+  "name_sci": "Impatiens niamniamensis",
+  "family": "凤仙花科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "喀麦隆至南苏丹和安哥拉",
+  "life_form": "附生或多年生草本",
+  "key_features": "花萼囊状，红色，先端黄色，距内弯",
+  "leaf": "叶互生，聚生茎上部，卵形，边缘具齿",
+  "flower": "花腋生，萼片囊状，红色和黄色",
+  "fruit": "蒴果，成熟后弹裂",
+  "confusables": "索氏凤仙（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:103811-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属中 NC State 对凤仙花和北美橙凤仙评为低毒，但对非洲凤仙、新几内亚凤仙、北美黄凤仙页面未给评级，同属记录不一致，故不借用。"
+ },
+ {
+  "id": "P2652",
+  "name_zh": "索氏凤仙",
+  "name_sci": "Impatiens sodenii",
+  "family": "凤仙花科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "肯尼亚至坦桑尼亚北部和东部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "植株高大；叶轮生；花白色至淡粉色，具长距",
+  "leaf": "叶轮生，倒披针形，边缘具齿",
+  "flower": "花大，白色至淡粉色，具细长距",
+  "fruit": "蒴果，成熟后弹裂",
+  "confusables": "非洲凤仙（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:374351-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属中 NC State 对凤仙花和北美橙凤仙评为低毒，但对非洲凤仙、新几内亚凤仙、北美黄凤仙页面未给评级，同属记录不一致，故不借用。"
+ },
+ {
+  "id": "P2653",
+  "name_zh": "匍匐凤仙",
+  "name_sci": "Impatiens repens",
+  "family": "凤仙花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "斯里兰卡",
+  "life_form": "亚灌木",
+  "key_features": "茎匍匐，红色；叶小，肾形；花黄色",
+  "leaf": "叶互生，肾形至圆形",
+  "flower": "花单生，黄色，具距",
+  "fruit": "蒴果，成熟后弹裂",
+  "confusables": "鹦鹉凤仙（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77144974-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属中 NC State 对凤仙花和北美橙凤仙评为低毒，但对非洲凤仙、新几内亚凤仙、北美黄凤仙页面未给评级，同属记录不一致，故不借用。"
+ },
+ {
+  "id": "P2654",
+  "name_zh": "野凤仙花",
+  "name_sci": "Impatiens textorii",
+  "family": "凤仙花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚东部至日本和中国北部",
+  "life_form": "一年生草本",
+  "key_features": "花紫红色，具斑点；距卷曲",
+  "leaf": "叶互生，卵形，边缘具齿",
+  "flower": "总状花序，花紫红色，距卷曲",
+  "fruit": "蒴果，成熟后弹裂",
+  "confusables": "水金凤（库中本阶段，花黄色）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:374377-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属中 NC State 对凤仙花和北美橙凤仙评为低毒，但对非洲凤仙、新几内亚凤仙、北美黄凤仙页面未给评级，同属记录不一致，故不借用。"
+ },
+ {
+  "id": "P2655",
+  "name_zh": "华凤仙",
+  "name_sci": "Impatiens chinensis",
+  "family": "凤仙花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中国南部和马来半岛",
+  "life_form": "一年生或多年生草本",
+  "key_features": "茎下部常匍匐生根；叶对生，狭；花紫红色或白色",
+  "leaf": "叶对生，线形至线状披针形",
+  "flower": "花单生或簇生叶腋，紫红色或白色",
+  "fruit": "蒴果，成熟后弹裂",
+  "confusables": "凤仙花（库中本阶段，叶互生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:374017-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属中 NC State 对凤仙花和北美橙凤仙评为低毒，但对非洲凤仙、新几内亚凤仙、北美黄凤仙页面未给评级，同属记录不一致，故不借用。"
+ },
+ {
+  "id": "P2656",
+  "name_zh": "埃氏凤仙",
+  "name_sci": "Impatiens edgeworthii",
+  "family": "凤仙花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "巴基斯坦北部至尼泊尔",
+  "life_form": "一年生草本",
+  "key_features": "花淡黄色至白色，具斑点",
+  "leaf": "叶互生，卵状披针形，边缘具齿",
+  "flower": "总状花序，花淡黄色至白色",
+  "fruit": "蒴果，成熟后弹裂",
+  "confusables": "巴尔福凤仙（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:374069-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属中 NC State 对凤仙花和北美橙凤仙评为低毒，但对非洲凤仙、新几内亚凤仙、北美黄凤仙页面未给评级，同属记录不一致，故不借用。"
+ },
+ {
+  "id": "P2657",
+  "name_zh": "巴尔福凤仙",
+  "name_sci": "Impatiens balfourii",
+  "family": "凤仙花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "巴基斯坦北部至喜马拉雅西部",
+  "life_form": "一年生草本",
+  "key_features": "花二色，上部白色，下部粉紫色",
+  "leaf": "叶互生，卵状披针形，边缘具齿",
+  "flower": "总状花序，花白色与粉紫色二色",
+  "fruit": "蒴果，成熟后弹裂",
+  "confusables": "喜马拉雅凤仙花（库中本阶段，植株高大）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:373976-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属中 NC State 对凤仙花和北美橙凤仙评为低毒，但对非洲凤仙、新几内亚凤仙、北美黄凤仙页面未给评级，同属记录不一致，故不借用。"
+ },
+ {
+  "id": "P2658",
+  "name_zh": "峨眉凤仙花",
+  "name_sci": "Impatiens omeiana",
+  "family": "凤仙花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川）",
+  "life_form": "根状茎地下芽植物",
+  "key_features": "具根状茎；叶聚生茎顶，常具淡色中脉；花黄色",
+  "leaf": "叶聚生茎上部，卵形，边缘具齿",
+  "flower": "总状花序，花黄色",
+  "fruit": "蒴果，成熟后弹裂",
+  "confusables": "水金凤（库中本阶段，一年生）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:103833-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属中 NC State 对凤仙花和北美橙凤仙评为低毒，但对非洲凤仙、新几内亚凤仙、北美黄凤仙页面未给评级，同属记录不一致，故不借用。"
+ },
+ {
+  "id": "P2659",
+  "name_zh": "宽瓣凤仙",
+  "name_sci": "Impatiens platypetala",
+  "family": "凤仙花科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中南半岛南部至新几内亚",
+  "life_form": "一年生草本",
+  "key_features": "花扁平，粉红至橙红色，具细距",
+  "leaf": "叶轮生或互生，披针形",
+  "flower": "花扁平，粉红至橙红色",
+  "fruit": "蒴果，成熟后弹裂",
+  "confusables": "新几内亚凤仙（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:374276-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属中 NC State 对凤仙花和北美橙凤仙评为低毒，但对非洲凤仙、新几内亚凤仙、北美黄凤仙页面未给评级，同属记录不一致，故不借用。"
+ },
+ {
+  "id": "P2660",
+  "name_zh": "金毛凤仙",
+  "name_sci": "Impatiens auricoma",
+  "family": "凤仙花科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "科摩罗",
+  "life_form": "亚灌木或灌木",
+  "key_features": "茎肉质；花黄色，具红色纹",
+  "leaf": "叶互生，卵形，边缘具齿",
+  "flower": "花腋生，黄色",
+  "fruit": "蒴果，成熟后弹裂",
+  "confusables": "鹦鹉凤仙（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:373971-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属中 NC State 对凤仙花和北美橙凤仙评为低毒，但对非洲凤仙、新几内亚凤仙、北美黄凤仙页面未给评级，同属记录不一致，故不借用。"
+ },
+ {
+  "id": "P2661",
+  "name_zh": "三瓣凤仙",
+  "name_sci": "Impatiens tripetala",
+  "family": "凤仙花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至缅甸北部",
+  "life_form": "一年生草本",
+  "key_features": "花紫红色，距弯曲",
+  "leaf": "叶互生，卵形，边缘具齿",
+  "flower": "花腋生，紫红色",
+  "fruit": "蒴果，成熟后弹裂",
+  "confusables": "野凤仙花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:104011-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属中 NC State 对凤仙花和北美橙凤仙评为低毒，但对非洲凤仙、新几内亚凤仙、北美黄凤仙页面未给评级，同属记录不一致，故不借用。"
+ },
+ {
+  "id": "P2662",
+  "name_zh": "二色凤仙",
+  "name_sci": "Impatiens bicolor",
+  "family": "凤仙花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿富汗东部至喜马拉雅西部和中部",
+  "life_form": "一年生草本",
+  "key_features": "花二色，黄色带紫色",
+  "leaf": "叶互生，披针形，边缘具齿",
+  "flower": "总状花序，花黄色带紫色",
+  "fruit": "蒴果，成熟后弹裂",
+  "confusables": "埃氏凤仙（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:373985-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属中 NC State 对凤仙花和北美橙凤仙评为低毒，但对非洲凤仙、新几内亚凤仙、北美黄凤仙页面未给评级，同属记录不一致，故不借用。"
+ },
+ {
+  "id": "P2663",
+  "name_zh": "疏花凤仙",
+  "name_sci": "Impatiens laxiflora",
+  "family": "凤仙花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至西藏（错那）和阿萨姆",
+  "life_form": "一年生草本",
+  "key_features": "花序疏散，花粉紫色",
+  "leaf": "叶互生，卵状披针形，边缘具齿",
+  "flower": "总状花序疏散，花粉紫色",
+  "fruit": "蒴果，成熟后弹裂",
+  "confusables": "三瓣凤仙（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:374173-1"
+  ],
+  "notes": "未见本种的毒性评级来源。同属中 NC State 对凤仙花和北美橙凤仙评为低毒，但对非洲凤仙、新几内亚凤仙、北美黄凤仙页面未给评级，同属记录不一致，故不借用。"
+ },
+ {
+  "id": "P2664",
+  "name_zh": "水角",
+  "name_sci": "Hydrocera triflora",
+  "family": "凤仙花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "海南南部（已灭绝）至热带亚洲",
+  "life_form": "多年生水生草本",
+  "key_features": "生于水中或湿地；茎中空；花粉红色；果为浆果状",
+  "leaf": "叶互生，线状披针形",
+  "flower": "花数朵，粉红色",
+  "fruit": "浆果状，不弹裂",
+  "confusables": "华凤仙（库中本阶段，蒴果弹裂）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:373938-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载本种在海南已灭绝；异名 Impatiens triflora。"
+ },
+ {
+  "id": "P2665",
+  "name_zh": "天蓝绣球（宿根福禄考）",
+  "name_sci": "Phlox paniculata",
+  "family": "花荵科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中北部和东部",
+  "life_form": "多年生草本",
+  "key_features": "茎直立；圆锥花序顶生，花高脚碟状，五裂",
+  "leaf": "叶对生，披针形至卵形",
+  "flower": "圆锥花序顶生，花高脚碟状，五裂，色多样",
+  "fruit": "蒴果",
+  "confusables": "毛福禄考（库中本阶段，植株较矮）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:193615-2",
+   "https://plants.ces.ncsu.edu/plants/phlox-paniculata/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P2666",
+  "name_zh": "林地福禄考",
+  "name_sci": "Phlox divaricata",
+  "family": "花荵科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中东部和东部",
+  "life_form": "多年生草本",
+  "key_features": "茎被腺毛；花蓝紫至淡紫色，裂片先端微凹",
+  "leaf": "叶对生，卵形至披针形",
+  "flower": "疏散聚伞花序，花高脚碟状，蓝紫至淡紫色",
+  "fruit": "蒴果",
+  "confusables": "针叶天蓝绣球（库中本阶段，叶针形）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:193437-2",
+   "https://plants.ces.ncsu.edu/plants/phlox-divaricata/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P2667",
+  "name_zh": "针叶天蓝绣球（芝樱）",
+  "name_sci": "Phlox subulata",
+  "family": "花荵科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中东部和东部",
+  "life_form": "亚灌木",
+  "key_features": "植株匍匐成垫；叶针形；花粉红、紫、白色，裂片先端凹缺",
+  "leaf": "叶对生，针形至钻形",
+  "flower": "花数朵，高脚碟状，裂片先端凹缺",
+  "fruit": "蒴果",
+  "confusables": "林地福禄考（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:193691-2",
+   "https://plants.ces.ncsu.edu/plants/phlox-subulata/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。同时标注对猫狗无毒（宠物信息）。"
+ },
+ {
+  "id": "P2668",
+  "name_zh": "毛福禄考",
+  "name_sci": "Phlox pilosa",
+  "family": "花荵科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至墨西哥（科阿韦拉）",
+  "life_form": "多年生草本",
+  "key_features": "茎和叶被毛；花粉红至淡紫色",
+  "leaf": "叶对生，线状披针形，被毛",
+  "flower": "聚伞花序，花高脚碟状，粉红至淡紫色",
+  "fruit": "蒴果",
+  "confusables": "天蓝绣球（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:193620-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2669",
+  "name_zh": "多花福禄考",
+  "name_sci": "Phlox multiflora",
+  "family": "花荵科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中西部",
+  "life_form": "多年生草本",
+  "key_features": "植株低矮成丛；花白色至淡紫色",
+  "leaf": "叶对生，线形",
+  "flower": "花单生或数朵，白色至淡紫色",
+  "fruit": "蒴果",
+  "confusables": "针叶天蓝绣球（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:193587-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2670",
+  "name_zh": "花荵",
+  "name_sci": "Polemonium caeruleum",
+  "family": "花荵科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至日本和喜马拉雅",
+  "life_form": "多年生草本",
+  "key_features": "奇数羽状复叶，小叶多对；花蓝紫色，钟状",
+  "leaf": "奇数羽状复叶，小叶披针形",
+  "flower": "聚伞圆锥花序，花钟状，蓝紫色",
+  "fruit": "蒴果",
+  "confusables": "黏花荵（库中本阶段，植株矮小、被腺毛）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:689911-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载本种已引入北美东北部和欧洲部分地区。"
+ },
+ {
+  "id": "P2671",
+  "name_zh": "多叶花荵",
+  "name_sci": "Polemonium foliosissimum",
+  "family": "花荵科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "犹他中部和东部至新墨西哥北部和中部",
+  "life_form": "多年生草本",
+  "key_features": "羽状复叶，小叶多；花蓝紫色至白色",
+  "leaf": "奇数羽状复叶，小叶披针形",
+  "flower": "聚伞花序，花钟状，蓝紫色至白色",
+  "fruit": "蒴果",
+  "confusables": "花荵（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:689943-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2672",
+  "name_zh": "美丽花荵",
+  "name_sci": "Polemonium pulcherrimum",
+  "family": "花荵科",
+  "continents": [
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "西伯利亚东部至俄罗斯远东，美国西部",
+  "life_form": "多年生草本",
+  "key_features": "植株低矮；羽状复叶；花蓝色，喉部黄色",
+  "leaf": "奇数羽状复叶，小叶卵形",
+  "flower": "聚伞花序，花钟状，蓝色，喉部黄色",
+  "fruit": "蒴果",
+  "confusables": "花荵（库中本阶段，植株较高）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:205080-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2673",
+  "name_zh": "黏花荵",
+  "name_sci": "Polemonium viscosum",
+  "family": "花荵科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至美国中西部",
+  "life_form": "多年生草本",
+  "key_features": "高山植物；叶被腺毛；花蓝紫色，漏斗状",
+  "leaf": "奇数羽状复叶，小叶轮生状，被腺毛",
+  "flower": "头状聚伞花序，花漏斗状，蓝紫色",
+  "fruit": "蒴果",
+  "confusables": "美丽花荵（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:690036-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2674",
+  "name_zh": "电灯花",
+  "name_sci": "Cobaea scandens",
+  "family": "花荵科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥",
+  "life_form": "草质或木质藤本",
+  "key_features": "卷须攀援；花大，钟状，绿色转紫色；花萼宽大",
+  "leaf": "羽状复叶，顶端小叶变为卷须",
+  "flower": "花单生叶腋，大，钟状，具宽大花萼",
+  "fruit": "蒴果",
+  "confusables": "欧洲铁线莲（库中P1412，以叶柄缠绕攀援）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:61922-2",
+   "https://plants.ces.ncsu.edu/plants/cobaea-scandens/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。POWO 记载本种已引入美洲、非洲、亚洲多地。"
+ },
+ {
+  "id": "P2675",
+  "name_zh": "红色伊波花",
+  "name_sci": "Ipomopsis rubra",
+  "family": "花荵科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "二年生草本",
+  "key_features": "茎直立；叶羽状细裂；花管状，红色",
+  "leaf": "叶互生，羽状细裂，裂片线形",
+  "flower": "狭圆锥花序，花管状，红色",
+  "fruit": "蒴果",
+  "confusables": "猩红伊波花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:129855-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2676",
+  "name_zh": "猩红伊波花",
+  "name_sci": "Ipomopsis aggregata",
+  "family": "花荵科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至墨西哥北部",
+  "life_form": "二年生或多年生草本",
+  "key_features": "叶羽状细裂；花管状，裂片尖，红色",
+  "leaf": "叶互生，羽状细裂",
+  "flower": "圆锥花序，花管状，红色，裂片尖",
+  "fruit": "蒴果",
+  "confusables": "红色伊波花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:129820-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2677",
+  "name_zh": "坎图花（秘鲁魔花）",
+  "name_sci": "Cantua buxifolia",
+  "family": "花荵科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "秘鲁至智利北部",
+  "life_form": "灌木",
+  "key_features": "枝条拱垂；花长管状，下垂，红色至品红色",
+  "leaf": "叶互生，小，椭圆形",
+  "flower": "花数朵簇生枝顶，长管状，下垂，红色",
+  "fruit": "蒴果",
+  "confusables": "红色伊波花（库中本阶段，草本）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:688721-1"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 一处记载称本种为秘鲁国花。"
+ },
+ {
+  "id": "P2678",
+  "name_zh": "三色吉莉草",
+  "name_sci": "Gilia tricolor",
+  "family": "花荵科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚",
+  "life_form": "一年生草本",
+  "key_features": "叶羽状细裂；花三色：喉部黄色，具紫色斑，裂片淡紫色",
+  "leaf": "叶互生，羽状细裂",
+  "flower": "花数朵簇生，钟状，喉部黄色，裂片淡紫色",
+  "fruit": "蒴果",
+  "confusables": "大花细管花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:110469-2"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载本种已引入欧洲部分地区和马萨诸塞州。"
+ },
+ {
+  "id": "P2679",
+  "name_zh": "大花细管花",
+  "name_sci": "Leptosiphon grandiflorus",
+  "family": "花荵科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚西部",
+  "life_form": "一年生草本",
+  "key_features": "叶掌状深裂，呈轮生状；花漏斗状，粉红至白色",
+  "leaf": "叶对生，掌状深裂成线形裂片",
+  "flower": "头状花序，花漏斗状，粉红至白色",
+  "fruit": "蒴果",
+  "confusables": "点地梅状细管花（库中本阶段，花管细长）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:138532-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2680",
+  "name_zh": "点地梅状细管花",
+  "name_sci": "Leptosiphon androsaceus",
+  "family": "花荵科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚",
+  "life_form": "一年生草本",
+  "key_features": "叶掌状深裂；花管细长，裂片粉红、淡紫或白色",
+  "leaf": "叶对生，掌状深裂成线形裂片",
+  "flower": "头状花序，花管细长",
+  "fruit": "蒴果",
+  "confusables": "大花细管花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:138528-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2681",
+  "name_zh": "大花黏籽草",
+  "name_sci": "Collomia grandiflora",
+  "family": "花荵科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至美国西部",
+  "life_form": "一年生草本",
+  "key_features": "茎直立；花橙黄色至淡橙色，簇生茎顶",
+  "leaf": "叶互生，披针形",
+  "flower": "头状花序，花漏斗状，淡橙色",
+  "fruit": "蒴果",
+  "confusables": "三色吉莉草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:63312-2"
+  ],
+  "notes": "未见本种的毒性评级来源。POWO 记载本种已引入阿根廷南部、欧洲部分地区和塔斯马尼亚。"
+ },
+ {
+  "id": "P2682",
+  "name_zh": "墨西哥洛塞花",
+  "name_sci": "Loeselia mexicana",
+  "family": "花荵科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥",
+  "life_form": "亚灌木",
+  "key_features": "花管状，红色，花冠略两侧对称",
+  "leaf": "叶对生，卵形，边缘具齿",
+  "flower": "花腋生，管状，红色",
+  "fruit": "蒴果",
+  "confusables": "红色伊波花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P67",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:142920-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
