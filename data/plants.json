@@ -71835,5 +71835,984 @@
    "https://plants.ces.ncsu.edu/plants/begonia/"
   ],
   "notes": "毒性评级借自秋海棠属（NC State 评为低毒：含可溶性草酸钙，地下根部毒性最强，汁液可刺激皮肤），非本种专门记录。"
+ },
+ {
+  "id": "P2883",
+  "name_zh": "西葫芦（美洲南瓜）",
+  "name_sci": "Cucurbita pepo",
+  "family": "葫芦科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（作为栽培种起源）",
+  "life_form": "一年生草本",
+  "key_features": "攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "南瓜（库中P380）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:292416-1",
+   "https://plants.ces.ncsu.edu/plants/cucurbita-pepo/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。该页另标注对猫、狗、马无毒（宠物信息，不作人类毒性依据）。 POWO 的“用作毒物”标注不作评级依据。"
+ },
+ {
+  "id": "P2884",
+  "name_zh": "笋瓜（印度南瓜）",
+  "name_sci": "Cucurbita maxima",
+  "family": "葫芦科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "玻利维亚至阿根廷北部（作为栽培种起源）",
+  "life_form": "蔓生一年生草本",
+  "key_features": "攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "南瓜（库中P380）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30006538-2",
+   "https://plants.ces.ncsu.edu/plants/cucurbita-maxima/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。"
+ },
+ {
+  "id": "P2885",
+  "name_zh": "臭南瓜（水牛葫芦）",
+  "name_sci": "Cucurbita foetidissima",
+  "family": "葫芦科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中西部和中部至墨西哥中部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "具地下块根；攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "野西葫芦（库中P1565）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:292371-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2886",
+  "name_zh": "西印度黄瓜（小刺瓜）",
+  "name_sci": "Cucumis anguria",
+  "family": "葫芦科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "坦桑尼亚至南部非洲",
+  "life_form": "一年生草本",
+  "key_features": "攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "黄瓜（库中P379）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:292141-1",
+   "https://plants.ces.ncsu.edu/plants/cucumis-anguria/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。该页另标注对猫、狗、马无毒（宠物信息，不作人类毒性依据）。 POWO 的“用作毒物”标注不作评级依据。"
+ },
+ {
+  "id": "P2887",
+  "name_zh": "刺猬瓜（毛果甜瓜）",
+  "name_sci": "Cucumis dipsaceus",
+  "family": "葫芦科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "中非共和国至东北非和东非",
+  "life_form": "蔓生一年生草本",
+  "key_features": "攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "火参果（库中P1567）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:292180-1",
+   "https://plants.ces.ncsu.edu/plants/cucumis-dipsaceus/"
+  ],
+  "notes": "NC State 页面未给出毒性评级。该页另标注对猫、狗、马无毒（宠物信息，不作人类毒性依据）。 POWO 的“用作毒物”标注不作评级依据。"
+ },
+ {
+  "id": "P2888",
+  "name_zh": "先知瓜",
+  "name_sci": "Cucumis prophetarum",
+  "family": "葫芦科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "毛里塔尼亚至阿拉伯半岛、西亚至印度",
+  "life_form": "蔓生一年生草本",
+  "key_features": "攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "药西瓜（库中P492）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:292278-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2889",
+  "name_zh": "野黄瓜",
+  "name_sci": "Cucumis hystrix",
+  "family": "葫芦科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "东喜马拉雅至中国（云南西部）和中南半岛",
+  "life_form": "攀援植物",
+  "key_features": "攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "黄瓜（库中P379）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:292213-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2890",
+  "name_zh": "香膏苦瓜（凤仙苦瓜）",
+  "name_sci": "Momordica balsamina",
+  "family": "葫芦科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带及南部非洲、阿拉伯半岛西南部、澳大利亚",
+  "life_form": "攀援一年生草本",
+  "key_features": "攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "苦瓜（库中P1569）",
+  "caution": "NC State 评为低毒；成熟果实可致呕吐腹泻；勿误食",
+  "danger": "注意",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:293397-1",
+   "https://plants.ces.ncsu.edu/plants/momordica-balsamina/"
+  ],
+  "notes": "NC State 评为低毒；页面称嫩果可食，成熟果实可致呕吐和腹泻。"
+ },
+ {
+  "id": "P2891",
+  "name_zh": "刺苦瓜（印度刺瓜）",
+  "name_sci": "Momordica dioica",
+  "family": "葫芦科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至缅甸",
+  "life_form": "攀援植物",
+  "key_features": "攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "苦瓜（库中P1569）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:293438-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 苦瓜属内评级不一（苦瓜 P1569 有毒、香膏苦瓜本阶段注意、木鳖子 P1570 无），不借用。"
+ },
+ {
+  "id": "P2892",
+  "name_zh": "臭苦瓜",
+  "name_sci": "Momordica foetida",
+  "family": "葫芦科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带及南部非洲",
+  "life_form": "木质藤本",
+  "key_features": "攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "香膏苦瓜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:293451-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 苦瓜属内评级不一（苦瓜 P1569 有毒、香膏苦瓜本阶段注意、木鳖子 P1570 无），不借用。"
+ },
+ {
+  "id": "P2893",
+  "name_zh": "喙果苦瓜",
+  "name_sci": "Momordica rostrata",
+  "family": "葫芦科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "埃塞俄比亚南部至坦桑尼亚北部和中部",
+  "life_form": "攀援块茎地下芽植物",
+  "key_features": "具块茎；攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "臭苦瓜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:293537-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 苦瓜属内评级不一（苦瓜 P1569 有毒、香膏苦瓜本阶段注意、木鳖子 P1570 无），不借用。"
+ },
+ {
+  "id": "P2894",
+  "name_zh": "药丝瓜",
+  "name_sci": "Luffa operculata",
+  "family": "葫芦科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至巴西北部和东部",
+  "life_form": "攀援植物",
+  "key_features": "攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "丝瓜（库中P1571）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:293097-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 丝瓜属内评级不一（丝瓜 P1571 注意、广东丝瓜 P1572 无），不借用。"
+ },
+ {
+  "id": "P2895",
+  "name_zh": "臭丝瓜",
+  "name_sci": "Luffa graveolens",
+  "family": "葫芦科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆",
+  "life_form": "攀援一年生草本",
+  "key_features": "攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "广东丝瓜（库中P1572）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:293085-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 丝瓜属内评级不一（丝瓜 P1571 注意、广东丝瓜 P1572 无），不借用。"
+ },
+ {
+  "id": "P2896",
+  "name_zh": "白泻根",
+  "name_sci": "Bryonia alba",
+  "family": "葫芦科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲中部、东部和东南部至中亚",
+  "life_form": "攀援块茎地下芽植物",
+  "key_features": "具块根；攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "克里特泻根（库中本阶段）",
+  "caution": "NC 等来源未给评级；PMC 文献指出泻根属化合物大剂量可致中毒；勿误食",
+  "danger": "注意",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:291541-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6509761/"
+  ],
+  "notes": "未见评级；PMC 综述指出本种所含化合物大剂量时可致中毒，按警示记为注意。"
+ },
+ {
+  "id": "P2897",
+  "name_zh": "克里特泻根",
+  "name_sci": "Bryonia cretica",
+  "family": "葫芦科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至地中海地区",
+  "life_form": "攀援块茎地下芽植物",
+  "key_features": "具块根；攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "白泻根（库中本阶段）",
+  "caution": "NC 等来源未给评级；PMC 文献指出泻根属化合物大剂量可致中毒；勿误食",
+  "danger": "注意",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:291575-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7760095/"
+  ],
+  "notes": "未见评级；PMC 文献指出其亚种 B. cretica subsp. dioica 的果实和地下块根含有毒成分，警示借自该亚种，非本种专门记录。"
+ },
+ {
+  "id": "P2898",
+  "name_zh": "加州人根瓜",
+  "name_sci": "Marah fabacea",
+  "family": "葫芦科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国加利福尼亚至内华达",
+  "life_form": "攀援茎基地下芽植物",
+  "key_features": "具膨大茎基；攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "刺囊瓜（库中P1580）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:152827-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2899",
+  "name_zh": "俄勒冈人根瓜",
+  "name_sci": "Marah oregana",
+  "family": "葫芦科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西南部（温哥华岛）至加利福尼亚北部",
+  "life_form": "攀援茎基地下芽植物",
+  "key_features": "具膨大茎基；攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "加州人根瓜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:152840-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2900",
+  "name_zh": "油渣果",
+  "name_sci": "Hodgsonia heteroclita",
+  "family": "葫芦科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "东喜马拉雅至中国（云南南部、广西）和中南半岛",
+  "life_form": "木质藤本",
+  "key_features": "攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "大果油渣果（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:292939-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2901",
+  "name_zh": "大果油渣果",
+  "name_sci": "Hodgsonia macrocarpa",
+  "family": "葫芦科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中南半岛南部至马来西亚西部",
+  "life_form": "木质藤本",
+  "key_features": "攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "油渣果（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:292940-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2902",
+  "name_zh": "中华栝楼",
+  "name_sci": "Trichosanthes rosthornii",
+  "family": "葫芦科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部",
+  "life_form": "攀援植物",
+  "key_features": "攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "栝楼（库中P1575）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:294288-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 栝楼属内评级不一（栝楼 P1575 注意、蛇瓜 P1576 无），不借用。"
+ },
+ {
+  "id": "P2903",
+  "name_zh": "全缘栝楼",
+  "name_sci": "Trichosanthes pilosa",
+  "family": "葫芦科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带及亚热带亚洲至澳大利亚北部",
+  "life_form": "攀援多年生草本",
+  "key_features": "攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "栝楼（库中P1575）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:294274-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 栝楼属内评级不一（栝楼 P1575 注意、蛇瓜 P1576 无），不借用。"
+ },
+ {
+  "id": "P2904",
+  "name_zh": "三尖栝楼",
+  "name_sci": "Trichosanthes tricuspidata",
+  "family": "葫芦科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中南半岛至马来西亚地区",
+  "life_form": "攀援植物",
+  "key_features": "攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "中华栝楼（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:294313-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 栝楼属内评级不一（栝楼 P1575 注意、蛇瓜 P1576 无），不借用。"
+ },
+ {
+  "id": "P2905",
+  "name_zh": "小雀瓜（梨瓜）",
+  "name_sci": "Cyclanthera pedata",
+  "family": "葫芦科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥南部至阿根廷西北部",
+  "life_form": "攀援多年生草本",
+  "key_features": "攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "刺囊瓜（库中P1580）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:292512-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2906",
+  "name_zh": "西非南瓜（凹槽南瓜）",
+  "name_sci": "Telfairia occidentalis",
+  "family": "葫芦科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "西部热带非洲至乌干达西南部",
+  "life_form": "攀援块茎地下芽植物",
+  "key_features": "具块根；攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "牡蛎瓜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:294054-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2907",
+  "name_zh": "牡蛎瓜",
+  "name_sci": "Telfairia pedata",
+  "family": "葫芦科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "坦桑尼亚东部至莫桑比克北部、科摩罗、马达加斯加",
+  "life_form": "攀援块茎地下芽植物",
+  "key_features": "具块根；攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "西非南瓜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:294055-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2908",
+  "name_zh": "林氏伊贝瓜",
+  "name_sci": "Ibervillea lindheimeri",
+  "family": "葫芦科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国俄克拉何马至墨西哥",
+  "life_form": "攀援茎基地下芽植物",
+  "key_features": "具膨大茎基；攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "细裂伊贝瓜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127275-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2909",
+  "name_zh": "细裂伊贝瓜",
+  "name_sci": "Ibervillea tenuisecta",
+  "family": "葫芦科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国亚利桑那至得克萨斯和墨西哥北部",
+  "life_form": "蔓生茎基地下芽植物",
+  "key_features": "具膨大茎基；攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "林氏伊贝瓜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127280-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2910",
+  "name_zh": "非洲睡布袋",
+  "name_sci": "Kedrostis africana",
+  "family": "葫芦科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南部非洲",
+  "life_form": "攀援茎基地下芽植物",
+  "key_features": "具膨大茎基；攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "睡布袋（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:292983-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2911",
+  "name_zh": "马㼎儿",
+  "name_sci": "Zehneria japonica",
+  "family": "葫芦科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "热带及亚热带亚洲",
+  "life_form": "攀援一年生草本",
+  "key_features": "攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "垂果瓜（库中P1584）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:947475-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2912",
+  "name_zh": "毒瓜",
+  "name_sci": "Diplocyclos palmatus",
+  "family": "葫芦科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "旧世界热带及亚热带",
+  "life_form": "攀援多年生草本",
+  "key_features": "攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "红瓜（库中P1581）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:292565-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 中文名含“毒”字，但未见人类毒性评级来源。"
+ },
+ {
+  "id": "P2913",
+  "name_zh": "假贝母（土贝母）",
+  "name_sci": "Bolbostemma paniculatum",
+  "family": "葫芦科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国",
+  "life_form": "攀援块茎地下芽植物",
+  "key_features": "具块茎；攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "栝楼（库中P1575）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:291523-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2914",
+  "name_zh": "盒子草",
+  "name_sci": "Actinostemma tenerum",
+  "family": "葫芦科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至东亚温带",
+  "life_form": "攀援一年生草本",
+  "key_features": "攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "赤瓟（库中P1583）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:291181-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2915",
+  "name_zh": "睡布袋（大根瓜）",
+  "name_sci": "Gerrardanthus macrorhizus",
+  "family": "葫芦科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "莫桑比克南部至南非东开普",
+  "life_form": "攀援茎基地下芽植物",
+  "key_features": "具膨大茎基；攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "非洲睡布袋（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:292742-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2916",
+  "name_zh": "翅子瓜（爪哇翅籽瓜）",
+  "name_sci": "Alsomitra macrocarpa",
+  "family": "葫芦科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "泰国南部至俾斯麦群岛",
+  "life_form": "攀援亚灌木",
+  "key_features": "攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "木鳖子（库中P1570）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:291224-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2917",
+  "name_zh": "纳拉瓜",
+  "name_sci": "Acanthosicyos horridus",
+  "family": "葫芦科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "安哥拉西南部至南非北开普西北部",
+  "life_form": "灌木",
+  "key_features": "灌木状",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "西瓜（库中P381）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:291170-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2918",
+  "name_zh": "饲用西瓜（药瓜）",
+  "name_sci": "Citrullus amarus",
+  "family": "葫芦科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南部非洲",
+  "life_form": "一年生草本",
+  "key_features": "攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "西瓜（库中P381）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:291921-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 西瓜属内评级不一（药西瓜 P492 有毒、西瓜 P381 无），不借用。"
+ },
+ {
+  "id": "P2919",
+  "name_zh": "碧雷鼓",
+  "name_sci": "Xerosicyos danguyi",
+  "family": "葫芦科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马达加斯加",
+  "life_form": "蔓生肉质亚灌木",
+  "key_features": "肉质",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "瓜树（库中P746）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:294393-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2920",
+  "name_zh": "昆明雪胆",
+  "name_sci": "Hemsleya kunmingensis",
+  "family": "葫芦科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南中部）",
+  "life_form": "攀援块茎地下芽植物",
+  "key_features": "具块茎；攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "绞股蓝（库中P1578）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77087834-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2921",
+  "name_zh": "球葫芦",
+  "name_sci": "Lagenaria sphaerica",
+  "family": "葫芦科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "索马里南部至南部非洲、科摩罗、马达加斯加",
+  "life_form": "攀援多年生草本",
+  "key_features": "攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "葫芦（库中P1568）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:293050-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P2922",
+  "name_zh": "南非红瓜",
+  "name_sci": "Coccinia sessilifolia",
+  "family": "葫芦科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南部非洲",
+  "life_form": "攀援茎基地下芽植物",
+  "key_features": "具膨大茎基；攀援草本，具卷须",
+  "leaf": "叶互生",
+  "flower": "花单性",
+  "fruit": "果实形态以 POWO 原始记录为准",
+  "confusables": "红瓜（库中P1581）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P73",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:292015-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
