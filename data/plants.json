@@ -83577,5 +83577,968 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77165446-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3363",
+  "name_zh": "狗枣猕猴桃",
+  "name_sci": "Actinidia kolomikta",
+  "family": "猕猴桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国中部、日本北部和中部",
+  "life_form": "木质藤本",
+  "key_features": "木质藤本或乔灌木",
+  "leaf": "单叶，互生",
+  "flower": "花常五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "软枣猕猴桃（库中P628）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828402-1",
+   "https://plants.ces.ncsu.edu/plants/actinidia-kolomikta/"
+  ],
+  "notes": "NC State 本种页面未给出毒性评级。"
+ },
+ {
+  "id": "P3364",
+  "name_zh": "葛枣猕猴桃",
+  "name_sci": "Actinidia polygama",
+  "family": "猕猴桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东南部至中国、韩国、日本",
+  "life_form": "木质藤本",
+  "key_features": "木质藤本或乔灌木",
+  "leaf": "单叶，互生",
+  "flower": "花常五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "狗枣猕猴桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60472666-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3365",
+  "name_zh": "毛花猕猴桃",
+  "name_sci": "Actinidia eriantha",
+  "family": "猕猴桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部（至贵州）",
+  "life_form": "攀援灌木",
+  "key_features": "木质藤本或乔灌木",
+  "leaf": "单叶，互生",
+  "flower": "花常五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "中华猕猴桃（库中P164）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828399-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3366",
+  "name_zh": "阔叶猕猴桃",
+  "name_sci": "Actinidia latifolia",
+  "family": "猕猴桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至马来西亚西部",
+  "life_form": "木质藤本",
+  "key_features": "木质藤本或乔灌木",
+  "leaf": "单叶，互生",
+  "flower": "花常五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "中华猕猴桃（库中P164）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:316474-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3367",
+  "name_zh": "黑蕊猕猴桃",
+  "name_sci": "Actinidia melanandra",
+  "family": "猕猴桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部",
+  "life_form": "攀援灌木",
+  "key_features": "木质藤本或乔灌木",
+  "leaf": "单叶，互生",
+  "flower": "花常五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "软枣猕猴桃（库中P628）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828403-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3368",
+  "name_zh": "山梨猕猴桃",
+  "name_sci": "Actinidia rufa",
+  "family": "猕猴桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "韩国西南部岛屿、日本中南部和南部至台湾",
+  "life_form": "攀援灌木",
+  "key_features": "木质藤本或乔灌木",
+  "leaf": "单叶，互生",
+  "flower": "花常五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "软枣猕猴桃（库中P628）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828407-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3369",
+  "name_zh": "大籽猕猴桃",
+  "name_sci": "Actinidia macrosperma",
+  "family": "猕猴桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部（至湖北）",
+  "life_form": "攀援灌木",
+  "key_features": "木质藤本或乔灌木",
+  "leaf": "单叶，互生",
+  "flower": "花常五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "对萼猕猴桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:903444-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3370",
+  "name_zh": "硬齿猕猴桃",
+  "name_sci": "Actinidia callosa",
+  "family": "猕猴桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国（云南）、中南半岛北部、台湾",
+  "life_form": "木质藤本",
+  "key_features": "木质藤本或乔灌木",
+  "leaf": "单叶，互生",
+  "flower": "花常五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "中华猕猴桃（库中P164）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828394-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3371",
+  "name_zh": "对萼猕猴桃",
+  "name_sci": "Actinidia valvata",
+  "family": "猕猴桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部（至湖北）",
+  "life_form": "攀援灌木",
+  "key_features": "木质藤本或乔灌木",
+  "leaf": "单叶，互生",
+  "flower": "花常五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "大籽猕猴桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:316485-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3372",
+  "name_zh": "金花猕猴桃",
+  "name_sci": "Actinidia chrysantha",
+  "family": "猕猴桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部",
+  "life_form": "木质藤本",
+  "key_features": "木质藤本或乔灌木",
+  "leaf": "单叶，互生",
+  "flower": "花常五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "中华猕猴桃（库中P164）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:903434-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3373",
+  "name_zh": "小叶猕猴桃",
+  "name_sci": "Actinidia lanceolata",
+  "family": "猕猴桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部",
+  "life_form": "攀援灌木",
+  "key_features": "木质藤本或乔灌木",
+  "leaf": "单叶，互生",
+  "flower": "花常五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "条叶猕猴桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:316473-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3374",
+  "name_zh": "条叶猕猴桃",
+  "name_sci": "Actinidia fortunatii",
+  "family": "猕猴桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（湖南南部、贵州、广西、广东）至越南",
+  "life_form": "木质藤本",
+  "key_features": "木质藤本或乔灌木",
+  "leaf": "单叶，互生",
+  "flower": "花常五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "小叶猕猴桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:316466-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3375",
+  "name_zh": "浙江猕猴桃",
+  "name_sci": "Actinidia zhejiangensis",
+  "family": "猕猴桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（福建、浙江）",
+  "life_form": "攀援灌木",
+  "key_features": "木质藤本或乔灌木",
+  "leaf": "单叶，互生",
+  "flower": "花常五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "毛花猕猴桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:899088-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3376",
+  "name_zh": "水东哥",
+  "name_sci": "Saurauia tristyla",
+  "family": "猕猴桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至琉球群岛南部和马来半岛",
+  "life_form": "乔木",
+  "key_features": "木质藤本或乔灌木",
+  "leaf": "单叶，互生",
+  "flower": "花常五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "尼泊尔水东哥（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:829438-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3377",
+  "name_zh": "尼泊尔水东哥",
+  "name_sci": "Saurauia napaulensis",
+  "family": "猕猴桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国南部和马来半岛",
+  "life_form": "乔木",
+  "key_features": "木质藤本或乔灌木",
+  "leaf": "单叶，互生",
+  "flower": "花常五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "水东哥（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:829373-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3378",
+  "name_zh": "斐济水东哥",
+  "name_sci": "Saurauia rubicunda",
+  "family": "猕猴桃科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "斐济",
+  "life_form": "乔木",
+  "key_features": "木质藤本或乔灌木",
+  "leaf": "单叶，互生",
+  "flower": "花常五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "水东哥（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:829408-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3379",
+  "name_zh": "粗糙水东哥",
+  "name_sci": "Saurauia scabra",
+  "family": "猕猴桃科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "哥伦比亚至委内瑞拉",
+  "life_form": "乔木",
+  "key_features": "木质藤本或乔灌木",
+  "leaf": "单叶，互生",
+  "flower": "花常五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "高大水东哥（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1183910-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3380",
+  "name_zh": "糙叶水东哥",
+  "name_sci": "Saurauia scabrida",
+  "family": "猕猴桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至中美洲",
+  "life_form": "乔木",
+  "key_features": "木质藤本或乔灌木",
+  "leaf": "单叶，互生",
+  "flower": "花常五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "粗糙水东哥（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:829417-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3381",
+  "name_zh": "高大水东哥",
+  "name_sci": "Saurauia excelsa",
+  "family": "猕猴桃科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "哥伦比亚至委内瑞拉",
+  "life_form": "灌木或乔木",
+  "key_features": "木质藤本或乔灌木",
+  "leaf": "单叶，互生",
+  "flower": "花常五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "粗糙水东哥（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:829326-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3382",
+  "name_zh": "藤山柳",
+  "name_sci": "Clematoclethra scandens",
+  "family": "猕猴桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国",
+  "life_form": "木质藤本",
+  "key_features": "木质藤本或乔灌木",
+  "leaf": "单叶，互生",
+  "flower": "花常五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "葛枣猕猴桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828621-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3383",
+  "name_zh": "厚皮香",
+  "name_sci": "Ternstroemia gymnanthera",
+  "family": "五列木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中国南部和中南半岛",
+  "life_form": "灌木或乔木",
+  "key_features": "常绿乔灌木",
+  "leaf": "单叶，互生，常革质",
+  "flower": "花小，五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "红淡比（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:830525-1",
+   "https://plants.ces.ncsu.edu/plants/ternstroemia-gymnanthera/"
+  ],
+  "notes": "NC State 本种页面未给出毒性评级。"
+ },
+ {
+  "id": "P3384",
+  "name_zh": "线纹厚皮香",
+  "name_sci": "Ternstroemia lineata",
+  "family": "五列木科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥",
+  "life_form": "乔木",
+  "key_features": "常绿乔灌木",
+  "leaf": "单叶，互生，常革质",
+  "flower": "花小，五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "墨西哥厚皮香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:829616-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3385",
+  "name_zh": "墨西哥厚皮香",
+  "name_sci": "Ternstroemia tepezapote",
+  "family": "五列木科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至中美洲",
+  "life_form": "灌木或乔木",
+  "key_features": "常绿乔灌木",
+  "leaf": "单叶，互生，常革质",
+  "flower": "花小，五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "线纹厚皮香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:829671-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3386",
+  "name_zh": "波多黎各厚皮香",
+  "name_sci": "Ternstroemia stahlii",
+  "family": "五列木科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "波多黎各",
+  "life_form": "乔木",
+  "key_features": "常绿乔灌木",
+  "leaf": "单叶，互生，常革质",
+  "flower": "花小，五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "美洲红淡比（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:251472-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3387",
+  "name_zh": "杨桐",
+  "name_sci": "Adinandra millettii",
+  "family": "五列木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部（至湖北东南部）至越南",
+  "life_form": "灌木或乔木",
+  "key_features": "常绿乔灌木",
+  "leaf": "单叶，互生，常革质",
+  "flower": "花小，五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "台湾杨桐（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828439-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3388",
+  "name_zh": "台湾杨桐",
+  "name_sci": "Adinandra formosana",
+  "family": "五列木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "台湾",
+  "life_form": "灌木或乔木",
+  "key_features": "常绿乔灌木",
+  "leaf": "单叶，互生，常革质",
+  "flower": "花小，五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "杨桐（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:829784-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 将 Adinandra millettii var. formosana 列为本种异名。"
+ },
+ {
+  "id": "P3389",
+  "name_zh": "马来杨桐",
+  "name_sci": "Adinandra dumosa",
+  "family": "五列木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "马来西亚西部",
+  "life_form": "乔木",
+  "key_features": "常绿乔灌木",
+  "leaf": "单叶，互生，常革质",
+  "flower": "花小，五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "杨桐（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828424-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3390",
+  "name_zh": "红淡比",
+  "name_sci": "Cleyera japonica",
+  "family": "五列木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至东亚温带、中南半岛北部、菲律宾",
+  "life_form": "乔木",
+  "key_features": "常绿乔灌木",
+  "leaf": "单叶，互生，常革质",
+  "flower": "花小，五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "厚皮香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828636-1",
+   "https://plants.ces.ncsu.edu/plants/cleyera-japonica/"
+  ],
+  "notes": "NC State 本种页面未给出毒性评级。"
+ },
+ {
+  "id": "P3391",
+  "name_zh": "美洲红淡比",
+  "name_sci": "Cleyera theoides",
+  "family": "五列木科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至中美洲、牙买加",
+  "life_form": "灌木或乔木",
+  "key_features": "常绿乔灌木",
+  "leaf": "单叶，互生，常革质",
+  "flower": "花小，五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "红淡比（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828650-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3392",
+  "name_zh": "滨柃",
+  "name_sci": "Eurya emarginata",
+  "family": "五列木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（福建东部、浙江东部）至东亚温带",
+  "life_form": "灌木",
+  "key_features": "常绿乔灌木",
+  "leaf": "单叶，互生，常革质",
+  "flower": "花小，五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "柃木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828720-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3393",
+  "name_zh": "柃木",
+  "name_sci": "Eurya japonica",
+  "family": "五列木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（安徽、浙江东部）至韩国和越南、日本中南部至琉球群岛中部",
+  "life_form": "灌木或乔木",
+  "key_features": "常绿乔灌木",
+  "leaf": "单叶，互生，常革质",
+  "flower": "花小，五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "滨柃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828738-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3394",
+  "name_zh": "尖叶毛柃",
+  "name_sci": "Eurya acuminata",
+  "family": "五列木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国（云南）和马来西亚、斯里兰卡",
+  "life_form": "灌木或乔木",
+  "key_features": "常绿乔灌木",
+  "leaf": "单叶，互生，常革质",
+  "flower": "花小，五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "岗柃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828687-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3395",
+  "name_zh": "夏威夷柃",
+  "name_sci": "Eurya sandwicensis",
+  "family": "五列木科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "夏威夷群岛",
+  "life_form": "灌木或乔木",
+  "key_features": "常绿乔灌木",
+  "leaf": "单叶，互生，常革质",
+  "flower": "花小，五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "柃木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828777-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3396",
+  "name_zh": "岗柃",
+  "name_sci": "Eurya chinensis",
+  "family": "五列木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "斯里兰卡、中国东南部至中南半岛、台湾",
+  "life_form": "灌木",
+  "key_features": "常绿乔灌木",
+  "leaf": "单叶，互生，常革质",
+  "flower": "花小，五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "岗柃叶连蕊茶（库中P2089）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828709-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3397",
+  "name_zh": "翅柃",
+  "name_sci": "Eurya alata",
+  "family": "五列木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部",
+  "life_form": "灌木",
+  "key_features": "常绿乔灌木",
+  "leaf": "单叶，互生，常革质",
+  "flower": "花小，五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "岗柃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:830062-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3398",
+  "name_zh": "韦氏柃",
+  "name_sci": "Eurya weissiae",
+  "family": "五列木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部（至贵州东南部）",
+  "life_form": "灌木",
+  "key_features": "常绿乔灌木",
+  "leaf": "单叶，互生，常革质",
+  "flower": "花小，五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "翅柃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:830235-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3399",
+  "name_zh": "茶梨",
+  "name_sci": "Anneslea fragrans",
+  "family": "五列木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中国南部和马来西亚西部、台湾南部",
+  "life_form": "灌木或乔木",
+  "key_features": "常绿乔灌木",
+  "leaf": "单叶，互生，常革质",
+  "flower": "花小，五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "木荷（库中P2094）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:828450-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3400",
+  "name_zh": "五列木",
+  "name_sci": "Pentaphylax euryoides",
+  "family": "五列木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至苏门答腊北部",
+  "life_form": "乔木",
+  "key_features": "常绿乔灌木",
+  "leaf": "单叶，互生，常革质",
+  "flower": "花小，五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "柃木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:829219-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3401",
+  "name_zh": "维斯木",
+  "name_sci": "Visnea mocanera",
+  "family": "五列木科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马德拉、加那利群岛",
+  "life_form": "乔木",
+  "key_features": "常绿乔灌木",
+  "leaf": "单叶，互生，常革质",
+  "flower": "花小，五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "厚皮香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:829744-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3402",
+  "name_zh": "厄瓜多尔肖柃",
+  "name_sci": "Freziera ecuadoriensis",
+  "family": "五列木科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "厄瓜多尔",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "常绿乔灌木",
+  "leaf": "单叶，互生，常革质",
+  "flower": "花小，五数",
+  "fruit": "浆果或蒴果",
+  "confusables": "美洲红淡比（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P85",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60477503-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
