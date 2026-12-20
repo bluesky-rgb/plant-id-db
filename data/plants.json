@@ -82596,5 +82596,986 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:551849-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3323",
+  "name_zh": "毛马齿苋",
+  "name_sci": "Portulaca pilosa",
+  "family": "马齿苋科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美国中部和南部至热带及亚热带美洲",
+  "life_form": "一年生或二年生草本",
+  "key_features": "茎叶肉质",
+  "leaf": "单叶，肉质",
+  "flower": "花两性",
+  "fruit": "盖裂蒴果",
+  "confusables": "大花马齿苋（库中P1041）",
+  "caution": "勿大量生食",
+  "danger": "注意",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:316354-2",
+   "https://plants.ces.ncsu.edu/plants/portulaca-oleracea/"
+  ],
+  "notes": "毒性评级借自同属的马齿苋（NC State 评为低毒：含草酸盐，大量食用可能有毒），非本种专门记录。"
+ },
+ {
+  "id": "P3324",
+  "name_zh": "环翅马齿苋",
+  "name_sci": "Portulaca umbraticola",
+  "family": "马齿苋科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美国中部和东南部至热带美洲",
+  "life_form": "一年生草本",
+  "key_features": "茎叶肉质",
+  "leaf": "单叶，肉质",
+  "flower": "花两性",
+  "fruit": "盖裂蒴果",
+  "confusables": "马齿苋（库中P083）",
+  "caution": "勿大量生食",
+  "danger": "注意",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323272-2",
+   "https://plants.ces.ncsu.edu/plants/portulaca-oleracea/"
+  ],
+  "notes": "毒性评级借自同属的马齿苋（NC State 评为低毒：含草酸盐，大量食用可能有毒），非本种专门记录。"
+ },
+ {
+  "id": "P3325",
+  "name_zh": "巴拉圭马齿苋",
+  "name_sci": "Portulaca amilis",
+  "family": "马齿苋科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "秘鲁至巴西和阿根廷北部",
+  "life_form": "一年生草本",
+  "key_features": "茎叶肉质",
+  "leaf": "单叶，肉质",
+  "flower": "花两性",
+  "fruit": "盖裂蒴果",
+  "confusables": "大花马齿苋（库中P1041）",
+  "caution": "勿大量生食",
+  "danger": "注意",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:208528-2",
+   "https://plants.ces.ncsu.edu/plants/portulaca-oleracea/"
+  ],
+  "notes": "毒性评级借自同属的马齿苋（NC State 评为低毒：含草酸盐，大量食用可能有毒），非本种专门记录。"
+ },
+ {
+  "id": "P3326",
+  "name_zh": "四裂马齿苋",
+  "name_sci": "Portulaca quadrifida",
+  "family": "马齿苋科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "旧世界热带及亚热带至西南太平洋",
+  "life_form": "肉质一年生草本或亚灌木",
+  "key_features": "茎叶肉质",
+  "leaf": "单叶，肉质",
+  "flower": "花两性",
+  "fruit": "盖裂蒴果",
+  "confusables": "马齿苋（库中P083）",
+  "caution": "勿大量生食",
+  "danger": "注意",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:699334-1",
+   "https://plants.ces.ncsu.edu/plants/portulaca-oleracea/"
+  ],
+  "notes": "毒性评级借自同属的马齿苋（NC State 评为低毒：含草酸盐，大量食用可能有毒），非本种专门记录。"
+ },
+ {
+  "id": "P3327",
+  "name_zh": "滨藜叶马齿苋",
+  "name_sci": "Portulaca halimoides",
+  "family": "马齿苋科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美国中部和南部至热带美洲",
+  "life_form": "一年生草本",
+  "key_features": "茎叶肉质",
+  "leaf": "单叶，肉质",
+  "flower": "花两性",
+  "fruit": "盖裂蒴果",
+  "confusables": "毛马齿苋（库中本阶段）",
+  "caution": "勿大量生食",
+  "danger": "注意",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:316353-2",
+   "https://plants.ces.ncsu.edu/plants/portulaca-oleracea/"
+  ],
+  "notes": "毒性评级借自同属的马齿苋（NC State 评为低毒：含草酸盐，大量食用可能有毒），非本种专门记录。"
+ },
+ {
+  "id": "P3328",
+  "name_zh": "疣马齿苋",
+  "name_sci": "Portulaca papulosa",
+  "family": "马齿苋科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "阿根廷东北部至乌拉圭",
+  "life_form": "一年生草本",
+  "key_features": "茎叶肉质",
+  "leaf": "单叶，肉质",
+  "flower": "花两性",
+  "fruit": "盖裂蒴果",
+  "confusables": "巴拉圭马齿苋（库中本阶段）",
+  "caution": "勿大量生食",
+  "danger": "注意",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:699304-1",
+   "https://plants.ces.ncsu.edu/plants/portulaca-oleracea/"
+  ],
+  "notes": "毒性评级借自同属的马齿苋（NC State 评为低毒：含草酸盐，大量食用可能有毒），非本种专门记录。"
+ },
+ {
+  "id": "P3329",
+  "name_zh": "密毛马齿苋",
+  "name_sci": "Portulaca hirsutissima",
+  "family": "马齿苋科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（米纳斯吉拉斯）",
+  "life_form": "半肉质多年生草本",
+  "key_features": "茎叶肉质",
+  "leaf": "单叶，肉质",
+  "flower": "花两性",
+  "fruit": "盖裂蒴果",
+  "confusables": "毛马齿苋（库中本阶段）",
+  "caution": "勿大量生食",
+  "danger": "注意",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30199757-2",
+   "https://plants.ces.ncsu.edu/plants/portulaca-oleracea/"
+  ],
+  "notes": "毒性评级借自同属的马齿苋（NC State 评为低毒：含草酸盐，大量食用可能有毒），非本种专门记录。"
+ },
+ {
+  "id": "P3330",
+  "name_zh": "亮花马齿苋",
+  "name_sci": "Portulaca fulgens",
+  "family": "马齿苋科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "阿根廷西北部",
+  "life_form": "多年生草本或块茎地下芽植物",
+  "key_features": "茎叶肉质",
+  "leaf": "单叶，肉质",
+  "flower": "花两性",
+  "fruit": "盖裂蒴果",
+  "confusables": "大花马齿苋（库中P1041）",
+  "caution": "勿大量生食",
+  "danger": "注意",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:699205-1",
+   "https://plants.ces.ncsu.edu/plants/portulaca-oleracea/"
+  ],
+  "notes": "毒性评级借自同属的马齿苋（NC State 评为低毒：含草酸盐，大量食用可能有毒），非本种专门记录。"
+ },
+ {
+  "id": "P3331",
+  "name_zh": "冰叶日中花",
+  "name_sci": "Mesembryanthemum crystallinum",
+  "family": "番杏科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚、地中海至毛里塔尼亚、纳米比亚至开普省、阿拉伯半岛",
+  "life_form": "一年生草本或灌木",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "心叶日中花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:362764-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3332",
+  "name_zh": "心叶日中花",
+  "name_sci": "Mesembryanthemum cordifolium",
+  "family": "番杏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省东部至夸祖鲁-纳塔尔",
+  "life_form": "亚灌木",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "冰叶日中花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:322566-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 将 Aptenia cordifolia 列为本种异名。"
+ },
+ {
+  "id": "P3333",
+  "name_zh": "智利莫邪菊",
+  "name_sci": "Carpobrotus chilensis",
+  "family": "番杏科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "智利中部和中南部至阿根廷西南部",
+  "life_form": "肉质亚灌木",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "莫邪菊（库中P667）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:47672-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3334",
+  "name_zh": "等边莫邪菊",
+  "name_sci": "Carpobrotus aequilaterus",
+  "family": "番杏科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "智利中部和中南部",
+  "life_form": "肉质亚灌木",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "智利莫邪菊（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:360775-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3335",
+  "name_zh": "番杏",
+  "name_sci": "Tetragonia tetragonoides",
+  "family": "番杏科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中国南部至越南和东亚温带、澳大拉西亚至新喀里多尼亚",
+  "life_form": "一年生或多年生草本",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "海马齿（库中P676）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:364795-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3336",
+  "name_zh": "晶叶番杏",
+  "name_sci": "Tetragonia crystallina",
+  "family": "番杏科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "秘鲁中部至智利北部",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "番杏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:301434-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3337",
+  "name_zh": "天女",
+  "name_sci": "Titanopsis calcarea",
+  "family": "番杏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省北部至西北省",
+  "life_form": "肉质亚灌木",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "帝玉（库中P1025）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:364806-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3338",
+  "name_zh": "柔叶宝绿",
+  "name_sci": "Glottiphyllum suave",
+  "family": "番杏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省西南部",
+  "life_form": "肉质亚灌木",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "长叶宝绿（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:362023-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3339",
+  "name_zh": "肉质宝绿",
+  "name_sci": "Glottiphyllum carnosum",
+  "family": "番杏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省（卡利茨多普、奥茨胡恩地区）",
+  "life_form": "肉质亚灌木",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "帝王宝绿（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:361980-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3340",
+  "name_zh": "奈氏宝绿",
+  "name_sci": "Glottiphyllum nelii",
+  "family": "番杏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省东南部",
+  "life_form": "肉质亚灌木",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "平卧宝绿（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:362004-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3341",
+  "name_zh": "长叶宝绿",
+  "name_sci": "Glottiphyllum longum",
+  "family": "番杏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省南部",
+  "life_form": "肉质亚灌木",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "柔叶宝绿（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:362000-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3342",
+  "name_zh": "平卧宝绿",
+  "name_sci": "Glottiphyllum depressum",
+  "family": "番杏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省南部",
+  "life_form": "肉质亚灌木",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "奈氏宝绿（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:361987-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3343",
+  "name_zh": "异形宝绿",
+  "name_sci": "Glottiphyllum difforme",
+  "family": "番杏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省南部",
+  "life_form": "肉质亚灌木",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "大花宝绿（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:361988-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3344",
+  "name_zh": "大花宝绿",
+  "name_sci": "Glottiphyllum grandiflorum",
+  "family": "番杏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省南部",
+  "life_form": "肉质亚灌木",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "异形宝绿（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:361993-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3345",
+  "name_zh": "皮尔斯宝绿",
+  "name_sci": "Glottiphyllum peersii",
+  "family": "番杏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省（艾伯特王子、威洛莫尔地区）",
+  "life_form": "肉质亚灌木",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "长叶宝绿（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:362010-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3346",
+  "name_zh": "帝王宝绿",
+  "name_sci": "Glottiphyllum regium",
+  "family": "番杏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省（卡利茨多普、奥茨胡恩地区）",
+  "life_form": "肉质亚灌木",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "肉质宝绿（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:362017-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3347",
+  "name_zh": "美丽松叶菊",
+  "name_sci": "Lampranthus spectabilis",
+  "family": "番杏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省",
+  "life_form": "肉质亚灌木",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "库珀露子花（库中P1024）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:362323-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3348",
+  "name_zh": "彩虹菊",
+  "name_sci": "Cleretum bellidiforme",
+  "family": "番杏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省西部",
+  "life_form": "一年生草本",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "美丽松叶菊（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:57223-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3349",
+  "name_zh": "须仙宝",
+  "name_sci": "Trichodiadema barbatum",
+  "family": "番杏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省东部",
+  "life_form": "肉质块根亚灌木",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "丽仙宝（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:364874-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3350",
+  "name_zh": "奇仙宝",
+  "name_sci": "Trichodiadema mirabile",
+  "family": "番杏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省西南部",
+  "life_form": "肉质块根亚灌木",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "秃仙宝（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:364889-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3351",
+  "name_zh": "秃仙宝",
+  "name_sci": "Trichodiadema calvatum",
+  "family": "番杏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省西南部",
+  "life_form": "肉质块根亚灌木",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "奇仙宝（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:364876-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3352",
+  "name_zh": "丽仙宝",
+  "name_sci": "Trichodiadema decorum",
+  "family": "番杏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省东部",
+  "life_form": "肉质块根亚灌木",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "须仙宝（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77222008-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3353",
+  "name_zh": "花纹玉",
+  "name_sci": "Lithops karasmontana",
+  "family": "番杏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "纳米比亚",
+  "life_form": "肉质多年生草本",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "生石花（库中P296）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:362452-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3354",
+  "name_zh": "日轮玉",
+  "name_sci": "Lithops aucampiae",
+  "family": "番杏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "西北省至开普省北部",
+  "life_form": "肉质多年生草本",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "生石花（库中P296）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:362411-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3355",
+  "name_zh": "德氏银石",
+  "name_sci": "Argyroderma delaetii",
+  "family": "番杏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省西部",
+  "life_form": "肉质亚灌木",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "少将（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:360567-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3356",
+  "name_zh": "少将",
+  "name_sci": "Conophytum bilobum",
+  "family": "番杏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省西部",
+  "life_form": "肉质亚灌木",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "德氏银石（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:361078-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3357",
+  "name_zh": "假海马齿",
+  "name_sci": "Trianthema portulacastrum",
+  "family": "番杏科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带及亚热带地区",
+  "life_form": "一年生或二年生草本",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "海马齿（库中P676）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:322565-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3358",
+  "name_zh": "加那利番杏",
+  "name_sci": "Aizoon canariense",
+  "family": "番杏科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚、北非至巴基斯坦南部和南非",
+  "life_form": "一年生草本或亚灌木",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "番杏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:360472-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3359",
+  "name_zh": "云生露子花",
+  "name_sci": "Delosperma nubigenum",
+  "family": "番杏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "自由州至莱索托",
+  "life_form": "肉质亚灌木",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "库珀露子花（库中P1024）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:57407-1",
+   "https://plants.ces.ncsu.edu/plants/delosperma/"
+  ],
+  "notes": "NC State 露子花属页面未给出毒性评级，本种无专门记录。"
+ },
+ {
+  "id": "P3360",
+  "name_zh": "光玉",
+  "name_sci": "Frithia pulchra",
+  "family": "番杏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "西北省至豪登省",
+  "life_form": "肉质亚灌木",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "五十铃玉（库中P1026）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:361860-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3361",
+  "name_zh": "猫颚",
+  "name_sci": "Faucaria felina",
+  "family": "番杏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省南部",
+  "life_form": "肉质亚灌木",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "虎颚（库中P1023）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:361830-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3362",
+  "name_zh": "小旭峰花",
+  "name_sci": "Cheiridopsis pusilla",
+  "family": "番杏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省西北部",
+  "life_form": "肉质亚灌木",
+  "key_features": "叶肉质，常对生",
+  "leaf": "单叶，肉质",
+  "flower": "花瓣状部分多数，条形",
+  "fruit": "蒴果",
+  "confusables": "少将（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P84",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77165446-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
