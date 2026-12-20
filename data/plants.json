@@ -81623,5 +81623,978 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:856173-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3283",
+  "name_zh": "澳洲檀香",
+  "name_sci": "Santalum spicatum",
+  "family": "檀香科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "西澳大利亚西部至南澳大利亚中南部",
+  "life_form": "乔木",
+  "key_features": "花小；多为半寄生",
+  "leaf": "单叶，或退化",
+  "flower": "花小，单被",
+  "fruit": "核果或浆果",
+  "confusables": "檀香（库中P812）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:780643-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3284",
+  "name_zh": "甜檀香",
+  "name_sci": "Santalum acuminatum",
+  "family": "檀香科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚南部和中南部",
+  "life_form": "乔木",
+  "key_features": "花小；多为半寄生",
+  "leaf": "单叶，或退化",
+  "flower": "花小，单被",
+  "fruit": "核果或浆果",
+  "confusables": "澳洲檀香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:780590-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3285",
+  "name_zh": "披针叶檀香",
+  "name_sci": "Santalum lanceolatum",
+  "family": "檀香科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "巴布亚新几内亚至澳大利亚",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "花小；多为半寄生",
+  "leaf": "单叶，或退化",
+  "flower": "花小，单被",
+  "fruit": "核果或浆果",
+  "confusables": "檀香（库中P812）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:780614-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3286",
+  "name_zh": "圆锥檀香",
+  "name_sci": "Santalum paniculatum",
+  "family": "檀香科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "夏威夷群岛",
+  "life_form": "乔木",
+  "key_features": "花小；多为半寄生",
+  "leaf": "单叶，或退化",
+  "flower": "花小，单被",
+  "fruit": "核果或浆果",
+  "confusables": "椭圆叶檀香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:780633-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3287",
+  "name_zh": "椭圆叶檀香",
+  "name_sci": "Santalum ellipticum",
+  "family": "檀香科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "夏威夷群岛",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "花小；多为半寄生",
+  "leaf": "单叶，或退化",
+  "flower": "花小，单被",
+  "fruit": "核果或浆果",
+  "confusables": "圆锥檀香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:780604-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3288",
+  "name_zh": "斐济檀香",
+  "name_sci": "Santalum yasi",
+  "family": "檀香科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "瓦努阿图至汤加",
+  "life_form": "灌木或乔木",
+  "key_features": "花小；多为半寄生",
+  "leaf": "单叶，或退化",
+  "flower": "花小，单被",
+  "fruit": "核果或浆果",
+  "confusables": "檀香（库中P812）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:780645-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3289",
+  "name_zh": "柏状外果木",
+  "name_sci": "Exocarpos cupressiformis",
+  "family": "檀香科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰东南部至澳大利亚东南部",
+  "life_form": "乔木",
+  "key_features": "花小；多为半寄生",
+  "leaf": "单叶，或退化",
+  "flower": "花小，单被",
+  "fruit": "核果或浆果",
+  "confusables": "澳洲檀香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:780179-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3290",
+  "name_zh": "伞花草檀",
+  "name_sci": "Comandra umbellata",
+  "family": "檀香科",
+  "continents": [
+   "北美洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "北美至墨西哥北部、欧洲东南部至土耳其",
+  "life_form": "亚灌木",
+  "key_features": "花小；多为半寄生",
+  "leaf": "单叶，或退化",
+  "flower": "花小，单被",
+  "fruit": "核果或浆果",
+  "confusables": "线叶百蕊草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:780112-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3291",
+  "name_zh": "白沙针",
+  "name_sci": "Osyris alba",
+  "family": "檀香科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "地中海至西撒哈拉",
+  "life_form": "灌木",
+  "key_features": "花小；多为半寄生",
+  "leaf": "单叶，或退化",
+  "flower": "花小，单被",
+  "fruit": "核果或浆果",
+  "confusables": "伞花草檀（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:780497-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3292",
+  "name_zh": "毛檀梨",
+  "name_sci": "Pyrularia pubera",
+  "family": "檀香科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东部",
+  "life_form": "灌木或乔木",
+  "key_features": "花小；多为半寄生",
+  "leaf": "单叶，或退化",
+  "flower": "花小，单被",
+  "fruit": "核果或浆果",
+  "confusables": "北美米面蓊（库中本阶段）",
+  "caution": "果实有毒，勿食",
+  "danger": "注意",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:780539-1",
+   "https://plants.ces.ncsu.edu/plants/pyrularia-pubera/"
+  ],
+  "notes": "NC State 评为低毒：标注为误食有毒、果实有毒，毒性成分未明。"
+ },
+ {
+  "id": "P3293",
+  "name_zh": "日本米面蓊",
+  "name_sci": "Buckleya lanceolata",
+  "family": "檀香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中南部和南部",
+  "life_form": "半寄生灌木",
+  "key_features": "花小；多为半寄生",
+  "leaf": "单叶，或退化",
+  "flower": "花小，单被",
+  "fruit": "核果或浆果",
+  "confusables": "北美米面蓊（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:780042-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3294",
+  "name_zh": "北美米面蓊",
+  "name_sci": "Buckleya distichophylla",
+  "family": "檀香科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国（阿巴拉契亚山脉南部）",
+  "life_form": "灌木",
+  "key_features": "花小；多为半寄生",
+  "leaf": "单叶，或退化",
+  "flower": "花小，单被",
+  "fruit": "核果或浆果",
+  "confusables": "毛檀梨（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:780038-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3295",
+  "name_zh": "槲寄生",
+  "name_sci": "Viscum coloratum",
+  "family": "檀香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国和东亚温带",
+  "life_form": "半寄生附生植物",
+  "key_features": "花小；多为半寄生",
+  "leaf": "单叶，或退化",
+  "flower": "花小，单被",
+  "fruit": "核果或浆果",
+  "confusables": "白果槲寄生（库中P207）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:552303-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3296",
+  "name_zh": "扁枝槲寄生",
+  "name_sci": "Viscum articulatum",
+  "family": "檀香科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带及亚热带亚洲至南太平洋",
+  "life_form": "半寄生附生植物",
+  "key_features": "花小；多为半寄生",
+  "leaf": "单叶，或退化",
+  "flower": "花小，单被",
+  "fruit": "核果或浆果",
+  "confusables": "栗寄生（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:552269-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3297",
+  "name_zh": "尼泊尔槲寄生",
+  "name_sci": "Viscum nepalense",
+  "family": "檀香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至马来西亚西部",
+  "life_form": "半寄生附生植物",
+  "key_features": "花小；多为半寄生",
+  "leaf": "单叶，或退化",
+  "flower": "花小，单被",
+  "fruit": "核果或浆果",
+  "confusables": "槲寄生（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:552464-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3298",
+  "name_zh": "微型槲寄生",
+  "name_sci": "Viscum minimum",
+  "family": "檀香科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省南部",
+  "life_form": "半寄生附生植物",
+  "key_features": "花小；多为半寄生",
+  "leaf": "单叶，或退化",
+  "flower": "花小，单被",
+  "fruit": "核果或浆果",
+  "confusables": "白果槲寄生（库中P207）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:552444-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3299",
+  "name_zh": "栗寄生",
+  "name_sci": "Korthalsella japonica",
+  "family": "檀香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿富汗至日本中南部和南部、马来西亚西部和中部",
+  "life_form": "半寄生附生植物",
+  "key_features": "花小；多为半寄生",
+  "leaf": "单叶，或退化",
+  "flower": "花小，单被",
+  "fruit": "核果或浆果",
+  "confusables": "扁枝槲寄生（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:548873-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3300",
+  "name_zh": "新西兰栗寄生",
+  "name_sci": "Korthalsella lindsayi",
+  "family": "檀香科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰",
+  "life_form": "半寄生附生植物",
+  "key_features": "花小；多为半寄生",
+  "leaf": "单叶，或退化",
+  "flower": "花小，单被",
+  "fruit": "核果或浆果",
+  "confusables": "栗寄生（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:548875-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3301",
+  "name_zh": "近缘美洲槲寄生",
+  "name_sci": "Phoradendron affine",
+  "family": "檀香科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（圣卡塔琳娜）至阿根廷（查科）",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "花小；多为半寄生",
+  "leaf": "单叶，或退化",
+  "flower": "花小，单被",
+  "fruit": "核果或浆果",
+  "confusables": "美洲槲寄生（库中P805）",
+  "caution": "果实不可食用",
+  "danger": "有毒",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:550712-1",
+   "https://plants.ces.ncsu.edu/plants/phoradendron-leucarpum/"
+  ],
+  "notes": "毒性评级借自同属的美洲槲寄生（NC State 评为中毒：果肉对人有毒），非本种专门记录。"
+ },
+ {
+  "id": "P3302",
+  "name_zh": "方枝美洲槲寄生",
+  "name_sci": "Phoradendron quadrangulare",
+  "family": "檀香科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带美洲",
+  "life_form": "半寄生灌木",
+  "key_features": "花小；多为半寄生",
+  "leaf": "单叶，或退化",
+  "flower": "花小，单被",
+  "fruit": "核果或浆果",
+  "confusables": "美洲槲寄生（库中P805）",
+  "caution": "果实不可食用",
+  "danger": "有毒",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60443757-2",
+   "https://plants.ces.ncsu.edu/plants/phoradendron-leucarpum/"
+  ],
+  "notes": "毒性评级借自同属的美洲槲寄生（NC State 评为中毒：果肉对人有毒），非本种专门记录。"
+ },
+ {
+  "id": "P3303",
+  "name_zh": "刺柏油杉寄生",
+  "name_sci": "Arceuthobium oxycedri",
+  "family": "檀香科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "地中海至西藏",
+  "life_form": "半寄生附生植物",
+  "key_features": "花小；多为半寄生",
+  "leaf": "单叶，或退化",
+  "flower": "花小，单被",
+  "fruit": "核果或浆果",
+  "confusables": "墨西哥油杉寄生（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:547939-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3304",
+  "name_zh": "墨西哥油杉寄生",
+  "name_sci": "Arceuthobium vaginatum",
+  "family": "檀香科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至中美洲",
+  "life_form": "半寄生附生植物",
+  "key_features": "花小；多为半寄生",
+  "leaf": "单叶，或退化",
+  "flower": "花小，单被",
+  "fruit": "核果或浆果",
+  "confusables": "小油杉寄生（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:547948-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3305",
+  "name_zh": "小油杉寄生",
+  "name_sci": "Arceuthobium pusillum",
+  "family": "檀香科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中北部和东北部",
+  "life_form": "半寄生附生植物",
+  "key_features": "花小；多为半寄生",
+  "leaf": "单叶，或退化",
+  "flower": "花小，单被",
+  "fruit": "核果或浆果",
+  "confusables": "墨西哥油杉寄生（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:17622-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3306",
+  "name_zh": "百蕊草",
+  "name_sci": "Thesium chinense",
+  "family": "檀香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚东南部至中国和东亚温带",
+  "life_form": "多年生草本",
+  "key_features": "花小；多为半寄生",
+  "leaf": "单叶，或退化",
+  "flower": "花小，单被",
+  "fruit": "核果或浆果",
+  "confusables": "线叶百蕊草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:780758-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3307",
+  "name_zh": "线叶百蕊草",
+  "name_sci": "Thesium linophyllon",
+  "family": "檀香科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "法国东部至拉脱维亚和希腊中部",
+  "life_form": "多年生草本",
+  "key_features": "花小；多为半寄生",
+  "leaf": "单叶，或退化",
+  "flower": "花小，单被",
+  "fruit": "核果或浆果",
+  "confusables": "百蕊草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:780950-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3308",
+  "name_zh": "硬核",
+  "name_sci": "Scleropyrum pentandrum",
+  "family": "檀香科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "印度至中国（云南、广西）和新几内亚西部",
+  "life_form": "乔木",
+  "key_features": "花小；多为半寄生",
+  "leaf": "单叶，或退化",
+  "flower": "花小，单被",
+  "fruit": "核果或浆果",
+  "confusables": "檀香（库中P812）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:780655-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3309",
+  "name_zh": "西澳细枝檀",
+  "name_sci": "Leptomeria ellytes",
+  "family": "檀香科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "西澳大利亚西南部",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "花小；多为半寄生",
+  "leaf": "单叶，或退化",
+  "flower": "花小，单被",
+  "fruit": "核果或浆果",
+  "confusables": "柏状外果木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1007911-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3310",
+  "name_zh": "五蕊寄生",
+  "name_sci": "Dendrophthoe pentandra",
+  "family": "桑寄生科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中国南部和马来西亚西部和中部",
+  "life_form": "半寄生附生植物",
+  "key_features": "多为枝上半寄生",
+  "leaf": "单叶",
+  "flower": "花两性或单性",
+  "fruit": "浆果或核果",
+  "confusables": "广寄生（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:548340-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3311",
+  "name_zh": "红花寄生",
+  "name_sci": "Scurrula parasitica",
+  "family": "桑寄生科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "热带及亚热带亚洲",
+  "life_form": "半寄生附生植物",
+  "key_features": "多为枝上半寄生",
+  "leaf": "单叶",
+  "flower": "花两性或单性",
+  "fruit": "浆果或核果",
+  "confusables": "广寄生（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:551550-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3312",
+  "name_zh": "广寄生",
+  "name_sci": "Taxillus chinensis",
+  "family": "桑寄生科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部至中南半岛和马来半岛、婆罗洲至菲律宾北部",
+  "life_form": "半寄生附生植物",
+  "key_features": "多为枝上半寄生",
+  "leaf": "单叶",
+  "flower": "花两性或单性",
+  "fruit": "浆果或核果",
+  "confusables": "红花寄生（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:552130-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3313",
+  "name_zh": "北桑寄生",
+  "name_sci": "Loranthus tanakae",
+  "family": "桑寄生科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国北部和中部至日本（本州北部和中部）",
+  "life_form": "半寄生附生植物",
+  "key_features": "多为枝上半寄生",
+  "leaf": "单叶",
+  "flower": "花两性或单性",
+  "fruit": "浆果或核果",
+  "confusables": "欧洲桑寄生（库中P817）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:550266-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3314",
+  "name_zh": "鞘花",
+  "name_sci": "Macrosolen cochinchinensis",
+  "family": "桑寄生科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带及亚热带亚洲",
+  "life_form": "半寄生附生植物",
+  "key_features": "多为枝上半寄生",
+  "leaf": "单叶",
+  "flower": "花两性或单性",
+  "fruit": "浆果或核果",
+  "confusables": "爪哇鞘花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:550466-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3315",
+  "name_zh": "爪哇鞘花",
+  "name_sci": "Macrosolen avenis",
+  "family": "桑寄生科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中南半岛至马来西亚西部",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "多为枝上半寄生",
+  "leaf": "单叶",
+  "flower": "花两性或单性",
+  "fruit": "浆果或核果",
+  "confusables": "鞘花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:550455-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3316",
+  "name_zh": "新西兰红桑寄生",
+  "name_sci": "Peraxilla tetrapetala",
+  "family": "桑寄生科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰",
+  "life_form": "半寄生附生植物",
+  "key_features": "多为枝上半寄生",
+  "leaf": "单叶",
+  "flower": "花两性或单性",
+  "fruit": "浆果或核果",
+  "confusables": "黄花新西兰寄生（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60441927-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3317",
+  "name_zh": "黄花新西兰寄生",
+  "name_sci": "Alepis flavida",
+  "family": "桑寄生科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰",
+  "life_form": "半寄生附生植物",
+  "key_features": "多为枝上半寄生",
+  "leaf": "单叶",
+  "flower": "花两性或单性",
+  "fruit": "浆果或核果",
+  "confusables": "新西兰红桑寄生（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:547660-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3318",
+  "name_zh": "白花新西兰寄生",
+  "name_sci": "Tupeia antarctica",
+  "family": "桑寄生科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "多为枝上半寄生",
+  "leaf": "单叶",
+  "flower": "花两性或单性",
+  "fruit": "浆果或核果",
+  "confusables": "黄花新西兰寄生（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:552237-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3319",
+  "name_zh": "桉叶穆勒寄生",
+  "name_sci": "Muellerina eucalyptoides",
+  "family": "桑寄生科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰东南部和澳大利亚东南部",
+  "life_form": "半寄生附生植物",
+  "key_features": "多为枝上半寄生",
+  "leaf": "单叶",
+  "flower": "花两性或单性",
+  "fruit": "浆果或核果",
+  "confusables": "西澳圣诞树（库中P811）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:550555-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3320",
+  "name_zh": "丁香叶绳寄生",
+  "name_sci": "Struthanthus syringifolius",
+  "family": "桑寄生科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "热带南美",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "多为枝上半寄生",
+  "leaf": "单叶",
+  "flower": "花两性或单性",
+  "fruit": "浆果或核果",
+  "confusables": "小鹦嘴寄生（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:551806-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3321",
+  "name_zh": "小鹦嘴寄生",
+  "name_sci": "Psittacanthus minor",
+  "family": "桑寄生科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "尼加拉瓜",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "多为枝上半寄生",
+  "leaf": "单叶",
+  "flower": "花两性或单性",
+  "fruit": "浆果或核果",
+  "confusables": "丁香叶绳寄生（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:283937-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3322",
+  "name_zh": "西非低花寄生",
+  "name_sci": "Tapinanthus bangwensis",
+  "family": "桑寄生科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "西部热带非洲至乍得",
+  "life_form": "半寄生附生植物",
+  "key_features": "多为枝上半寄生",
+  "leaf": "单叶",
+  "flower": "花两性或单性",
+  "fruit": "浆果或核果",
+  "confusables": "欧洲桑寄生（库中P817）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P83",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:551849-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
