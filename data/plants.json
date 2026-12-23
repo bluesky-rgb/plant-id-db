@@ -86483,5 +86483,984 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:128338-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3483",
+  "name_zh": "远志",
+  "name_sci": "Polygala tenuifolia",
+  "family": "远志科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚至中国和韩国",
+  "life_form": "多年生草本",
+  "key_features": "花两侧对称",
+  "leaf": "单叶",
+  "flower": "花两侧对称，常具花瓣状萼片",
+  "fruit": "蒴果、翅果或核果",
+  "confusables": "西伯利亚远志（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:692440-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3484",
+  "name_zh": "西伯利亚远志",
+  "name_sci": "Polygala sibirica",
+  "family": "远志科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "罗马尼亚中部和东部至亚洲温带和中南半岛北部",
+  "life_form": "多年生草本",
+  "key_features": "花两侧对称",
+  "leaf": "单叶",
+  "flower": "花两侧对称，常具花瓣状萼片",
+  "fruit": "蒴果、翅果或核果",
+  "confusables": "远志（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:692327-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3485",
+  "name_zh": "桃金娘叶远志",
+  "name_sci": "Polygala myrtifolia",
+  "family": "远志科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南部非洲",
+  "life_form": "灌木",
+  "key_features": "花两侧对称",
+  "leaf": "单叶",
+  "flower": "花两侧对称，常具花瓣状萼片",
+  "fruit": "蒴果、翅果或核果",
+  "confusables": "黄花倒水莲（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:691901-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3486",
+  "name_zh": "黄花倒水莲",
+  "name_sci": "Polygala fallax",
+  "family": "远志科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南",
+  "life_form": "灌木或乔木",
+  "key_features": "花两侧对称",
+  "leaf": "单叶",
+  "flower": "花两侧对称，常具花瓣状萼片",
+  "fruit": "蒴果、翅果或核果",
+  "confusables": "荷包山桂花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:691432-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3487",
+  "name_zh": "荷包山桂花",
+  "name_sci": "Polygala arillata",
+  "family": "远志科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中国中部和南部、菲律宾（巴拉望）",
+  "life_form": "灌木或乔木",
+  "key_features": "花两侧对称",
+  "leaf": "单叶",
+  "flower": "花两侧对称，常具花瓣状萼片",
+  "fruit": "蒴果、翅果或核果",
+  "confusables": "黄花倒水莲（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:691079-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3488",
+  "name_zh": "瓜子金",
+  "name_sci": "Polygala japonica",
+  "family": "远志科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至热带亚洲",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "花两侧对称",
+  "leaf": "单叶",
+  "flower": "花两侧对称，常具花瓣状萼片",
+  "fruit": "蒴果、翅果或核果",
+  "confusables": "远志（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:691648-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3489",
+  "name_zh": "欧洲远志",
+  "name_sci": "Polygala vulgaris",
+  "family": "远志科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至土耳其北部和中部",
+  "life_form": "多年生草本",
+  "key_features": "花两侧对称",
+  "leaf": "单叶",
+  "flower": "花两侧对称，常具花瓣状萼片",
+  "fruit": "蒴果、翅果或核果",
+  "confusables": "石灰远志（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:692570-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3490",
+  "name_zh": "石灰远志",
+  "name_sci": "Polygala calcarea",
+  "family": "远志科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲西部和中西部",
+  "life_form": "多年生草本",
+  "key_features": "花两侧对称",
+  "leaf": "单叶",
+  "flower": "花两侧对称，常具花瓣状萼片",
+  "fruit": "蒴果、翅果或核果",
+  "confusables": "欧洲远志（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:691197-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3491",
+  "name_zh": "苦远志",
+  "name_sci": "Polygala amara",
+  "family": "远志科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "阿尔卑斯山东部至喀尔巴阡山西部",
+  "life_form": "多年生草本",
+  "key_features": "花两侧对称",
+  "leaf": "单叶",
+  "flower": "花两侧对称，常具花瓣状萼片",
+  "fruit": "蒴果、翅果或核果",
+  "confusables": "欧洲远志（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:691018-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3492",
+  "name_zh": "矮美洲远志",
+  "name_sci": "Senega nana",
+  "family": "远志科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部至得克萨斯东南部",
+  "life_form": "多年生草本",
+  "key_features": "花两侧对称",
+  "leaf": "单叶",
+  "flower": "花两侧对称，常具花瓣状萼片",
+  "fruit": "蒴果、翅果或核果",
+  "confusables": "圆齿美洲远志（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77321291-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3493",
+  "name_zh": "多配美洲远志",
+  "name_sci": "Senega polygama",
+  "family": "远志科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中部和东部",
+  "life_form": "二年生草本",
+  "key_features": "花两侧对称",
+  "leaf": "单叶",
+  "flower": "花两侧对称，常具花瓣状萼片",
+  "fruit": "蒴果、翅果或核果",
+  "confusables": "塞内加远志（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77321265-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3494",
+  "name_zh": "塞内加远志",
+  "name_sci": "Senega officinalis",
+  "family": "远志科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大至美国北部和东部",
+  "life_form": "多年生草本或块茎地下芽植物",
+  "key_features": "花两侧对称",
+  "leaf": "单叶",
+  "flower": "花两侧对称，常具花瓣状萼片",
+  "fruit": "蒴果、翅果或核果",
+  "confusables": "多配美洲远志（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:692794-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3495",
+  "name_zh": "圆齿美洲远志",
+  "name_sci": "Senega crenata",
+  "family": "远志科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "得克萨斯至美国东南部",
+  "life_form": "一年生、二年生草本或亚灌木",
+  "key_features": "花两侧对称",
+  "leaf": "单叶",
+  "flower": "花两侧对称，常具花瓣状萼片",
+  "fruit": "蒴果、翅果或核果",
+  "confusables": "矮美洲远志（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77321263-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3496",
+  "name_zh": "少叶匍远志",
+  "name_sci": "Chamaebuxus paucifolia",
+  "family": "远志科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中北部和东部",
+  "life_form": "亚灌木",
+  "key_features": "花两侧对称",
+  "leaf": "单叶",
+  "flower": "花两侧对称，常具花瓣状萼片",
+  "fruit": "蒴果、翅果或核果",
+  "confusables": "多配美洲远志（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77350248-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3497",
+  "name_zh": "长柄蝉翼藤",
+  "name_sci": "Securidaca longepedunculata",
+  "family": "远志科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带及南部非洲",
+  "life_form": "灌木或乔木",
+  "key_features": "花两侧对称",
+  "leaf": "单叶",
+  "flower": "花两侧对称，常具花瓣状萼片",
+  "fruit": "蒴果、翅果或核果",
+  "confusables": "西非藤远志（库中本阶段）",
+  "caution": "根和树皮勿自行服用",
+  "danger": "注意",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:692714-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12065597/"
+  ],
+  "notes": "PMC 综述将本种列为可致肾损害的民间草药（含水杨酸盐，可致缺血性肾损害、急性间质性肾炎）；有警示无评级，按警示规则标注意。"
+ },
+ {
+  "id": "P3498",
+  "name_zh": "西非藤远志",
+  "name_sci": "Atroxima afzeliana",
+  "family": "远志科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "西部热带非洲至安哥拉东北部",
+  "life_form": "木质藤本",
+  "key_features": "花两侧对称",
+  "leaf": "单叶",
+  "flower": "花两侧对称，常具花瓣状萼片",
+  "fruit": "蒴果、翅果或核果",
+  "confusables": "长柄蝉翼藤（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:690076-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3499",
+  "name_zh": "芳香黄叶树",
+  "name_sci": "Xanthophyllum fragrans",
+  "family": "远志科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰",
+  "life_form": "乔木",
+  "key_features": "花两侧对称",
+  "leaf": "单叶",
+  "flower": "花两侧对称，常具花瓣状萼片",
+  "fruit": "蒴果、翅果或核果",
+  "confusables": "长柄蝉翼藤（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:692843-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3500",
+  "name_zh": "南澳异籽远志",
+  "name_sci": "Comesperma polygaloides",
+  "family": "远志科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚南部",
+  "life_form": "多年生草本或根状茎地下芽植物",
+  "key_features": "花两侧对称",
+  "leaf": "单叶",
+  "flower": "花两侧对称，常具花瓣状萼片",
+  "fruit": "蒴果、翅果或核果",
+  "confusables": "短花异籽远志（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:690240-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3501",
+  "name_zh": "刺异籽远志",
+  "name_sci": "Comesperma spinosum",
+  "family": "远志科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚西南部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "花两侧对称",
+  "leaf": "单叶",
+  "flower": "花两侧对称，常具花瓣状萼片",
+  "fruit": "蒴果、翅果或核果",
+  "confusables": "大戟叶异籽远志（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:690255-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3502",
+  "name_zh": "短花异籽远志",
+  "name_sci": "Comesperma breviflorum",
+  "family": "远志科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰东南部",
+  "life_form": "多年生草本",
+  "key_features": "花两侧对称",
+  "leaf": "单叶",
+  "flower": "花两侧对称，常具花瓣状萼片",
+  "fruit": "蒴果、翅果或核果",
+  "confusables": "南澳异籽远志（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:903929-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3503",
+  "name_zh": "大戟叶异籽远志",
+  "name_sci": "Comesperma esulifolium",
+  "family": "远志科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰东南部至新南威尔士东北部",
+  "life_form": "灌木",
+  "key_features": "花两侧对称",
+  "leaf": "单叶",
+  "flower": "花两侧对称，常具花瓣状萼片",
+  "fruit": "蒴果、翅果或核果",
+  "confusables": "刺异籽远志（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:87092-3"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3504",
+  "name_zh": "亚麻",
+  "name_sci": "Linum usitatissimum",
+  "family": "亚麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其至伊朗",
+  "life_form": "一年生草本",
+  "key_features": "单叶，花五数",
+  "leaf": "单叶",
+  "flower": "花五数",
+  "fruit": "蒴果或核果",
+  "confusables": "窄叶亚麻（库中本阶段）",
+  "caution": "种子勿生食；可致接触性皮炎",
+  "danger": "有毒",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:544772-1",
+   "https://plants.ces.ncsu.edu/plants/linum-usitatissimum/"
+  ],
+  "notes": "NC State 评为中毒，并列有接触性皮炎问题。POWO 的“用作毒药”标记未作为依据。"
+ },
+ {
+  "id": "P3505",
+  "name_zh": "刘易斯亚麻",
+  "name_sci": "Linum lewisii",
+  "family": "亚麻科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚北极美洲至墨西哥北部",
+  "life_form": "多年生草本",
+  "key_features": "单叶，花五数",
+  "leaf": "单叶",
+  "flower": "花五数",
+  "fruit": "蒴果或核果",
+  "confusables": "宿根亚麻（库中本阶段）",
+  "caution": "种子不可生食",
+  "danger": "有毒",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:140855-2",
+   "https://plants.ces.ncsu.edu/plants/linum-lewisii/"
+  ],
+  "notes": "NC State 评为中毒；该页称种子含氰化物，须煮熟方可食用，不可生食。"
+ },
+ {
+  "id": "P3506",
+  "name_zh": "红花亚麻",
+  "name_sci": "Linum grandiflorum",
+  "family": "亚麻科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "阿尔及利亚至突尼斯",
+  "life_form": "一年生草本",
+  "key_features": "单叶，花五数",
+  "leaf": "单叶",
+  "flower": "花五数",
+  "fruit": "蒴果或核果",
+  "confusables": "亚麻（库中本阶段）",
+  "caution": "勿误食",
+  "danger": "注意",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:140834-2",
+   "https://plants.ces.ncsu.edu/plants/linum-grandiflorum/"
+  ],
+  "notes": "NC State 评为低毒。"
+ },
+ {
+  "id": "P3507",
+  "name_zh": "泻亚麻",
+  "name_sci": "Linum catharticum",
+  "family": "亚麻科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至伊朗、摩洛哥",
+  "life_form": "一年生或多年生草本",
+  "key_features": "单叶，花五数",
+  "leaf": "单叶",
+  "flower": "花五数",
+  "fruit": "蒴果或核果",
+  "confusables": "微型亚麻（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:544405-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 亚麻属内 NC State 评级不一（中毒与低毒），按规则不借用。"
+ },
+ {
+  "id": "P3508",
+  "name_zh": "纳博讷亚麻",
+  "name_sci": "Linum narbonense",
+  "family": "亚麻科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "地中海西部和中部",
+  "life_form": "多年生草本",
+  "key_features": "单叶，花五数",
+  "leaf": "单叶",
+  "flower": "花五数",
+  "fruit": "蒴果或核果",
+  "confusables": "宿根亚麻（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:544605-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 亚麻属内 NC State 评级不一（中毒与低毒），按规则不借用。"
+ },
+ {
+  "id": "P3509",
+  "name_zh": "宿根亚麻",
+  "name_sci": "Linum perenne",
+  "family": "亚麻科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲中东部至西伯利亚和中国",
+  "life_form": "多年生草本",
+  "key_features": "单叶，花五数",
+  "leaf": "单叶",
+  "flower": "花五数",
+  "fruit": "蒴果或核果",
+  "confusables": "奥地利亚麻（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:544634-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 亚麻属内 NC State 评级不一（中毒与低毒），按规则不借用。"
+ },
+ {
+  "id": "P3510",
+  "name_zh": "奥地利亚麻",
+  "name_sci": "Linum austriacum",
+  "family": "亚麻科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲中东部和东南部至亚洲西部和中部、非洲西北部",
+  "life_form": "多年生草本",
+  "key_features": "单叶，花五数",
+  "leaf": "单叶",
+  "flower": "花五数",
+  "fruit": "蒴果或核果",
+  "confusables": "宿根亚麻（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:544354-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 亚麻属内 NC State 评级不一（中毒与低毒），按规则不借用。"
+ },
+ {
+  "id": "P3511",
+  "name_zh": "细叶亚麻",
+  "name_sci": "Linum tenuifolium",
+  "family": "亚麻科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至伊朗西北部",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "单叶，花五数",
+  "leaf": "单叶",
+  "flower": "花五数",
+  "fruit": "蒴果或核果",
+  "confusables": "西班牙灌木亚麻（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:544741-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 亚麻属内 NC State 评级不一（中毒与低毒），按规则不借用。"
+ },
+ {
+  "id": "P3512",
+  "name_zh": "黄亚麻",
+  "name_sci": "Linum flavum",
+  "family": "亚麻科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至土耳其北部",
+  "life_form": "多年生草本",
+  "key_features": "单叶，花五数",
+  "leaf": "单叶",
+  "flower": "花五数",
+  "fruit": "蒴果或核果",
+  "confusables": "毛亚麻（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:544473-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 亚麻属内 NC State 评级不一（中毒与低毒），按规则不借用。"
+ },
+ {
+  "id": "P3513",
+  "name_zh": "毛亚麻",
+  "name_sci": "Linum hirsutum",
+  "family": "亚麻科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲中东部至高加索",
+  "life_form": "多年生草本",
+  "key_features": "单叶，花五数",
+  "leaf": "单叶",
+  "flower": "花五数",
+  "fruit": "蒴果或核果",
+  "confusables": "黄亚麻（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:544503-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 亚麻属内 NC State 评级不一（中毒与低毒），按规则不借用。"
+ },
+ {
+  "id": "P3514",
+  "name_zh": "西班牙灌木亚麻",
+  "name_sci": "Linum suffruticosum",
+  "family": "亚麻科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "西班牙",
+  "life_form": "亚灌木",
+  "key_features": "单叶，花五数",
+  "leaf": "单叶",
+  "flower": "花五数",
+  "fruit": "蒴果或核果",
+  "confusables": "细叶亚麻（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:544730-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 亚麻属内 NC State 评级不一（中毒与低毒），按规则不借用。"
+ },
+ {
+  "id": "P3515",
+  "name_zh": "窄叶亚麻",
+  "name_sci": "Linum bienne",
+  "family": "亚麻科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚、欧洲西部至地中海和伊朗",
+  "life_form": "二年生或多年生草本",
+  "key_features": "单叶，花五数",
+  "leaf": "单叶",
+  "flower": "花五数",
+  "fruit": "蒴果或核果",
+  "confusables": "亚麻（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:544373-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 亚麻属内 NC State 评级不一（中毒与低毒），按规则不借用。"
+ },
+ {
+  "id": "P3516",
+  "name_zh": "澳洲亚麻",
+  "name_sci": "Linum marginale",
+  "family": "亚麻科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚西南部和东南部至昆士兰南部",
+  "life_form": "多年生草本",
+  "key_features": "单叶，花五数",
+  "leaf": "单叶",
+  "flower": "花五数",
+  "fruit": "蒴果或核果",
+  "confusables": "宿根亚麻（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:544566-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 亚麻属内 NC State 评级不一（中毒与低毒），按规则不借用。"
+ },
+ {
+  "id": "P3517",
+  "name_zh": "微型亚麻",
+  "name_sci": "Radiola linoides",
+  "family": "亚麻科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚、欧洲至地中海、喀麦隆西南部、埃塞俄比亚、坦桑尼亚西南部至马拉维北部",
+  "life_form": "一年生草本",
+  "key_features": "单叶，花五数",
+  "leaf": "单叶",
+  "flower": "花五数",
+  "fruit": "蒴果或核果",
+  "confusables": "泻亚麻（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:544861-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 将 Linum radiola 列为本种异名。"
+ },
+ {
+  "id": "P3518",
+  "name_zh": "石海椒",
+  "name_sci": "Reinwardtia indica",
+  "family": "亚麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中国南部和中南半岛",
+  "life_form": "亚灌木或灌木",
+  "key_features": "单叶，花五数",
+  "leaf": "单叶",
+  "flower": "花五数",
+  "fruit": "蒴果或核果",
+  "confusables": "尼泊尔石海椒（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:544868-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3519",
+  "name_zh": "尼泊尔石海椒",
+  "name_sci": "Reinwardtia cicanoba",
+  "family": "亚麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至缅甸",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "单叶，花五数",
+  "leaf": "单叶",
+  "flower": "花五数",
+  "fruit": "蒴果或核果",
+  "confusables": "石海椒（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:544867-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3520",
+  "name_zh": "印度钩亚麻",
+  "name_sci": "Hugonia mystax",
+  "family": "亚麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度、斯里兰卡",
+  "life_form": "攀援灌木或乔木",
+  "key_features": "单叶，花五数",
+  "leaf": "单叶",
+  "flower": "花五数",
+  "fruit": "蒴果或核果",
+  "confusables": "留尼汪钩亚麻（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:544234-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3521",
+  "name_zh": "留尼汪钩亚麻",
+  "name_sci": "Hugonia serrata",
+  "family": "亚麻科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "毛里求斯、留尼汪",
+  "life_form": "木质藤本",
+  "key_features": "单叶，花五数",
+  "leaf": "单叶",
+  "flower": "花五数",
+  "fruit": "蒴果或核果",
+  "confusables": "印度钩亚麻（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:544255-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3522",
+  "name_zh": "青篱柴",
+  "name_sci": "Tirpitzia sinensis",
+  "family": "亚麻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南、贵州、广西）至越南",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶，花五数",
+  "leaf": "单叶",
+  "flower": "花五数",
+  "fruit": "蒴果或核果",
+  "confusables": "石海椒（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P88",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:544919-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
