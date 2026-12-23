@@ -87462,5 +87462,1004 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:544919-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3523",
+  "name_zh": "汉荭鱼腥草",
+  "name_sci": "Geranium robertianum",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲",
+   "非洲"
+  ],
+  "distribution": "北半球温带、马卡罗尼西亚、北非至埃塞俄比亚",
+  "life_form": "一年生或二年生草本",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花五数，辐射对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "亮叶老鹳草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:109269-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3524",
+  "name_zh": "血红老鹳草",
+  "name_sci": "Geranium sanguineum",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西西伯利亚和高加索",
+  "life_form": "多年生草本",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花五数，辐射对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "大根老鹳草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:322494-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3525",
+  "name_zh": "草地老鹳草",
+  "name_sci": "Geranium pratense",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至阿穆尔和喜马拉雅",
+  "life_form": "多年生草本",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花五数，辐射对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "林地老鹳草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:322493-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3526",
+  "name_zh": "中日老鹳草",
+  "name_sci": "Geranium thunbergii",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和东部、千岛群岛至东亚温带",
+  "life_form": "多年生草本",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花五数，辐射对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "老鹳草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:373741-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3527",
+  "name_zh": "老鹳草",
+  "name_sci": "Geranium wilfordii",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东南部至中国和东亚温带",
+  "life_form": "多年生草本",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花五数，辐射对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "中日老鹳草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:373823-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3528",
+  "name_zh": "尼泊尔老鹳草",
+  "name_sci": "Geranium nepalense",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿富汗东部至韩国和中南半岛",
+  "life_form": "多年生草本",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花五数，辐射对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "老鹳草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:373372-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3529",
+  "name_zh": "鼠掌老鹳草",
+  "name_sci": "Geranium sibiricum",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "罗马尼亚至亚洲温带",
+  "life_form": "多年生草本",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花五数，辐射对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "尼泊尔老鹳草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:322496-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3530",
+  "name_zh": "瓦氏老鹳草",
+  "name_sci": "Geranium wallichianum",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿富汗东部至喜马拉雅和西藏",
+  "life_form": "多年生草本",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花五数，辐射对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "尼泊尔老鹳草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:373815-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3531",
+  "name_zh": "斑点老鹳草",
+  "name_sci": "Geranium maculatum",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花五数，辐射对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "野老鹳草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:322491-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3532",
+  "name_zh": "野老鹳草",
+  "name_sci": "Geranium carolinianum",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大至墨西哥北部和西部",
+  "life_form": "一年生草本",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花五数，辐射对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "细裂老鹳草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:320496-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3533",
+  "name_zh": "黏毛老鹳草",
+  "name_sci": "Geranium viscosissimum",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部和中部至美国西部和中北部",
+  "life_form": "多年生草本",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花五数，辐射对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "理氏老鹳草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:322503-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3534",
+  "name_zh": "理氏老鹳草",
+  "name_sci": "Geranium richardsonii",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "育空至美国中西部",
+  "life_form": "多年生草本",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花五数，辐射对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "黏毛老鹳草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:322501-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3535",
+  "name_zh": "林地老鹳草",
+  "name_sci": "Geranium sylvaticum",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "北美洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "格陵兰南部、欧洲至西伯利亚和伊朗北部",
+  "life_form": "多年生草本",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花五数，辐射对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "草地老鹳草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:322492-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3536",
+  "name_zh": "大根老鹳草",
+  "name_sci": "Geranium macrorrhizum",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲中部和东南部至土耳其西部",
+  "life_form": "多年生草本",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花五数，辐射对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "血红老鹳草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:373281-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3537",
+  "name_zh": "细裂老鹳草",
+  "name_sci": "Geranium dissectum",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至亚洲西部和中部、北非",
+  "life_form": "一年生草本",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花五数，辐射对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "野老鹳草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30210528-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3538",
+  "name_zh": "暗色老鹳草",
+  "name_sci": "Geranium phaeum",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲",
+  "life_form": "多年生草本",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花五数，辐射对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "林地老鹳草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:373470-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3539",
+  "name_zh": "柔毛老鹳草",
+  "name_sci": "Geranium molle",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚、北非、欧洲至喜马拉雅西部",
+  "life_form": "一年生草本",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花五数，辐射对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "比利牛斯老鹳草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:373335-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3540",
+  "name_zh": "比利牛斯老鹳草",
+  "name_sci": "Geranium pyrenaicum",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至伊朗、非洲西北部",
+  "life_form": "多年生草本",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花五数，辐射对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "柔毛老鹳草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:322504-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3541",
+  "name_zh": "亮叶老鹳草",
+  "name_sci": "Geranium lucidum",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "非洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "马德拉至北非、欧洲至中亚和印度",
+  "life_form": "一年生草本",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花五数，辐射对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "汉荭鱼腥草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:373275-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3542",
+  "name_zh": "马德拉老鹳草",
+  "name_sci": "Geranium maderense",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马德拉",
+  "life_form": "二年生草本",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花五数，辐射对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "掌叶老鹳草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:373285-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3543",
+  "name_zh": "掌叶老鹳草",
+  "name_sci": "Geranium palmatum",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马德拉",
+  "life_form": "二年生草本",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花五数，辐射对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "马德拉老鹳草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:322505-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3544",
+  "name_zh": "澳洲老鹳草",
+  "name_sci": "Geranium solanderi",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚西南部和东南部至新西兰",
+  "life_form": "多年生草本",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花五数，辐射对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "柔毛老鹳草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1002417-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3545",
+  "name_zh": "马蹄纹天竺葵",
+  "name_sci": "Pelargonium zonale",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省至夸祖鲁-纳塔尔",
+  "life_form": "亚灌木或灌木",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花常两侧对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "绯红天竺葵（库中本阶段）",
+  "caution": "勿误食",
+  "danger": "注意",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:377229-1",
+   "https://plants.ces.ncsu.edu/plants/pelargonium/"
+  ],
+  "notes": "毒性评级借自 NC State 天竺葵属页面（属级评为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P3546",
+  "name_zh": "绯红天竺葵",
+  "name_sci": "Pelargonium inquinans",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "姆普马兰加至开普省东部",
+  "life_form": "灌木",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花常两侧对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "马蹄纹天竺葵（库中本阶段）",
+  "caution": "勿误食",
+  "danger": "注意",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:376367-1",
+   "https://plants.ces.ncsu.edu/plants/pelargonium/"
+  ],
+  "notes": "毒性评级借自 NC State 天竺葵属页面（属级评为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P3547",
+  "name_zh": "盾叶天竺葵",
+  "name_sci": "Pelargonium peltatum",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省",
+  "life_form": "亚灌木",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花常两侧对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "马蹄纹天竺葵（库中本阶段）",
+  "caution": "勿误食",
+  "danger": "注意",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:376728-1",
+   "https://plants.ces.ncsu.edu/plants/pelargonium-peltatum/"
+  ],
+  "notes": "NC State 本种评为低毒。"
+ },
+ {
+  "id": "P3548",
+  "name_zh": "香叶天竺葵",
+  "name_sci": "Pelargonium graveolens",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "津巴布韦东部至开普省东部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花常两侧对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "头花天竺葵（库中本阶段）",
+  "caution": "勿误食",
+  "danger": "注意",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:376259-1",
+   "https://plants.ces.ncsu.edu/plants/pelargonium/"
+  ],
+  "notes": "毒性评级借自 NC State 天竺葵属页面（属级评为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P3549",
+  "name_zh": "柠檬天竺葵",
+  "name_sci": "Pelargonium citronellum",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省西南部",
+  "life_form": "灌木",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花常两侧对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "皱叶天竺葵（库中本阶段）",
+  "caution": "勿误食",
+  "danger": "注意",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:902726-1",
+   "https://plants.ces.ncsu.edu/plants/pelargonium/"
+  ],
+  "notes": "毒性评级借自 NC State 天竺葵属页面（属级评为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P3550",
+  "name_zh": "苹果天竺葵",
+  "name_sci": "Pelargonium odoratissimum",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南部非洲",
+  "life_form": "亚灌木",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花常两侧对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "薄荷天竺葵（库中本阶段）",
+  "caution": "勿误食",
+  "danger": "注意",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:376654-1",
+   "https://plants.ces.ncsu.edu/plants/pelargonium/"
+  ],
+  "notes": "毒性评级借自 NC State 天竺葵属页面（属级评为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P3551",
+  "name_zh": "南非天竺葵",
+  "name_sci": "Pelargonium sidoides",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南部非洲",
+  "life_form": "亚灌木或块茎地下芽植物",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花常两侧对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "夜香天竺葵（库中本阶段）",
+  "caution": "勿误食",
+  "danger": "注意",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:377008-1",
+   "https://plants.ces.ncsu.edu/plants/pelargonium/"
+  ],
+  "notes": "毒性评级借自 NC State 天竺葵属页面（属级评为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P3552",
+  "name_zh": "夜香天竺葵",
+  "name_sci": "Pelargonium triste",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省西部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花常两侧对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "南非天竺葵（库中本阶段）",
+  "caution": "勿误食",
+  "danger": "注意",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:377136-1",
+   "https://plants.ces.ncsu.edu/plants/pelargonium/"
+  ],
+  "notes": "毒性评级借自 NC State 天竺葵属页面（属级评为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P3553",
+  "name_zh": "刺茎天竺葵",
+  "name_sci": "Pelargonium echinatum",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省西部",
+  "life_form": "半肉质亚灌木",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花常两侧对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "夜香天竺葵（库中本阶段）",
+  "caution": "勿误食",
+  "danger": "注意",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:376069-1",
+   "https://plants.ces.ncsu.edu/plants/pelargonium/"
+  ],
+  "notes": "毒性评级借自 NC State 天竺葵属页面（属级评为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P3554",
+  "name_zh": "栎叶天竺葵",
+  "name_sci": "Pelargonium quercifolium",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省东部",
+  "life_form": "灌木",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花常两侧对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "香叶天竺葵（库中本阶段）",
+  "caution": "勿误食",
+  "danger": "注意",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60457187-2",
+   "https://plants.ces.ncsu.edu/plants/pelargonium/"
+  ],
+  "notes": "毒性评级借自 NC State 天竺葵属页面（属级评为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P3555",
+  "name_zh": "桦叶天竺葵",
+  "name_sci": "Pelargonium betulinum",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省西南部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花常两侧对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "栎叶天竺葵（库中本阶段）",
+  "caution": "勿误食",
+  "danger": "注意",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:375743-1",
+   "https://plants.ces.ncsu.edu/plants/pelargonium/"
+  ],
+  "notes": "毒性评级借自 NC State 天竺葵属页面（属级评为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P3556",
+  "name_zh": "头花天竺葵",
+  "name_sci": "Pelargonium capitatum",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省至夸祖鲁-纳塔尔",
+  "life_form": "亚灌木或灌木",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花常两侧对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "香叶天竺葵（库中本阶段）",
+  "caution": "勿误食",
+  "danger": "注意",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:375818-1",
+   "https://plants.ces.ncsu.edu/plants/pelargonium/"
+  ],
+  "notes": "毒性评级借自 NC State 天竺葵属页面（属级评为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P3557",
+  "name_zh": "薄荷天竺葵",
+  "name_sci": "Pelargonium tomentosum",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省西南部",
+  "life_form": "亚灌木",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花常两侧对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "苹果天竺葵（库中本阶段）",
+  "caution": "勿误食",
+  "danger": "注意",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:377100-1",
+   "https://plants.ces.ncsu.edu/plants/pelargonium/"
+  ],
+  "notes": "毒性评级借自 NC State 天竺葵属页面（属级评为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P3558",
+  "name_zh": "皱叶天竺葵",
+  "name_sci": "Pelargonium crispum",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省西南部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花常两侧对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "柠檬天竺葵（库中本阶段）",
+  "caution": "勿误食",
+  "danger": "注意",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60443355-2",
+   "https://plants.ces.ncsu.edu/plants/pelargonium/"
+  ],
+  "notes": "毒性评级借自 NC State 天竺葵属页面（属级评为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P3559",
+  "name_zh": "芹叶牻牛儿苗",
+  "name_sci": "Erodium cicutarium",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚、欧亚温带至北非和东北非",
+  "life_form": "一年生或二年生草本",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花五数，辐射对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "麝香牻牛儿苗（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:372219-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒药”标记未作为依据。"
+ },
+ {
+  "id": "P3560",
+  "name_zh": "麝香牻牛儿苗",
+  "name_sci": "Erodium moschatum",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚、欧洲西部、地中海至伊朗和埃塞俄比亚",
+  "life_form": "一年生或二年生草本",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花五数，辐射对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "芹叶牻牛儿苗（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:372354-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒药”标记未作为依据。"
+ },
+ {
+  "id": "P3561",
+  "name_zh": "锦葵叶牻牛儿苗",
+  "name_sci": "Erodium malacoides",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚至巴基斯坦和索马里",
+  "life_form": "一年生或二年生草本",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花五数，辐射对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "鹳嘴牻牛儿苗（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:372332-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3562",
+  "name_zh": "鹳嘴牻牛儿苗",
+  "name_sci": "Erodium ciconium",
+  "family": "牻牛儿苗科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "加那利群岛、欧洲中南部、地中海至巴基斯坦",
+  "life_form": "一年生或二年生草本",
+  "key_features": "果具长喙",
+  "leaf": "叶常掌状或羽状分裂",
+  "flower": "花五数，辐射对称",
+  "fruit": "蒴果具长喙，成熟时果瓣自基部弹卷",
+  "confusables": "锦葵叶牻牛儿苗（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P89",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:372217-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
