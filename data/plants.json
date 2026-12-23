@@ -99322,5 +99322,984 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:798255-1"
   ],
   "notes": "未见本种的毒性评级来源。 POWO 的“用作毒药”标记未作为依据。"
+ },
+ {
+  "id": "P4003",
+  "name_zh": "耶格美人蕉",
+  "name_sci": "Canna jaegeriana",
+  "family": "美人蕉科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "伊斯帕尼奥拉岛至波多黎各、委内瑞拉西北部至南美西部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "具肉质根状茎，叶大",
+  "leaf": "叶大，互生，具叶鞘",
+  "flower": "花不对称，具瓣化雄蕊",
+  "fruit": "蒴果，常具瘤状突起",
+  "confusables": "粉美人蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:44425-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4004",
+  "name_zh": "粉美人蕉",
+  "name_sci": "Canna glauca",
+  "family": "美人蕉科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "南卡罗来纳至热带美洲",
+  "life_form": "根茎地下芽植物或沼生植物",
+  "key_features": "具肉质根状茎，叶大",
+  "leaf": "叶大，互生，具叶鞘",
+  "flower": "花不对称，具瓣化雄蕊",
+  "fruit": "蒴果，常具瘤状突起",
+  "confusables": "耶格美人蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796016-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4005",
+  "name_zh": "垂花美人蕉",
+  "name_sci": "Canna iridiflora",
+  "family": "美人蕉科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "秘鲁",
+  "life_form": "根茎地下芽植物",
+  "key_features": "具肉质根状茎，叶大",
+  "leaf": "叶大，互生，具叶鞘",
+  "flower": "花不对称，具瓣化雄蕊",
+  "fruit": "蒴果，常具瘤状突起",
+  "confusables": "百合花美人蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796025-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4006",
+  "name_zh": "百合花美人蕉",
+  "name_sci": "Canna liliiflora",
+  "family": "美人蕉科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "秘鲁东南部至玻利维亚",
+  "life_form": "根茎地下芽植物",
+  "key_features": "具肉质根状茎，叶大",
+  "leaf": "叶大，互生，具叶鞘",
+  "flower": "花不对称，具瓣化雄蕊",
+  "fruit": "蒴果，常具瘤状突起",
+  "confusables": "垂花美人蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796038-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4007",
+  "name_zh": "圆锥美人蕉",
+  "name_sci": "Canna paniculata",
+  "family": "美人蕉科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥南部至热带南美南部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "具肉质根状茎，叶大",
+  "leaf": "叶大，互生，具叶鞘",
+  "flower": "花不对称，具瓣化雄蕊",
+  "fruit": "蒴果，常具瘤状突起",
+  "confusables": "粉美人蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:315579-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4008",
+  "name_zh": "野蕉",
+  "name_sci": "Musa balbisiana",
+  "family": "芭蕉科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带亚洲",
+  "life_form": "草本状乔木",
+  "key_features": "假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "小果野蕉（库中P178）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:797536-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4009",
+  "name_zh": "阿宽蕉",
+  "name_sci": "Musa itinerans",
+  "family": "芭蕉科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿萨姆至台湾和中南半岛",
+  "life_form": "草本状乔木",
+  "key_features": "假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "野蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:584951-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4010",
+  "name_zh": "芭蕉",
+  "name_sci": "Musa basjoo",
+  "family": "芭蕉科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部",
+  "life_form": "草本状乔木",
+  "key_features": "假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "鹤望兰（库中P286）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323785-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 本种页面未给出毒性评级（NR）。"
+ },
+ {
+  "id": "P4011",
+  "name_zh": "绒毛芭蕉",
+  "name_sci": "Musa velutina",
+  "family": "芭蕉科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "东喜马拉雅至阿萨姆",
+  "life_form": "草本状乔木",
+  "key_features": "假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "紫苞芭蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:797625-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4012",
+  "name_zh": "紫苞芭蕉",
+  "name_sci": "Musa ornata",
+  "family": "芭蕉科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "东喜马拉雅至缅甸",
+  "life_form": "草本状乔木",
+  "key_features": "假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "绒毛芭蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:584973-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4013",
+  "name_zh": "贝卡利芭蕉",
+  "name_sci": "Musa beccarii",
+  "family": "芭蕉科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "婆罗洲北部",
+  "life_form": "草本状乔木",
+  "key_features": "假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "紫苞芭蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:584918-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4014",
+  "name_zh": "蕉麻",
+  "name_sci": "Musa textilis",
+  "family": "芭蕉科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "菲律宾",
+  "life_form": "草本状乔木",
+  "key_features": "假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "野蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:797617-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4015",
+  "name_zh": "云南芭蕉",
+  "name_sci": "Musa yunnanensis",
+  "family": "芭蕉科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南）",
+  "life_form": "草本状乔木",
+  "key_features": "假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "芭蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77089947-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4016",
+  "name_zh": "直立果蕉",
+  "name_sci": "Musa troglodytarum",
+  "family": "芭蕉科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "作为栽培种起源于巴布亚至西南太平洋",
+  "life_form": "草本状乔木",
+  "key_features": "假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "大蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:797620-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4017",
+  "name_zh": "大蕉",
+  "name_sci": "Musa × paradisiaca",
+  "family": "芭蕉科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "马来西亚地区（杂交种，亲本为小果野蕉与野蕉）",
+  "life_form": "草本状乔木",
+  "key_features": "假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "小果野蕉（库中P178）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:797595-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4018",
+  "name_zh": "埃塞俄比亚象腿蕉",
+  "name_sci": "Ensete ventricosum",
+  "family": "芭蕉科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "埃塞俄比亚至南非北部省",
+  "life_form": "草本状乔木",
+  "key_features": "假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "象腿蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:584810-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4019",
+  "name_zh": "象腿蕉",
+  "name_sci": "Ensete glaucum",
+  "family": "芭蕉科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "东喜马拉雅至巴布亚",
+  "life_form": "草本状乔木",
+  "key_features": "假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "埃塞俄比亚象腿蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:584796-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4020",
+  "name_zh": "印度象腿蕉",
+  "name_sci": "Ensete superbum",
+  "family": "芭蕉科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度南部",
+  "life_form": "草本状乔木",
+  "key_features": "假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "象腿蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:584808-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4021",
+  "name_zh": "地涌金莲",
+  "name_sci": "Musella lasiocarpa",
+  "family": "芭蕉科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南西部和南部、贵州南部）至越南北部",
+  "life_form": "草本状灌木",
+  "key_features": "假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "象腿蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:585005-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4022",
+  "name_zh": "鹦鹉蝎尾蕉",
+  "name_sci": "Heliconia psittacorum",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "巴拿马至热带南美南部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "苞片鲜艳，呈船形",
+  "leaf": "叶二列，大型",
+  "flower": "花序具多枚船形苞片",
+  "fruit": "核果",
+  "confusables": "垂花火鸟蕉（库中P528）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796972-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4023",
+  "name_zh": "红鸟蕉",
+  "name_sci": "Heliconia bihai",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥、加勒比、哥伦比亚至南美北部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "苞片鲜艳，呈船形",
+  "leaf": "叶二列，大型",
+  "flower": "花序具多枚船形苞片",
+  "fruit": "核果",
+  "confusables": "加勒比蝎尾蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796925-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4024",
+  "name_zh": "阔苞蝎尾蕉",
+  "name_sci": "Heliconia latispatha",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥东部和南部至秘鲁东北部和委内瑞拉",
+  "life_form": "根茎地下芽植物",
+  "key_features": "苞片鲜艳，呈船形",
+  "leaf": "叶二列，大型",
+  "flower": "花序具多枚船形苞片",
+  "fruit": "核果",
+  "confusables": "红鸟蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796959-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4025",
+  "name_zh": "瓦格纳蝎尾蕉",
+  "name_sci": "Heliconia wagneriana",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥（恰帕斯）至厄瓜多尔、特立尼达",
+  "life_form": "根茎地下芽植物",
+  "key_features": "苞片鲜艳，呈船形",
+  "leaf": "叶二列，大型",
+  "flower": "花序具多枚船形苞片",
+  "fruit": "核果",
+  "confusables": "红鸟蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:119524-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4026",
+  "name_zh": "直立蝎尾蕉",
+  "name_sci": "Heliconia stricta",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "热带南美",
+  "life_form": "根茎地下芽植物",
+  "key_features": "苞片鲜艳，呈船形",
+  "leaf": "叶二列，大型",
+  "flower": "花序具多枚船形苞片",
+  "fruit": "核果",
+  "confusables": "鹦鹉蝎尾蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:119505-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4027",
+  "name_zh": "加勒比蝎尾蕉",
+  "name_sci": "Heliconia caribaea",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加勒比地区",
+  "life_form": "根茎地下芽植物",
+  "key_features": "苞片鲜艳，呈船形",
+  "leaf": "叶二列，大型",
+  "flower": "花序具多枚船形苞片",
+  "fruit": "核果",
+  "confusables": "红鸟蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796933-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4028",
+  "name_zh": "金属蝎尾蕉",
+  "name_sci": "Heliconia metallica",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "中美洲至玻利维亚",
+  "life_form": "根茎地下芽植物",
+  "key_features": "苞片鲜艳，呈船形",
+  "leaf": "叶二列，大型",
+  "flower": "花序具多枚船形苞片",
+  "fruit": "核果",
+  "confusables": "鹦鹉蝎尾蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796967-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4029",
+  "name_zh": "太平洋蝎尾蕉",
+  "name_sci": "Heliconia indica",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "马鲁古至西南太平洋",
+  "life_form": "根茎地下芽植物",
+  "key_features": "苞片鲜艳，呈船形",
+  "leaf": "叶二列，大型",
+  "flower": "花序具多枚船形苞片",
+  "fruit": "核果",
+  "confusables": "红鸟蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796958-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4030",
+  "name_zh": "直毛蝎尾蕉",
+  "name_sci": "Heliconia orthotricha",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "哥伦比亚南部至玻利维亚东部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "苞片鲜艳，呈船形",
+  "leaf": "叶二列，大型",
+  "flower": "花序具多枚船形苞片",
+  "fruit": "核果",
+  "confusables": "粗毛蝎尾蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:900051-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4031",
+  "name_zh": "熊掌蝎尾蕉",
+  "name_sci": "Heliconia mariae",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "中美洲至委内瑞拉西北部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "苞片鲜艳，呈船形",
+  "leaf": "叶二列，大型",
+  "flower": "花序具多枚船形苞片",
+  "fruit": "核果",
+  "confusables": "垂花火鸟蕉（库中P528）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796965-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4032",
+  "name_zh": "窄苞蝎尾蕉",
+  "name_sci": "Heliconia angusta",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东南部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "苞片鲜艳，呈船形",
+  "leaf": "叶二列，大型",
+  "flower": "花序具多枚船形苞片",
+  "fruit": "核果",
+  "confusables": "鹦鹉蝎尾蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:119296-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4033",
+  "name_zh": "舌苞蝎尾蕉",
+  "name_sci": "Heliconia lingulata",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "秘鲁中部至玻利维亚中部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "苞片鲜艳，呈船形",
+  "leaf": "叶二列，大型",
+  "flower": "花序具多枚船形苞片",
+  "fruit": "核果",
+  "confusables": "窄苞蝎尾蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796962-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4034",
+  "name_zh": "粗毛蝎尾蕉",
+  "name_sci": "Heliconia hirsuta",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "中美洲和热带南美至特立尼达",
+  "life_form": "根茎地下芽植物",
+  "key_features": "苞片鲜艳，呈船形",
+  "leaf": "叶二列，大型",
+  "flower": "花序具多枚船形苞片",
+  "fruit": "核果",
+  "confusables": "直毛蝎尾蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796953-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4035",
+  "name_zh": "卷苞蝎尾蕉",
+  "name_sci": "Heliconia spathocircinata",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "特立尼达和多巴哥、巴拿马至热带南美南部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "苞片鲜艳，呈船形",
+  "leaf": "叶二列，大型",
+  "flower": "花序具多枚船形苞片",
+  "fruit": "核果",
+  "confusables": "鹦鹉蝎尾蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:119496-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4036",
+  "name_zh": "大鹤望兰",
+  "name_sci": "Strelitzia nicolai",
+  "family": "鹤望兰科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "津巴布韦东部至夸祖鲁-纳塔尔、博茨瓦纳东部",
+  "life_form": "乔木",
+  "key_features": "叶二列排成扇形",
+  "leaf": "叶大，二列",
+  "flower": "花序具船形佛焰苞",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "旅人蕉（库中P295）",
+  "caution": "花、果、叶、种子误食可致不适",
+  "danger": "注意",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:798185-1",
+   "https://plants.ces.ncsu.edu/plants/strelitzia-nicolai/"
+  ],
+  "notes": "NC State 本种评为低毒，有毒部位为花、果、叶和种子。"
+ },
+ {
+  "id": "P4037",
+  "name_zh": "山地鹤望兰",
+  "name_sci": "Strelitzia caudata",
+  "family": "鹤望兰科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲南部（奇马尼马尼山）至埃斯瓦蒂尼",
+  "life_form": "灌木或乔木",
+  "key_features": "叶二列排成扇形",
+  "leaf": "叶大，二列",
+  "flower": "花序具船形佛焰苞",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "大鹤望兰（库中本阶段）",
+  "caution": "勿误食果和种子",
+  "danger": "注意",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:585016-1",
+   "https://plants.ces.ncsu.edu/plants/strelitzia-nicolai/",
+   "https://plants.ces.ncsu.edu/plants/strelitzia-reginae/"
+  ],
+  "notes": "毒性评级借自同属大鹤望兰与鹤望兰（NC State 均评为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4038",
+  "name_zh": "棒叶鹤望兰",
+  "name_sci": "Strelitzia juncea",
+  "family": "鹤望兰科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省南部",
+  "life_form": "多年生草本",
+  "key_features": "叶二列排成扇形",
+  "leaf": "叶大，二列",
+  "flower": "花序具船形佛焰苞",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "鹤望兰（库中P286）",
+  "caution": "勿误食果和种子",
+  "danger": "注意",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:798181-1",
+   "https://plants.ces.ncsu.edu/plants/strelitzia-nicolai/",
+   "https://plants.ces.ncsu.edu/plants/strelitzia-reginae/"
+  ],
+  "notes": "毒性评级借自同属大鹤望兰与鹤望兰（NC State 均评为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4039",
+  "name_zh": "圭亚那旅人蕉",
+  "name_sci": "Phenakospermum guyannense",
+  "family": "鹤望兰科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "热带南美",
+  "life_form": "乔木",
+  "key_features": "叶二列排成扇形",
+  "leaf": "叶大，二列",
+  "flower": "花序具船形佛焰苞",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "旅人蕉（库中P295）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:585013-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4040",
+  "name_zh": "马来兰花蕉",
+  "name_sci": "Orchidantha maxillarioides",
+  "family": "兰花蕉科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "马来半岛（彭亨）",
+  "life_form": "多年生草本或根茎地下芽植物",
+  "key_features": "植株矮，叶基生",
+  "leaf": "叶基生，二列",
+  "flower": "唇瓣大而显著",
+  "fruit": "蒴果",
+  "confusables": "兰花蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:585011-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4041",
+  "name_zh": "兰花蕉",
+  "name_sci": "Orchidantha chinensis",
+  "family": "兰花蕉科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（广东、广西）",
+  "life_form": "多年生草本或根茎地下芽植物",
+  "key_features": "植株矮，叶基生",
+  "leaf": "叶基生，二列",
+  "flower": "唇瓣大而显著",
+  "fruit": "蒴果",
+  "confusables": "井上兰花蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:552616-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4042",
+  "name_zh": "井上兰花蕉",
+  "name_sci": "Orchidantha inouei",
+  "family": "兰花蕉科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "婆罗洲（沙捞越）",
+  "life_form": "多年生草本或根茎地下芽植物",
+  "key_features": "植株矮，叶基生",
+  "leaf": "叶基生，二列",
+  "flower": "唇瓣大而显著",
+  "fruit": "蒴果",
+  "confusables": "兰花蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P101",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1008678-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
