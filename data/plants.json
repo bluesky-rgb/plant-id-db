@@ -89460,5 +89460,1019 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:873377-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3603",
+  "name_zh": "银边翠",
+  "name_sci": "Euphorbia marginata",
+  "family": "大戟科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中西部和中部至墨西哥东部和南部",
+  "life_form": "一年生草本",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "杯状聚伞花序",
+  "fruit": "蒴果，常三室",
+  "confusables": "一品红（库中P140）",
+  "caution": "乳汁刺激皮肤，勿误食",
+  "danger": "注意",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:101724-2",
+   "https://plants.ces.ncsu.edu/plants/euphorbia-marginata/"
+  ],
+  "notes": "NC State 本种评为低毒。该页称茎叶乳汁可致部分人接触性皮炎。"
+ },
+ {
+  "id": "P3604",
+  "name_zh": "蓝叶大戟",
+  "name_sci": "Euphorbia myrsinites",
+  "family": "大戟科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲南部至伊朗北部",
+  "life_form": "多年生草本",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "杯状聚伞花序",
+  "fruit": "蒴果，常三室",
+  "confusables": "柏大戟（库中本阶段）",
+  "caution": "乳汁刺激皮肤，勿误食",
+  "danger": "注意",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:347445-1",
+   "https://plants.ces.ncsu.edu/plants/euphorbia-myrsinites/"
+  ],
+  "notes": "NC State 本种评为低毒。"
+ },
+ {
+  "id": "P3605",
+  "name_zh": "紫锦木",
+  "name_sci": "Euphorbia cotinifolia",
+  "family": "大戟科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带美洲",
+  "life_form": "灌木或乔木",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "杯状聚伞花序",
+  "fruit": "蒴果，常三室",
+  "confusables": "一品红（库中P140）",
+  "caution": "乳汁刺激皮肤，勿误食",
+  "danger": "注意",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:346143-1",
+   "https://plants.ces.ncsu.edu/plants/euphorbia-cotinifolia/"
+  ],
+  "notes": "NC State 本种评为低毒。POWO 的“用作毒药”标记未作为依据。"
+ },
+ {
+  "id": "P3606",
+  "name_zh": "柏大戟",
+  "name_sci": "Euphorbia cyparissias",
+  "family": "大戟科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至土耳其西北部",
+  "life_form": "多年生草本",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "杯状聚伞花序",
+  "fruit": "蒴果，常三室",
+  "confusables": "蓝叶大戟（库中本阶段）",
+  "caution": "乳汁刺激皮肤，勿误食",
+  "danger": "注意",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:346205-1",
+   "https://plants.ces.ncsu.edu/plants/euphorbia-cyparissias/"
+  ],
+  "notes": "NC State 本种评为低毒。"
+ },
+ {
+  "id": "P3607",
+  "name_zh": "续随子",
+  "name_sci": "Euphorbia lathyris",
+  "family": "大戟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中亚至巴基斯坦",
+  "life_form": "二年生草本",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "杯状聚伞花序",
+  "fruit": "蒴果，常三室",
+  "confusables": "泽漆（库中P097）",
+  "caution": "乳汁刺激皮肤，勿误食",
+  "danger": "注意",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:347072-1",
+   "https://plants.ces.ncsu.edu/plants/euphorbia-lathyris/"
+  ],
+  "notes": "NC State 本种评为低毒。该页称本种曾被用作猛烈泻药。"
+ },
+ {
+  "id": "P3608",
+  "name_zh": "花大戟",
+  "name_sci": "Euphorbia corollata",
+  "family": "大戟科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "杯状聚伞花序",
+  "fruit": "蒴果，常三室",
+  "confusables": "银边翠（库中本阶段）",
+  "caution": "乳汁刺激皮肤，勿误食",
+  "danger": "注意",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:276640-2",
+   "https://plants.ces.ncsu.edu/plants/euphorbia-corollata/"
+  ],
+  "notes": "NC State 本种评为低毒。该页称乳汁可刺激皮肤和眼睛。"
+ },
+ {
+  "id": "P3609",
+  "name_zh": "帝锦",
+  "name_sci": "Euphorbia lactea",
+  "family": "大戟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "斯里兰卡",
+  "life_form": "肉质灌木或乔木",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "杯状聚伞花序",
+  "fruit": "蒴果，常三室",
+  "confusables": "三角大戟（库中P1034）",
+  "caution": "乳汁刺激皮肤，勿误食",
+  "danger": "注意",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:347035-1",
+   "https://plants.ces.ncsu.edu/plants/euphorbia-lactea/"
+  ],
+  "notes": "NC State 本种评为低毒。"
+ },
+ {
+  "id": "P3610",
+  "name_zh": "非洲红",
+  "name_sci": "Euphorbia umbellata",
+  "family": "大戟科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南苏丹至布隆迪和坦桑尼亚",
+  "life_form": "灌木或乔木",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "杯状聚伞花序",
+  "fruit": "蒴果，常三室",
+  "confusables": "绿玉树（库中P493）",
+  "caution": "乳汁刺激皮肤，勿误食",
+  "danger": "注意",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77089481-1",
+   "https://plants.ces.ncsu.edu/plants/euphorbia-umbellata/"
+  ],
+  "notes": "NC State 本种评为低毒。"
+ },
+ {
+  "id": "P3611",
+  "name_zh": "扁桃叶大戟",
+  "name_sci": "Euphorbia amygdaloides",
+  "family": "大戟科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至伊朗",
+  "life_form": "多年生草本",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "杯状聚伞花序",
+  "fruit": "蒴果，常三室",
+  "confusables": "地中海大戟（库中本阶段）",
+  "caution": "乳汁刺激皮肤，勿误食",
+  "danger": "注意",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:345568-1",
+   "https://plants.ces.ncsu.edu/plants/euphorbia/"
+  ],
+  "notes": "毒性评级借自 NC State 大戟属页面（属级评为低毒：乳汁可刺激皮肤，误食可致恶心呕吐），非本种专门记录。"
+ },
+ {
+  "id": "P3612",
+  "name_zh": "圆苞大戟",
+  "name_sci": "Euphorbia griffithii",
+  "family": "大戟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中国中南部",
+  "life_form": "多年生草本",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "杯状聚伞花序",
+  "fruit": "蒴果，常三室",
+  "confusables": "多色大戟（库中本阶段）",
+  "caution": "乳汁刺激皮肤，勿误食",
+  "danger": "注意",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:346690-1",
+   "https://plants.ces.ncsu.edu/plants/euphorbia/"
+  ],
+  "notes": "毒性评级借自 NC State 大戟属页面（属级评为低毒：乳汁可刺激皮肤，误食可致恶心呕吐），非本种专门记录。"
+ },
+ {
+  "id": "P3613",
+  "name_zh": "地中海大戟",
+  "name_sci": "Euphorbia characias",
+  "family": "大戟科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "地中海",
+  "life_form": "亚灌木",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "杯状聚伞花序",
+  "fruit": "蒴果，常三室",
+  "confusables": "扁桃叶大戟（库中本阶段）",
+  "caution": "乳汁刺激皮肤，勿误食",
+  "danger": "注意",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:346016-1",
+   "https://plants.ces.ncsu.edu/plants/euphorbia/"
+  ],
+  "notes": "毒性评级借自 NC State 大戟属页面（属级评为低毒：乳汁可刺激皮肤，误食可致恶心呕吐），非本种专门记录。"
+ },
+ {
+  "id": "P3614",
+  "name_zh": "多色大戟",
+  "name_sci": "Euphorbia epithymoides",
+  "family": "大戟科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲中部和东南部至土耳其西北部",
+  "life_form": "多年生草本",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "杯状聚伞花序",
+  "fruit": "蒴果，常三室",
+  "confusables": "圆苞大戟（库中本阶段）",
+  "caution": "乳汁刺激皮肤，勿误食",
+  "danger": "注意",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:346404-1",
+   "https://plants.ces.ncsu.edu/plants/euphorbia/"
+  ],
+  "notes": "毒性评级借自 NC State 大戟属页面（属级评为低毒：乳汁可刺激皮肤，误食可致恶心呕吐），非本种专门记录。"
+ },
+ {
+  "id": "P3615",
+  "name_zh": "大戟",
+  "name_sci": "Euphorbia pekinensis",
+  "family": "大戟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至日本和中国",
+  "life_form": "多年生草本",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "杯状聚伞花序",
+  "fruit": "蒴果，常三室",
+  "confusables": "泽漆（库中P097）",
+  "caution": "乳汁刺激皮肤，勿误食",
+  "danger": "注意",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:347700-1",
+   "https://plants.ces.ncsu.edu/plants/euphorbia/"
+  ],
+  "notes": "毒性评级借自 NC State 大戟属页面（属级评为低毒：乳汁可刺激皮肤，误食可致恶心呕吐），非本种专门记录。"
+ },
+ {
+  "id": "P3616",
+  "name_zh": "南欧大戟",
+  "name_sci": "Euphorbia peplus",
+  "family": "大戟科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "地中海至索马里、欧洲至喜马拉雅西部",
+  "life_form": "一年生草本",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "杯状聚伞花序",
+  "fruit": "蒴果，常三室",
+  "confusables": "泽漆（库中P097）",
+  "caution": "乳汁刺激皮肤，勿误食",
+  "danger": "注意",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:347724-1",
+   "https://plants.ces.ncsu.edu/plants/euphorbia/"
+  ],
+  "notes": "毒性评级借自 NC State 大戟属页面（属级评为低毒：乳汁可刺激皮肤，误食可致恶心呕吐），非本种专门记录。"
+ },
+ {
+  "id": "P3617",
+  "name_zh": "白苞猩猩草",
+  "name_sci": "Euphorbia heterophylla",
+  "family": "大戟科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带及亚热带美洲",
+  "life_form": "一年生草本",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "杯状聚伞花序",
+  "fruit": "蒴果，常三室",
+  "confusables": "一品红（库中P140）",
+  "caution": "乳汁刺激皮肤，勿误食",
+  "danger": "注意",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30062970-2",
+   "https://plants.ces.ncsu.edu/plants/euphorbia/"
+  ],
+  "notes": "毒性评级借自 NC State 大戟属页面（属级评为低毒：乳汁可刺激皮肤，误食可致恶心呕吐），非本种专门记录。"
+ },
+ {
+  "id": "P3618",
+  "name_zh": "飞扬草",
+  "name_sci": "Euphorbia hirta",
+  "family": "大戟科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带及亚热带美洲",
+  "life_form": "一年生草本",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "杯状聚伞花序",
+  "fruit": "蒴果，常三室",
+  "confusables": "南欧大戟（库中本阶段）",
+  "caution": "乳汁刺激皮肤，勿误食",
+  "danger": "注意",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:101651-2",
+   "https://plants.ces.ncsu.edu/plants/euphorbia/"
+  ],
+  "notes": "毒性评级借自 NC State 大戟属页面（属级评为低毒：乳汁可刺激皮肤，误食可致恶心呕吐），非本种专门记录。"
+ },
+ {
+  "id": "P3619",
+  "name_zh": "变叶木",
+  "name_sci": "Codiaeum variegatum",
+  "family": "大戟科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "马来西亚至西南太平洋",
+  "life_form": "灌木或乔木",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花单性",
+  "fruit": "蒴果，常三室",
+  "confusables": "红桑叶铁苋（库中本阶段）",
+  "caution": "汁液可致皮炎，勿误食",
+  "danger": "注意",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:85073-3",
+   "https://plants.ces.ncsu.edu/plants/codiaeum-variegatum/"
+  ],
+  "notes": "NC State 本种评为低毒：大量误食才有毒，可致接触性皮炎。"
+ },
+ {
+  "id": "P3620",
+  "name_zh": "油桐",
+  "name_sci": "Vernicia fordii",
+  "family": "大戟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至中南半岛北部",
+  "life_form": "乔木",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花单性",
+  "fruit": "蒴果，常三室",
+  "confusables": "石栗（库中本阶段）",
+  "caution": "种子剧毒，切勿食用",
+  "danger": "剧毒",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:358198-1",
+   "https://plants.ces.ncsu.edu/plants/vernicia-fordii/"
+  ],
+  "notes": "NC State 本种评为高毒，并标注误食有毒。POWO 的“用作毒药”标记未作为依据。"
+ },
+ {
+  "id": "P3621",
+  "name_zh": "石栗",
+  "name_sci": "Aleurites moluccanus",
+  "family": "大戟科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带及亚热带亚洲至西太平洋",
+  "life_form": "乔木",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花单性",
+  "fruit": "蒴果，常三室",
+  "confusables": "油桐（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:338514-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3622",
+  "name_zh": "澳洲石栗",
+  "name_sci": "Aleurites rockinghamensis",
+  "family": "大戟科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "巴布亚新几内亚至昆士兰东北部",
+  "life_form": "乔木",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花单性",
+  "fruit": "蒴果，常三室",
+  "confusables": "石栗（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:991630-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3623",
+  "name_zh": "佛肚树",
+  "name_sci": "Jatropha podagrica",
+  "family": "大戟科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥南部至尼加拉瓜",
+  "life_form": "具茎基灌木",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花单性",
+  "fruit": "蒴果，常三室",
+  "confusables": "麻疯树（库中本阶段）",
+  "caution": "汁液可致皮炎，全株勿食",
+  "danger": "注意",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:350415-1",
+   "https://plants.ces.ncsu.edu/plants/jatropha-podagrica/"
+  ],
+  "notes": "NC State 本种页面未给出毒性评级。 该页称全株有毒、汁液可致接触性皮炎；有警示无评级，按警示规则标注意。"
+ },
+ {
+  "id": "P3624",
+  "name_zh": "麻疯树",
+  "name_sci": "Jatropha curcas",
+  "family": "大戟科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带美洲",
+  "life_form": "灌木或乔木",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花单性",
+  "fruit": "蒴果，常三室",
+  "confusables": "蓖麻（库中P126）",
+  "caution": "种子有毒，切勿食用",
+  "danger": "注意",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:131462-2",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4920913/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3821193/"
+  ],
+  "notes": "PMC 病例报告记录儿童误食种子中毒（反复呕吐、腹痛）；有警示无评级，按警示规则标注意。POWO 的“用作毒药”标记未作为依据。"
+ },
+ {
+  "id": "P3625",
+  "name_zh": "棉叶麻疯树",
+  "name_sci": "Jatropha gossypiifolia",
+  "family": "大戟科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带美洲",
+  "life_form": "灌木",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花单性",
+  "fruit": "蒴果，常三室",
+  "confusables": "麻疯树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323930-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属的麻疯树、佛肚树只有警示没有评级，未借用。"
+ },
+ {
+  "id": "P3626",
+  "name_zh": "珊瑚花",
+  "name_sci": "Jatropha multifida",
+  "family": "大戟科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥、加勒比",
+  "life_form": "灌木或乔木",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花单性",
+  "fruit": "蒴果，常三室",
+  "confusables": "佛肚树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:314308-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属的麻疯树、佛肚树只有警示没有评级，未借用。"
+ },
+ {
+  "id": "P3627",
+  "name_zh": "巴豆",
+  "name_sci": "Croton tiglium",
+  "family": "大戟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "热带及亚热带亚洲",
+  "life_form": "灌木或乔木",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花单性",
+  "fruit": "蒴果，常三室",
+  "confusables": "麻疯树（库中本阶段）",
+  "caution": "种子和油有毒，切勿食用",
+  "danger": "注意",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:343631-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6033956/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5482117/"
+  ],
+  "notes": "PMC 文献称本种全株有一定毒性，种子和巴豆油尤甚；有警示无评级，按警示规则标注意。"
+ },
+ {
+  "id": "P3628",
+  "name_zh": "头状巴豆",
+  "name_sci": "Croton capitatus",
+  "family": "大戟科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "一年生草本",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花单性",
+  "fruit": "蒴果，常三室",
+  "confusables": "腺巴豆（库中本阶段）",
+  "caution": "勿误食",
+  "danger": "注意",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:342226-1",
+   "https://plants.ces.ncsu.edu/plants/croton-capitatus/"
+  ],
+  "notes": "NC State 本种评为低毒：大量误食才有毒。"
+ },
+ {
+  "id": "P3629",
+  "name_zh": "腺巴豆",
+  "name_sci": "Croton glandulosus",
+  "family": "大戟科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美国中部和东部至热带美洲",
+  "life_form": "一年生草本",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花单性",
+  "fruit": "蒴果，常三室",
+  "confusables": "头状巴豆（库中本阶段）",
+  "caution": "勿误食",
+  "danger": "注意",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:70233-2",
+   "https://plants.ces.ncsu.edu/plants/croton-capitatus/"
+  ],
+  "notes": "毒性评级借自同属的头状巴豆（NC State 评为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P3630",
+  "name_zh": "树菠菜",
+  "name_sci": "Cnidoscolus aconitifolius",
+  "family": "大戟科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至中美洲",
+  "life_form": "灌木或乔木",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花单性",
+  "fruit": "蒴果，常三室",
+  "confusables": "木薯（库中P270）",
+  "caution": "生叶勿食，触碰可刺痛",
+  "danger": "注意",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:61821-2",
+   "https://plants.ces.ncsu.edu/plants/cnidoscolus-stimulosus/"
+  ],
+  "notes": "毒性评级借自同属的北美刺麻疯（NC State 评为低毒：刺毛致剧烈刺痛，叶不宜多食），非本种专门记录。POWO 的“用作毒药”标记未作为依据。"
+ },
+ {
+  "id": "P3631",
+  "name_zh": "北美刺麻疯",
+  "name_sci": "Cnidoscolus stimulosus",
+  "family": "大戟科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花单性",
+  "fruit": "蒴果，常三室",
+  "confusables": "树菠菜（库中本阶段）",
+  "caution": "刺毛可致剧烈刺痛",
+  "danger": "注意",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:341781-1",
+   "https://plants.ces.ncsu.edu/plants/cnidoscolus-stimulosus/"
+  ],
+  "notes": "NC State 本种评为低毒：刺毛可致剧烈刺痛，叶不宜多食。"
+ },
+ {
+  "id": "P3632",
+  "name_zh": "毒番石榴",
+  "name_sci": "Hippomane mancinella",
+  "family": "大戟科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "佛罗里达群岛至加勒比、墨西哥至委内瑞拉北部、加拉帕戈斯",
+  "life_form": "灌木或乔木",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花单性",
+  "fruit": "蒴果，常三室",
+  "confusables": "非洲红（库中本阶段）",
+  "caution": "切勿食用果实或接触乳汁",
+  "danger": "注意",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:349995-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC1127797/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC504506/"
+  ],
+  "notes": "PMC 病例报告记录误食果汁致口腔和食管溃疡、严重水肿，乳汁可致大疱性皮炎和角结膜炎；有警示无评级，按警示规则标注意。POWO 的“用作毒药”标记未作为依据。"
+ },
+ {
+  "id": "P3633",
+  "name_zh": "一年生山靛",
+  "name_sci": "Mercurialis annua",
+  "family": "大戟科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚、欧洲、地中海至阿拉伯半岛",
+  "life_form": "一年生草本",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花单性",
+  "fruit": "蒴果，常三室",
+  "confusables": "多年生山靛（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:352179-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3634",
+  "name_zh": "多年生山靛",
+  "name_sci": "Mercurialis perennis",
+  "family": "大戟科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲、地中海至伊朗北部",
+  "life_form": "多年生草本",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花单性",
+  "fruit": "蒴果，常三室",
+  "confusables": "一年生山靛（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:352211-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3635",
+  "name_zh": "狗尾红",
+  "name_sci": "Acalypha hispida",
+  "family": "大戟科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "俾斯麦群岛",
+  "life_form": "灌木",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花单性",
+  "fruit": "蒴果，常三室",
+  "confusables": "红桑叶铁苋（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:337478-1",
+   "https://plants.ces.ncsu.edu/plants/acalypha-hispida/"
+  ],
+  "notes": "NC State 本种页面未给出毒性评级。"
+ },
+ {
+  "id": "P3636",
+  "name_zh": "红桑叶铁苋",
+  "name_sci": "Acalypha wilkesiana",
+  "family": "大戟科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "俾斯麦群岛至西南太平洋",
+  "life_form": "灌木或乔木",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花单性",
+  "fruit": "蒴果，常三室",
+  "confusables": "变叶木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:337939-1",
+   "https://plants.ces.ncsu.edu/plants/acalypha-wilkesiana/"
+  ],
+  "notes": "NC State 本种页面未给出毒性评级。"
+ },
+ {
+  "id": "P3637",
+  "name_zh": "血桐",
+  "name_sci": "Macaranga tanarius",
+  "family": "大戟科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带及亚热带亚洲至西太平洋",
+  "life_form": "乔木",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花单性",
+  "fruit": "蒴果，常三室",
+  "confusables": "野梧桐（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:351381-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3638",
+  "name_zh": "锥果血桐",
+  "name_sci": "Macaranga conifera",
+  "family": "大戟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "马来西亚西部和中部",
+  "life_form": "乔木",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花单性",
+  "fruit": "蒴果，常三室",
+  "confusables": "血桐（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:351087-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3639",
+  "name_zh": "粉叶血桐",
+  "name_sci": "Macaranga pruinosa",
+  "family": "大戟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "泰国半岛至马来西亚西部",
+  "life_form": "乔木",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花单性",
+  "fruit": "蒴果，常三室",
+  "confusables": "血桐（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:351311-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3640",
+  "name_zh": "野梧桐",
+  "name_sci": "Mallotus japonicus",
+  "family": "大戟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（浙江南部）至东亚温带",
+  "life_form": "灌木或乔木",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花单性",
+  "fruit": "蒴果，常三室",
+  "confusables": "血桐（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:351579-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3641",
+  "name_zh": "杨叶澳桐",
+  "name_sci": "Homalanthus populifolius",
+  "family": "大戟科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "巴布亚新几内亚至所罗门群岛、澳大利亚东部、诺福克岛、豪勋爵岛",
+  "life_form": "灌木或乔木",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花单性",
+  "fruit": "蒴果，常三室",
+  "confusables": "血桐（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:350037-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3642",
+  "name_zh": "腺乳桕",
+  "name_sci": "Sapium glandulosum",
+  "family": "大戟科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥南部至热带美洲",
+  "life_form": "乔木",
+  "key_features": "常具乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花单性",
+  "fruit": "蒴果，常三室",
+  "confusables": "乌桕（库中P895）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P91",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:227503-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒药”标记未作为依据。"
  }
 ]
