@@ -90474,5 +90474,986 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:227503-2"
   ],
   "notes": "未见本种的毒性评级来源。 POWO 的“用作毒药”标记未作为依据。"
+ },
+ {
+  "id": "P3643",
+  "name_zh": "叶下珠",
+  "name_sci": "Phyllanthus urinaria",
+  "family": "叶下珠科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带及亚热带亚洲至澳大利亚北部",
+  "life_form": "一年生草本或亚灌木",
+  "key_features": "叶常二列",
+  "leaf": "单叶，互生，常二列",
+  "flower": "花单性，小",
+  "fruit": "蒴果、浆果或核果",
+  "confusables": "珠子草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:354815-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒药”标记未作为依据。"
+ },
+ {
+  "id": "P3644",
+  "name_zh": "珠子草",
+  "name_sci": "Phyllanthus niruri",
+  "family": "叶下珠科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带及亚热带美洲",
+  "life_form": "一年生草本",
+  "key_features": "叶常二列",
+  "leaf": "单叶，互生，常二列",
+  "flower": "花单性，小",
+  "fruit": "蒴果、浆果或核果",
+  "confusables": "叶下珠（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:194900-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒药”标记未作为依据。"
+ },
+ {
+  "id": "P3645",
+  "name_zh": "余甘子",
+  "name_sci": "Phyllanthus emblica",
+  "family": "叶下珠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "热带及亚热带亚洲",
+  "life_form": "乔木",
+  "key_features": "叶常二列",
+  "leaf": "单叶，互生，常二列",
+  "flower": "花单性，小",
+  "fruit": "蒴果、浆果或核果",
+  "confusables": "西印度醋栗（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:353838-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3646",
+  "name_zh": "西印度醋栗",
+  "name_sci": "Phyllanthus acidus",
+  "family": "叶下珠科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（帕拉）",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常二列",
+  "leaf": "单叶，互生，常二列",
+  "flower": "花单性，小",
+  "fruit": "蒴果、浆果或核果",
+  "confusables": "余甘子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:194610-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒药”标记未作为依据。"
+ },
+ {
+  "id": "P3647",
+  "name_zh": "小果叶下珠",
+  "name_sci": "Phyllanthus reticulatus",
+  "family": "叶下珠科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带及亚热带亚洲至澳大利亚北部",
+  "life_form": "攀援灌木或乔木",
+  "key_features": "叶常二列",
+  "leaf": "单叶，互生，常二列",
+  "flower": "花单性，小",
+  "fruit": "蒴果、浆果或核果",
+  "confusables": "守宫木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:354573-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3648",
+  "name_zh": "社会群岛叶下珠",
+  "name_sci": "Phyllanthus societatis",
+  "family": "叶下珠科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "南太平洋",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶常二列",
+  "leaf": "单叶，互生，常二列",
+  "flower": "花单性，小",
+  "fruit": "蒴果、浆果或核果",
+  "confusables": "小果叶下珠（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:354686-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3649",
+  "name_zh": "守宫木",
+  "name_sci": "Phyllanthus androgynus",
+  "family": "叶下珠科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带及亚热带亚洲",
+  "life_form": "攀援灌木或乔木",
+  "key_features": "叶常二列",
+  "leaf": "单叶，互生，常二列",
+  "flower": "花单性，小",
+  "fruit": "蒴果、浆果或核果",
+  "confusables": "小果叶下珠（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77119613-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3650",
+  "name_zh": "算盘子",
+  "name_sci": "Phyllanthus puber",
+  "family": "叶下珠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏至中国中部和南部、台湾、日本（九州）",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常二列",
+  "leaf": "单叶，互生，常二列",
+  "flower": "花单性，小",
+  "fruit": "蒴果、浆果或核果",
+  "confusables": "毛果算盘子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:354529-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3651",
+  "name_zh": "毛果算盘子",
+  "name_sci": "Phyllanthus eriocarpus",
+  "family": "叶下珠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "台湾、中国南部至苏门答腊北部、苏拉威西",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常二列",
+  "leaf": "单叶，互生，常二列",
+  "flower": "花单性，小",
+  "fruit": "蒴果、浆果或核果",
+  "confusables": "算盘子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:353849-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3652",
+  "name_zh": "菲律宾算盘子",
+  "name_sci": "Glochidion philippicum",
+  "family": "叶下珠科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "台湾、马来西亚至澳大利亚北部",
+  "life_form": "乔木",
+  "key_features": "叶常二列",
+  "leaf": "单叶，互生，常二列",
+  "flower": "花单性，小",
+  "fruit": "蒴果、浆果或核果",
+  "confusables": "算盘子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:95198-3"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3653",
+  "name_zh": "秋枫",
+  "name_sci": "Bischofia javanica",
+  "family": "叶下珠科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带及亚热带亚洲至太平洋",
+  "life_form": "乔木",
+  "key_features": "叶常二列",
+  "leaf": "单叶，互生，常二列",
+  "flower": "花单性，小",
+  "fruit": "蒴果、浆果或核果",
+  "confusables": "重阳木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:339921-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒药”标记未作为依据。"
+ },
+ {
+  "id": "P3654",
+  "name_zh": "重阳木",
+  "name_sci": "Bischofia polycarpa",
+  "family": "叶下珠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部",
+  "life_form": "乔木",
+  "key_features": "叶常二列",
+  "leaf": "单叶，互生，常二列",
+  "flower": "花单性，小",
+  "fruit": "蒴果、浆果或核果",
+  "confusables": "秋枫（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:339924-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3655",
+  "name_zh": "一叶萩",
+  "name_sci": "Flueggea suffruticosa",
+  "family": "叶下珠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "亚洲温带",
+  "life_form": "灌木",
+  "key_features": "叶常二列",
+  "leaf": "单叶，互生，常二列",
+  "flower": "花单性，小",
+  "fruit": "蒴果、浆果或核果",
+  "confusables": "白饭树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:349011-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3656",
+  "name_zh": "白饭树",
+  "name_sci": "Flueggea virosa",
+  "family": "叶下珠科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "非洲至澳大利亚",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常二列",
+  "leaf": "单叶，互生，常二列",
+  "flower": "花单性，小",
+  "fruit": "蒴果、浆果或核果",
+  "confusables": "一叶萩（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1013601-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3657",
+  "name_zh": "五月茶",
+  "name_sci": "Antidesma bunius",
+  "family": "叶下珠科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带及亚热带亚洲",
+  "life_form": "乔木",
+  "key_features": "叶常二列",
+  "leaf": "单叶，互生，常二列",
+  "flower": "花单性，小",
+  "fruit": "蒴果、浆果或核果",
+  "confusables": "黑五月茶（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:338853-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3658",
+  "name_zh": "黑五月茶",
+  "name_sci": "Antidesma nigricans",
+  "family": "叶下珠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿萨姆至缅甸",
+  "life_form": "灌木",
+  "key_features": "叶常二列",
+  "leaf": "单叶，互生，常二列",
+  "flower": "花单性，小",
+  "fruit": "蒴果、浆果或核果",
+  "confusables": "五月茶（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:339017-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3659",
+  "name_zh": "马来木奶果",
+  "name_sci": "Baccaurea motleyana",
+  "family": "叶下珠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "泰国半岛至马来西亚西部",
+  "life_form": "乔木",
+  "key_features": "叶常二列",
+  "leaf": "单叶，互生，常二列",
+  "flower": "花单性，小",
+  "fruit": "蒴果、浆果或核果",
+  "confusables": "木奶果（库中P541）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:339652-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3660",
+  "name_zh": "总状木奶果",
+  "name_sci": "Baccaurea racemosa",
+  "family": "叶下珠科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "泰国半岛至马来西亚",
+  "life_form": "乔木",
+  "key_features": "叶常二列",
+  "leaf": "单叶，互生，常二列",
+  "flower": "花单性，小",
+  "fruit": "蒴果、浆果或核果",
+  "confusables": "马来木奶果（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:339676-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3661",
+  "name_zh": "小花土蜜树",
+  "name_sci": "Bridelia micrantha",
+  "family": "叶下珠科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带及南部非洲",
+  "life_form": "乔木",
+  "key_features": "叶常二列",
+  "leaf": "单叶，互生，常二列",
+  "flower": "花单性，小",
+  "fruit": "蒴果、浆果或核果",
+  "confusables": "土蜜树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:340183-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3662",
+  "name_zh": "土蜜树",
+  "name_sci": "Bridelia tomentosa",
+  "family": "叶下珠科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带及亚热带亚洲至澳大利亚北部",
+  "life_form": "攀援灌木或乔木",
+  "key_features": "叶常二列",
+  "leaf": "单叶，互生，常二列",
+  "flower": "花单性，小",
+  "fruit": "蒴果、浆果或核果",
+  "confusables": "小花土蜜树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:340245-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3663",
+  "name_zh": "针叶樱桃",
+  "name_sci": "Malpighia emarginata",
+  "family": "金虎尾科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至哥伦比亚北部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常对生",
+  "leaf": "单叶，常对生",
+  "flower": "萼片常具腺体，花瓣常具爪",
+  "fruit": "翅果、核果或蒴果",
+  "confusables": "光叶金虎尾（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323670-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3664",
+  "name_zh": "光叶金虎尾",
+  "name_sci": "Malpighia glabra",
+  "family": "金虎尾科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "得克萨斯南部至委内瑞拉和厄瓜多尔、加勒比",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常对生",
+  "leaf": "单叶，常对生",
+  "flower": "萼片常具腺体，花瓣常具爪",
+  "fruit": "翅果、核果或蒴果",
+  "confusables": "针叶樱桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:557048-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3665",
+  "name_zh": "南斯果",
+  "name_sci": "Byrsonima crassifolia",
+  "family": "金虎尾科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带美洲",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常对生",
+  "leaf": "单叶，常对生",
+  "flower": "萼片常具腺体，花瓣常具爪",
+  "fruit": "翅果、核果或蒴果",
+  "confusables": "毛蕊叶金英木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:556033-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3666",
+  "name_zh": "毛蕊叶金英木",
+  "name_sci": "Byrsonima verbascifolia",
+  "family": "金虎尾科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "古巴（青年岛）、特立尼达至中美洲和热带南美南部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶常对生",
+  "leaf": "单叶，常对生",
+  "flower": "萼片常具腺体，花瓣常具爪",
+  "fruit": "翅果、核果或蒴果",
+  "confusables": "南斯果（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:556209-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3667",
+  "name_zh": "金叶金英木",
+  "name_sci": "Byrsonima chrysophylla",
+  "family": "金虎尾科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "热带南美南部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常对生",
+  "leaf": "单叶，常对生",
+  "flower": "萼片常具腺体，花瓣常具爪",
+  "fruit": "翅果、核果或蒴果",
+  "confusables": "南斯果（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:556014-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3668",
+  "name_zh": "赖氏金英木",
+  "name_sci": "Byrsonima wrightiana",
+  "family": "金虎尾科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "古巴西部",
+  "life_form": "灌木",
+  "key_features": "叶常对生",
+  "leaf": "单叶，常对生",
+  "flower": "萼片常具腺体，花瓣常具爪",
+  "fruit": "翅果、核果或蒴果",
+  "confusables": "金叶金英木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:38976-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3669",
+  "name_zh": "卡皮藤",
+  "name_sci": "Banisteriopsis caapi",
+  "family": "金虎尾科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "热带南美南部",
+  "life_form": "攀援植物",
+  "key_features": "叶常对生",
+  "leaf": "单叶，常对生",
+  "flower": "萼片常具腺体，花瓣常具爪",
+  "fruit": "翅果、核果或蒴果",
+  "confusables": "金叶异翅果（库中本阶段）",
+  "caution": "勿自行服用",
+  "danger": "注意",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:29180-2",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8880227/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6963515/"
+  ],
+  "notes": "PMC 综述称本种所含骆驼蓬碱（harmine）可致恶心、呕吐、震颤，用本种制成的死藤水常见呕吐腹泻等不良反应；有警示无评级，按警示规则标注意。"
+ },
+ {
+  "id": "P3670",
+  "name_zh": "毛缘柱叶藤",
+  "name_sci": "Stigmaphyllon ciliatum",
+  "family": "金虎尾科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "中美洲、委内瑞拉东北部至特立尼达、巴西东部和南部至乌拉圭",
+  "life_form": "攀援植物",
+  "key_features": "叶常对生",
+  "leaf": "单叶，常对生",
+  "flower": "萼片常具腺体，花瓣常具爪",
+  "fruit": "翅果、核果或蒴果",
+  "confusables": "凹叶柱叶藤（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:557487-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3671",
+  "name_zh": "凹叶柱叶藤",
+  "name_sci": "Stigmaphyllon emarginatum",
+  "family": "金虎尾科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加勒比",
+  "life_form": "攀援灌木",
+  "key_features": "叶常对生",
+  "leaf": "单叶，常对生",
+  "flower": "萼片常具腺体，花瓣常具爪",
+  "fruit": "翅果、核果或蒴果",
+  "confusables": "毛缘柱叶藤（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:557501-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3672",
+  "name_zh": "风车藤",
+  "name_sci": "Hiptage benghalensis",
+  "family": "金虎尾科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "热带及亚热带亚洲",
+  "life_form": "木质藤本或乔木",
+  "key_features": "叶常对生",
+  "leaf": "单叶，常对生",
+  "flower": "萼片常具腺体，花瓣常具爪",
+  "fruit": "翅果、核果或蒴果",
+  "confusables": "星果藤（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:556690-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3673",
+  "name_zh": "星果藤",
+  "name_sci": "Tristellateia australasiae",
+  "family": "金虎尾科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "科摩罗、中南半岛至琉球群岛和西太平洋",
+  "life_form": "攀援灌木或木质藤本",
+  "key_features": "叶常对生",
+  "leaf": "单叶，常对生",
+  "flower": "萼片常具腺体，花瓣常具爪",
+  "fruit": "翅果、核果或蒴果",
+  "confusables": "风车藤（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:557928-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3674",
+  "name_zh": "花生酱果",
+  "name_sci": "Bunchosia armeniaca",
+  "family": "金虎尾科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "热带南美南部",
+  "life_form": "乔木",
+  "key_features": "叶常对生",
+  "leaf": "单叶，常对生",
+  "flower": "萼片常具腺体，花瓣常具爪",
+  "fruit": "翅果、核果或蒴果",
+  "confusables": "针叶樱桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:555884-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3675",
+  "name_zh": "金英",
+  "name_sci": "Galphimia gracilis",
+  "family": "金虎尾科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至秘鲁和巴西东北部",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "叶常对生",
+  "leaf": "单叶，常对生",
+  "flower": "萼片常具腺体，花瓣常具爪",
+  "fruit": "翅果、核果或蒴果",
+  "confusables": "光叶金虎尾（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:556349-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3676",
+  "name_zh": "金叶异翅果",
+  "name_sci": "Heteropterys chrysophylla",
+  "family": "金虎尾科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东部",
+  "life_form": "攀援植物",
+  "key_features": "叶常对生",
+  "leaf": "单叶，常对生",
+  "flower": "萼片常具腺体，花瓣常具爪",
+  "fruit": "翅果、核果或蒴果",
+  "confusables": "光叶异翅果（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:556504-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3677",
+  "name_zh": "光叶异翅果",
+  "name_sci": "Heteropterys glabra",
+  "family": "金虎尾科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西至阿根廷北部",
+  "life_form": "攀援灌木",
+  "key_features": "叶常对生",
+  "leaf": "单叶，常对生",
+  "flower": "萼片常具腺体，花瓣常具爪",
+  "fruit": "翅果、核果或蒴果",
+  "confusables": "金叶异翅果（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:556547-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3678",
+  "name_zh": "东方翅果木",
+  "name_sci": "Acridocarpus orientalis",
+  "family": "金虎尾科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "索马里东北部、阿拉伯半岛、伊朗",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶常对生",
+  "leaf": "单叶，常对生",
+  "flower": "萼片常具腺体，花瓣常具爪",
+  "fruit": "翅果、核果或蒴果",
+  "confusables": "桑给巴尔翅果木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:555356-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3679",
+  "name_zh": "马达加斯加翅果木",
+  "name_sci": "Acridocarpus excelsus",
+  "family": "金虎尾科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马达加斯加",
+  "life_form": "乔木",
+  "key_features": "叶常对生",
+  "leaf": "单叶，常对生",
+  "flower": "萼片常具腺体，花瓣常具爪",
+  "fruit": "翅果、核果或蒴果",
+  "confusables": "东方翅果木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:555335-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3680",
+  "name_zh": "绿翅翅果木",
+  "name_sci": "Acridocarpus chloropterus",
+  "family": "金虎尾科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "坦桑尼亚至南非",
+  "life_form": "攀援灌木或木质藤本",
+  "key_features": "叶常对生",
+  "leaf": "单叶，常对生",
+  "flower": "萼片常具腺体，花瓣常具爪",
+  "fruit": "翅果、核果或蒴果",
+  "confusables": "桑给巴尔翅果木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:555331-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3681",
+  "name_zh": "马里翅果木",
+  "name_sci": "Acridocarpus monodii",
+  "family": "金虎尾科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马里",
+  "life_form": "灌木",
+  "key_features": "叶常对生",
+  "leaf": "单叶，常对生",
+  "flower": "萼片常具腺体，花瓣常具爪",
+  "fruit": "翅果、核果或蒴果",
+  "confusables": "东方翅果木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77071317-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3682",
+  "name_zh": "桑给巴尔翅果木",
+  "name_sci": "Acridocarpus zanzibaricus",
+  "family": "金虎尾科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "索马里至坦桑尼亚东部",
+  "life_form": "攀援灌木",
+  "key_features": "叶常对生",
+  "leaf": "单叶，常对生",
+  "flower": "萼片常具腺体，花瓣常具爪",
+  "fruit": "翅果、核果或蒴果",
+  "confusables": "绿翅翅果木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P92",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:555379-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
