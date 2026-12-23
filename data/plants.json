@@ -113147,5 +113147,1001 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:66734-3"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4563",
+  "name_zh": "无梗花栎",
+  "name_sci": "Quercus petraea",
+  "family": "壳斗科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至伊朗北部",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "夏栎（库中P194）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:359961-1",
+   "https://plants.ces.ncsu.edu/plants/quercus/"
+  ],
+  "notes": "毒性评级借自 NC State 栎属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4564",
+  "name_zh": "土耳其栎",
+  "name_sci": "Quercus cerris",
+  "family": "壳斗科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲中南部和南部至土耳其、前黎巴嫩山",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "匈牙利栎（库中本阶段）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295941-1",
+   "https://plants.ces.ncsu.edu/plants/quercus/"
+  ],
+  "notes": "毒性评级借自 NC State 栎属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4565",
+  "name_zh": "柔毛栎",
+  "name_sci": "Quercus pubescens",
+  "family": "壳斗科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至土耳其北部",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "无梗花栎（库中本阶段）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:326376-2",
+   "https://plants.ces.ncsu.edu/plants/quercus/"
+  ],
+  "notes": "毒性评级借自 NC State 栎属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4566",
+  "name_zh": "匈牙利栎",
+  "name_sci": "Quercus frainetto",
+  "family": "壳斗科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "意大利中南部、巴尔干半岛至罗马尼亚西北部、莱斯沃斯岛、土耳其西北部",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "土耳其栎（库中本阶段）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927594-1",
+   "https://plants.ces.ncsu.edu/plants/quercus/"
+  ],
+  "notes": "毒性评级借自 NC State 栎属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4567",
+  "name_zh": "沼生栎",
+  "name_sci": "Quercus palustris",
+  "family": "壳斗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "安大略南部至美国中北部和东部",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "猩红栎（库中P905）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:359933-1",
+   "https://plants.ces.ncsu.edu/plants/quercus-palustris/"
+  ],
+  "notes": "NC State 本种页面评为低毒。"
+ },
+ {
+  "id": "P4568",
+  "name_zh": "柳叶栎",
+  "name_sci": "Quercus phellos",
+  "family": "壳斗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "月桂叶栎（库中本阶段）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:284113-2",
+   "https://plants.ces.ncsu.edu/plants/quercus/"
+  ],
+  "notes": "毒性评级借自 NC State 栎属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4569",
+  "name_zh": "弗吉尼亚栎",
+  "name_sci": "Quercus virginiana",
+  "family": "壳斗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部和中南部",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "加州海岸栎（库中本阶段）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:324846-2",
+   "https://plants.ces.ncsu.edu/plants/quercus/"
+  ],
+  "notes": "毒性评级借自 NC State 栎属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4570",
+  "name_zh": "大果栎",
+  "name_sci": "Quercus macrocarpa",
+  "family": "壳斗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中南部和东南部至阿拉巴马",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "白栎（库中P233）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30014114-2",
+   "https://plants.ces.ncsu.edu/plants/quercus/"
+  ],
+  "notes": "毒性评级借自 NC State 栎属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4571",
+  "name_zh": "美洲黑栎",
+  "name_sci": "Quercus velutina",
+  "family": "壳斗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "安大略东南部至美国中部和东部",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "北美红栎（库中P234）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:296899-1",
+   "https://plants.ces.ncsu.edu/plants/quercus/"
+  ],
+  "notes": "毒性评级借自 NC State 栎属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4572",
+  "name_zh": "星毛栎",
+  "name_sci": "Quercus stellata",
+  "family": "壳斗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "白栎（库中P233）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:216416-2",
+   "https://plants.ces.ncsu.edu/plants/quercus/"
+  ],
+  "notes": "毒性评级借自 NC State 栎属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4573",
+  "name_zh": "栗栎",
+  "name_sci": "Quercus montana",
+  "family": "壳斗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "伊利诺伊南部至美国东部",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "白栎（库中P233）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:296471-1",
+   "https://plants.ces.ncsu.edu/plants/quercus/"
+  ],
+  "notes": "毒性评级借自 NC State 栎属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4574",
+  "name_zh": "舒玛栎",
+  "name_sci": "Quercus shumardii",
+  "family": "壳斗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "安大略南部至美国中部和东部",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "北美红栎（库中P234）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:284115-2",
+   "https://plants.ces.ncsu.edu/plants/quercus/"
+  ],
+  "notes": "毒性评级借自 NC State 栎属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4575",
+  "name_zh": "覆瓦栎",
+  "name_sci": "Quercus imbricaria",
+  "family": "壳斗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "柳叶栎（库中本阶段）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:296296-1",
+   "https://plants.ces.ncsu.edu/plants/quercus/"
+  ],
+  "notes": "毒性评级借自 NC State 栎属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4576",
+  "name_zh": "月桂叶栎",
+  "name_sci": "Quercus laurifolia",
+  "family": "壳斗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部至得克萨斯",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "柳叶栎（库中本阶段）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:296368-1",
+   "https://plants.ces.ncsu.edu/plants/quercus-laurifolia/"
+  ],
+  "notes": "NC State 本种页面评为低毒。"
+ },
+ {
+  "id": "P4577",
+  "name_zh": "南方红栎",
+  "name_sci": "Quercus falcata",
+  "family": "壳斗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "北美红栎（库中P234）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:215831-2",
+   "https://plants.ces.ncsu.edu/plants/quercus/"
+  ],
+  "notes": "毒性评级借自 NC State 栎属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4578",
+  "name_zh": "水栎",
+  "name_sci": "Quercus nigra",
+  "family": "壳斗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "灌木或乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "月桂叶栎（库中本阶段）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:324851-2",
+   "https://plants.ces.ncsu.edu/plants/quercus/"
+  ],
+  "notes": "毒性评级借自 NC State 栎属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4579",
+  "name_zh": "加州海岸栎",
+  "name_sci": "Quercus agrifolia",
+  "family": "壳斗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚西部至墨西哥（下加利福尼亚北部）",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "圣栎（库中P209）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295759-1",
+   "https://plants.ces.ncsu.edu/plants/quercus/"
+  ],
+  "notes": "毒性评级借自 NC State 栎属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4580",
+  "name_zh": "加州白栎",
+  "name_sci": "Quercus lobata",
+  "family": "壳斗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚（含海峡群岛）",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "俄勒冈白栎（库中本阶段）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:296396-1",
+   "https://plants.ces.ncsu.edu/plants/quercus/"
+  ],
+  "notes": "毒性评级借自 NC State 栎属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4581",
+  "name_zh": "俄勒冈白栎",
+  "name_sci": "Quercus garryana",
+  "family": "壳斗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西南部至美国西部",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "加州白栎（库中本阶段）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:296175-1",
+   "https://plants.ces.ncsu.edu/plants/quercus/"
+  ],
+  "notes": "毒性评级借自 NC State 栎属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4582",
+  "name_zh": "麻栎",
+  "name_sci": "Quercus acutissima",
+  "family": "壳斗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国和中南半岛、朝鲜半岛、日本中部和南部",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "欧洲栗（库中P203）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295743-1",
+   "https://plants.ces.ncsu.edu/plants/quercus-acutissima/"
+  ],
+  "notes": "NC State 本种页面评为低毒。"
+ },
+ {
+  "id": "P4583",
+  "name_zh": "中国栓皮栎",
+  "name_sci": "Quercus variabilis",
+  "family": "壳斗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中部和南部、朝鲜半岛、台湾、中国中部东部和南部、西藏、越南",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "栓皮栎（库中P208）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:296890-1",
+   "https://plants.ces.ncsu.edu/plants/quercus/"
+  ],
+  "notes": "毒性评级借自 NC State 栎属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4584",
+  "name_zh": "槲树",
+  "name_sci": "Quercus dentata",
+  "family": "壳斗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "蒙古至俄罗斯远东南部和中国、温带东亚",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "蒙古栎（库中P604）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927479-1",
+   "https://plants.ces.ncsu.edu/plants/quercus/"
+  ],
+  "notes": "毒性评级借自 NC State 栎属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4585",
+  "name_zh": "槲栎",
+  "name_sci": "Quercus aliena",
+  "family": "壳斗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东南部至中南半岛、日本中部和南部、台湾",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "槲树（库中本阶段）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295765-1",
+   "https://plants.ces.ncsu.edu/plants/quercus/"
+  ],
+  "notes": "毒性评级借自 NC State 栎属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4586",
+  "name_zh": "青冈",
+  "name_sci": "Quercus glauca",
+  "family": "壳斗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至日本",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "圣栎（库中P209）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927477-1",
+   "https://plants.ces.ncsu.edu/plants/quercus/"
+  ],
+  "notes": "毒性评级借自 NC State 栎属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4587",
+  "name_zh": "巴东栎",
+  "name_sci": "Quercus engleriana",
+  "family": "壳斗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏至中国南部",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "青冈（库中本阶段）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:296109-1",
+   "https://plants.ces.ncsu.edu/plants/quercus/"
+  ],
+  "notes": "毒性评级借自 NC State 栎属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4588",
+  "name_zh": "板栗",
+  "name_sci": "Castanea mollissima",
+  "family": "壳斗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "缅甸北部至中国中部和南部、朝鲜北部",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "欧洲栗（库中P203）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295338-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4589",
+  "name_zh": "日本栗",
+  "name_sci": "Castanea crenata",
+  "family": "壳斗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "朝鲜半岛、日本",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "板栗（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30319741-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4590",
+  "name_zh": "美洲矮栗",
+  "name_sci": "Castanea pumila",
+  "family": "壳斗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "灌木或乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "美洲栗（库中P609）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30006331-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4591",
+  "name_zh": "茅栗",
+  "name_sci": "Castanea seguinii",
+  "family": "壳斗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和东部",
+  "life_form": "灌木或乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "板栗（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:358308-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4592",
+  "name_zh": "日本水青冈",
+  "name_sci": "Fagus crenata",
+  "family": "壳斗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "欧洲水青冈（库中P193）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295581-1",
+   "https://plants.ces.ncsu.edu/plants/fagus/"
+  ],
+  "notes": "毒性评级借自 NC State 水青冈属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4593",
+  "name_zh": "米心水青冈",
+  "name_sci": "Fagus engleriana",
+  "family": "壳斗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和东南部",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "日本水青冈（库中本阶段）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295590-1",
+   "https://plants.ces.ncsu.edu/plants/fagus/"
+  ],
+  "notes": "毒性评级借自 NC State 水青冈属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4594",
+  "name_zh": "东方水青冈",
+  "name_sci": "Fagus orientalis",
+  "family": "壳斗科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "保加利亚东南部至土耳其北部和中南部",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "欧洲水青冈（库中P193）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295615-1",
+   "https://plants.ces.ncsu.edu/plants/fagus/"
+  ],
+  "notes": "毒性评级借自 NC State 水青冈属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4595",
+  "name_zh": "高加索水青冈",
+  "name_sci": "Fagus hohenackeriana",
+  "family": "壳斗科",
+  "continents": [
+   "亚洲",
+   "欧洲"
+  ],
+  "distribution": "土耳其东北部至高加索和俄罗斯欧洲部分西南部",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "东方水青冈（库中本阶段）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:358590-1",
+   "https://plants.ces.ncsu.edu/plants/fagus/"
+  ],
+  "notes": "毒性评级借自 NC State 水青冈属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4596",
+  "name_zh": "柯",
+  "name_sci": "Lithocarpus glaber",
+  "family": "壳斗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中部和南部至台湾、中国南部",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "青冈（库中本阶段）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:358769-1",
+   "https://plants.ces.ncsu.edu/plants/lithocarpus-glaber/"
+  ],
+  "notes": "NC State 本种页面评为低毒。"
+ },
+ {
+  "id": "P4597",
+  "name_zh": "美洲石栎",
+  "name_sci": "Notholithocarpus densiflorus",
+  "family": "壳斗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "俄勒冈南部至加利福尼亚",
+  "life_form": "灌木或乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "柯（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60451161-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 与栎属、水青冈属不同属，不借用其评级。"
+ },
+ {
+  "id": "P4598",
+  "name_zh": "金鳞栗",
+  "name_sci": "Chrysolepis chrysophylla",
+  "family": "壳斗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国西部",
+  "life_form": "灌木或乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "美洲石栎（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:57670-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 与栎属、水青冈属不同属，不借用其评级。"
+ },
+ {
+  "id": "P4599",
+  "name_zh": "苦槠",
+  "name_sci": "Castanopsis sclerophylla",
+  "family": "壳斗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "米槠（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:358447-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4600",
+  "name_zh": "尖叶栲",
+  "name_sci": "Castanopsis cuspidata",
+  "family": "壳斗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中部和南部",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "苦槠（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:358351-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4601",
+  "name_zh": "米槠",
+  "name_sci": "Castanopsis carlesii",
+  "family": "壳斗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南、台湾",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "苦槠（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:358333-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4602",
+  "name_zh": "印度栲",
+  "name_sci": "Castanopsis indica",
+  "family": "壳斗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至台湾",
+  "life_form": "乔木",
+  "key_features": "坚果外具壳斗",
+  "leaf": "单叶互生，常具齿或分裂",
+  "flower": "单性花，雄花常成柔荑花序",
+  "fruit": "坚果，部分或全部包于壳斗",
+  "confusables": "米槠（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P115",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295397-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
