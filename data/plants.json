@@ -115137,5 +115137,970 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:676929-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4643",
+  "name_zh": "火炬松",
+  "name_sci": "Pinus taeda",
+  "family": "松科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东南部",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "长叶松（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263357-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4644",
+  "name_zh": "长叶松",
+  "name_sci": "Pinus palustris",
+  "family": "松科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部至得克萨斯东部",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "火炬松（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263186-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4645",
+  "name_zh": "萌芽松",
+  "name_sci": "Pinus echinata",
+  "family": "松科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中东部和东部",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "火炬松（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262913-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4646",
+  "name_zh": "欧洲黑松",
+  "name_sci": "Pinus nigra",
+  "family": "松科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "地中海、奥地利东部至北高加索",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "欧洲赤松（库中P197）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:677088-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4647",
+  "name_zh": "海岸松",
+  "name_sci": "Pinus pinaster",
+  "family": "松科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "地中海西部和中部",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "意大利石松（库中P211）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263216-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4648",
+  "name_zh": "阿勒颇松",
+  "name_sci": "Pinus halepensis",
+  "family": "松科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "地中海地区",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "海岸松（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262982-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4649",
+  "name_zh": "欧洲山松",
+  "name_sci": "Pinus mugo",
+  "family": "松科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "法国东部至喀尔巴阡山、意大利中部、巴尔干半岛北部",
+  "life_form": "灌木或乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "偃松（库中P692）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:677083-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4650",
+  "name_zh": "瑞士石松",
+  "name_sci": "Pinus cembra",
+  "family": "松科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "阿尔卑斯山、喀尔巴阡山",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "西伯利亚红松（库中P691）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262848-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4651",
+  "name_zh": "黑松",
+  "name_sci": "Pinus thunbergii",
+  "family": "松科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "朝鲜半岛、日本中部和南部",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "赤松（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263377-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4652",
+  "name_zh": "赤松",
+  "name_sci": "Pinus densiflora",
+  "family": "松科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东南部至朝鲜半岛和日本中部及南部",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "黑松（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262894-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4653",
+  "name_zh": "马尾松",
+  "name_sci": "Pinus massoniana",
+  "family": "松科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至台湾",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "油松（库中P052）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60437819-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4654",
+  "name_zh": "华山松",
+  "name_sci": "Pinus armandi",
+  "family": "松科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至缅甸北部、台湾",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "红松（库中P168）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262780-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4655",
+  "name_zh": "不丹松",
+  "name_sci": "Pinus bhutanica",
+  "family": "松科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "东喜马拉雅至中国云南西北部",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "华山松（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:677006-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4656",
+  "name_zh": "西黄松",
+  "name_sci": "Pinus ponderosa",
+  "family": "松科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西南部至美国西部",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "亚利桑那松（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:307165-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4657",
+  "name_zh": "亚利桑那松",
+  "name_sci": "Pinus arizonica",
+  "family": "松科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚利桑那东南部至新墨西哥西南部和墨西哥北部",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "西黄松（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:196911-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4658",
+  "name_zh": "恩氏松",
+  "name_sci": "Pinus engelmannii",
+  "family": "松科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚利桑那东南部至新墨西哥西南部和墨西哥北部",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "西黄松（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1190231-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4659",
+  "name_zh": "扭叶松",
+  "name_sci": "Pinus contorta",
+  "family": "松科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美洲亚北极地区至墨西哥（下加利福尼亚北部）",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "北美短叶松（库中P693）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30000492-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4660",
+  "name_zh": "美国赤松",
+  "name_sci": "Pinus resinosa",
+  "family": "松科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中北部和东北部",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "欧洲赤松（库中P197）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263261-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4661",
+  "name_zh": "辐射松",
+  "name_sci": "Pinus radiata",
+  "family": "松科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚、墨西哥（瓜达卢佩岛、塞德罗斯岛）",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "海岸松（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30020085-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4662",
+  "name_zh": "蓝粉云杉",
+  "name_sci": "Picea pungens",
+  "family": "松科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国落基山脉",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "恩氏云杉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30095300-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4663",
+  "name_zh": "恩氏云杉",
+  "name_sci": "Picea engelmannii",
+  "family": "松科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至美国西部和中西部、墨西哥东北部",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "蓝粉云杉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262646-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4664",
+  "name_zh": "塞尔维亚云杉",
+  "name_sci": "Picea omorika",
+  "family": "松科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "波黑和塞尔维亚（塔拉山）",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "欧洲云杉（库中P196）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60440467-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4665",
+  "name_zh": "东方云杉",
+  "name_sci": "Picea orientalis",
+  "family": "松科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其北部至高加索",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "欧洲云杉（库中P196）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60440465-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4666",
+  "name_zh": "红云杉",
+  "name_sci": "Picea rubens",
+  "family": "松科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国东北部和中东部",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "黑云杉（库中P683）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:195909-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4667",
+  "name_zh": "云杉",
+  "name_sci": "Picea asperata",
+  "family": "松科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "青海东部至内蒙古",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "橙果云杉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:676939-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4668",
+  "name_zh": "鱼鳞云杉",
+  "name_sci": "Picea jezoensis",
+  "family": "松科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚东部至俄罗斯远东、朝鲜半岛、日本北部和中部",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "西伯利亚云杉（库中P685）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262669-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4669",
+  "name_zh": "橙果云杉",
+  "name_sci": "Picea aurantiaca",
+  "family": "松科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川西部）",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "云杉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:676940-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4670",
+  "name_zh": "北美云杉",
+  "name_sci": "Picea sitchensis",
+  "family": "松科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "阿拉斯加至美国西部",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "白云杉（库中P684）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:676986-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4671",
+  "name_zh": "白冷杉",
+  "name_sci": "Abies concolor",
+  "family": "松科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国西部至墨西哥（下加利福尼亚北部、索诺拉东北部、奇瓦瓦北部）",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "大冷杉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1031026-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4672",
+  "name_zh": "大冷杉",
+  "name_sci": "Abies grandis",
+  "family": "松科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西南部至加利福尼亚北部",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "白冷杉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1033427-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4673",
+  "name_zh": "弗雷泽冷杉",
+  "name_sci": "Abies fraseri",
+  "family": "松科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部（阿巴拉契亚山脉）",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "香脂冷杉（库中P689）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1030488-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4674",
+  "name_zh": "高加索冷杉",
+  "name_sci": "Abies nordmanniana",
+  "family": "松科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其北部至高加索西部",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "欧洲冷杉（库中P615）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:261599-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4675",
+  "name_zh": "朝鲜冷杉",
+  "name_sci": "Abies koreana",
+  "family": "松科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "韩国南部（含济州岛）",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "杉松（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:676582-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4676",
+  "name_zh": "西班牙冷杉",
+  "name_sci": "Abies pinsapo",
+  "family": "松科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "西班牙南部（加的斯、马拉加、格拉纳达）",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "欧洲冷杉（库中P615）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:676606-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4677",
+  "name_zh": "杉松",
+  "name_sci": "Abies holophylla",
+  "family": "松科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "滨海边疆区至朝鲜半岛",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "朝鲜冷杉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:261545-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4678",
+  "name_zh": "异叶铁杉",
+  "name_sci": "Tsuga heterophylla",
+  "family": "松科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "阿拉斯加南部至加利福尼亚北部",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "加拿大铁杉（库中P614）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:260297-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4679",
+  "name_zh": "高山铁杉",
+  "name_sci": "Tsuga mertensiana",
+  "family": "松科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "阿拉斯加至美国西部",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "异叶铁杉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:264014-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4680",
+  "name_zh": "云南铁杉",
+  "name_sci": "Tsuga dumosa",
+  "family": "松科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国（四川西南部、云南西北部）和缅甸北部",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "长苞铁杉（库中P882）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:264009-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4681",
+  "name_zh": "北非雪松",
+  "name_sci": "Cedrus atlantica",
+  "family": "松科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "摩洛哥北部和中北部至阿尔及利亚北部",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "黎巴嫩雪松（库中P212）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:50881822-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4682",
+  "name_zh": "西部落叶松",
+  "name_sci": "Larix occidentalis",
+  "family": "松科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至美国西北部",
+  "life_form": "乔木",
+  "key_features": "针叶树，叶针形或条形",
+  "leaf": "针叶单生或成束",
+  "flower": "雌雄球花",
+  "fruit": "球果，种鳞木质",
+  "confusables": "北美落叶松（库中P688）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P117",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262444-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
