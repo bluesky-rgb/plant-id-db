@@ -101288,5 +101288,1023 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:698072-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4083",
+  "name_zh": "蒙得维的亚慈姑",
+  "name_sci": "Sagittaria montevidensis",
+  "family": "泽泻科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "厄瓜多尔至巴西和南美南部",
+  "life_form": "水生一年生草本或块茎地下芽植物",
+  "key_features": "水生或沼生草本，常具乳汁",
+  "leaf": "叶多基生，具长柄，叶脉弧形",
+  "flower": "花三基数，花瓣三枚",
+  "fruit": "聚合瘦果",
+  "confusables": "慈姑（库中P451）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:58531-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4084",
+  "name_zh": "阔叶慈姑",
+  "name_sci": "Sagittaria latifolia",
+  "family": "泽泻科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "加拿大至美国中东部、古巴，加利福尼亚至南美西部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "水生或沼生草本，常具乳汁",
+  "leaf": "叶多基生，具长柄，叶脉弧形",
+  "flower": "花三基数，花瓣三枚",
+  "fruit": "聚合瘦果",
+  "confusables": "慈姑（库中P451）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:225280-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4085",
+  "name_zh": "披针叶慈姑",
+  "name_sci": "Sagittaria lancifolia",
+  "family": "泽泻科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美国东南部至热带美洲",
+  "life_form": "根茎地下芽植物或沼生植物",
+  "key_features": "水生或沼生草本，常具乳汁",
+  "leaf": "叶多基生，具长柄，叶脉弧形",
+  "flower": "花三基数，花瓣三枚",
+  "fruit": "聚合瘦果",
+  "confusables": "禾叶慈姑（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:58516-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4086",
+  "name_zh": "欧洲慈姑",
+  "name_sci": "Sagittaria sagittifolia",
+  "family": "泽泻科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚和高加索",
+  "life_form": "沼生植物",
+  "key_features": "水生或沼生草本，常具乳汁",
+  "leaf": "叶多基生，具长柄，叶脉弧形",
+  "flower": "花三基数，花瓣三枚",
+  "fruit": "聚合瘦果",
+  "confusables": "慈姑（库中P451）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30074004-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4087",
+  "name_zh": "禾叶慈姑",
+  "name_sci": "Sagittaria graminea",
+  "family": "泽泻科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中东部、古巴西部",
+  "life_form": "沼生植物",
+  "key_features": "水生或沼生草本，常具乳汁",
+  "leaf": "叶多基生，具长柄，叶脉弧形",
+  "flower": "花三基数，花瓣三枚",
+  "fruit": "聚合瘦果",
+  "confusables": "披针叶慈姑（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:225249-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4088",
+  "name_zh": "乳突慈姑",
+  "name_sci": "Sagittaria papillosa",
+  "family": "泽泻科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "路易斯安那至得克萨斯",
+  "life_form": "根茎水生地下芽植物",
+  "key_features": "水生或沼生草本，常具乳汁",
+  "leaf": "叶多基生，具长柄，叶脉弧形",
+  "flower": "花三基数，花瓣三枚",
+  "fruit": "聚合瘦果",
+  "confusables": "禾叶慈姑（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:58545-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4089",
+  "name_zh": "心叶皇冠草",
+  "name_sci": "Aquarius cordifolius",
+  "family": "泽泻科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美国中部和东南部至加勒比、墨西哥东部至委内瑞拉",
+  "life_form": "沼生植物",
+  "key_features": "水生或沼生草本，常具乳汁",
+  "leaf": "叶多基生，具长柄，叶脉弧形",
+  "flower": "花三基数，花瓣三枚",
+  "fruit": "聚合瘦果",
+  "confusables": "泽泻（库中P470）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77182733-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4090",
+  "name_zh": "北美泽泻",
+  "name_sci": "Alisma subcordatum",
+  "family": "泽泻科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中东部",
+  "life_form": "沼生植物",
+  "key_features": "水生或沼生草本，常具乳汁",
+  "leaf": "叶多基生，具长柄，叶脉弧形",
+  "flower": "花三基数，花瓣三枚",
+  "fruit": "聚合瘦果",
+  "confusables": "泽泻（库中P470）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:8509-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4091",
+  "name_zh": "大叶泽苔草",
+  "name_sci": "Caldesia grandis",
+  "family": "泽泻科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "锡金至台湾",
+  "life_form": "沼生植物",
+  "key_features": "水生或沼生草本，常具乳汁",
+  "leaf": "叶多基生，具长柄，叶脉弧形",
+  "flower": "花三基数，花瓣三枚",
+  "fruit": "聚合瘦果",
+  "confusables": "泽苔草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:58292-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4092",
+  "name_zh": "泽苔草",
+  "name_sci": "Caldesia parnassifolia",
+  "family": "泽泻科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "欧洲、非洲、高加索、俄罗斯远东至热带亚洲和昆士兰",
+  "life_form": "沼生植物",
+  "key_features": "水生或沼生草本，常具乳汁",
+  "leaf": "叶多基生，具长柄，叶脉弧形",
+  "flower": "花三基数，花瓣三枚",
+  "fruit": "聚合瘦果",
+  "confusables": "大叶泽苔草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:58293-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4093",
+  "name_zh": "毛茛泽泻",
+  "name_sci": "Baldellia ranunculoides",
+  "family": "泽泻科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "亚速尔群岛、欧洲至地中海地区",
+  "life_form": "沼生植物或多年生草本",
+  "key_features": "水生或沼生草本，常具乳汁",
+  "leaf": "叶多基生，具长柄，叶脉弧形",
+  "flower": "花三基数，花瓣三枚",
+  "fruit": "聚合瘦果",
+  "confusables": "泽泻（库中P470）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:58276-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4094",
+  "name_zh": "黄花蔺",
+  "name_sci": "Limnocharis flava",
+  "family": "泽泻科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带美洲",
+  "life_form": "根茎水生地下芽植物",
+  "key_features": "水生或沼生草本，常具乳汁",
+  "leaf": "叶多基生，具长柄，叶脉弧形",
+  "flower": "花三基数，花瓣三枚",
+  "fruit": "聚合瘦果",
+  "confusables": "水罂粟（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:58404-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4095",
+  "name_zh": "水罂粟",
+  "name_sci": "Hydrocleys nymphoides",
+  "family": "泽泻科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带美洲",
+  "life_form": "水生多年生草本",
+  "key_features": "水生或沼生草本，常具乳汁",
+  "leaf": "叶多基生，具长柄，叶脉弧形",
+  "flower": "花三基数，花瓣三枚",
+  "fruit": "聚合瘦果",
+  "confusables": "黄花蔺（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:58399-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 本种页面未给出毒性评级（NR）。"
+ },
+ {
+  "id": "P4096",
+  "name_zh": "欧亚水鳖",
+  "name_sci": "Hydrocharis morsus-ranae",
+  "family": "水鳖科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至高加索和以色列北部、非洲西北部",
+  "life_form": "沼生植物",
+  "key_features": "淡水或海水水生草本",
+  "leaf": "叶基生或茎生，沉水或浮水",
+  "flower": "花常包于佛焰苞状总苞内",
+  "fruit": "果多在水中成熟",
+  "confusables": "水剑叶（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:431799-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4097",
+  "name_zh": "水剑叶",
+  "name_sci": "Stratiotes aloides",
+  "family": "水鳖科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至中亚",
+  "life_form": "水生多年生草本",
+  "key_features": "淡水或海水水生草本",
+  "leaf": "叶基生或茎生，沉水或浮水",
+  "flower": "花常包于佛焰苞状总苞内",
+  "fruit": "果多在水中成熟",
+  "confusables": "欧亚水鳖（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:431936-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4098",
+  "name_zh": "龙舌草",
+  "name_sci": "Ottelia alismoides",
+  "family": "水鳖科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带亚洲至澳大利亚北部",
+  "life_form": "水生一年生草本或水生亚灌木",
+  "key_features": "淡水或海水水生草本",
+  "leaf": "叶基生或茎生，沉水或浮水",
+  "flower": "花常包于佛焰苞状总苞内",
+  "fruit": "果多在水中成熟",
+  "confusables": "泽泻（库中P470）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1080475-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4099",
+  "name_zh": "水蕴草",
+  "name_sci": "Elodea densa",
+  "family": "水鳖科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "玻利维亚东部至巴西东南部和南部、阿根廷东北部",
+  "life_form": "水生亚灌木",
+  "key_features": "淡水或海水水生草本",
+  "leaf": "叶基生或茎生，沉水或浮水",
+  "flower": "花常包于佛焰苞状总苞内",
+  "fruit": "果多在水中成熟",
+  "confusables": "伊乐藻（库中P462）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:431710-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4100",
+  "name_zh": "纳氏伊乐藻",
+  "name_sci": "Elodea nuttallii",
+  "family": "水鳖科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大南部至美国",
+  "life_form": "水生亚灌木",
+  "key_features": "淡水或海水水生草本",
+  "leaf": "叶基生或茎生，沉水或浮水",
+  "flower": "花常包于佛焰苞状总苞内",
+  "fruit": "果多在水中成熟",
+  "confusables": "伊乐藻（库中P462）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90089-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4101",
+  "name_zh": "细叶水蕴草",
+  "name_sci": "Elodea najas",
+  "family": "水鳖科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "玻利维亚东部至巴西和阿根廷东北部",
+  "life_form": "水生亚灌木",
+  "key_features": "淡水或海水水生草本",
+  "leaf": "叶基生或茎生，沉水或浮水",
+  "flower": "花常包于佛焰苞状总苞内",
+  "fruit": "果多在水中成熟",
+  "confusables": "水蕴草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:431721-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4102",
+  "name_zh": "美洲苦草",
+  "name_sci": "Vallisneria americana",
+  "family": "水鳖科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中东部至美国",
+  "life_form": "水生多年生草本",
+  "key_features": "淡水或海水水生草本",
+  "leaf": "叶基生或茎生，沉水或浮水",
+  "flower": "花常包于佛焰苞状总苞内",
+  "fruit": "果多在水中成熟",
+  "confusables": "苦草（库中P461）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:431972-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4103",
+  "name_zh": "大茨藻",
+  "name_sci": "Najas marina",
+  "family": "水鳖科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "北美洲",
+   "南美洲",
+   "大洋洲"
+  ],
+  "distribution": "世界广布",
+  "life_form": "水生一年生草本",
+  "key_features": "淡水或海水水生草本",
+  "leaf": "叶基生或茎生，沉水或浮水",
+  "flower": "花常包于佛焰苞状总苞内",
+  "fruit": "果多在水中成熟",
+  "confusables": "黑藻（库中P460）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:321282-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4104",
+  "name_zh": "水筛",
+  "name_sci": "Blyxa japonica",
+  "family": "水鳖科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带亚洲",
+  "life_form": "水生亚灌木",
+  "key_features": "淡水或海水水生草本",
+  "leaf": "叶基生或茎生，沉水或浮水",
+  "flower": "花常包于佛焰苞状总苞内",
+  "fruit": "果多在水中成熟",
+  "confusables": "苦草（库中P461）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:431629-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4105",
+  "name_zh": "喜盐草",
+  "name_sci": "Halophila ovalis",
+  "family": "水鳖科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "红海至马达加斯加和太平洋",
+  "life_form": "根茎水生地下芽植物",
+  "key_features": "淡水或海水水生草本",
+  "leaf": "叶基生或茎生，沉水或浮水",
+  "flower": "花常包于佛焰苞状总苞内",
+  "fruit": "果多在水中成熟",
+  "confusables": "大叶藻（库中P681）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:431761-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4106",
+  "name_zh": "海菖蒲",
+  "name_sci": "Enhalus acoroides",
+  "family": "水鳖科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "索马里至莫桑比克北部、阿拉伯半岛西南部、印度洋至西太平洋",
+  "life_form": "根茎水生地下芽植物",
+  "key_features": "淡水或海水水生草本",
+  "leaf": "叶基生或茎生，沉水或浮水",
+  "flower": "花常包于佛焰苞状总苞内",
+  "fruit": "果多在水中成熟",
+  "confusables": "大叶藻（库中P681）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:160634-3"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4107",
+  "name_zh": "篦齿眼子菜",
+  "name_sci": "Stuckenia pectinata",
+  "family": "眼子菜科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "北美洲",
+   "南美洲",
+   "大洋洲"
+  ],
+  "distribution": "世界广布",
+  "life_form": "根茎水生地下芽植物",
+  "key_features": "水生草本，多具根状茎",
+  "leaf": "叶沉水或浮水，基部常具托叶鞘",
+  "flower": "穗状花序，花小",
+  "fruit": "果小，核果状",
+  "confusables": "丝叶眼子菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77099639-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4108",
+  "name_zh": "丝叶眼子菜",
+  "name_sci": "Stuckenia filiformis",
+  "family": "眼子菜科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "北温带、伊斯帕尼奥拉岛、厄瓜多尔至南美南部",
+  "life_form": "根茎水生地下芽植物",
+  "key_features": "水生草本，多具根状茎",
+  "leaf": "叶沉水或浮水，基部常具托叶鞘",
+  "flower": "穗状花序，花小",
+  "fruit": "果小，核果状",
+  "confusables": "篦齿眼子菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:51015154-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4109",
+  "name_zh": "浮叶眼子菜",
+  "name_sci": "Potamogeton natans",
+  "family": "眼子菜科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "北半球温带和亚热带",
+  "life_form": "水生亚灌木",
+  "key_features": "水生草本，多具根状茎",
+  "leaf": "叶沉水或浮水，基部常具托叶鞘",
+  "flower": "穗状花序，花小",
+  "fruit": "果小，核果状",
+  "confusables": "菹草（库中P464）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:208872-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4110",
+  "name_zh": "光叶眼子菜",
+  "name_sci": "Potamogeton lucens",
+  "family": "眼子菜科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "北温带至菲律宾",
+  "life_form": "水生亚灌木",
+  "key_features": "水生草本，多具根状茎",
+  "leaf": "叶沉水或浮水，基部常具托叶鞘",
+  "flower": "穗状花序，花小",
+  "fruit": "果小，核果状",
+  "confusables": "穿叶眼子菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:208858-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4111",
+  "name_zh": "穿叶眼子菜",
+  "name_sci": "Potamogeton perfoliatus",
+  "family": "眼子菜科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲",
+   "北美洲",
+   "大洋洲"
+  ],
+  "distribution": "北温带至苏门答腊、澳大利亚东部和东南部",
+  "life_form": "水生亚灌木",
+  "key_features": "水生草本，多具根状茎",
+  "leaf": "叶沉水或浮水，基部常具托叶鞘",
+  "flower": "穗状花序，花小",
+  "fruit": "果小，核果状",
+  "confusables": "光叶眼子菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:208899-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4112",
+  "name_zh": "浮叶水蕹",
+  "name_sci": "Aponogeton natans",
+  "family": "水蕹科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度至缅甸、斯里兰卡南部",
+  "life_form": "块茎水生地下芽植物",
+  "key_features": "具块茎的水生草本",
+  "leaf": "叶基生，具长柄，沉水或浮水",
+  "flower": "穗状花序，初期包于佛焰苞内",
+  "fruit": "蓇葖果",
+  "confusables": "波叶水蕹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:82958-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4113",
+  "name_zh": "二穗水蕹",
+  "name_sci": "Aponogeton distachyos",
+  "family": "水蕹科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "块茎水生地下芽植物",
+  "key_features": "具块茎的水生草本",
+  "leaf": "叶基生，具长柄，沉水或浮水",
+  "flower": "穗状花序，初期包于佛焰苞内",
+  "fruit": "蓇葖果",
+  "confusables": "浮叶水蕹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60445154-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4114",
+  "name_zh": "石莼叶水蕹",
+  "name_sci": "Aponogeton ulvaceus",
+  "family": "水蕹科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马达加斯加西部和中部",
+  "life_form": "块茎水生地下芽植物",
+  "key_features": "具块茎的水生草本",
+  "leaf": "叶基生，具长柄，沉水或浮水",
+  "flower": "穗状花序，初期包于佛焰苞内",
+  "fruit": "蓇葖果",
+  "confusables": "波叶水蕹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:602879-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4115",
+  "name_zh": "马达加斯加水蕹",
+  "name_sci": "Aponogeton madagascariensis",
+  "family": "水蕹科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "科摩罗、马达加斯加",
+  "life_form": "块茎水生地下芽植物",
+  "key_features": "具块茎的水生草本",
+  "leaf": "叶基生，具长柄，沉水或浮水",
+  "flower": "穗状花序，初期包于佛焰苞内",
+  "fruit": "蓇葖果",
+  "confusables": "石莼叶水蕹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:82957-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4116",
+  "name_zh": "波叶水蕹",
+  "name_sci": "Aponogeton crispus",
+  "family": "水蕹科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度至孟加拉国、斯里兰卡",
+  "life_form": "块茎水生地下芽植物",
+  "key_features": "具块茎的水生草本",
+  "leaf": "叶基生，具长柄，沉水或浮水",
+  "flower": "穗状花序，初期包于佛焰苞内",
+  "fruit": "蓇葖果",
+  "confusables": "石莼叶水蕹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:602844-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4117",
+  "name_zh": "德卡里水蕹",
+  "name_sci": "Aponogeton decaryi",
+  "family": "水蕹科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马达加斯加中部和南部",
+  "life_form": "块茎水生地下芽植物",
+  "key_features": "具块茎的水生草本",
+  "leaf": "叶基生，具长柄，沉水或浮水",
+  "flower": "穗状花序，初期包于佛焰苞内",
+  "fruit": "蓇葖果",
+  "confusables": "马达加斯加水蕹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:82942-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4118",
+  "name_zh": "长羽水蕹",
+  "name_sci": "Aponogeton longiplumulosus",
+  "family": "水蕹科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马达加斯加北部",
+  "life_form": "块茎水生地下芽植物",
+  "key_features": "具块茎的水生草本",
+  "leaf": "叶基生，具长柄，沉水或浮水",
+  "flower": "穗状花序，初期包于佛焰苞内",
+  "fruit": "蓇葖果",
+  "confusables": "石莼叶水蕹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:82955-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4119",
+  "name_zh": "海韭菜",
+  "name_sci": "Triglochin maritima",
+  "family": "水麦冬科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲",
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "北温带、南美南部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "湿生或盐沼草本",
+  "leaf": "叶基生，线形，具叶鞘",
+  "flower": "总状或穗状花序，花小",
+  "fruit": "成熟时裂为数枚分果",
+  "confusables": "水麦冬（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:258178-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4120",
+  "name_zh": "水麦冬",
+  "name_sci": "Triglochin palustris",
+  "family": "水麦冬科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲",
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "亚北极和温带",
+  "life_form": "根茎地下芽植物",
+  "key_features": "湿生或盐沼草本",
+  "leaf": "叶基生，线形，具叶鞘",
+  "flower": "总状或穗状花序，花小",
+  "fruit": "成熟时裂为数枚分果",
+  "confusables": "海韭菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:603552-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4121",
+  "name_zh": "芝菜",
+  "name_sci": "Scheuchzeria palustris",
+  "family": "芝菜科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "北温带",
+  "life_form": "根茎地下芽植物或沼生植物",
+  "key_features": "沼泽草本，具根状茎",
+  "leaf": "叶线形，基部具鞘",
+  "flower": "总状花序，花少而小",
+  "fruit": "蓇葖果",
+  "confusables": "水麦冬（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:603500-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4122",
+  "name_zh": "川蔓藻",
+  "name_sci": "Ruppia maritima",
+  "family": "川蔓藻科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "北美洲",
+   "南美洲",
+   "大洋洲"
+  ],
+  "distribution": "世界广布于湖泊和海洋岸边",
+  "life_form": "水生亚灌木",
+  "key_features": "咸水或微咸水沉水草本",
+  "leaf": "叶线形，基部具鞘",
+  "flower": "花小，两性，无花被",
+  "fruit": "小核果，具长柄",
+  "confusables": "篦齿眼子菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P103",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:224565-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
