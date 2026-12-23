@@ -84540,5 +84540,969 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60477503-2"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3403",
+  "name_zh": "杜英",
+  "name_sci": "Elaeocarpus decipiens",
+  "family": "杜英科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南、东亚温带",
+  "life_form": "乔木",
+  "key_features": "乔灌木，单叶",
+  "leaf": "单叶",
+  "flower": "花两性，萼片镊合状",
+  "fruit": "核果、浆果或蒴果",
+  "confusables": "山杜英（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:833806-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3404",
+  "name_zh": "山杜英",
+  "name_sci": "Elaeocarpus sylvestris",
+  "family": "杜英科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南",
+  "life_form": "乔木",
+  "key_features": "乔灌木，单叶",
+  "leaf": "单叶",
+  "flower": "花两性，萼片镊合状",
+  "fruit": "核果、浆果或蒴果",
+  "confusables": "杜英（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:833975-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3405",
+  "name_zh": "薯豆",
+  "name_sci": "Elaeocarpus japonicus",
+  "family": "杜英科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南、日本中南部和南部至台湾",
+  "life_form": "乔木",
+  "key_features": "乔灌木，单叶",
+  "leaf": "单叶",
+  "flower": "花两性，萼片镊合状",
+  "fruit": "核果、浆果或蒴果",
+  "confusables": "杜英（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:833860-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3406",
+  "name_zh": "华杜英",
+  "name_sci": "Elaeocarpus chinensis",
+  "family": "杜英科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南",
+  "life_form": "乔木",
+  "key_features": "乔灌木，单叶",
+  "leaf": "单叶",
+  "flower": "花两性，萼片镊合状",
+  "fruit": "核果、浆果或蒴果",
+  "confusables": "山杜英（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:833794-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3407",
+  "name_zh": "圆果杜英",
+  "name_sci": "Elaeocarpus angustifolius",
+  "family": "杜英科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中国（云南、广西）至马来西亚和西南太平洋",
+  "life_form": "乔木",
+  "key_features": "乔灌木，单叶",
+  "leaf": "单叶",
+  "flower": "花两性，萼片镊合状",
+  "fruit": "核果、浆果或蒴果",
+  "confusables": "澳洲蓝果杜英（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:833771-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3408",
+  "name_zh": "澳洲蓝果杜英",
+  "name_sci": "Elaeocarpus grandis",
+  "family": "杜英科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰北部和东部至新南威尔士东部",
+  "life_form": "乔木",
+  "key_features": "乔灌木，单叶",
+  "leaf": "单叶",
+  "flower": "花两性，萼片镊合状",
+  "fruit": "核果、浆果或蒴果",
+  "confusables": "圆果杜英（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:833835-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3409",
+  "name_zh": "网脉杜英",
+  "name_sci": "Elaeocarpus reticulatus",
+  "family": "杜英科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰东南部至塔斯马尼亚",
+  "life_form": "具块根乔木",
+  "key_features": "乔灌木，单叶",
+  "leaf": "单叶",
+  "flower": "花两性，萼片镊合状",
+  "fruit": "核果、浆果或蒴果",
+  "confusables": "全瓣杜英（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:833934-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3410",
+  "name_zh": "皮氏杜英",
+  "name_sci": "Elaeocarpus pierrei",
+  "family": "杜英科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "苏门答腊至爪哇",
+  "life_form": "乔木",
+  "key_features": "乔灌木，单叶",
+  "leaf": "单叶",
+  "flower": "花两性，萼片镊合状",
+  "fruit": "核果、浆果或蒴果",
+  "confusables": "长柄杜英（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:324322-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3411",
+  "name_zh": "齿叶杜英",
+  "name_sci": "Elaeocarpus dentatus",
+  "family": "杜英科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰",
+  "life_form": "乔木",
+  "key_features": "乔灌木，单叶",
+  "leaf": "单叶",
+  "flower": "花两性，萼片镊合状",
+  "fruit": "核果、浆果或蒴果",
+  "confusables": "新西兰杜英（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:833807-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3412",
+  "name_zh": "美脉杜英",
+  "name_sci": "Elaeocarpus varunua",
+  "family": "杜英科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国南部和马来半岛",
+  "life_form": "乔木",
+  "key_features": "乔灌木，单叶",
+  "leaf": "单叶",
+  "flower": "花两性，萼片镊合状",
+  "fruit": "核果、浆果或蒴果",
+  "confusables": "圆果杜英（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:324429-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3413",
+  "name_zh": "新西兰杜英",
+  "name_sci": "Elaeocarpus hookerianus",
+  "family": "杜英科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰",
+  "life_form": "乔木",
+  "key_features": "乔灌木，单叶",
+  "leaf": "单叶",
+  "flower": "花两性，萼片镊合状",
+  "fruit": "核果、浆果或蒴果",
+  "confusables": "齿叶杜英（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:833846-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3414",
+  "name_zh": "全瓣杜英",
+  "name_sci": "Elaeocarpus holopetalus",
+  "family": "杜英科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东南部",
+  "life_form": "乔木",
+  "key_features": "乔灌木，单叶",
+  "leaf": "单叶",
+  "flower": "花两性，萼片镊合状",
+  "fruit": "核果、浆果或蒴果",
+  "confusables": "网脉杜英（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:833845-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3415",
+  "name_zh": "长柄杜英",
+  "name_sci": "Elaeocarpus pedunculatus",
+  "family": "杜英科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "泰国半岛至菲律宾",
+  "life_form": "乔木",
+  "key_features": "乔灌木，单叶",
+  "leaf": "单叶",
+  "flower": "花两性，萼片镊合状",
+  "fruit": "核果、浆果或蒴果",
+  "confusables": "皮氏杜英（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:324315-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3416",
+  "name_zh": "瓦莱木",
+  "name_sci": "Vallea stipularis",
+  "family": "杜英科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "委内瑞拉至南美西部和阿根廷西北部",
+  "life_form": "灌木或乔木",
+  "key_features": "乔灌木，单叶",
+  "leaf": "单叶",
+  "flower": "花两性，萼片镊合状",
+  "fruit": "核果、浆果或蒴果",
+  "confusables": "智利灯笼树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:836044-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3417",
+  "name_zh": "智利灯笼树",
+  "name_sci": "Crinodendron hookerianum",
+  "family": "杜英科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "智利（阿劳卡尼亚、湖大区，含奇洛埃岛）",
+  "life_form": "灌木或乔木",
+  "key_features": "乔灌木，单叶",
+  "leaf": "单叶",
+  "flower": "花两性，萼片镊合状",
+  "fruit": "核果、浆果或蒴果",
+  "confusables": "白花灯笼树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:833692-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3418",
+  "name_zh": "白花灯笼树",
+  "name_sci": "Crinodendron patagua",
+  "family": "杜英科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "智利（瓦尔帕莱索至比奥比奥）",
+  "life_form": "灌木或乔木",
+  "key_features": "乔灌木，单叶",
+  "leaf": "单叶",
+  "flower": "花两性，萼片镊合状",
+  "fruit": "核果、浆果或蒴果",
+  "confusables": "智利灯笼树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:833693-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3419",
+  "name_zh": "智利酒果",
+  "name_sci": "Aristotelia chilensis",
+  "family": "杜英科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "智利中部和南部至阿根廷",
+  "life_form": "灌木或乔木",
+  "key_features": "乔灌木，单叶",
+  "leaf": "单叶",
+  "flower": "花两性，萼片镊合状",
+  "fruit": "核果、浆果或蒴果",
+  "confusables": "新西兰酒果（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:19666-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3420",
+  "name_zh": "新西兰酒果",
+  "name_sci": "Aristotelia serrata",
+  "family": "杜英科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰",
+  "life_form": "乔木",
+  "key_features": "乔灌木，单叶",
+  "leaf": "单叶",
+  "flower": "花两性，萼片镊合状",
+  "fruit": "核果、浆果或蒴果",
+  "confusables": "智利酒果（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323917-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3421",
+  "name_zh": "澳洲酒果",
+  "name_sci": "Aristotelia australasica",
+  "family": "杜英科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新南威尔士东北部",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "乔灌木，单叶",
+  "leaf": "单叶",
+  "flower": "花两性，萼片镊合状",
+  "fruit": "核果、浆果或蒴果",
+  "confusables": "塔斯马尼亚酒果（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:833272-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3422",
+  "name_zh": "塔斯马尼亚酒果",
+  "name_sci": "Aristotelia peduncularis",
+  "family": "杜英科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "塔斯马尼亚",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "乔灌木，单叶",
+  "leaf": "单叶",
+  "flower": "花两性，萼片镊合状",
+  "fruit": "核果、浆果或蒴果",
+  "confusables": "澳洲酒果（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:833284-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3423",
+  "name_zh": "百里香叶四囊木",
+  "name_sci": "Tetratheca thymifolia",
+  "family": "杜英科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰东南部至维多利亚东部",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "乔灌木，单叶",
+  "leaf": "单叶",
+  "flower": "花两性，萼片镊合状",
+  "fruit": "核果、浆果或蒴果",
+  "confusables": "塔斯马尼亚酒果（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:836208-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3424",
+  "name_zh": "猴欢喜",
+  "name_sci": "Sloanea sinensis",
+  "family": "杜英科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至中南半岛",
+  "life_form": "乔木",
+  "key_features": "乔灌木，单叶",
+  "leaf": "单叶",
+  "flower": "花两性，萼片镊合状",
+  "fruit": "核果、浆果或蒴果",
+  "confusables": "马来猴欢喜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:835192-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3425",
+  "name_zh": "加勒比猴欢喜",
+  "name_sci": "Sloanea berteroana",
+  "family": "杜英科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "多米尼加共和国至小安的列斯群岛",
+  "life_form": "乔木",
+  "key_features": "乔灌木，单叶",
+  "leaf": "单叶",
+  "flower": "花两性，萼片镊合状",
+  "fruit": "核果、浆果或蒴果",
+  "confusables": "中美猴欢喜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:835125-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3426",
+  "name_zh": "马来猴欢喜",
+  "name_sci": "Sloanea sigun",
+  "family": "杜英科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿萨姆至中国（云南南部）和马来西亚西部",
+  "life_form": "乔木",
+  "key_features": "乔灌木，单叶",
+  "leaf": "单叶",
+  "flower": "花两性，萼片镊合状",
+  "fruit": "核果、浆果或蒴果",
+  "confusables": "猴欢喜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:324578-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3427",
+  "name_zh": "澳洲猴欢喜",
+  "name_sci": "Sloanea woollsii",
+  "family": "杜英科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部",
+  "life_form": "乔木",
+  "key_features": "乔灌木，单叶",
+  "leaf": "单叶",
+  "flower": "花两性，萼片镊合状",
+  "fruit": "核果、浆果或蒴果",
+  "confusables": "南方猴欢喜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:835195-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3428",
+  "name_zh": "南方猴欢喜",
+  "name_sci": "Sloanea australis",
+  "family": "杜英科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部",
+  "life_form": "乔木",
+  "key_features": "乔灌木，单叶",
+  "leaf": "单叶",
+  "flower": "花两性，萼片镊合状",
+  "fruit": "核果、浆果或蒴果",
+  "confusables": "澳洲猴欢喜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:835124-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3429",
+  "name_zh": "中美猴欢喜",
+  "name_sci": "Sloanea tuerckheimii",
+  "family": "杜英科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥南部至委内瑞拉西北部和玻利维亚",
+  "life_form": "乔木",
+  "key_features": "乔灌木，单叶",
+  "leaf": "单叶",
+  "flower": "花两性，萼片镊合状",
+  "fruit": "核果、浆果或蒴果",
+  "confusables": "加勒比猴欢喜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:237486-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3430",
+  "name_zh": "甜叶山矾",
+  "name_sci": "Symplocos tinctoria",
+  "family": "山矾科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东南部",
+  "life_form": "灌木或乔木",
+  "key_features": "乔灌木，单叶互生",
+  "leaf": "单叶，互生",
+  "flower": "雄蕊多数",
+  "fruit": "核果",
+  "confusables": "白檀（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:248040-2",
+   "https://plants.ces.ncsu.edu/plants/symplocos-tinctoria/"
+  ],
+  "notes": "NC State 本种页面未给出毒性评级。 该页称叶可食。"
+ },
+ {
+  "id": "P3431",
+  "name_zh": "白檀",
+  "name_sci": "Symplocos paniculata",
+  "family": "山矾科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至东亚温带和中南半岛",
+  "life_form": "灌木或乔木",
+  "key_features": "乔灌木，单叶互生",
+  "leaf": "单叶，互生",
+  "flower": "雄蕊多数",
+  "fruit": "核果",
+  "confusables": "日韩白檀（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:827233-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3432",
+  "name_zh": "山矾",
+  "name_sci": "Symplocos sumuntia",
+  "family": "山矾科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至东亚温带和马来半岛",
+  "life_form": "灌木或乔木",
+  "key_features": "乔灌木，单叶互生",
+  "leaf": "单叶，互生",
+  "flower": "雄蕊多数",
+  "fruit": "核果",
+  "confusables": "光叶山矾（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:827322-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3433",
+  "name_zh": "光叶山矾",
+  "name_sci": "Symplocos lancifolia",
+  "family": "山矾科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿萨姆至日本中南部和南部、菲律宾",
+  "life_form": "灌木或乔木",
+  "key_features": "乔灌木，单叶互生",
+  "leaf": "单叶，互生",
+  "flower": "雄蕊多数",
+  "fruit": "核果",
+  "confusables": "山矾（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:827153-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3434",
+  "name_zh": "田中白檀",
+  "name_sci": "Symplocos tanakana",
+  "family": "山矾科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东部、韩国南部、日本（本州西南部、九州北部）",
+  "life_form": "乔木",
+  "key_features": "乔灌木，单叶互生",
+  "leaf": "单叶，互生",
+  "flower": "雄蕊多数",
+  "fruit": "核果",
+  "confusables": "白檀（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:827833-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3435",
+  "name_zh": "日韩白檀",
+  "name_sci": "Symplocos sawafutagi",
+  "family": "山矾科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "韩国、日本",
+  "life_form": "灌木",
+  "key_features": "乔灌木，单叶互生",
+  "leaf": "单叶，互生",
+  "flower": "雄蕊多数",
+  "fruit": "核果",
+  "confusables": "白檀（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:980191-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3436",
+  "name_zh": "越南山矾",
+  "name_sci": "Symplocos cochinchinensis",
+  "family": "山矾科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带及亚热带亚洲",
+  "life_form": "灌木或乔木",
+  "key_features": "乔灌木，单叶互生",
+  "leaf": "单叶，互生",
+  "flower": "雄蕊多数",
+  "fruit": "核果",
+  "confusables": "薄叶山矾（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:827526-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3437",
+  "name_zh": "薄叶山矾",
+  "name_sci": "Symplocos anomala",
+  "family": "山矾科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至琉球群岛和马来西亚西部",
+  "life_form": "乔木",
+  "key_features": "乔灌木，单叶互生",
+  "leaf": "单叶，互生",
+  "flower": "雄蕊多数",
+  "fruit": "核果",
+  "confusables": "越南山矾（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:826998-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3438",
+  "name_zh": "四川山矾",
+  "name_sci": "Symplocos setchuensis",
+  "family": "山矾科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至台湾",
+  "life_form": "乔木",
+  "key_features": "乔灌木，单叶互生",
+  "leaf": "单叶，互生",
+  "flower": "雄蕊多数",
+  "fruit": "核果",
+  "confusables": "老鼠矢（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:827302-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3439",
+  "name_zh": "老鼠矢",
+  "name_sci": "Symplocos stellaris",
+  "family": "山矾科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部、琉球群岛（冲绳岛）至台湾",
+  "life_form": "灌木或乔木",
+  "key_features": "乔灌木，单叶互生",
+  "leaf": "单叶，互生",
+  "flower": "雄蕊多数",
+  "fruit": "核果",
+  "confusables": "四川山矾（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:827311-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3440",
+  "name_zh": "朝鲜山矾",
+  "name_sci": "Symplocos coreana",
+  "family": "山矾科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "韩国（济州岛）、日本中南部和南部",
+  "life_form": "灌木或乔木",
+  "key_features": "乔灌木，单叶互生",
+  "leaf": "单叶，互生",
+  "flower": "雄蕊多数",
+  "fruit": "核果",
+  "confusables": "日本山矾（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:827533-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3441",
+  "name_zh": "日本山矾",
+  "name_sci": "Symplocos theophrastifolia",
+  "family": "山矾科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中南部和南部",
+  "life_form": "乔木",
+  "key_features": "乔灌木，单叶互生",
+  "leaf": "单叶，互生",
+  "flower": "雄蕊多数",
+  "fruit": "核果",
+  "confusables": "朝鲜山矾（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:827334-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3442",
+  "name_zh": "多花山矾",
+  "name_sci": "Symplocos ramosissima",
+  "family": "山矾科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中国南部和中南半岛",
+  "life_form": "灌木或乔木",
+  "key_features": "乔灌木，单叶互生",
+  "leaf": "单叶，互生",
+  "flower": "雄蕊多数",
+  "fruit": "核果",
+  "confusables": "山矾（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P86",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:827783-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
