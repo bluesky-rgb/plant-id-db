@@ -98352,5 +98352,975 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:207657-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3963",
+  "name_zh": "艳山姜",
+  "name_sci": "Alpinia zerumbet",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本南部至台湾、中国南部至马来半岛北部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "多具肉质根状茎",
+  "leaf": "叶二列，叶鞘抱茎",
+  "flower": "花两侧对称，具一枚显著唇瓣",
+  "fruit": "蒴果或浆果状",
+  "confusables": "红豆蔻（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:872083-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3964",
+  "name_zh": "红豆蔻",
+  "name_sci": "Alpinia galanga",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至马来西亚西部和中部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "多具肉质根状茎",
+  "leaf": "叶二列，叶鞘抱茎",
+  "flower": "花两侧对称，具一枚显著唇瓣",
+  "fruit": "蒴果或浆果状",
+  "confusables": "高良姜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:795279-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3965",
+  "name_zh": "红花月桃",
+  "name_sci": "Alpinia purpurata",
+  "family": "姜科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "马鲁古至西南太平洋",
+  "life_form": "根茎地下芽植物",
+  "key_features": "多具肉质根状茎",
+  "leaf": "叶二列，叶鞘抱茎",
+  "flower": "花两侧对称，具一枚显著唇瓣",
+  "fruit": "蒴果或浆果状",
+  "confusables": "火炬姜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:795383-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3966",
+  "name_zh": "高良姜",
+  "name_sci": "Alpinia officinarum",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部至越南",
+  "life_form": "根茎地下芽植物",
+  "key_features": "多具肉质根状茎",
+  "leaf": "叶二列，叶鞘抱茎",
+  "flower": "花两侧对称，具一枚显著唇瓣",
+  "fruit": "蒴果或浆果状",
+  "confusables": "姜（库中P394）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:795352-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3967",
+  "name_zh": "姜花",
+  "name_sci": "Hedychium coronarium",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至台湾",
+  "life_form": "多年生草本或根茎地下芽植物",
+  "key_features": "多具肉质根状茎",
+  "leaf": "叶二列，叶鞘抱茎",
+  "flower": "花两侧对称，具一枚显著唇瓣",
+  "fruit": "蒴果或浆果状",
+  "confusables": "金姜花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796836-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3968",
+  "name_zh": "金姜花",
+  "name_sci": "Hedychium gardnerianum",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中南半岛",
+  "life_form": "多年生草本或根茎地下芽植物",
+  "key_features": "多具肉质根状茎",
+  "leaf": "叶二列，叶鞘抱茎",
+  "flower": "花两侧对称，具一枚显著唇瓣",
+  "fruit": "蒴果或浆果状",
+  "confusables": "姜花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:69077-3"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3969",
+  "name_zh": "红姜花",
+  "name_sci": "Hedychium coccineum",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中国（云南南部、广西）和中南半岛北部",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "多具肉质根状茎",
+  "leaf": "叶二列，叶鞘抱茎",
+  "flower": "花两侧对称，具一枚显著唇瓣",
+  "fruit": "蒴果或浆果状",
+  "confusables": "金姜花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796834-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3970",
+  "name_zh": "圆瓣姜花",
+  "name_sci": "Hedychium forrestii",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中国南部和中南半岛",
+  "life_form": "多年生草本或根茎地下芽植物",
+  "key_features": "多具肉质根状茎",
+  "leaf": "叶二列，叶鞘抱茎",
+  "flower": "花两侧对称，具一枚显著唇瓣",
+  "fruit": "蒴果或浆果状",
+  "confusables": "姜花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:872600-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3971",
+  "name_zh": "红球姜",
+  "name_sci": "Zingiber zerumbet",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "热带和亚热带亚洲",
+  "life_form": "多年生草本或根茎地下芽植物",
+  "key_features": "多具肉质根状茎",
+  "leaf": "叶二列，叶鞘抱茎",
+  "flower": "花两侧对称，具一枚显著唇瓣",
+  "fruit": "蒴果或浆果状",
+  "confusables": "姜（库中P394）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:798401-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3972",
+  "name_zh": "蘘荷",
+  "name_sci": "Zingiber mioga",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南、日本中南部和南部至台湾",
+  "life_form": "多年生草本或根茎地下芽植物",
+  "key_features": "多具肉质根状茎",
+  "leaf": "叶二列，叶鞘抱茎",
+  "flower": "花两侧对称，具一枚显著唇瓣",
+  "fruit": "蒴果或浆果状",
+  "confusables": "姜（库中P394）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:798364-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3973",
+  "name_zh": "莪术",
+  "name_sci": "Curcuma zedoaria",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "东喜马拉雅至阿萨姆",
+  "life_form": "多年生草本或根茎地下芽植物",
+  "key_features": "多具肉质根状茎",
+  "leaf": "叶二列，叶鞘抱茎",
+  "flower": "花两侧对称，具一枚显著唇瓣",
+  "fruit": "蒴果或浆果状",
+  "confusables": "姜黄（库中P395）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:872393-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3974",
+  "name_zh": "姜荷花",
+  "name_sci": "Curcuma alismatifolia",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中南半岛",
+  "life_form": "根茎地下芽植物",
+  "key_features": "多具肉质根状茎",
+  "leaf": "叶二列，叶鞘抱茎",
+  "flower": "花两侧对称，具一枚显著唇瓣",
+  "fruit": "蒴果或浆果状",
+  "confusables": "莪术（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796420-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3975",
+  "name_zh": "山柰",
+  "name_sci": "Kaempferia galanga",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度至中国（云南南部）和中南半岛",
+  "life_form": "多年生草本或根茎地下芽植物",
+  "key_features": "多具肉质根状茎",
+  "leaf": "叶二列，叶鞘抱茎",
+  "flower": "花两侧对称，具一枚显著唇瓣",
+  "fruit": "蒴果或浆果状",
+  "confusables": "海南三七（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:797160-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3976",
+  "name_zh": "海南三七",
+  "name_sci": "Kaempferia rotunda",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中国南部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "多具肉质根状茎",
+  "leaf": "叶二列，叶鞘抱茎",
+  "flower": "花两侧对称，具一枚显著唇瓣",
+  "fruit": "蒴果或浆果状",
+  "confusables": "山柰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:797203-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3977",
+  "name_zh": "凹唇姜",
+  "name_sci": "Boesenbergia rotunda",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿萨姆至中国（云南南部）和马来西亚西部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "多具肉质根状茎",
+  "leaf": "叶二列，叶鞘抱茎",
+  "flower": "花两侧对称，具一枚显著唇瓣",
+  "fruit": "蒴果或浆果状",
+  "confusables": "山柰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:872224-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3978",
+  "name_zh": "华丽凹唇姜",
+  "name_sci": "Boesenbergia ornata",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "婆罗洲（加里曼丹）",
+  "life_form": "根茎地下芽植物",
+  "key_features": "多具肉质根状茎",
+  "leaf": "叶二列，叶鞘抱茎",
+  "flower": "花两侧对称，具一枚显著唇瓣",
+  "fruit": "蒴果或浆果状",
+  "confusables": "凹唇姜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:872215-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3979",
+  "name_zh": "少籽凹唇姜",
+  "name_sci": "Boesenbergia oligosperma",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "婆罗洲（沙捞越）",
+  "life_form": "根茎地下芽植物",
+  "key_features": "多具肉质根状茎",
+  "leaf": "叶二列，叶鞘抱茎",
+  "flower": "花两侧对称，具一枚显著唇瓣",
+  "fruit": "蒴果或浆果状",
+  "confusables": "凹唇姜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:872214-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3980",
+  "name_zh": "火炬姜",
+  "name_sci": "Etlingera elatior",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "泰国半岛至马来西亚西部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "多具肉质根状茎",
+  "leaf": "叶二列，叶鞘抱茎",
+  "flower": "花两侧对称，具一枚显著唇瓣",
+  "fruit": "蒴果或浆果状",
+  "confusables": "红花月桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:942355-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3981",
+  "name_zh": "天堂椒",
+  "name_sci": "Aframomum melegueta",
+  "family": "姜科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "西热带非洲至安哥拉",
+  "life_form": "根茎地下芽植物",
+  "key_features": "多具肉质根状茎",
+  "leaf": "叶二列，叶鞘抱茎",
+  "flower": "花两侧对称，具一枚显著唇瓣",
+  "fruit": "蒴果或浆果状",
+  "confusables": "小豆蔻（库中P419）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:871877-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3982",
+  "name_zh": "高山非洲豆蔻",
+  "name_sci": "Aframomum alpinum",
+  "family": "姜科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "坦桑尼亚东北部和中南部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "多具肉质根状茎",
+  "leaf": "叶二列，叶鞘抱茎",
+  "flower": "花两侧对称，具一枚显著唇瓣",
+  "fruit": "蒴果或浆果状",
+  "confusables": "天堂椒（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:871827-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3983",
+  "name_zh": "温氏舞花姜",
+  "name_sci": "Globba winitii",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "缅甸至泰国北部",
+  "life_form": "多年生草本",
+  "key_features": "多具肉质根状茎",
+  "leaf": "叶二列，叶鞘抱茎",
+  "flower": "花两侧对称，具一枚显著唇瓣",
+  "fruit": "蒴果或浆果状",
+  "confusables": "姜荷花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:872574-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3984",
+  "name_zh": "闭鞘姜",
+  "name_sci": "Hellenia speciosa",
+  "family": "闭鞘姜科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带亚洲至昆士兰东北部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "叶沿茎螺旋状排列",
+  "leaf": "叶螺旋状排列，叶鞘闭合",
+  "flower": "唇瓣大而显著",
+  "fruit": "蒴果",
+  "confusables": "火焰闭鞘姜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60469691-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3985",
+  "name_zh": "菠萝闭鞘姜",
+  "name_sci": "Tapeinochilos ananassae",
+  "family": "闭鞘姜科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "马鲁古至昆士兰北部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "叶沿茎螺旋状排列",
+  "leaf": "叶螺旋状排列，叶鞘闭合",
+  "flower": "唇瓣大而显著",
+  "fruit": "蒴果",
+  "confusables": "密花菠萝闭鞘姜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:873025-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3986",
+  "name_zh": "密花菠萝闭鞘姜",
+  "name_sci": "Tapeinochilos densus",
+  "family": "闭鞘姜科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新几内亚东部",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "叶沿茎螺旋状排列",
+  "leaf": "叶螺旋状排列，叶鞘闭合",
+  "flower": "唇瓣大而显著",
+  "fruit": "蒴果",
+  "confusables": "菠萝闭鞘姜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:798222-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3987",
+  "name_zh": "火焰闭鞘姜",
+  "name_sci": "Chamaecostus cuspidatus",
+  "family": "闭鞘姜科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "叶沿茎螺旋状排列",
+  "leaf": "叶螺旋状排列，叶鞘闭合",
+  "flower": "唇瓣大而显著",
+  "fruit": "蒴果",
+  "confusables": "闭鞘姜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77074283-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3988",
+  "name_zh": "红纽扣闭鞘姜",
+  "name_sci": "Costus woodsonii",
+  "family": "闭鞘姜科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "尼加拉瓜至哥伦比亚",
+  "life_form": "根茎地下芽植物",
+  "key_features": "叶沿茎螺旋状排列",
+  "leaf": "叶螺旋状排列，叶鞘闭合",
+  "flower": "唇瓣大而显著",
+  "fruit": "蒴果",
+  "confusables": "闭鞘姜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:66932-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3989",
+  "name_zh": "竹芋",
+  "name_sci": "Maranta arundinacea",
+  "family": "竹芋科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带美洲",
+  "life_form": "多年生草本",
+  "key_features": "叶柄顶端具叶枕",
+  "leaf": "叶二列，具叶枕",
+  "flower": "花不对称，常成对着生",
+  "fruit": "蒴果或浆果",
+  "confusables": "豹纹竹芋（库中P338）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:280408-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 本种页面未给出毒性评级（NR）。"
+ },
+ {
+  "id": "P3990",
+  "name_zh": "二歧竹芋",
+  "name_sci": "Maranta divaricata",
+  "family": "竹芋科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东部和南部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "叶柄顶端具叶枕",
+  "leaf": "叶二列，具叶枕",
+  "flower": "花不对称，常成对着生",
+  "fruit": "蒴果或浆果",
+  "confusables": "竹芋（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:797297-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3991",
+  "name_zh": "黄苞肖竹芋",
+  "name_sci": "Calathea lutea",
+  "family": "竹芋科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥南部至热带美洲",
+  "life_form": "多年生草本",
+  "key_features": "叶柄顶端具叶枕",
+  "leaf": "叶二列，具叶枕",
+  "flower": "花不对称，常成对着生",
+  "fruit": "蒴果或浆果",
+  "confusables": "金花竹芋（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60458866-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3992",
+  "name_zh": "玫瑰竹芋",
+  "name_sci": "Goeppertia roseopicta",
+  "family": "竹芋科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "南美西部至巴西西部",
+  "life_form": "多年生草本",
+  "key_features": "叶柄顶端具叶枕",
+  "leaf": "叶二列，具叶枕",
+  "flower": "花不对称，常成对着生",
+  "fruit": "蒴果或浆果",
+  "confusables": "孔雀竹芋（库中P547）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60461319-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3993",
+  "name_zh": "天鹅绒竹芋",
+  "name_sci": "Goeppertia zebrina",
+  "family": "竹芋科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（巴伊亚至圣卡塔琳娜）",
+  "life_form": "多年生草本",
+  "key_features": "叶柄顶端具叶枕",
+  "leaf": "叶二列，具叶枕",
+  "flower": "花不对称，常成对着生",
+  "fruit": "蒴果或浆果",
+  "confusables": "丝绒肖竹芋（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796810-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3994",
+  "name_zh": "金花竹芋",
+  "name_sci": "Goeppertia crocata",
+  "family": "竹芋科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（巴伊亚、圣埃斯皮里图）",
+  "life_form": "多年生草本",
+  "key_features": "叶柄顶端具叶枕",
+  "leaf": "叶二列，具叶枕",
+  "flower": "花不对称，常成对着生",
+  "fruit": "蒴果或浆果",
+  "confusables": "黄苞肖竹芋（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60459270-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3995",
+  "name_zh": "箭羽竹芋",
+  "name_sci": "Goeppertia insignis",
+  "family": "竹芋科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（里约热内卢）",
+  "life_form": "多年生草本",
+  "key_features": "叶柄顶端具叶枕",
+  "leaf": "叶二列，具叶枕",
+  "flower": "花不对称，常成对着生",
+  "fruit": "蒴果或浆果",
+  "confusables": "孔雀竹芋（库中P547）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77174285-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 本种页面未给出毒性评级（NR）。 页面的猫狗马无毒标签未作为依据。"
+ },
+ {
+  "id": "P3996",
+  "name_zh": "网纹竹芋",
+  "name_sci": "Goeppertia kegeljanii",
+  "family": "竹芋科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（圣埃斯皮里图）",
+  "life_form": "多年生草本",
+  "key_features": "叶柄顶端具叶枕",
+  "leaf": "叶二列，具叶枕",
+  "flower": "花不对称，常成对着生",
+  "fruit": "蒴果或浆果",
+  "confusables": "青苹果竹芋（库中P337）",
+  "caution": "汁液可刺激皮肤，戴手套操作",
+  "danger": "注意",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77174971-1",
+   "https://plants.ces.ncsu.edu/plants/goeppertia-kegeljanii/"
+  ],
+  "notes": "NC State 本种页面没有毒性评级，称对人和宠物无毒，但汁液可刺激皮肤；按警示规则标注意。"
+ },
+ {
+  "id": "P3997",
+  "name_zh": "丝绒肖竹芋",
+  "name_sci": "Goeppertia warszewiczii",
+  "family": "竹芋科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "中美洲",
+  "life_form": "多年生草本",
+  "key_features": "叶柄顶端具叶枕",
+  "leaf": "叶二列，具叶枕",
+  "flower": "花不对称，常成对着生",
+  "fruit": "蒴果或浆果",
+  "confusables": "天鹅绒竹芋（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77130098-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3998",
+  "name_zh": "布雷马克斯竹芋",
+  "name_sci": "Ctenanthe burle-marxii",
+  "family": "竹芋科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（圣埃斯皮里图）",
+  "life_form": "多年生草本",
+  "key_features": "叶柄顶端具叶枕",
+  "leaf": "叶二列，具叶枕",
+  "flower": "花不对称，常成对着生",
+  "fruit": "蒴果或浆果",
+  "confusables": "锦竹芋（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:71814-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3999",
+  "name_zh": "锦竹芋",
+  "name_sci": "Ctenanthe oppenheimiana",
+  "family": "竹芋科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（巴伊亚）",
+  "life_form": "多年生草本",
+  "key_features": "叶柄顶端具叶枕",
+  "leaf": "叶二列，具叶枕",
+  "flower": "花不对称，常成对着生",
+  "fruit": "蒴果或浆果",
+  "confusables": "紫背竹芋（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:71824-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4000",
+  "name_zh": "竹叶蕉",
+  "name_sci": "Donax canniformis",
+  "family": "竹芋科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "台湾（兰屿）、中南半岛至西太平洋",
+  "life_form": "多年生草本",
+  "key_features": "叶柄顶端具叶枕",
+  "leaf": "叶二列，具叶枕",
+  "flower": "花不对称，常成对着生",
+  "fruit": "蒴果或浆果",
+  "confusables": "竹芋（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796535-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4001",
+  "name_zh": "紫背竹芋",
+  "name_sci": "Stromanthe thalia",
+  "family": "竹芋科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（巴伊亚至巴拉那）",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "叶柄顶端具叶枕",
+  "leaf": "叶二列，具叶枕",
+  "flower": "花不对称，常成对着生",
+  "fruit": "蒴果或浆果",
+  "confusables": "锦竹芋（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1211666-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4002",
+  "name_zh": "垂花再力花",
+  "name_sci": "Thalia geniculata",
+  "family": "竹芋科",
+  "continents": [
+   "非洲",
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带非洲、美国东南部至热带美洲",
+  "life_form": "根茎地下芽植物",
+  "key_features": "叶柄顶端具叶枕",
+  "leaf": "叶二列，具叶枕",
+  "flower": "花不对称，常成对着生",
+  "fruit": "蒴果或浆果",
+  "confusables": "再力花（库中P472）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P100",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:798255-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒药”标记未作为依据。"
  }
 ]
