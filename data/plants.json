@@ -108244,5 +108244,989 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:65143-1"
   ],
   "notes": "未见本种的毒性评级来源。 库中同属仅朱顶红一种有评级，按待定规则暂不借用。"
+ },
+ {
+  "id": "P4363",
+  "name_zh": "大叶玉簪",
+  "name_sci": "Hosta sieboldiana",
+  "family": "天门冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本",
+  "life_form": "多年生草本",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "玉簪（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:536637-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 玉簪属页面仅提到对猫狗马有毒，宠物信息不计入。"
+ },
+ {
+  "id": "P4364",
+  "name_zh": "狭叶玉簪",
+  "name_sci": "Hosta sieboldii",
+  "family": "天门冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "萨哈林岛至日本",
+  "life_form": "多年生草本",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "紫萼（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:536636-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 玉簪属页面仅提到对猫狗马有毒，宠物信息不计入。"
+ },
+ {
+  "id": "P4365",
+  "name_zh": "紫萼",
+  "name_sci": "Hosta ventricosa",
+  "family": "天门冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部",
+  "life_form": "多年生草本",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "玉簪（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:536648-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 玉簪属页面仅提到对猫狗马有毒，宠物信息不计入。"
+ },
+ {
+  "id": "P4366",
+  "name_zh": "玉簪",
+  "name_sci": "Hosta plantaginea",
+  "family": "天门冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国",
+  "life_form": "多年生草本",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "紫萼（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:536625-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 玉簪属页面仅提到对猫狗马有毒，宠物信息不计入。"
+ },
+ {
+  "id": "P4367",
+  "name_zh": "风信子",
+  "name_sci": "Hyacinthus orientalis",
+  "family": "天门冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其中南部和南部至以色列北部和伊拉克北部",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "英国蓝铃花（库中P630）",
+  "caution": "全株误食均有毒，可致皮炎",
+  "danger": "有毒",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:536789-1",
+   "https://plants.ces.ncsu.edu/plants/hyacinthus-orientalis/"
+  ],
+  "notes": "NC State 本种评为中毒。"
+ },
+ {
+  "id": "P4368",
+  "name_zh": "亚美尼亚葡萄风信子",
+  "name_sci": "Muscari armeniacum",
+  "family": "天门冬科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "东南欧至高加索",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "葡萄风信子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77306704-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4369",
+  "name_zh": "葡萄风信子",
+  "name_sci": "Muscari botryoides",
+  "family": "天门冬科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "法国至乌克兰",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "亚美尼亚葡萄风信子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1027825-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4370",
+  "name_zh": "伞花虎眼万年青",
+  "name_sci": "Ornithogalum umbellatum",
+  "family": "天门冬科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "好望角虎眼万年青（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:539600-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 单一近缘种有评级，按待定规则暂不借用。"
+ },
+ {
+  "id": "P4371",
+  "name_zh": "好望角虎眼万年青",
+  "name_sci": "Ornithogalum thyrsoides",
+  "family": "天门冬科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "伞花虎眼万年青（库中本阶段）",
+  "caution": "植株有毒，处理时宜戴手套",
+  "danger": "有毒",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:539581-1",
+   "https://plants.ces.ncsu.edu/plants/ornithogalum-thyrsoides/"
+  ],
+  "notes": "NC State 本种评为中毒。 POWO 标注“用作毒药”，非人体毒性评级，未采用。"
+ },
+ {
+  "id": "P4372",
+  "name_zh": "西伯利亚绵枣儿",
+  "name_sci": "Scilla siberica",
+  "family": "天门冬科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "克里米亚至伊朗西北部",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "英国蓝铃花（库中P630）",
+  "caution": "高毒，误食可能致命",
+  "danger": "剧毒",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927545-1",
+   "https://plants.ces.ncsu.edu/plants/scilla-siberica/"
+  ],
+  "notes": "NC State 本种评为高毒。"
+ },
+ {
+  "id": "P4373",
+  "name_zh": "假叶树",
+  "name_sci": "Ruscus aculeatus",
+  "family": "天门冬科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚至地中海、西欧和中南欧至高加索",
+  "life_form": "根茎地下芽植物",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "文竹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:540443-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4374",
+  "name_zh": "石刁柏",
+  "name_sci": "Asparagus officinalis",
+  "family": "天门冬科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至蒙古",
+  "life_form": "多年生草本",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "天门冬（库中本阶段）",
+  "caution": "浆果误食可致胃肠不适；生嫩茎可致接触性皮炎",
+  "danger": "注意",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:531229-1",
+   "https://plants.ces.ncsu.edu/plants/asparagus-officinalis/"
+  ],
+  "notes": "NC State 本种评为低毒。 POWO 标注“用作毒药”，非人体毒性评级，未采用。"
+ },
+ {
+  "id": "P4375",
+  "name_zh": "文竹",
+  "name_sci": "Asparagus setaceus",
+  "family": "天门冬科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "埃塞俄比亚中部至南部非洲、科摩罗",
+  "life_form": "蔓生多年生草本",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "非洲天门冬（库中本阶段）",
+  "caution": "浆果有毒，勿误食",
+  "danger": "有毒",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:531312-1",
+   "https://plants.ces.ncsu.edu/plants/asparagus-setaceus/"
+  ],
+  "notes": "NC State 本种评为中毒。 POWO 标注“用作毒药”，非人体毒性评级，未采用。"
+ },
+ {
+  "id": "P4376",
+  "name_zh": "天门冬",
+  "name_sci": "Asparagus cochinchinensis",
+  "family": "天门冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本至中南半岛和菲律宾（吕宋北部）",
+  "life_form": "多年生草本",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "石刁柏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:531041-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属近缘种评级不一（低毒、中毒并存），按规则不借用。"
+ },
+ {
+  "id": "P4377",
+  "name_zh": "非洲天门冬",
+  "name_sci": "Asparagus densiflorus",
+  "family": "天门冬科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "莫桑比克（伊尼亚卡岛）至南部非洲",
+  "life_form": "多年生草本",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "文竹（库中本阶段）",
+  "caution": "浆果误食可致胃肠不适；汁液可致皮肤刺激",
+  "danger": "注意",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:531072-1",
+   "https://plants.ces.ncsu.edu/plants/asparagus-densiflorus-sprengeri-group/"
+  ],
+  "notes": "NC State 本种（Sprengeri 品种群页面）评为低毒。"
+ },
+ {
+  "id": "P4378",
+  "name_zh": "亚洲天门冬",
+  "name_sci": "Asparagus asiaticus",
+  "family": "天门冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度",
+  "life_form": "多年生草本",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "天门冬（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:531012-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属近缘种评级不一（低毒、中毒并存），按规则不借用。"
+ },
+ {
+  "id": "P4379",
+  "name_zh": "阔叶山麦冬",
+  "name_sci": "Liriope muscari",
+  "family": "天门冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至温带东亚",
+  "life_form": "多年生草本或块茎地下芽植物",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "麦冬（库中本阶段）",
+  "caution": "果实误食需谨慎",
+  "danger": "注意",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:537868-1",
+   "https://plants.ces.ncsu.edu/plants/liriope-muscari/"
+  ],
+  "notes": "NC State 本种评为低毒。"
+ },
+ {
+  "id": "P4380",
+  "name_zh": "麦冬",
+  "name_sci": "Ophiopogon japonicus",
+  "family": "天门冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至越南、温带东亚至菲律宾",
+  "life_form": "多年生草本",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "阔叶山麦冬（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:429781-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4381",
+  "name_zh": "双花黄精",
+  "name_sci": "Polygonatum biflorum",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中南部和东南部至墨西哥东北部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "玉竹（库中P637）",
+  "caution": "误食可致呕吐、腹泻",
+  "danger": "注意",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:540091-1",
+   "https://plants.ces.ncsu.edu/plants/polygonatum/"
+  ],
+  "notes": "毒性评级借自 NC State 黄精属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4382",
+  "name_zh": "欧洲多花黄精",
+  "name_sci": "Polygonatum multiflorum",
+  "family": "天门冬科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至伊朗北部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "玉竹（库中P637）",
+  "caution": "误食可致呕吐、腹泻",
+  "danger": "注意",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30081981-2",
+   "https://plants.ces.ncsu.edu/plants/polygonatum/"
+  ],
+  "notes": "毒性评级借自 NC State 黄精属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4383",
+  "name_zh": "舞鹤草",
+  "name_sci": "Maianthemum bifolium",
+  "family": "天门冬科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "温带欧亚",
+  "life_form": "根茎地下芽植物",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "铃兰（库中P129）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30042358-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4384",
+  "name_zh": "假黄精",
+  "name_sci": "Maianthemum racemosum",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "北美洲至墨西哥（奇瓦瓦）",
+  "life_form": "根茎地下芽植物",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "双花黄精（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:538037-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4385",
+  "name_zh": "朱蕉",
+  "name_sci": "Cordyline fruticosa",
+  "family": "天门冬科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "巴布亚至西太平洋",
+  "life_form": "灌木或乔木",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "新西兰朱蕉（库中P319）",
+  "caution": "误食可致胃肠不适；汁液可致皮肤刺激",
+  "danger": "注意",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:533580-1",
+   "https://plants.ces.ncsu.edu/plants/cordyline-fruticosa/"
+  ],
+  "notes": "NC State 本种评为低毒。"
+ },
+ {
+  "id": "P4386",
+  "name_zh": "百合竹",
+  "name_sci": "Dracaena reflexa",
+  "family": "天门冬科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "莫桑比克东北部、西印度洋",
+  "life_form": "灌木或乔木",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "香龙血树（库中P332）",
+  "caution": "误食可致口腔和胃部刺激、呕吐",
+  "danger": "注意",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:534338-1",
+   "https://plants.ces.ncsu.edu/plants/dracaena/"
+  ],
+  "notes": "毒性评级借自 NC State 龙血树属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4387",
+  "name_zh": "棒叶虎尾兰",
+  "name_sci": "Dracaena angolensis",
+  "family": "天门冬科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲南部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "虎尾兰（库中P331）",
+  "caution": "误食可致口腔和胃部刺激、呕吐",
+  "danger": "注意",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77182375-1",
+   "https://plants.ces.ncsu.edu/plants/dracaena/"
+  ],
+  "notes": "毒性评级借自 NC State 龙血树属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4388",
+  "name_zh": "富贵竹",
+  "name_sci": "Dracaena sanderiana",
+  "family": "天门冬科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲中西部至安哥拉东北部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "百合竹（库中本阶段）",
+  "caution": "误食可致口腔和胃部刺激、呕吐",
+  "danger": "注意",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60471006-2",
+   "https://plants.ces.ncsu.edu/plants/dracaena/"
+  ],
+  "notes": "毒性评级借自 NC State 龙血树属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4389",
+  "name_zh": "风信子叶虎尾兰",
+  "name_sci": "Dracaena hyacinthoides",
+  "family": "天门冬科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "肯尼亚至南部非洲",
+  "life_form": "根茎地下芽植物",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "虎尾兰（库中P331）",
+  "caution": "误食可致口腔和胃部刺激、呕吐",
+  "danger": "注意",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77164234-1",
+   "https://plants.ces.ncsu.edu/plants/dracaena/"
+  ],
+  "notes": "毒性评级借自 NC State 龙血树属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4390",
+  "name_zh": "蓝卡马斯",
+  "name_sci": "Camassia quamash",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至美国西部",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "风信子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30019006-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4391",
+  "name_zh": "千手兰",
+  "name_sci": "Yucca aloifolia",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "得克萨斯东南部至美国东南部、百慕大、墨西哥中部和南部",
+  "life_form": "乔木",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "象脚丝兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:325009-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 单一近缘种有评级，按待定规则暂不借用。"
+ },
+ {
+  "id": "P4392",
+  "name_zh": "丝兰",
+  "name_sci": "Yucca filamentosa",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "西弗吉尼亚至美国东南部",
+  "life_form": "多年生草本",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "千手兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:325008-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 单一近缘种有评级，按待定规则暂不借用。"
+ },
+ {
+  "id": "P4393",
+  "name_zh": "象脚丝兰",
+  "name_sci": "Yucca gigantea",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥中部至中美洲",
+  "life_form": "乔木",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "约书亚树（库中P246）",
+  "caution": "误食可致不适",
+  "danger": "注意",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:543700-1",
+   "https://plants.ces.ncsu.edu/plants/yucca-gigantea/"
+  ],
+  "notes": "NC State 本种评为低毒。"
+ },
+ {
+  "id": "P4394",
+  "name_zh": "晚香玉",
+  "name_sci": "Polianthes tuberosa",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（瓜纳华托南部、米却肯北部）",
+  "life_form": "块茎地下芽植物",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "狭叶龙舌兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:318009-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4395",
+  "name_zh": "万年麻",
+  "name_sci": "Furcraea foetida",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "大洋洲"
+  ],
+  "distribution": "哥斯达黎加至南美北部和加勒比南部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "龙舌兰（库中P247）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:64429-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 标注“用作毒药”，非人体毒性评级，未采用。"
+ },
+ {
+  "id": "P4396",
+  "name_zh": "加勒比万年麻",
+  "name_sci": "Furcraea tuberosa",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加勒比地区",
+  "life_form": "亚灌木",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "万年麻（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:64457-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4397",
+  "name_zh": "莱丘吉拉龙舌兰",
+  "name_sci": "Agave lechuguilla",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "新墨西哥南部至墨西哥中部",
+  "life_form": "肉质多年生草本",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "龙舌兰（库中P247）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60474750-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 单一近缘种有评级，按待定规则暂不借用。"
+ },
+ {
+  "id": "P4398",
+  "name_zh": "狐尾龙舌兰",
+  "name_sci": "Agave attenuata",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（墨西哥州、哈利斯科中部、米却肯）",
+  "life_form": "肉质亚灌木",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "龙舌兰（库中P247）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:61824-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 单一近缘种有评级，按待定规则暂不借用。"
+ },
+ {
+  "id": "P4399",
+  "name_zh": "狭叶龙舌兰",
+  "name_sci": "Agave angustifolia",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至中美洲",
+  "life_form": "肉质多年生草本",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "特基拉龙舌兰（库中P1031）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:327760-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 单一近缘种有评级，按待定规则暂不借用。"
+ },
+ {
+  "id": "P4400",
+  "name_zh": "蚁播花",
+  "name_sci": "Puschkinia scilloides",
+  "family": "天门冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其东南部至伊朗西北部",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "西伯利亚绵枣儿（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:540344-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4401",
+  "name_zh": "凤梨百合",
+  "name_sci": "Eucomis comosa",
+  "family": "天门冬科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "东开普至夸祖鲁-纳塔尔",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "好望角虎眼万年青（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:534992-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4402",
+  "name_zh": "万年青",
+  "name_sci": "Rohdea japonica",
+  "family": "天门冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国、日本中南部和南部至琉球群岛",
+  "life_form": "多年生草本或根茎地下芽植物",
+  "key_features": "单子叶植物，叶脉平行",
+  "leaf": "叶基生或互生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "蜘蛛抱蛋（库中P342）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P110",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:540426-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
