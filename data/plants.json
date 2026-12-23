@@ -104280,5 +104280,992 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:742784-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4203",
+  "name_zh": "白藜芦",
+  "name_sci": "Veratrum album",
+  "family": "藜芦科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至俄罗斯远东北部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "叶具平行脉，基生、互生或轮生",
+  "leaf": "叶脉平行，部分属叶轮生于茎顶",
+  "flower": "花部三基数或四基数",
+  "fruit": "蒴果或浆果",
+  "confusables": "藜芦（库中本阶段）",
+  "caution": "全株有毒，误食可致呕吐、心率减慢、低血压，可危及生命",
+  "danger": "剧毒",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30192264-2",
+   "https://plants.ces.ncsu.edu/plants/veratrum-viride/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12031007/"
+  ],
+  "notes": "毒性评级借自同属绿藜芦（NC State 评为高毒），非本种专门评级。 PMC 文献记载本种误服中毒病例。"
+ },
+ {
+  "id": "P4204",
+  "name_zh": "藜芦",
+  "name_sci": "Veratrum nigrum",
+  "family": "藜芦科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "中欧至朝鲜",
+  "life_form": "根茎地下芽植物",
+  "key_features": "叶具平行脉，基生、互生或轮生",
+  "leaf": "叶脉平行，部分属叶轮生于茎顶",
+  "flower": "花部三基数或四基数",
+  "fruit": "蒴果或浆果",
+  "confusables": "白藜芦（库中本阶段）",
+  "caution": "全株有毒，误食可致呕吐、心率减慢、低血压，可危及生命",
+  "danger": "剧毒",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:543516-1",
+   "https://plants.ces.ncsu.edu/plants/veratrum-viride/"
+  ],
+  "notes": "毒性评级借自同属绿藜芦（NC State 评为高毒），非本种专门评级。"
+ },
+ {
+  "id": "P4205",
+  "name_zh": "加州藜芦",
+  "name_sci": "Veratrum californicum",
+  "family": "藜芦科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国西部至新墨西哥和墨西哥（索诺拉、奇瓦瓦、杜兰戈）",
+  "life_form": "多年生草本或根茎地下芽植物",
+  "key_features": "叶具平行脉，基生、互生或轮生",
+  "leaf": "叶脉平行，部分属叶轮生于茎顶",
+  "flower": "花部三基数或四基数",
+  "fruit": "蒴果或浆果",
+  "confusables": "绿藜芦（库中本阶段）",
+  "caution": "全株有毒，误食可致呕吐、心率减慢、低血压，可危及生命",
+  "danger": "剧毒",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30327875-2",
+   "https://plants.ces.ncsu.edu/plants/veratrum-viride/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8513088/"
+  ],
+  "notes": "毒性评级借自同属绿藜芦（NC State 评为高毒），非本种专门评级。 PMC 综述记载本属中毒病例。"
+ },
+ {
+  "id": "P4206",
+  "name_zh": "绿藜芦",
+  "name_sci": "Veratrum viride",
+  "family": "藜芦科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "阿拉斯加至美国西部、加拿大东部至美国东部",
+  "life_form": "多年生草本或根茎地下芽植物",
+  "key_features": "叶具平行脉，基生、互生或轮生",
+  "leaf": "叶脉平行，部分属叶轮生于茎顶",
+  "flower": "花部三基数或四基数",
+  "fruit": "蒴果或浆果",
+  "confusables": "加州藜芦（库中本阶段）",
+  "caution": "全株有毒，误食可致呕吐、心率减慢、低血压，可危及生命",
+  "danger": "剧毒",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:543543-1",
+   "https://plants.ces.ncsu.edu/plants/veratrum-viride/"
+  ],
+  "notes": "NC State 本种评为高毒。"
+ },
+ {
+  "id": "P4207",
+  "name_zh": "直立延龄草",
+  "name_sci": "Trillium erectum",
+  "family": "藜芦科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国东部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "叶具平行脉，基生、互生或轮生",
+  "leaf": "叶脉平行，部分属叶轮生于茎顶",
+  "flower": "花部三基数或四基数",
+  "fruit": "蒴果或浆果",
+  "confusables": "大花延龄草（库中P632）",
+  "caution": "误食可致不适",
+  "danger": "注意",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:304585-2",
+   "https://plants.ces.ncsu.edu/plants/trillium-erectum/"
+  ],
+  "notes": "NC State 本种评为低毒。"
+ },
+ {
+  "id": "P4208",
+  "name_zh": "吉林延龄草",
+  "name_sci": "Trillium camschatcense",
+  "family": "藜芦科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至朝鲜和日本北部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "叶具平行脉，基生、互生或轮生",
+  "leaf": "叶脉平行，部分属叶轮生于茎顶",
+  "flower": "花部三基数或四基数",
+  "fruit": "蒴果或浆果",
+  "confusables": "大花延龄草（库中P632）",
+  "caution": "误食可致不适",
+  "danger": "注意",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:328445-2",
+   "https://plants.ces.ncsu.edu/plants/trillium/"
+  ],
+  "notes": "毒性评级借自 NC State 延龄草属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4209",
+  "name_zh": "楔瓣延龄草",
+  "name_sci": "Trillium cuneatum",
+  "family": "藜芦科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "叶具平行脉，基生、互生或轮生",
+  "leaf": "叶脉平行，部分属叶轮生于茎顶",
+  "flower": "花部三基数或四基数",
+  "fruit": "蒴果或浆果",
+  "confusables": "黄花延龄草（库中本阶段）",
+  "caution": "误食可致不适",
+  "danger": "注意",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:542532-1",
+   "https://plants.ces.ncsu.edu/plants/trillium-cuneatum/"
+  ],
+  "notes": "NC State 本种评为低毒。"
+ },
+ {
+  "id": "P4210",
+  "name_zh": "无柄延龄草",
+  "name_sci": "Trillium sessile",
+  "family": "藜芦科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中北部和中东部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "叶具平行脉，基生、互生或轮生",
+  "leaf": "叶脉平行，部分属叶轮生于茎顶",
+  "flower": "花部三基数或四基数",
+  "fruit": "蒴果或浆果",
+  "confusables": "楔瓣延龄草（库中本阶段）",
+  "caution": "误食可致不适",
+  "danger": "注意",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:258376-2",
+   "https://plants.ces.ncsu.edu/plants/trillium-sessile/"
+  ],
+  "notes": "NC State 本种评为低毒。"
+ },
+ {
+  "id": "P4211",
+  "name_zh": "黄花延龄草",
+  "name_sci": "Trillium luteum",
+  "family": "藜芦科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中东部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "叶具平行脉，基生、互生或轮生",
+  "leaf": "叶脉平行，部分属叶轮生于茎顶",
+  "flower": "花部三基数或四基数",
+  "fruit": "蒴果或浆果",
+  "confusables": "楔瓣延龄草（库中本阶段）",
+  "caution": "误食可致不适",
+  "danger": "注意",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:258344-2",
+   "https://plants.ces.ncsu.edu/plants/trillium-luteum/"
+  ],
+  "notes": "NC State 本种评为低毒。"
+ },
+ {
+  "id": "P4212",
+  "name_zh": "卵叶延龄草",
+  "name_sci": "Trillium ovatum",
+  "family": "藜芦科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至加利福尼亚西部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "叶具平行脉，基生、互生或轮生",
+  "leaf": "叶脉平行，部分属叶轮生于茎顶",
+  "flower": "花部三基数或四基数",
+  "fruit": "蒴果或浆果",
+  "confusables": "大花延龄草（库中P632）",
+  "caution": "误食可致不适",
+  "danger": "注意",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:317429-2",
+   "https://plants.ces.ncsu.edu/plants/trillium/"
+  ],
+  "notes": "毒性评级借自 NC State 延龄草属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4213",
+  "name_zh": "熊草",
+  "name_sci": "Xerophyllum tenax",
+  "family": "藜芦科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至加利福尼亚北部",
+  "life_form": "多年生草本",
+  "key_features": "叶具平行脉，基生、互生或轮生",
+  "leaf": "叶脉平行，部分属叶轮生于茎顶",
+  "flower": "花部三基数或四基数",
+  "fruit": "蒴果或浆果",
+  "confusables": "羽铃花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1013593-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4214",
+  "name_zh": "毒棋盘花",
+  "name_sci": "Toxicoscordion venenosum",
+  "family": "藜芦科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至墨西哥西北部",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "叶具平行脉，基生、互生或轮生",
+  "leaf": "叶脉平行，部分属叶轮生于茎顶",
+  "flower": "花部三基数或四基数",
+  "fruit": "蒴果或浆果",
+  "confusables": "雅致棋盘花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:255815-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 PMC 文献对“死亡卡马斯”类植物有人体中毒记载，但未专指本种；按规则不借用警告。"
+ },
+ {
+  "id": "P4215",
+  "name_zh": "衣笠草",
+  "name_sci": "Paris japonica",
+  "family": "藜芦科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本（本州北部和中部）",
+  "life_form": "根茎地下芽植物",
+  "key_features": "叶具平行脉，基生、互生或轮生",
+  "leaf": "叶脉平行，部分属叶轮生于茎顶",
+  "flower": "花部三基数或四基数",
+  "fruit": "蒴果或浆果",
+  "confusables": "四叶重楼（库中P638）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:539710-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4216",
+  "name_zh": "七叶一枝花",
+  "name_sci": "Paris polyphylla",
+  "family": "藜芦科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国中部和缅甸北部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "叶具平行脉，基生、互生或轮生",
+  "leaf": "叶脉平行，部分属叶轮生于茎顶",
+  "flower": "花部三基数或四基数",
+  "fruit": "蒴果或浆果",
+  "confusables": "四叶重楼（库中P638）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:539722-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4217",
+  "name_zh": "花叶重楼",
+  "name_sci": "Paris marmorata",
+  "family": "藜芦科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中国（四川、云南）",
+  "life_form": "根茎地下芽植物",
+  "key_features": "叶具平行脉，基生、互生或轮生",
+  "leaf": "叶脉平行，部分属叶轮生于茎顶",
+  "flower": "花部三基数或四基数",
+  "fruit": "蒴果或浆果",
+  "confusables": "七叶一枝花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:539715-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4218",
+  "name_zh": "蝇毒草",
+  "name_sci": "Amianthium muscitoxicum",
+  "family": "藜芦科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中东部和东部",
+  "life_form": "多年生草本",
+  "key_features": "叶具平行脉，基生、互生或轮生",
+  "leaf": "叶脉平行，部分属叶轮生于茎顶",
+  "flower": "花部三基数或四基数",
+  "fruit": "蒴果或浆果",
+  "confusables": "密花羽铃花（库中本阶段）",
+  "caution": "全株含有毒生物碱，鳞茎尤毒，误食可致命",
+  "danger": "剧毒",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:530074-1",
+   "https://plants.ces.ncsu.edu/plants/amianthium-muscitoxicum/"
+  ],
+  "notes": "NC State 本种评为高毒。"
+ },
+ {
+  "id": "P4219",
+  "name_zh": "黄花仙杖",
+  "name_sci": "Chamaelirium luteum",
+  "family": "藜芦科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "安大略至美国东部",
+  "life_form": "多年生草本或根茎地下芽植物",
+  "key_features": "叶具平行脉，基生、互生或轮生",
+  "leaf": "叶脉平行，部分属叶轮生于茎顶",
+  "flower": "花部三基数或四基数",
+  "fruit": "蒴果或浆果",
+  "confusables": "羽铃花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:532651-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 本种页面未给出毒性评级（NR）。"
+ },
+ {
+  "id": "P4220",
+  "name_zh": "羽铃花",
+  "name_sci": "Stenanthium gramineum",
+  "family": "藜芦科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "叶具平行脉，基生、互生或轮生",
+  "leaf": "叶脉平行，部分属叶轮生于茎顶",
+  "flower": "花部三基数或四基数",
+  "fruit": "蒴果或浆果",
+  "confusables": "密花羽铃花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:542046-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 本种页面未给出毒性评级（NR）。"
+ },
+ {
+  "id": "P4221",
+  "name_zh": "密花羽铃花",
+  "name_sci": "Stenanthium densum",
+  "family": "藜芦科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部至得克萨斯东部",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "叶具平行脉，基生、互生或轮生",
+  "leaf": "叶脉平行，部分属叶轮生于茎顶",
+  "flower": "花部三基数或四基数",
+  "fruit": "蒴果或浆果",
+  "confusables": "蝇毒草（库中本阶段）",
+  "caution": "鳞茎和叶有毒，误食可致命",
+  "danger": "剧毒",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1029622-2",
+   "https://plants.ces.ncsu.edu/plants/stenanthium-densum/"
+  ],
+  "notes": "NC State 本种评为高毒。"
+ },
+ {
+  "id": "P4222",
+  "name_zh": "弗吉尼亚黑药花",
+  "name_sci": "Melanthium virginicum",
+  "family": "藜芦科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "多年生草本或根茎地下芽植物",
+  "key_features": "叶具平行脉，基生、互生或轮生",
+  "leaf": "叶脉平行，部分属叶轮生于茎顶",
+  "flower": "花部三基数或四基数",
+  "fruit": "蒴果或浆果",
+  "confusables": "羽铃花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30303452-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4223",
+  "name_zh": "沼生胡麻花",
+  "name_sci": "Helonias bullata",
+  "family": "藜芦科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "纽约至佐治亚",
+  "life_form": "多年生草本",
+  "key_features": "叶具平行脉，基生、互生或轮生",
+  "leaf": "叶脉平行，部分属叶轮生于茎顶",
+  "flower": "花部三基数或四基数",
+  "fruit": "蒴果或浆果",
+  "confusables": "黄花仙杖（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:328546-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4224",
+  "name_zh": "雅致棋盘花",
+  "name_sci": "Anticlea elegans",
+  "family": "藜芦科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚北极美洲至墨西哥（奇瓦瓦）",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "叶具平行脉，基生、互生或轮生",
+  "leaf": "叶脉平行，部分属叶轮生于茎顶",
+  "flower": "花部三基数或四基数",
+  "fruit": "蒴果或浆果",
+  "confusables": "毒棋盘花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:15844-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4225",
+  "name_zh": "光滑棋盘花",
+  "name_sci": "Zigadenus glaberrimus",
+  "family": "藜芦科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "叶具平行脉，基生、互生或轮生",
+  "leaf": "叶脉平行，部分属叶轮生于茎顶",
+  "flower": "花部三基数或四基数",
+  "fruit": "蒴果或浆果",
+  "confusables": "雅致棋盘花（库中本阶段）",
+  "caution": "全株有毒，误食可致呕吐、低血压、心动过缓，可致死",
+  "danger": "剧毒",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:322177-2",
+   "https://plants.ces.ncsu.edu/plants/zigadenus-glaberrimus/"
+  ],
+  "notes": "NC State 本种评为高毒。"
+ },
+ {
+  "id": "P4226",
+  "name_zh": "鹦鹉六出花",
+  "name_sci": "Alstroemeria psittacina",
+  "family": "六出花科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西至阿根廷北部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "叶柄扭转使叶片倒置",
+  "leaf": "叶片常扭转，叶背朝上",
+  "flower": "花被片六枚，排成两轮",
+  "fruit": "蒴果",
+  "confusables": "金黄六出花（库中本阶段）",
+  "caution": "汁液可致严重皮肤刺激；误食可致不适",
+  "danger": "注意",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927729-1",
+   "https://plants.ces.ncsu.edu/plants/alstroemeria/"
+  ],
+  "notes": "毒性评级借自 NC State 六出花属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4227",
+  "name_zh": "智利六出花",
+  "name_sci": "Alstroemeria ligtu",
+  "family": "六出花科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "智利中部至阿根廷西北部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "叶柄扭转使叶片倒置",
+  "leaf": "叶片常扭转，叶背朝上",
+  "flower": "花被片六枚，排成两轮",
+  "fruit": "蒴果",
+  "confusables": "金黄六出花（库中本阶段）",
+  "caution": "汁液可致严重皮肤刺激；误食可致不适",
+  "danger": "注意",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:62542-1",
+   "https://plants.ces.ncsu.edu/plants/alstroemeria/"
+  ],
+  "notes": "毒性评级借自 NC State 六出花属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4228",
+  "name_zh": "金黄六出花",
+  "name_sci": "Alstroemeria aurea",
+  "family": "六出花科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "智利中部和中南部至阿根廷南部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "叶柄扭转使叶片倒置",
+  "leaf": "叶片常扭转，叶背朝上",
+  "flower": "花被片六枚，排成两轮",
+  "fruit": "蒴果",
+  "confusables": "智利六出花（库中本阶段）",
+  "caution": "汁液可致严重皮肤刺激；误食可致不适",
+  "danger": "注意",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:62457-1",
+   "https://plants.ces.ncsu.edu/plants/alstroemeria/"
+  ],
+  "notes": "毒性评级借自 NC State 六出花属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4229",
+  "name_zh": "秘鲁六出花",
+  "name_sci": "Alstroemeria chorillensis",
+  "family": "六出花科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "秘鲁西部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "叶柄扭转使叶片倒置",
+  "leaf": "叶片常扭转，叶背朝上",
+  "flower": "花被片六枚，排成两轮",
+  "fruit": "蒴果",
+  "confusables": "鹦鹉六出花（库中本阶段）",
+  "caution": "汁液可致严重皮肤刺激；误食可致不适",
+  "danger": "注意",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:62476-1",
+   "https://plants.ces.ncsu.edu/plants/alstroemeria/"
+  ],
+  "notes": "毒性评级借自 NC State 六出花属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4230",
+  "name_zh": "可食竹叶吊钟",
+  "name_sci": "Bomarea edulis",
+  "family": "六出花科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带美洲",
+  "life_form": "蔓生块茎地下芽植物",
+  "key_features": "叶柄扭转使叶片倒置",
+  "leaf": "叶片常扭转，叶背朝上",
+  "flower": "花被片六枚，排成两轮",
+  "fruit": "蒴果",
+  "confusables": "角状竹叶吊钟（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:63283-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4231",
+  "name_zh": "角状竹叶吊钟",
+  "name_sci": "Bomarea cornuta",
+  "family": "六出花科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "厄瓜多尔西南部至玻利维亚西部",
+  "life_form": "蔓生块茎地下芽植物",
+  "key_features": "叶柄扭转使叶片倒置",
+  "leaf": "叶片常扭转，叶背朝上",
+  "flower": "花被片六枚，排成两轮",
+  "fruit": "蒴果",
+  "confusables": "可食竹叶吊钟（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:63264-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4232",
+  "name_zh": "宫灯百合",
+  "name_sci": "Sandersonia aurantiaca",
+  "family": "秋水仙科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非东开普至埃斯瓦蒂尼",
+  "life_form": "鳞茎地下芽植物或沼生植物",
+  "key_features": "具球茎或根状茎",
+  "leaf": "叶互生或基生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果",
+  "confusables": "嘉兰（库中P297）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:540483-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4233",
+  "name_zh": "大花垂铃儿",
+  "name_sci": "Uvularia grandiflora",
+  "family": "秋水仙科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中南部和东南部至美国中北部和东部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "具球茎或根状茎",
+  "leaf": "叶互生或基生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果",
+  "confusables": "穿叶垂铃儿（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:543399-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 本种页面未给出毒性评级（NR）。"
+ },
+ {
+  "id": "P4234",
+  "name_zh": "穿叶垂铃儿",
+  "name_sci": "Uvularia perfoliata",
+  "family": "秋水仙科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "安大略至得克萨斯东部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "具球茎或根状茎",
+  "leaf": "叶互生或基生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果",
+  "confusables": "大花垂铃儿（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:332111-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 本种页面未给出毒性评级（NR）。"
+ },
+ {
+  "id": "P4235",
+  "name_zh": "无柄垂铃儿",
+  "name_sci": "Uvularia sessilifolia",
+  "family": "秋水仙科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中部和东部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "具球茎或根状茎",
+  "leaf": "叶互生或基生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果",
+  "confusables": "穿叶垂铃儿（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:543416-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 本种页面未给出毒性评级（NR）。"
+ },
+ {
+  "id": "P4236",
+  "name_zh": "美丽秋水仙",
+  "name_sci": "Colchicum speciosum",
+  "family": "秋水仙科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其北部和东部至伊朗北部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "具球茎或根状茎",
+  "leaf": "叶互生或基生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果",
+  "confusables": "秋水仙（库中P131）",
+  "caution": "全株有毒，尤以球茎为甚，误食可致命",
+  "danger": "剧毒",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:533389-1",
+   "https://plants.ces.ncsu.edu/plants/colchicum/"
+  ],
+  "notes": "毒性评级借自 NC State 秋水仙属页面（高毒），非本种专门记录。"
+ },
+ {
+  "id": "P4237",
+  "name_zh": "明亮秋水仙",
+  "name_sci": "Colchicum laetum",
+  "family": "秋水仙科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "俄罗斯欧洲部分东南部至高加索",
+  "life_form": "块茎地下芽植物",
+  "key_features": "具球茎或根状茎",
+  "leaf": "叶互生或基生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果",
+  "confusables": "秋水仙（库中P131）",
+  "caution": "全株有毒，尤以球茎为甚，误食可致命",
+  "danger": "剧毒",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:533323-1",
+   "https://plants.ces.ncsu.edu/plants/colchicum/"
+  ],
+  "notes": "毒性评级借自 NC State 秋水仙属页面（高毒），非本种专门记录。"
+ },
+ {
+  "id": "P4238",
+  "name_zh": "禾叶秋水仙",
+  "name_sci": "Colchicum gramineum",
+  "family": "秋水仙科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "北非至撒哈拉",
+  "life_form": "块茎地下芽植物",
+  "key_features": "具球茎或根状茎",
+  "leaf": "叶互生或基生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果",
+  "confusables": "秋水仙（库中P131）",
+  "caution": "全株有毒，尤以球茎为甚，误食可致命",
+  "danger": "剧毒",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77083484-1",
+   "https://plants.ces.ncsu.edu/plants/colchicum/"
+  ],
+  "notes": "毒性评级借自 NC State 秋水仙属页面（高毒），非本种专门记录。"
+ },
+ {
+  "id": "P4239",
+  "name_zh": "西里西亚秋水仙",
+  "name_sci": "Colchicum cilicicum",
+  "family": "秋水仙科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其南部至叙利亚西北部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "具球茎或根状茎",
+  "leaf": "叶互生或基生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果",
+  "confusables": "美丽秋水仙（库中本阶段）",
+  "caution": "全株有毒，尤以球茎为甚，误食可致命",
+  "danger": "剧毒",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:533265-1",
+   "https://plants.ces.ncsu.edu/plants/colchicum/"
+  ],
+  "notes": "毒性评级借自 NC State 秋水仙属页面（高毒），非本种专门记录。"
+ },
+ {
+  "id": "P4240",
+  "name_zh": "宝铎草",
+  "name_sci": "Disporum sessile",
+  "family": "秋水仙科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "萨哈林岛南部至温带东亚",
+  "life_form": "根茎地下芽植物",
+  "key_features": "具球茎或根状茎",
+  "leaf": "叶互生或基生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果",
+  "confusables": "无柄垂铃儿（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:534073-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4241",
+  "name_zh": "粉花伯氏草",
+  "name_sci": "Burchardia rosea",
+  "family": "秋水仙科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "西澳大利亚西部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "具球茎或根状茎",
+  "leaf": "叶互生或基生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果",
+  "confusables": "多花伯氏草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:932550-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4242",
+  "name_zh": "多花伯氏草",
+  "name_sci": "Burchardia multiflora",
+  "family": "秋水仙科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚西南部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "具球茎或根状茎",
+  "leaf": "叶互生或基生，脉平行",
+  "flower": "花被片六枚",
+  "fruit": "蒴果",
+  "confusables": "粉花伯氏草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P106",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:532310-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
