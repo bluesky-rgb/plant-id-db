@@ -85504,5 +85504,984 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:827783-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3443",
+  "name_zh": "印度楝",
+  "name_sci": "Azadirachta indica",
+  "family": "楝科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿萨姆至中南半岛",
+  "life_form": "乔木",
+  "key_features": "多为乔木，羽状复叶",
+  "leaf": "羽状复叶，互生",
+  "flower": "花丝常合生成管",
+  "fruit": "蒴果、核果或浆果",
+  "confusables": "楝（库中P145）",
+  "caution": "种子油勿内服，尤其儿童",
+  "danger": "注意",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1213180-2",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3841499/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12389708/"
+  ],
+  "notes": "PMC 文献记录印度楝油（种子油）中毒可致中毒性脑病、抽搐等，儿童尤甚；有警示无评级，按警示规则标注意。POWO 的“用作毒药”标记未作为依据。"
+ },
+ {
+  "id": "P3444",
+  "name_zh": "马来印度楝",
+  "name_sci": "Azadirachta excelsa",
+  "family": "楝科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中南半岛南部至新几内亚西部",
+  "life_form": "乔木",
+  "key_features": "多为乔木，羽状复叶",
+  "leaf": "羽状复叶，互生",
+  "flower": "花丝常合生成管",
+  "fruit": "蒴果、核果或浆果",
+  "confusables": "印度楝（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:577602-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3445",
+  "name_zh": "杜比楝",
+  "name_sci": "Melia dubia",
+  "family": "楝科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至马来半岛",
+  "life_form": "乔木",
+  "key_features": "多为乔木，羽状复叶",
+  "leaf": "羽状复叶，互生",
+  "flower": "花丝常合生成管",
+  "fruit": "蒴果、核果或浆果",
+  "confusables": "楝（库中P145）",
+  "caution": "果实和叶勿食",
+  "danger": "有毒",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:578966-1",
+   "https://plants.ces.ncsu.edu/plants/melia-azedarach/"
+  ],
+  "notes": "毒性评级借自同属的楝（NC State 评为中毒：果实及叶泡的茶对人有毒），非本种专门记录。"
+ },
+ {
+  "id": "P3446",
+  "name_zh": "塞内加尔非洲楝",
+  "name_sci": "Khaya senegalensis",
+  "family": "楝科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "西部热带非洲至乌干达北部",
+  "life_form": "乔木",
+  "key_features": "多为乔木，羽状复叶",
+  "leaf": "羽状复叶，互生",
+  "flower": "花丝常合生成管",
+  "fruit": "蒴果、核果或浆果",
+  "confusables": "科特迪瓦非洲楝（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:578867-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3447",
+  "name_zh": "科特迪瓦非洲楝",
+  "name_sci": "Khaya ivorensis",
+  "family": "楝科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "西部及中西部热带非洲",
+  "life_form": "乔木",
+  "key_features": "多为乔木，羽状复叶",
+  "leaf": "羽状复叶，互生",
+  "flower": "花丝常合生成管",
+  "fruit": "蒴果、核果或浆果",
+  "confusables": "塞内加尔非洲楝（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:578856-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3448",
+  "name_zh": "洋椿",
+  "name_sci": "Cedrela odorata",
+  "family": "楝科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带美洲",
+  "life_form": "乔木",
+  "key_features": "多为乔木，羽状复叶",
+  "leaf": "羽状复叶，互生",
+  "flower": "花丝常合生成管",
+  "fruit": "蒴果、核果或浆果",
+  "confusables": "香椿（库中P042）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:51010-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3449",
+  "name_zh": "南美洋椿",
+  "name_sci": "Cedrela fissilis",
+  "family": "楝科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "特立尼达至中美洲和热带南美南部",
+  "life_form": "乔木",
+  "key_features": "多为乔木，羽状复叶",
+  "leaf": "羽状复叶，互生",
+  "flower": "花丝常合生成管",
+  "fruit": "蒴果、核果或浆果",
+  "confusables": "洋椿（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:577744-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3450",
+  "name_zh": "桃花心木",
+  "name_sci": "Swietenia mahagoni",
+  "family": "楝科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "佛罗里达南部至加勒比",
+  "life_form": "乔木",
+  "key_features": "多为乔木，羽状复叶",
+  "leaf": "羽状复叶，互生",
+  "flower": "花丝常合生成管",
+  "fruit": "蒴果、核果或浆果",
+  "confusables": "大叶桃花心木（库中P525）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1080203-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3451",
+  "name_zh": "红椿",
+  "name_sci": "Toona ciliata",
+  "family": "楝科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中国南部至热带亚洲和澳大利亚东部",
+  "life_form": "乔木",
+  "key_features": "多为乔木，羽状复叶",
+  "leaf": "羽状复叶，互生",
+  "flower": "花丝常合生成管",
+  "fruit": "蒴果、核果或浆果",
+  "confusables": "香椿（库中P042）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:579299-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3452",
+  "name_zh": "米仔兰",
+  "name_sci": "Aglaia odorata",
+  "family": "楝科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（广西、广东）至马来半岛",
+  "life_form": "灌木或乔木",
+  "key_features": "多为乔木，羽状复叶",
+  "leaf": "羽状复叶，互生",
+  "flower": "花丝常合生成管",
+  "fruit": "蒴果、核果或浆果",
+  "confusables": "香米仔兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:577227-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3453",
+  "name_zh": "香米仔兰",
+  "name_sci": "Aglaia odoratissima",
+  "family": "楝科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中南半岛至马来西亚",
+  "life_form": "乔木",
+  "key_features": "多为乔木，羽状复叶",
+  "leaf": "羽状复叶，互生",
+  "flower": "花丝常合生成管",
+  "fruit": "蒴果、核果或浆果",
+  "confusables": "米仔兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:577229-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3454",
+  "name_zh": "山陀儿",
+  "name_sci": "Sandoricum koetjape",
+  "family": "楝科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "马来西亚至新几内亚",
+  "life_form": "乔木",
+  "key_features": "多为乔木，羽状复叶",
+  "leaf": "羽状复叶，互生",
+  "flower": "花丝常合生成管",
+  "fruit": "蒴果、核果或浆果",
+  "confusables": "榔色果（库中P552）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:579210-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3455",
+  "name_zh": "非洲鹧鸪花",
+  "name_sci": "Trichilia emetica",
+  "family": "楝科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "热带及南部非洲、阿拉伯半岛",
+  "life_form": "乔木",
+  "key_features": "多为乔木，羽状复叶",
+  "leaf": "羽状复叶，互生",
+  "flower": "花丝常合生成管",
+  "fruit": "蒴果、核果或浆果",
+  "confusables": "南非埃克楝（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:579419-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3456",
+  "name_zh": "南非埃克楝",
+  "name_sci": "Ekebergia capensis",
+  "family": "楝科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带及南部非洲",
+  "life_form": "乔木",
+  "key_features": "多为乔木，羽状复叶",
+  "leaf": "羽状复叶，互生",
+  "flower": "花丝常合生成管",
+  "fruit": "蒴果、核果或浆果",
+  "confusables": "非洲鹧鸪花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:578362-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3457",
+  "name_zh": "穗花筒药楝",
+  "name_sci": "Entandrophragma spicatum",
+  "family": "楝科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "安哥拉南部至纳米比亚北部",
+  "life_form": "乔木",
+  "key_features": "多为乔木，羽状复叶",
+  "leaf": "羽状复叶，互生",
+  "flower": "花丝常合生成管",
+  "fruit": "蒴果、核果或浆果",
+  "confusables": "尾果筒药楝（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:578423-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3458",
+  "name_zh": "尾果筒药楝",
+  "name_sci": "Entandrophragma caudatum",
+  "family": "楝科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲南部及南部非洲",
+  "life_form": "乔木",
+  "key_features": "多为乔木，羽状复叶",
+  "leaf": "羽状复叶，互生",
+  "flower": "花丝常合生成管",
+  "fruit": "蒴果、核果或浆果",
+  "confusables": "穗花筒药楝（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:578402-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3459",
+  "name_zh": "新西兰木楝",
+  "name_sci": "Didymocheton spectabilis",
+  "family": "楝科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰",
+  "life_form": "乔木",
+  "key_features": "多为乔木，羽状复叶",
+  "leaf": "羽状复叶，互生",
+  "flower": "花丝常合生成管",
+  "fruit": "蒴果、核果或浆果",
+  "confusables": "红椿（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77222455-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3460",
+  "name_zh": "山楝",
+  "name_sci": "Aphanamixis polystachya",
+  "family": "楝科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中国南部至热带亚洲",
+  "life_form": "乔木",
+  "key_features": "多为乔木，羽状复叶",
+  "leaf": "羽状复叶，互生",
+  "flower": "花丝常合生成管",
+  "fruit": "蒴果、核果或浆果",
+  "confusables": "麻楝（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:577579-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3461",
+  "name_zh": "麻楝",
+  "name_sci": "Chukrasia tabularis",
+  "family": "楝科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中国南部和马来西亚西部",
+  "life_form": "乔木",
+  "key_features": "多为乔木，羽状复叶",
+  "leaf": "羽状复叶，互生",
+  "flower": "花丝常合生成管",
+  "fruit": "蒴果、核果或浆果",
+  "confusables": "红椿（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60465537-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3462",
+  "name_zh": "美洲驼峰楝",
+  "name_sci": "Guarea guidonia",
+  "family": "楝科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带美洲",
+  "life_form": "乔木",
+  "key_features": "多为乔木，羽状复叶",
+  "leaf": "羽状复叶，互生",
+  "flower": "花丝常合生成管",
+  "fruit": "蒴果、核果或浆果",
+  "confusables": "洋椿（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:114060-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒药”标记未作为依据。"
+ },
+ {
+  "id": "P3463",
+  "name_zh": "浆果楝",
+  "name_sci": "Cipadessa baccifera",
+  "family": "楝科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中国南部和马来西亚西部及中部",
+  "life_form": "灌木或乔木",
+  "key_features": "多为乔木，羽状复叶",
+  "leaf": "羽状复叶，互生",
+  "flower": "花丝常合生成管",
+  "fruit": "蒴果、核果或浆果",
+  "confusables": "米仔兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:577971-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3464",
+  "name_zh": "赤皮裂榄",
+  "name_sci": "Bursera simaruba",
+  "family": "橄榄科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至巴西、加勒比",
+  "life_form": "乔木",
+  "key_features": "树皮常含树脂",
+  "leaf": "羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "圣木裂榄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127217-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒药”标记未作为依据。"
+ },
+ {
+  "id": "P3465",
+  "name_zh": "圣木裂榄",
+  "name_sci": "Bursera graveolens",
+  "family": "橄榄科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至委内瑞拉西北部和秘鲁",
+  "life_form": "灌木或乔木",
+  "key_features": "树皮常含树脂",
+  "leaf": "羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "赤皮裂榄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127138-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3466",
+  "name_zh": "花椒叶裂榄",
+  "name_sci": "Bursera fagaroides",
+  "family": "橄榄科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚利桑那南部至墨西哥",
+  "life_form": "灌木或乔木",
+  "key_features": "树皮常含树脂",
+  "leaf": "羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "小叶裂榄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30045017-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3467",
+  "name_zh": "小叶裂榄",
+  "name_sci": "Bursera microphylla",
+  "family": "橄榄科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚南部至亚利桑那和墨西哥北部",
+  "life_form": "灌木或乔木",
+  "key_features": "树皮常含树脂",
+  "leaf": "羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "花椒叶裂榄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127178-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3468",
+  "name_zh": "没药",
+  "name_sci": "Commiphora myrrha",
+  "family": "橄榄科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "埃塞俄比亚东部和东南部至肯尼亚东北部、阿拉伯半岛西南部和南部",
+  "life_form": "灌木或乔木",
+  "key_features": "树皮常含树脂",
+  "leaf": "羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "麦加没药（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127741-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3469",
+  "name_zh": "印度没药",
+  "name_sci": "Commiphora wightii",
+  "family": "橄榄科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿曼、巴基斯坦南部至印度西北部和西部",
+  "life_form": "灌木",
+  "key_features": "树皮常含树脂",
+  "leaf": "羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "没药（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127856-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3470",
+  "name_zh": "麦加没药",
+  "name_sci": "Commiphora gileadensis",
+  "family": "橄榄科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "东北热带非洲至肯尼亚东北部、阿拉伯半岛",
+  "life_form": "灌木或乔木",
+  "key_features": "树皮常含树脂",
+  "leaf": "羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "没药（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127663-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3471",
+  "name_zh": "非洲没药",
+  "name_sci": "Commiphora africana",
+  "family": "橄榄科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带及南部非洲",
+  "life_form": "灌木或乔木",
+  "key_features": "树皮常含树脂",
+  "leaf": "羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "没药（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127576-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3472",
+  "name_zh": "齿叶乳香",
+  "name_sci": "Boswellia serrata",
+  "family": "橄榄科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆",
+  "life_form": "乔木",
+  "key_features": "树皮常含树脂",
+  "leaf": "羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "阿拉伯乳香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127067-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3473",
+  "name_zh": "阿拉伯乳香",
+  "name_sci": "Boswellia sacra",
+  "family": "橄榄科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "索马里北部和东北部、也门南部至阿曼西南部",
+  "life_form": "灌木或乔木",
+  "key_features": "树皮常含树脂",
+  "leaf": "羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "索马里乳香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127065-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3474",
+  "name_zh": "纸皮乳香",
+  "name_sci": "Boswellia papyrifera",
+  "family": "橄榄科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "尼日利亚东北部至厄立特里亚和乌干达东北部",
+  "life_form": "乔木",
+  "key_features": "树皮常含树脂",
+  "leaf": "羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "阿拉伯乳香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127060-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3475",
+  "name_zh": "索马里乳香",
+  "name_sci": "Boswellia frereana",
+  "family": "橄榄科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "索马里北部和东北部",
+  "life_form": "乔木",
+  "key_features": "树皮常含树脂",
+  "leaf": "羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "阿拉伯乳香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127043-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3476",
+  "name_zh": "橄榄",
+  "name_sci": "Canarium album",
+  "family": "橄榄科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至中南半岛",
+  "life_form": "乔木",
+  "key_features": "树皮常含树脂",
+  "leaf": "羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "乌榄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127264-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3477",
+  "name_zh": "乌榄",
+  "name_sci": "Canarium pimela",
+  "family": "橄榄科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南南部至广东）至中南半岛",
+  "life_form": "乔木",
+  "key_features": "树皮常含树脂",
+  "leaf": "羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "橄榄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127465-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3478",
+  "name_zh": "加利普橄榄",
+  "name_sci": "Canarium indicum",
+  "family": "橄榄科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "马鲁古至瓦努阿图",
+  "life_form": "乔木",
+  "key_features": "树皮常含树脂",
+  "leaf": "羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "爪哇橄榄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127364-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3479",
+  "name_zh": "菲律宾橄榄",
+  "name_sci": "Canarium ovatum",
+  "family": "橄榄科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "菲律宾",
+  "life_form": "乔木",
+  "key_features": "树皮常含树脂",
+  "leaf": "羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "橄榄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127447-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3480",
+  "name_zh": "非洲橄榄",
+  "name_sci": "Canarium schweinfurthii",
+  "family": "橄榄科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲",
+  "life_form": "乔木",
+  "key_features": "树皮常含树脂",
+  "leaf": "羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "橄榄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127513-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3481",
+  "name_zh": "爪哇橄榄",
+  "name_sci": "Canarium vulgare",
+  "family": "橄榄科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "爪哇至瓦努阿图",
+  "life_form": "乔木",
+  "key_features": "树皮常含树脂",
+  "leaf": "羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "加利普橄榄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127560-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3482",
+  "name_zh": "七叶马蹄榄",
+  "name_sci": "Protium heptaphyllum",
+  "family": "橄榄科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "特立尼达至热带南美南部",
+  "life_form": "灌木或乔木",
+  "key_features": "树皮常含树脂",
+  "leaf": "羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "赤皮裂榄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P87",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:128338-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]

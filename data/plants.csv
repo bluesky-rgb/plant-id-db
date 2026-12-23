@@ -3441,3 +3441,43 @@ P3439,老鼠矢,Symplocos stellaris,山矾科,亚洲,中国南部、琉球群岛
 P3440,朝鲜山矾,Symplocos coreana,山矾科,亚洲,韩国（济州岛）、日本中南部和南部,灌木或乔木,乔灌木，单叶互生,单叶，互生,雄蕊多数,核果,日本山矾（库中本阶段）,无,无,P86,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:827533-1,未见本种的毒性评级来源。
 P3441,日本山矾,Symplocos theophrastifolia,山矾科,亚洲,日本中南部和南部,乔木,乔灌木，单叶互生,单叶，互生,雄蕊多数,核果,朝鲜山矾（库中本阶段）,无,无,P86,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:827334-1,未见本种的毒性评级来源。
 P3442,多花山矾,Symplocos ramosissima,山矾科,亚洲,尼泊尔至中国南部和中南半岛,灌木或乔木,乔灌木，单叶互生,单叶，互生,雄蕊多数,核果,山矾（库中本阶段）,无,无,P86,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:827783-1,未见本种的毒性评级来源。
+P3443,印度楝,Azadirachta indica,楝科,亚洲,阿萨姆至中南半岛,乔木,多为乔木，羽状复叶,羽状复叶，互生,花丝常合生成管,蒴果、核果或浆果,楝（库中P145）,种子油勿内服，尤其儿童,注意,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1213180-2；https://pmc.ncbi.nlm.nih.gov/articles/PMC3841499/；https://pmc.ncbi.nlm.nih.gov/articles/PMC12389708/,PMC 文献记录印度楝油（种子油）中毒可致中毒性脑病、抽搐等，儿童尤甚；有警示无评级，按警示规则标注意。POWO 的“用作毒药”标记未作为依据。
+P3444,马来印度楝,Azadirachta excelsa,楝科,亚洲、大洋洲,中南半岛南部至新几内亚西部,乔木,多为乔木，羽状复叶,羽状复叶，互生,花丝常合生成管,蒴果、核果或浆果,印度楝（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:577602-1,未见本种的毒性评级来源。
+P3445,杜比楝,Melia dubia,楝科,亚洲,印度次大陆至马来半岛,乔木,多为乔木，羽状复叶,羽状复叶，互生,花丝常合生成管,蒴果、核果或浆果,楝（库中P145）,果实和叶勿食,有毒,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:578966-1；https://plants.ces.ncsu.edu/plants/melia-azedarach/,毒性评级借自同属的楝（NC State 评为中毒：果实及叶泡的茶对人有毒），非本种专门记录。
+P3446,塞内加尔非洲楝,Khaya senegalensis,楝科,非洲,西部热带非洲至乌干达北部,乔木,多为乔木，羽状复叶,羽状复叶，互生,花丝常合生成管,蒴果、核果或浆果,科特迪瓦非洲楝（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:578867-1,未见本种的毒性评级来源。
+P3447,科特迪瓦非洲楝,Khaya ivorensis,楝科,非洲,西部及中西部热带非洲,乔木,多为乔木，羽状复叶,羽状复叶，互生,花丝常合生成管,蒴果、核果或浆果,塞内加尔非洲楝（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:578856-1,未见本种的毒性评级来源。
+P3448,洋椿,Cedrela odorata,楝科,北美洲、南美洲,墨西哥至热带美洲,乔木,多为乔木，羽状复叶,羽状复叶，互生,花丝常合生成管,蒴果、核果或浆果,香椿（库中P042）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:51010-2,未见本种的毒性评级来源。
+P3449,南美洋椿,Cedrela fissilis,楝科,北美洲、南美洲,特立尼达至中美洲和热带南美南部,乔木,多为乔木，羽状复叶,羽状复叶，互生,花丝常合生成管,蒴果、核果或浆果,洋椿（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:577744-1,未见本种的毒性评级来源。
+P3450,桃花心木,Swietenia mahagoni,楝科,北美洲,佛罗里达南部至加勒比,乔木,多为乔木，羽状复叶,羽状复叶，互生,花丝常合生成管,蒴果、核果或浆果,大叶桃花心木（库中P525）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1080203-2,未见本种的毒性评级来源。
+P3451,红椿,Toona ciliata,楝科,亚洲、大洋洲,中国南部至热带亚洲和澳大利亚东部,乔木,多为乔木，羽状复叶,羽状复叶，互生,花丝常合生成管,蒴果、核果或浆果,香椿（库中P042）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:579299-1,未见本种的毒性评级来源。
+P3452,米仔兰,Aglaia odorata,楝科,亚洲,中国（广西、广东）至马来半岛,灌木或乔木,多为乔木，羽状复叶,羽状复叶，互生,花丝常合生成管,蒴果、核果或浆果,香米仔兰（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:577227-1,未见本种的毒性评级来源。
+P3453,香米仔兰,Aglaia odoratissima,楝科,亚洲,中南半岛至马来西亚,乔木,多为乔木，羽状复叶,羽状复叶，互生,花丝常合生成管,蒴果、核果或浆果,米仔兰（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:577229-1,未见本种的毒性评级来源。
+P3454,山陀儿,Sandoricum koetjape,楝科,亚洲、大洋洲,马来西亚至新几内亚,乔木,多为乔木，羽状复叶,羽状复叶，互生,花丝常合生成管,蒴果、核果或浆果,榔色果（库中P552）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:579210-1,未见本种的毒性评级来源。
+P3455,非洲鹧鸪花,Trichilia emetica,楝科,非洲、亚洲,热带及南部非洲、阿拉伯半岛,乔木,多为乔木，羽状复叶,羽状复叶，互生,花丝常合生成管,蒴果、核果或浆果,南非埃克楝（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:579419-1,未见本种的毒性评级来源。
+P3456,南非埃克楝,Ekebergia capensis,楝科,非洲,热带及南部非洲,乔木,多为乔木，羽状复叶,羽状复叶，互生,花丝常合生成管,蒴果、核果或浆果,非洲鹧鸪花（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:578362-1,未见本种的毒性评级来源。
+P3457,穗花筒药楝,Entandrophragma spicatum,楝科,非洲,安哥拉南部至纳米比亚北部,乔木,多为乔木，羽状复叶,羽状复叶，互生,花丝常合生成管,蒴果、核果或浆果,尾果筒药楝（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:578423-1,未见本种的毒性评级来源。
+P3458,尾果筒药楝,Entandrophragma caudatum,楝科,非洲,热带非洲南部及南部非洲,乔木,多为乔木，羽状复叶,羽状复叶，互生,花丝常合生成管,蒴果、核果或浆果,穗花筒药楝（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:578402-1,未见本种的毒性评级来源。
+P3459,新西兰木楝,Didymocheton spectabilis,楝科,大洋洲,新西兰,乔木,多为乔木，羽状复叶,羽状复叶，互生,花丝常合生成管,蒴果、核果或浆果,红椿（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77222455-1,未见本种的毒性评级来源。
+P3460,山楝,Aphanamixis polystachya,楝科,亚洲、大洋洲,中国南部至热带亚洲,乔木,多为乔木，羽状复叶,羽状复叶，互生,花丝常合生成管,蒴果、核果或浆果,麻楝（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:577579-1,未见本种的毒性评级来源。
+P3461,麻楝,Chukrasia tabularis,楝科,亚洲,印度次大陆至中国南部和马来西亚西部,乔木,多为乔木，羽状复叶,羽状复叶，互生,花丝常合生成管,蒴果、核果或浆果,红椿（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60465537-2,未见本种的毒性评级来源。
+P3462,美洲驼峰楝,Guarea guidonia,楝科,北美洲、南美洲,热带美洲,乔木,多为乔木，羽状复叶,羽状复叶，互生,花丝常合生成管,蒴果、核果或浆果,洋椿（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:114060-2,未见本种的毒性评级来源。 POWO 的“用作毒药”标记未作为依据。
+P3463,浆果楝,Cipadessa baccifera,楝科,亚洲,印度次大陆至中国南部和马来西亚西部及中部,灌木或乔木,多为乔木，羽状复叶,羽状复叶，互生,花丝常合生成管,蒴果、核果或浆果,米仔兰（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:577971-1,未见本种的毒性评级来源。
+P3464,赤皮裂榄,Bursera simaruba,橄榄科,北美洲、南美洲,墨西哥至巴西、加勒比,乔木,树皮常含树脂,羽状复叶，互生,花小,核果,圣木裂榄（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127217-1,未见本种的毒性评级来源。 POWO 的“用作毒药”标记未作为依据。
+P3465,圣木裂榄,Bursera graveolens,橄榄科,北美洲、南美洲,墨西哥至委内瑞拉西北部和秘鲁,灌木或乔木,树皮常含树脂,羽状复叶，互生,花小,核果,赤皮裂榄（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127138-1,未见本种的毒性评级来源。
+P3466,花椒叶裂榄,Bursera fagaroides,橄榄科,北美洲,亚利桑那南部至墨西哥,灌木或乔木,树皮常含树脂,羽状复叶，互生,花小,核果,小叶裂榄（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30045017-2,未见本种的毒性评级来源。
+P3467,小叶裂榄,Bursera microphylla,橄榄科,北美洲,加利福尼亚南部至亚利桑那和墨西哥北部,灌木或乔木,树皮常含树脂,羽状复叶，互生,花小,核果,花椒叶裂榄（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127178-1,未见本种的毒性评级来源。
+P3468,没药,Commiphora myrrha,橄榄科,非洲、亚洲,埃塞俄比亚东部和东南部至肯尼亚东北部、阿拉伯半岛西南部和南部,灌木或乔木,树皮常含树脂,羽状复叶，互生,花小,核果,麦加没药（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127741-1,未见本种的毒性评级来源。
+P3469,印度没药,Commiphora wightii,橄榄科,亚洲,阿曼、巴基斯坦南部至印度西北部和西部,灌木,树皮常含树脂,羽状复叶，互生,花小,核果,没药（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127856-1,未见本种的毒性评级来源。
+P3470,麦加没药,Commiphora gileadensis,橄榄科,非洲、亚洲,东北热带非洲至肯尼亚东北部、阿拉伯半岛,灌木或乔木,树皮常含树脂,羽状复叶，互生,花小,核果,没药（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127663-1,未见本种的毒性评级来源。
+P3471,非洲没药,Commiphora africana,橄榄科,非洲,热带及南部非洲,灌木或乔木,树皮常含树脂,羽状复叶，互生,花小,核果,没药（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127576-1,未见本种的毒性评级来源。
+P3472,齿叶乳香,Boswellia serrata,橄榄科,亚洲,印度次大陆,乔木,树皮常含树脂,羽状复叶，互生,花小,核果,阿拉伯乳香（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127067-1,未见本种的毒性评级来源。
+P3473,阿拉伯乳香,Boswellia sacra,橄榄科,非洲、亚洲,索马里北部和东北部、也门南部至阿曼西南部,灌木或乔木,树皮常含树脂,羽状复叶，互生,花小,核果,索马里乳香（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127065-1,未见本种的毒性评级来源。
+P3474,纸皮乳香,Boswellia papyrifera,橄榄科,非洲,尼日利亚东北部至厄立特里亚和乌干达东北部,乔木,树皮常含树脂,羽状复叶，互生,花小,核果,阿拉伯乳香（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127060-1,未见本种的毒性评级来源。
+P3475,索马里乳香,Boswellia frereana,橄榄科,非洲,索马里北部和东北部,乔木,树皮常含树脂,羽状复叶，互生,花小,核果,阿拉伯乳香（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127043-1,未见本种的毒性评级来源。
+P3476,橄榄,Canarium album,橄榄科,亚洲,中国南部至中南半岛,乔木,树皮常含树脂,羽状复叶，互生,花小,核果,乌榄（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127264-1,未见本种的毒性评级来源。
+P3477,乌榄,Canarium pimela,橄榄科,亚洲,中国（云南南部至广东）至中南半岛,乔木,树皮常含树脂,羽状复叶，互生,花小,核果,橄榄（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127465-1,未见本种的毒性评级来源。
+P3478,加利普橄榄,Canarium indicum,橄榄科,亚洲、大洋洲,马鲁古至瓦努阿图,乔木,树皮常含树脂,羽状复叶，互生,花小,核果,爪哇橄榄（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127364-1,未见本种的毒性评级来源。
+P3479,菲律宾橄榄,Canarium ovatum,橄榄科,亚洲,菲律宾,乔木,树皮常含树脂,羽状复叶，互生,花小,核果,橄榄（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127447-1,未见本种的毒性评级来源。
+P3480,非洲橄榄,Canarium schweinfurthii,橄榄科,非洲,热带非洲,乔木,树皮常含树脂,羽状复叶，互生,花小,核果,橄榄（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127513-1,未见本种的毒性评级来源。
+P3481,爪哇橄榄,Canarium vulgare,橄榄科,亚洲、大洋洲,爪哇至瓦努阿图,乔木,树皮常含树脂,羽状复叶，互生,花小,核果,加利普橄榄（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:127560-1,未见本种的毒性评级来源。
+P3482,七叶马蹄榄,Protium heptaphyllum,橄榄科,北美洲、南美洲,特立尼达至热带南美南部,灌木或乔木,树皮常含树脂,羽状复叶，互生,花小,核果,赤皮裂榄（库中本阶段）,无,无,P87,已核实,https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:128338-1,未见本种的毒性评级来源。
