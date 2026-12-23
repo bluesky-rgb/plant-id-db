@@ -95407,5 +95407,986 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:45226-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3843",
+  "name_zh": "大岩桐",
+  "name_sci": "Sinningia speciosa",
+  "family": "苦苣苔科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东南部",
+  "life_form": "块茎地下芽植物或石生植物",
+  "key_features": "植株常被柔毛",
+  "leaf": "单叶，对生或基生成莲座状",
+  "flower": "花冠合瓣，常两侧对称，管状或钟状",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "巴西雪绒苣苔（库中P799）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:382786-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 本种页面未给出毒性评级（NR）；页面的猫狗马无毒标签未作为依据。"
+ },
+ {
+  "id": "P3844",
+  "name_zh": "黄花大岩桐",
+  "name_sci": "Sinningia conspicua",
+  "family": "苦苣苔科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东南部和南部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "植株常被柔毛",
+  "leaf": "单叶，对生或基生成莲座状",
+  "flower": "花冠合瓣，常两侧对称，管状或钟状",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "大岩桐（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:236689-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3845",
+  "name_zh": "袋鼠花",
+  "name_sci": "Nematanthus gregarius",
+  "family": "苦苣苔科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东南部",
+  "life_form": "附生植物",
+  "key_features": "植株常被柔毛",
+  "leaf": "单叶，对生或基生成莲座状",
+  "flower": "花冠合瓣，常两侧对称，管状或钟状",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "小叶金鱼花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:290876-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3846",
+  "name_zh": "喜荫花",
+  "name_sci": "Episcia cupreata",
+  "family": "苦苣苔科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "尼加拉瓜至巴西北部",
+  "life_form": "亚灌木",
+  "key_features": "植株常被柔毛",
+  "leaf": "单叶，对生或基生成莲座状",
+  "flower": "花冠合瓣，常两侧对称，管状或钟状",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "非洲紫罗兰（库中P353）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:380772-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3847",
+  "name_zh": "斑纹绒桐草",
+  "name_sci": "Smithiantha zebrina",
+  "family": "苦苣苔科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "植株常被柔毛",
+  "leaf": "单叶，对生或基生成莲座状",
+  "flower": "花冠合瓣，常两侧对称，管状或钟状",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "多花绒桐草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:238065-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3848",
+  "name_zh": "多花绒桐草",
+  "name_sci": "Smithiantha multiflora",
+  "family": "苦苣苔科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（韦拉克鲁斯至瓦哈卡）",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "植株常被柔毛",
+  "leaf": "单叶，对生或基生成莲座状",
+  "flower": "花冠合瓣，常两侧对称，管状或钟状",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "斑纹绒桐草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:238062-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3849",
+  "name_zh": "长筒花",
+  "name_sci": "Achimenes longiflora",
+  "family": "苦苣苔科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥南部至哥伦比亚",
+  "life_form": "根茎地下芽植物",
+  "key_features": "植株常被柔毛",
+  "leaf": "单叶，对生或基生成莲座状",
+  "flower": "花冠合瓣，常两侧对称，管状或钟状",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "大岩桐（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:377615-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3850",
+  "name_zh": "美丽口红花",
+  "name_sci": "Aeschynanthus speciosus",
+  "family": "苦苣苔科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "泰国半岛至马来西亚西部",
+  "life_form": "附生亚灌木",
+  "key_features": "植株常被柔毛",
+  "leaf": "单叶，对生或基生成莲座状",
+  "flower": "花冠合瓣，常两侧对称，管状或钟状",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "口红花（库中P825）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:377859-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3851",
+  "name_zh": "长花口红花",
+  "name_sci": "Aeschynanthus longiflorus",
+  "family": "苦苣苔科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "泰国半岛至马来西亚西部",
+  "life_form": "附生亚灌木",
+  "key_features": "植株常被柔毛",
+  "leaf": "单叶，对生或基生成莲座状",
+  "flower": "花冠合瓣，常两侧对称，管状或钟状",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "美丽口红花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60468120-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3852",
+  "name_zh": "旋蒴苣苔",
+  "name_sci": "Dorcoceras hygrometricum",
+  "family": "苦苣苔科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国",
+  "life_form": "多年生草本",
+  "key_features": "植株常被柔毛",
+  "leaf": "单叶，对生或基生成莲座状",
+  "flower": "花冠合瓣，常两侧对称，管状或钟状",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "珊瑚苣苔（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:380668-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3853",
+  "name_zh": "珊瑚苣苔",
+  "name_sci": "Corallodiscus lanuginosus",
+  "family": "苦苣苔科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国中部和南部",
+  "life_form": "多年生草本",
+  "key_features": "植株常被柔毛",
+  "leaf": "单叶，对生或基生成莲座状",
+  "flower": "花冠合瓣，常两侧对称，管状或钟状",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "卷丝苣苔（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:379106-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3854",
+  "name_zh": "卷丝苣苔",
+  "name_sci": "Corallodiscus kingianus",
+  "family": "苦苣苔科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "青海南部至东喜马拉雅和中国（四川西南部、云南西北部）",
+  "life_form": "多年生草本",
+  "key_features": "植株常被柔毛",
+  "leaf": "单叶，对生或基生成莲座状",
+  "flower": "花冠合瓣，常两侧对称，管状或钟状",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "珊瑚苣苔（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:379104-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3855",
+  "name_zh": "苦苣苔",
+  "name_sci": "Conandron ramondioides",
+  "family": "苦苣苔科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "越南北部、中国东部、日本中南部和南部至台湾",
+  "life_form": "多年生草本",
+  "key_features": "植株常被柔毛",
+  "leaf": "单叶，对生或基生成莲座状",
+  "flower": "花冠合瓣，常两侧对称，管状或钟状",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "吊石苣苔（库中P794）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:379068-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3856",
+  "name_zh": "谭氏苣苔",
+  "name_sci": "Metapetrocosmea tamiana",
+  "family": "苦苣苔科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "越南北部",
+  "life_form": "多年生草本",
+  "key_features": "植株常被柔毛",
+  "leaf": "单叶，对生或基生成莲座状",
+  "flower": "花冠合瓣，常两侧对称，管状或钟状",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "苦苣苔（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77312302-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3857",
+  "name_zh": "小叶金鱼花",
+  "name_sci": "Columnea microphylla",
+  "family": "苦苣苔科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "哥斯达黎加",
+  "life_form": "附生植物",
+  "key_features": "植株常被柔毛",
+  "leaf": "单叶，对生或基生成莲座状",
+  "flower": "花冠合瓣，常两侧对称，管状或钟状",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "袋鼠花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:378925-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3858",
+  "name_zh": "紫斑金鱼花",
+  "name_sci": "Columnea purpurata",
+  "family": "苦苣苔科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥（恰帕斯）至哥伦比亚",
+  "life_form": "附生亚灌木",
+  "key_features": "植株常被柔毛",
+  "leaf": "单叶，对生或基生成莲座状",
+  "flower": "花冠合瓣，常两侧对称，管状或钟状",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "小叶金鱼花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:378968-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3859",
+  "name_zh": "草地山罗花",
+  "name_sci": "Melampyrum pratense",
+  "family": "列当科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚中部",
+  "life_form": "半寄生一年生草本",
+  "key_features": "常为半寄生或全寄生植物",
+  "leaf": "叶对生、互生或退化为鳞片",
+  "flower": "花冠合瓣，二唇形",
+  "fruit": "蒴果",
+  "confusables": "小鼻花（库中P813）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:805713-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3860",
+  "name_zh": "药用小米草",
+  "name_sci": "Euphrasia officinalis",
+  "family": "列当科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "芬兰至西西伯利亚和土耳其",
+  "life_form": "半寄生一年生草本",
+  "key_features": "常为半寄生或全寄生植物",
+  "leaf": "叶对生、互生或退化为鳞片",
+  "flower": "花冠合瓣，二唇形",
+  "fruit": "蒴果",
+  "confusables": "高山小米草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:802732-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3861",
+  "name_zh": "高山小米草",
+  "name_sci": "Euphrasia alpina",
+  "family": "列当科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "比利牛斯山、阿尔卑斯山、亚平宁山脉",
+  "life_form": "半寄生一年生草本",
+  "key_features": "常为半寄生或全寄生植物",
+  "leaf": "叶对生、互生或退化为鳞片",
+  "flower": "花冠合瓣，二唇形",
+  "fruit": "蒴果",
+  "confusables": "药用小米草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:802353-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3862",
+  "name_zh": "疗齿草",
+  "name_sci": "Odontites vulgaris",
+  "family": "列当科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚和中国北部",
+  "life_form": "半寄生一年生草本",
+  "key_features": "常为半寄生或全寄生植物",
+  "leaf": "叶对生、互生或退化为鳞片",
+  "flower": "花冠合瓣，二唇形",
+  "fruit": "蒴果",
+  "confusables": "药用小米草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:806466-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3863",
+  "name_zh": "高山巴特西草",
+  "name_sci": "Bartsia alpina",
+  "family": "列当科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "欧洲至西伯利亚西北部、格陵兰至加拿大中部和东部",
+  "life_form": "半寄生多年生草本",
+  "key_features": "常为半寄生或全寄生植物",
+  "leaf": "叶对生、互生或退化为鳞片",
+  "flower": "花冠合瓣，二唇形",
+  "fruit": "蒴果",
+  "confusables": "小鼻花（库中P813）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:273085-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3864",
+  "name_zh": "山毛榉草",
+  "name_sci": "Epifagus virginiana",
+  "family": "列当科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中部和东部、墨西哥（塔毛利帕斯、伊达尔戈）",
+  "life_form": "全寄生一年生草本",
+  "key_features": "常为半寄生或全寄生植物",
+  "leaf": "叶对生、互生或退化为鳞片",
+  "flower": "花冠合瓣，二唇形",
+  "fruit": "蒴果",
+  "confusables": "美洲鳞列当（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30271155-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3865",
+  "name_zh": "美洲鳞列当",
+  "name_sci": "Conopholis americana",
+  "family": "列当科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中北部和东部、墨西哥南部、哥斯达黎加至巴拿马",
+  "life_form": "全寄生多年生草本",
+  "key_features": "常为半寄生或全寄生植物",
+  "leaf": "叶对生、互生或退化为鳞片",
+  "flower": "花冠合瓣，二唇形",
+  "fruit": "蒴果",
+  "confusables": "山毛榉草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:661990-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3866",
+  "name_zh": "林地马先蒿",
+  "name_sci": "Pedicularis sylvatica",
+  "family": "列当科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "欧洲、非洲西北部",
+  "life_form": "半寄生二年生或多年生草本",
+  "key_features": "常为半寄生或全寄生植物",
+  "leaf": "叶对生、互生或退化为鳞片",
+  "flower": "花冠合瓣，二唇形",
+  "fruit": "蒴果",
+  "confusables": "拉普兰马先蒿（库中P721）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:807692-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3867",
+  "name_zh": "轮叶马先蒿",
+  "name_sci": "Pedicularis verticillata",
+  "family": "列当科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "亚北极和亚高山欧亚、阿拉斯加至不列颠哥伦比亚西北部和西部",
+  "life_form": "半寄生一年生草本",
+  "key_features": "常为半寄生或全寄生植物",
+  "leaf": "叶对生、互生或退化为鳞片",
+  "flower": "花冠合瓣，二唇形",
+  "fruit": "蒴果",
+  "confusables": "拉普兰马先蒿（库中P721）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:186480-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3868",
+  "name_zh": "加拿大马先蒿",
+  "name_sci": "Pedicularis canadensis",
+  "family": "列当科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至墨西哥",
+  "life_form": "半寄生多年生草本",
+  "key_features": "常为半寄生或全寄生植物",
+  "leaf": "叶对生、互生或退化为鳞片",
+  "flower": "花冠合瓣，二唇形",
+  "fruit": "蒴果",
+  "confusables": "林地马先蒿（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:806885-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3869",
+  "name_zh": "紫花假毛地黄",
+  "name_sci": "Agalinis purpurea",
+  "family": "列当科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大南部至美国中部和东部、墨西哥东南部、古巴、开曼群岛",
+  "life_form": "一年生草本",
+  "key_features": "常为半寄生或全寄生植物",
+  "leaf": "叶对生、互生或退化为鳞片",
+  "flower": "花冠合瓣，二唇形",
+  "fruit": "蒴果",
+  "confusables": "药用小米草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:6209-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3870",
+  "name_zh": "朱红火焰草",
+  "name_sci": "Castilleja miniata",
+  "family": "列当科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "阿拉斯加至加拿大和墨西哥西北部",
+  "life_form": "多年生草本",
+  "key_features": "常为半寄生或全寄生植物",
+  "leaf": "叶对生、互生或退化为鳞片",
+  "flower": "花冠合瓣，二唇形",
+  "fruit": "蒴果",
+  "confusables": "猩红火焰草（库中P818）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:801055-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3871",
+  "name_zh": "墨西哥捕虫堇",
+  "name_sci": "Pinguicula moranensis",
+  "family": "狸藻科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至洪都拉斯",
+  "life_form": "附生植物",
+  "key_features": "食虫植物，具黏液腺叶或捕虫囊",
+  "leaf": "叶基生成莲座状，或细裂成丝状",
+  "flower": "花冠合瓣，二唇形，具距",
+  "fruit": "蒴果",
+  "confusables": "普通捕虫堇（库中P836）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:526491-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3872",
+  "name_zh": "樱草捕虫堇",
+  "name_sci": "Pinguicula primuliflora",
+  "family": "狸藻科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部",
+  "life_form": "多年生草本或沼生植物",
+  "key_features": "食虫植物，具黏液腺叶或捕虫囊",
+  "leaf": "叶基生成莲座状，或细裂成丝状",
+  "flower": "花冠合瓣，二唇形，具距",
+  "fruit": "蒴果",
+  "confusables": "墨西哥捕虫堇（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:196885-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3873",
+  "name_zh": "葡萄牙捕虫堇",
+  "name_sci": "Pinguicula lusitanica",
+  "family": "狸藻科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "西欧至非洲西北部",
+  "life_form": "多年生草本",
+  "key_features": "食虫植物，具黏液腺叶或捕虫囊",
+  "leaf": "叶基生成莲座状，或细裂成丝状",
+  "flower": "花冠合瓣，二唇形，具距",
+  "fruit": "蒴果",
+  "confusables": "普通捕虫堇（库中P836）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:526482-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3874",
+  "name_zh": "高山捕虫堇",
+  "name_sci": "Pinguicula alpina",
+  "family": "狸藻科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "亚北极和亚高山欧洲至西伯利亚、喜马拉雅至中国中部",
+  "life_form": "多年生草本",
+  "key_features": "食虫植物，具黏液腺叶或捕虫囊",
+  "leaf": "叶基生成莲座状，或细裂成丝状",
+  "flower": "花冠合瓣，二唇形，具距",
+  "fruit": "蒴果",
+  "confusables": "普通捕虫堇（库中P836）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:526412-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3875",
+  "name_zh": "大花捕虫堇",
+  "name_sci": "Pinguicula grandiflora",
+  "family": "狸藻科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "爱尔兰西部和西南部至西班牙西北部和瑞士汝拉山",
+  "life_form": "多年生草本",
+  "key_features": "食虫植物，具黏液腺叶或捕虫囊",
+  "leaf": "叶基生成莲座状，或细裂成丝状",
+  "flower": "花冠合瓣，二唇形，具距",
+  "fruit": "蒴果",
+  "confusables": "普通捕虫堇（库中P836）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:526455-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3876",
+  "name_zh": "异枝狸藻",
+  "name_sci": "Utricularia gibba",
+  "family": "狸藻科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带旧世界、新世界",
+  "life_form": "水生亚灌木",
+  "key_features": "食虫植物，具黏液腺叶或捕虫囊",
+  "leaf": "叶基生成莲座状，或细裂成丝状",
+  "flower": "花冠合瓣，二唇形，具距",
+  "fruit": "蒴果",
+  "confusables": "丝叶狸藻（库中P834）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:526777-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3877",
+  "name_zh": "小狸藻",
+  "name_sci": "Utricularia minor",
+  "family": "狸藻科",
+  "continents": [
+   "北美洲",
+   "欧洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "亚北极至温带北半球、新几内亚",
+  "life_form": "水生亚灌木",
+  "key_features": "食虫植物，具黏液腺叶或捕虫囊",
+  "leaf": "叶基生成莲座状，或细裂成丝状",
+  "flower": "花冠合瓣，二唇形，具距",
+  "fruit": "蒴果",
+  "confusables": "丝叶狸藻（库中P834）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:526922-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3878",
+  "name_zh": "匍匐螺旋狸藻",
+  "name_sci": "Genlisea repens",
+  "family": "狸藻科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "热带南美",
+  "life_form": "多年生草本或沼生植物",
+  "key_features": "食虫植物，具黏液腺叶或捕虫囊",
+  "leaf": "叶基生成莲座状，或细裂成丝状",
+  "flower": "花冠合瓣，二唇形，具距",
+  "fruit": "蒴果",
+  "confusables": "丝状螺旋狸藻（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:526362-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3879",
+  "name_zh": "丝状螺旋狸藻",
+  "name_sci": "Genlisea filiformis",
+  "family": "狸藻科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥（恰帕斯）至巴西、古巴西部",
+  "life_form": "一年生或多年生草本",
+  "key_features": "食虫植物，具黏液腺叶或捕虫囊",
+  "leaf": "叶基生成莲座状，或细裂成丝状",
+  "flower": "花冠合瓣，二唇形，具距",
+  "fruit": "蒴果",
+  "confusables": "匍匐螺旋狸藻（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:324243-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3880",
+  "name_zh": "无毛螺旋狸藻",
+  "name_sci": "Genlisea subglabra",
+  "family": "狸藻科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "布隆迪至坦桑尼亚南部和安哥拉东部",
+  "life_form": "多年生草本",
+  "key_features": "食虫植物，具黏液腺叶或捕虫囊",
+  "leaf": "叶基生成莲座状，或细裂成丝状",
+  "flower": "花冠合瓣，二唇形，具距",
+  "fruit": "蒴果",
+  "confusables": "匍匐螺旋狸藻（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:526366-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3881",
+  "name_zh": "紫花螺旋狸藻",
+  "name_sci": "Genlisea violacea",
+  "family": "狸藻科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（米纳斯吉拉斯、圣保罗东南部）",
+  "life_form": "一年生草本",
+  "key_features": "食虫植物，具黏液腺叶或捕虫囊",
+  "leaf": "叶基生成莲座状，或细裂成丝状",
+  "flower": "花冠合瓣，二唇形，具距",
+  "fruit": "蒴果",
+  "confusables": "黄花螺旋狸藻（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:526368-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3882",
+  "name_zh": "黄花螺旋狸藻",
+  "name_sci": "Genlisea aurea",
+  "family": "狸藻科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西",
+  "life_form": "多年生草本",
+  "key_features": "食虫植物，具黏液腺叶或捕虫囊",
+  "leaf": "叶基生成莲座状，或细裂成丝状",
+  "flower": "花冠合瓣，二唇形，具距",
+  "fruit": "蒴果",
+  "confusables": "紫花螺旋狸藻（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P97",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:526340-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
