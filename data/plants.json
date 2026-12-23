@@ -114143,5 +114143,999 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295397-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4603",
+  "name_zh": "北美圆柏",
+  "name_sci": "Juniperus virginiana",
+  "family": "柏科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中部和东部、墨西哥（科阿韦拉）",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "圆柏（库中P051）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:132551-2",
+   "https://plants.ces.ncsu.edu/plants/juniperus-virginiana/"
+  ],
+  "notes": "NC State 本种页面评为低毒。"
+ },
+ {
+  "id": "P4604",
+  "name_zh": "落基山圆柏",
+  "name_sci": "Juniperus scopulorum",
+  "family": "柏科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至墨西哥北部",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "北美圆柏（库中本阶段）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:132535-2",
+   "https://plants.ces.ncsu.edu/plants/juniperus-virginiana/",
+   "https://plants.ces.ncsu.edu/plants/juniperus-communis-var-communis/"
+  ],
+  "notes": "NC State 刺柏属页面未给评级；评级借自同属北美圆柏和欧洲刺柏（NC State 均为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4605",
+  "name_zh": "叉子圆柏",
+  "name_sci": "Juniperus sabina",
+  "family": "柏科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲中部和南部至西伯利亚西南部和中国北部",
+  "life_form": "灌木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "圆柏（库中P051）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30166980-2",
+   "https://plants.ces.ncsu.edu/plants/juniperus-virginiana/",
+   "https://plants.ces.ncsu.edu/plants/juniperus-communis-var-communis/"
+  ],
+  "notes": "NC State 刺柏属页面未给评级；评级借自同属北美圆柏和欧洲刺柏（NC State 均为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4606",
+  "name_zh": "平铺圆柏",
+  "name_sci": "Juniperus horizontalis",
+  "family": "柏科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美洲亚北极地区至美国北部",
+  "life_form": "亚灌木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "铺地柏（库中本阶段）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262244-1",
+   "https://plants.ces.ncsu.edu/plants/juniperus-virginiana/",
+   "https://plants.ces.ncsu.edu/plants/juniperus-communis-var-communis/"
+  ],
+  "notes": "NC State 刺柏属页面未给评级；评级借自同属北美圆柏和欧洲刺柏（NC State 均为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4607",
+  "name_zh": "高山柏",
+  "name_sci": "Juniperus squamata",
+  "family": "柏科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿富汗北部至中国",
+  "life_form": "灌木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "叉子圆柏（库中本阶段）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262360-1",
+   "https://plants.ces.ncsu.edu/plants/juniperus-virginiana/",
+   "https://plants.ces.ncsu.edu/plants/juniperus-communis-var-communis/"
+  ],
+  "notes": "NC State 刺柏属页面未给评级；评级借自同属北美圆柏和欧洲刺柏（NC State 均为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4608",
+  "name_zh": "铺地柏",
+  "name_sci": "Juniperus procumbens",
+  "family": "柏科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "朝鲜半岛西部和南部、日本南部至琉球群岛",
+  "life_form": "亚灌木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "平铺圆柏（库中本阶段）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1143504-2",
+   "https://plants.ces.ncsu.edu/plants/juniperus-virginiana/",
+   "https://plants.ces.ncsu.edu/plants/juniperus-communis-var-communis/"
+  ],
+  "notes": "NC State 刺柏属页面未给评级；评级借自同属北美圆柏和欧洲刺柏（NC State 均为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4609",
+  "name_zh": "杜松",
+  "name_sci": "Juniperus rigida",
+  "family": "柏科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "青海东部至萨哈林和琉球群岛",
+  "life_form": "亚灌木或乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "欧洲刺柏（库中P709）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262335-1",
+   "https://plants.ces.ncsu.edu/plants/juniperus-virginiana/",
+   "https://plants.ces.ncsu.edu/plants/juniperus-communis-var-communis/"
+  ],
+  "notes": "NC State 刺柏属页面未给评级；评级借自同属北美圆柏和欧洲刺柏（NC State 均为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4610",
+  "name_zh": "刺柏",
+  "name_sci": "Juniperus formosana",
+  "family": "柏科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（福建）至台湾",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "杜松（库中本阶段）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:676820-1",
+   "https://plants.ces.ncsu.edu/plants/juniperus-virginiana/",
+   "https://plants.ces.ncsu.edu/plants/juniperus-communis-var-communis/"
+  ],
+  "notes": "NC State 刺柏属页面未给评级；评级借自同属北美圆柏和欧洲刺柏（NC State 均为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4611",
+  "name_zh": "犹他刺柏",
+  "name_sci": "Juniperus osteosperma",
+  "family": "柏科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国西部至新墨西哥",
+  "life_form": "灌木或乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "单子刺柏（库中本阶段）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:132523-2",
+   "https://plants.ces.ncsu.edu/plants/juniperus-virginiana/",
+   "https://plants.ces.ncsu.edu/plants/juniperus-communis-var-communis/"
+  ],
+  "notes": "NC State 刺柏属页面未给评级；评级借自同属北美圆柏和欧洲刺柏（NC State 均为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4612",
+  "name_zh": "鳄皮刺柏",
+  "name_sci": "Juniperus deppeana",
+  "family": "柏科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚利桑那至得克萨斯西部和墨西哥",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "犹他刺柏（库中本阶段）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:132473-2",
+   "https://plants.ces.ncsu.edu/plants/juniperus-virginiana/",
+   "https://plants.ces.ncsu.edu/plants/juniperus-communis-var-communis/"
+  ],
+  "notes": "NC State 刺柏属页面未给评级；评级借自同属北美圆柏和欧洲刺柏（NC State 均为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4613",
+  "name_zh": "单子刺柏",
+  "name_sci": "Juniperus monosperma",
+  "family": "柏科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "内华达南部至俄克拉何马和墨西哥（奇瓦瓦）",
+  "life_form": "灌木或乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "犹他刺柏（库中本阶段）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:132508-2",
+   "https://plants.ces.ncsu.edu/plants/juniperus-virginiana/",
+   "https://plants.ces.ncsu.edu/plants/juniperus-communis-var-communis/"
+  ],
+  "notes": "NC State 刺柏属页面未给评级；评级借自同属北美圆柏和欧洲刺柏（NC State 均为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4614",
+  "name_zh": "百慕大圆柏",
+  "name_sci": "Juniperus bermudiana",
+  "family": "柏科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "百慕大",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "北美圆柏（库中本阶段）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:279056-2",
+   "https://plants.ces.ncsu.edu/plants/juniperus-virginiana/",
+   "https://plants.ces.ncsu.edu/plants/juniperus-communis-var-communis/"
+  ],
+  "notes": "NC State 刺柏属页面未给评级；评级借自同属北美圆柏和欧洲刺柏（NC State 均为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4615",
+  "name_zh": "希腊圆柏",
+  "name_sci": "Juniperus excelsa",
+  "family": "柏科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "巴尔干半岛北部至以色列和高加索",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "红果刺柏（库中P599）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60461568-2",
+   "https://plants.ces.ncsu.edu/plants/juniperus-virginiana/",
+   "https://plants.ces.ncsu.edu/plants/juniperus-communis-var-communis/"
+  ],
+  "notes": "NC State 刺柏属页面未给评级；评级借自同属北美圆柏和欧洲刺柏（NC State 均为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4616",
+  "name_zh": "西班牙圆柏",
+  "name_sci": "Juniperus thurifera",
+  "family": "柏科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "法国南部至西班牙、科西嘉、摩洛哥至阿尔及利亚北部",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "腓尼基圆柏（库中本阶段）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:132544-2",
+   "https://plants.ces.ncsu.edu/plants/juniperus-virginiana/",
+   "https://plants.ces.ncsu.edu/plants/juniperus-communis-var-communis/"
+  ],
+  "notes": "NC State 刺柏属页面未给评级；评级借自同属北美圆柏和欧洲刺柏（NC State 均为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4617",
+  "name_zh": "腓尼基圆柏",
+  "name_sci": "Juniperus phoenicea",
+  "family": "柏科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "西班牙东南部和东部、意大利西北部、科西嘉、撒丁岛东部",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "西班牙圆柏（库中本阶段）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262307-1",
+   "https://plants.ces.ncsu.edu/plants/juniperus-virginiana/",
+   "https://plants.ces.ncsu.edu/plants/juniperus-communis-var-communis/"
+  ],
+  "notes": "NC State 刺柏属页面未给评级；评级借自同属北美圆柏和欧洲刺柏（NC State 均为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4618",
+  "name_zh": "日本扁柏",
+  "name_sci": "Chamaecyparis obtusa",
+  "family": "柏科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本、台湾",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "日本花柏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:261845-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4619",
+  "name_zh": "日本花柏",
+  "name_sci": "Chamaecyparis pisifera",
+  "family": "柏科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本（本州南部、九州中部）",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "日本扁柏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:261847-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4620",
+  "name_zh": "美国扁柏",
+  "name_sci": "Chamaecyparis lawsoniana",
+  "family": "柏科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "俄勒冈西南部至加利福尼亚西北部",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "北美乔柏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:261839-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4621",
+  "name_zh": "美国尖叶扁柏",
+  "name_sci": "Chamaecyparis thyoides",
+  "family": "柏科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东部",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "北美香柏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:54814-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4622",
+  "name_zh": "北美香柏",
+  "name_sci": "Thuja occidentalis",
+  "family": "柏科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中北部和东部",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "侧柏（库中P050）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263956-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 有崖柏属页面，未见毒性评级。"
+ },
+ {
+  "id": "P4623",
+  "name_zh": "北美乔柏",
+  "name_sci": "Thuja plicata",
+  "family": "柏科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "阿拉斯加南部至加利福尼亚北部",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "北美香柏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60443333-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4624",
+  "name_zh": "日本香柏",
+  "name_sci": "Thuja standishii",
+  "family": "柏科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本（本州、四国）",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "罗汉柏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263978-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4625",
+  "name_zh": "朝鲜崖柏",
+  "name_sci": "Thuja koraiensis",
+  "family": "柏科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（吉林）至朝鲜半岛",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "北美香柏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:677200-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4626",
+  "name_zh": "罗汉柏",
+  "name_sci": "Thujopsis dolabrata",
+  "family": "柏科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "日本香柏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:263878-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4627",
+  "name_zh": "大果柏木",
+  "name_sci": "Hesperocyparis macrocarpa",
+  "family": "柏科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚（蒙特雷附近）",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "地中海柏木（库中P210）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60451558-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 用途栏的“用作毒药”标注不作为人体毒性评级。"
+ },
+ {
+  "id": "P4628",
+  "name_zh": "绿干柏",
+  "name_sci": "Hesperocyparis arizonica",
+  "family": "柏科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚利桑那中部和东南部至得克萨斯西部和墨西哥北部",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "大果柏木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60451546-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4629",
+  "name_zh": "努特卡扁柏",
+  "name_sci": "Callitropsis nootkatensis",
+  "family": "柏科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "阿拉斯加南部至加利福尼亚西北部",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "美国扁柏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60450448-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4630",
+  "name_zh": "越南金柏",
+  "name_sci": "Xanthocyparis vietnamensis",
+  "family": "柏科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "越南北部",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "福建柏（库中P853）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:20006840-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4631",
+  "name_zh": "柏木",
+  "name_sci": "Cupressus funebris",
+  "family": "柏科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "地中海柏木（库中P210）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:261925-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4632",
+  "name_zh": "西藏柏木",
+  "name_sci": "Cupressus torulosa",
+  "family": "柏科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "巴基斯坦北部至尼泊尔中部",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "柏木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:261991-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4633",
+  "name_zh": "北美翠柏",
+  "name_sci": "Calocedrus decurrens",
+  "family": "柏科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "俄勒冈西部至墨西哥（下加利福尼亚北部）",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "翠柏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:42548-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4634",
+  "name_zh": "翠柏",
+  "name_sci": "Calocedrus macrolepis",
+  "family": "柏科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至中南半岛北部",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "福建柏（库中P853）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:261793-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4635",
+  "name_zh": "台湾翠柏",
+  "name_sci": "Calocedrus formosana",
+  "family": "柏科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "台湾北部和中部",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "翠柏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:294855-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4636",
+  "name_zh": "白丝柏",
+  "name_sci": "Callitris columellaris",
+  "family": "柏科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "菱叶澳柏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:261760-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4637",
+  "name_zh": "菱叶澳柏",
+  "name_sci": "Callitris rhomboidea",
+  "family": "柏科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰东南部至澳大利亚东南部",
+  "life_form": "灌木或乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "白丝柏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:134233-3"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4638",
+  "name_zh": "南非维德灵顿柏",
+  "name_sci": "Widdringtonia nodiflora",
+  "family": "柏科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马拉维（穆兰杰山）至南部非洲",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "四鳞柏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:294877-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4639",
+  "name_zh": "四鳞柏",
+  "name_sci": "Tetraclinis articulata",
+  "family": "柏科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "西班牙南部、马耳他、摩洛哥至利比亚东北部",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "侧柏（库中P050）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:677193-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4640",
+  "name_zh": "菲茨罗亚柏",
+  "name_sci": "Fitzroya cupressoides",
+  "family": "柏科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "智利（湖大区）至阿根廷西南部",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "智利南美柏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:105034-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4641",
+  "name_zh": "智利南美柏",
+  "name_sci": "Austrocedrus chilensis",
+  "family": "柏科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "智利中部和中南部至阿根廷西南部",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "菲茨罗亚柏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:294848-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4642",
+  "name_zh": "新西兰肖柏",
+  "name_sci": "Libocedrus plumosa",
+  "family": "柏科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰北岛至南岛北部",
+  "life_form": "乔木",
+  "key_features": "常绿针叶树，叶鳞形或刺形",
+  "leaf": "叶交互对生或轮生",
+  "flower": "雌雄球花，无真正花被",
+  "fruit": "球果，部分肉质成浆果状",
+  "confusables": "台湾翠柏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P116",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:676929-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
