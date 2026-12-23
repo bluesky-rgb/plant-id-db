@@ -112172,5 +112172,980 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:658608-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4523",
+  "name_zh": "赤桉",
+  "name_sci": "Eucalyptus camaldulensis",
+  "family": "桃金娘科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "蓝桉（库中P023）",
+  "caution": "避免误食",
+  "danger": "剧毒",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:592777-1",
+   "https://plants.ces.ncsu.edu/plants/eucalyptus/"
+  ],
+  "notes": "毒性评级借自 NC State 桉属页面（高毒），非本种专门记录。"
+ },
+ {
+  "id": "P4524",
+  "name_zh": "冈尼桉",
+  "name_sci": "Eucalyptus gunnii",
+  "family": "桃金娘科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "塔斯马尼亚",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "雪桉（库中本阶段）",
+  "caution": "避免误食",
+  "danger": "剧毒",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:592987-1",
+   "https://plants.ces.ncsu.edu/plants/eucalyptus/"
+  ],
+  "notes": "毒性评级借自 NC State 桉属页面（高毒），非本种专门记录。"
+ },
+ {
+  "id": "P4525",
+  "name_zh": "雪桉",
+  "name_sci": "Eucalyptus pauciflora",
+  "family": "桃金娘科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰东南部至澳大利亚东南部",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "冈尼桉（库中本阶段）",
+  "caution": "避免误食",
+  "danger": "剧毒",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:593224-1",
+   "https://plants.ces.ncsu.edu/plants/eucalyptus/"
+  ],
+  "notes": "毒性评级借自 NC State 桉属页面（高毒），非本种专门记录。"
+ },
+ {
+  "id": "P4526",
+  "name_zh": "彩虹桉",
+  "name_sci": "Eucalyptus deglupta",
+  "family": "桃金娘科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "菲律宾至巴布亚地区",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "王桉（库中P303）",
+  "caution": "避免误食",
+  "danger": "剧毒",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:592872-1",
+   "https://plants.ces.ncsu.edu/plants/eucalyptus/"
+  ],
+  "notes": "毒性评级借自 NC State 桉属页面（高毒），非本种专门记录。"
+ },
+ {
+  "id": "P4527",
+  "name_zh": "巨桉",
+  "name_sci": "Eucalyptus grandis",
+  "family": "桃金娘科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "王桉（库中P303）",
+  "caution": "避免误食",
+  "danger": "剧毒",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:592976-1",
+   "https://plants.ces.ncsu.edu/plants/eucalyptus/"
+  ],
+  "notes": "毒性评级借自 NC State 桉属页面（高毒），非本种专门记录。"
+ },
+ {
+  "id": "P4528",
+  "name_zh": "异色桉",
+  "name_sci": "Eucalyptus diversicolor",
+  "family": "桃金娘科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "西澳大利亚西南部",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "王桉（库中P303）",
+  "caution": "避免误食",
+  "danger": "剧毒",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:592885-1",
+   "https://plants.ces.ncsu.edu/plants/eucalyptus/"
+  ],
+  "notes": "毒性评级借自 NC State 桉属页面（高毒），非本种专门记录。"
+ },
+ {
+  "id": "P4529",
+  "name_zh": "铁皮桉",
+  "name_sci": "Eucalyptus sideroxylon",
+  "family": "桃金娘科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰东南部至维多利亚北部",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "赤桉（库中本阶段）",
+  "caution": "避免误食",
+  "danger": "剧毒",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:593359-1",
+   "https://plants.ces.ncsu.edu/plants/eucalyptus/"
+  ],
+  "notes": "毒性评级借自 NC State 桉属页面（高毒），非本种专门记录。"
+ },
+ {
+  "id": "P4530",
+  "name_zh": "柠檬桉",
+  "name_sci": "Corymbia citriodora",
+  "family": "桃金娘科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰至新南威尔士东北部",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "斑皮桉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:986336-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 与桉属不同属，不借用桉属评级。"
+ },
+ {
+  "id": "P4531",
+  "name_zh": "斑皮桉",
+  "name_sci": "Corymbia maculata",
+  "family": "桃金娘科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新南威尔士东部至维多利亚东部",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "柠檬桉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:986338-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 与桉属不同属，不借用桉属评级。"
+ },
+ {
+  "id": "P4532",
+  "name_zh": "粉皮安哥桉",
+  "name_sci": "Angophora costata",
+  "family": "桃金娘科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新南威尔士",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "斑皮桉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:590640-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 与桉属不同属，不借用桉属评级。"
+ },
+ {
+  "id": "P4533",
+  "name_zh": "五脉白千层",
+  "name_sci": "Melaleuca quinquenervia",
+  "family": "桃金娘科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新几内亚、新喀里多尼亚、澳大利亚东部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "互叶白千层（库中P308）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:598073-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4534",
+  "name_zh": "垂枝红千层",
+  "name_sci": "Melaleuca viminalis",
+  "family": "桃金娘科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰至新南威尔士",
+  "life_form": "灌木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "红千层（库中P307）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:914221-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4535",
+  "name_zh": "卡雅白千层",
+  "name_sci": "Melaleuca cajuputi",
+  "family": "桃金娘科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中南半岛至北领地北部",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "五脉白千层（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:115161-3"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4536",
+  "name_zh": "线叶白千层",
+  "name_sci": "Melaleuca linariifolia",
+  "family": "桃金娘科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "互叶白千层（库中P308）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:598003-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4537",
+  "name_zh": "长叶白千层",
+  "name_sci": "Melaleuca leucadendra",
+  "family": "桃金娘科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "马鲁古至澳大利亚北部",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "卡雅白千层（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:598002-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4538",
+  "name_zh": "蒲桃",
+  "name_sci": "Syzygium jambos",
+  "family": "桃金娘科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国云南南部和马来西亚区西部",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "马六甲蒲桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:601802-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4539",
+  "name_zh": "洋蒲桃",
+  "name_sci": "Syzygium samarangense",
+  "family": "桃金娘科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "印度东北部至瓦努阿图北部",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "水蒲桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:602209-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4540",
+  "name_zh": "乌墨",
+  "name_sci": "Syzygium cumini",
+  "family": "桃金娘科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带亚洲至昆士兰北部",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "丁子香（库中P181）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:601603-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4541",
+  "name_zh": "马六甲蒲桃",
+  "name_sci": "Syzygium malaccense",
+  "family": "桃金娘科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中南半岛至瓦努阿图",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "洋蒲桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:601907-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4542",
+  "name_zh": "圆锥蒲桃",
+  "name_sci": "Syzygium paniculatum",
+  "family": "桃金娘科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "澳洲蒲桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:602052-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4543",
+  "name_zh": "澳洲蒲桃",
+  "name_sci": "Syzygium australe",
+  "family": "桃金娘科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "圆锥蒲桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:913371-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4544",
+  "name_zh": "水蒲桃",
+  "name_sci": "Syzygium aqueum",
+  "family": "桃金娘科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "尼科巴群岛至昆士兰北部",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "洋蒲桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:601415-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4545",
+  "name_zh": "红果仔",
+  "name_sci": "Eugenia uniflora",
+  "family": "桃金娘科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东部和南部至南美洲南部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "总苞番樱桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:596263-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4546",
+  "name_zh": "总苞番樱桃",
+  "name_sci": "Eugenia involucrata",
+  "family": "桃金娘科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "玻利维亚至乌拉圭和巴西",
+  "life_form": "亚灌木、灌木或乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "红果仔（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:98507-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4547",
+  "name_zh": "菲油果",
+  "name_sci": "Feijoa sellowiana",
+  "family": "桃金娘科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（米纳斯吉拉斯南部）至阿根廷（米西奥内斯）",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "番石榴（库中P273）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:596467-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 有其页面（以异名 Acca sellowiana 收录，https://plants.ces.ncsu.edu/plants/acca-sellowiana/），但未给毒性评级（NR）。"
+ },
+ {
+  "id": "P4548",
+  "name_zh": "草莓番石榴",
+  "name_sci": "Psidium cattleyanum",
+  "family": "桃金娘科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东部和南部至乌拉圭东北部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "番石榴（库中P273）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:600760-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4549",
+  "name_zh": "嘉宝果",
+  "name_sci": "Plinia cauliflora",
+  "family": "桃金娘科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "玻利维亚东部、巴西（伯南布哥至巴拉那）",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "卡姆果（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:203847-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4550",
+  "name_zh": "卡姆果",
+  "name_sci": "Myrciaria dubia",
+  "family": "桃金娘科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "南美洲热带南部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "嘉宝果（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:166146-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4551",
+  "name_zh": "桃金娘",
+  "name_sci": "Rhodomyrtus tomentosa",
+  "family": "桃金娘科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "热带和亚热带亚洲",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "香桃木（库中P215）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77560-3"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4552",
+  "name_zh": "多香果",
+  "name_sci": "Pimenta dioica",
+  "family": "桃金娘科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥南部至中美洲、加勒比",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "月桂多香果（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:196799-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4553",
+  "name_zh": "月桂多香果",
+  "name_sci": "Pimenta racemosa",
+  "family": "桃金娘科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "加勒比至委内瑞拉",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "多香果（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:196820-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4554",
+  "name_zh": "海岸茶树",
+  "name_sci": "Gaudium laevigatum",
+  "family": "桃金娘科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新南威尔士东部至塔斯马尼亚",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "松红梅（库中P745）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77327763-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4555",
+  "name_zh": "柳香桃",
+  "name_sci": "Agonis flexuosa",
+  "family": "桃金娘科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "西澳大利亚西南部",
+  "life_form": "灌木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "互叶白千层（库中P308）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:907823-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4556",
+  "name_zh": "卡努卡",
+  "name_sci": "Kunzea ericoides",
+  "family": "桃金娘科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰南岛北部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "松红梅（库中P745）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:912742-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4557",
+  "name_zh": "杰拉尔顿蜡花",
+  "name_sci": "Chamelaucium uncinatum",
+  "family": "桃金娘科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "西澳大利亚西部和西南部",
+  "life_form": "灌木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "松红梅（库中P745）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:592188-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4558",
+  "name_zh": "红胶木",
+  "name_sci": "Lophostemon confertus",
+  "family": "桃金娘科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "王桉（库中P303）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:910845-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4559",
+  "name_zh": "智利香桃木",
+  "name_sci": "Luma apiculata",
+  "family": "桃金娘科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "智利中南部和南部至阿根廷西南部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "香桃木（库中P215）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:144523-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4560",
+  "name_zh": "智利番石榴",
+  "name_sci": "Ugni molinae",
+  "family": "桃金娘科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "智利中部和南部至阿根廷西南部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "智利香桃木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:602598-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4561",
+  "name_zh": "柠檬香桃木",
+  "name_sci": "Backhousia citriodora",
+  "family": "桃金娘科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰",
+  "life_form": "灌木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "香桃木（库中P215）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:591026-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4562",
+  "name_zh": "松节油树",
+  "name_sci": "Syncarpia glomulifera",
+  "family": "桃金娘科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶全缘，常革质",
+  "flower": "雄蕊多数，常显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "红胶木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P114",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:66734-3"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
