@@ -96388,5 +96388,984 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:526340-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3883",
+  "name_zh": "红花半边莲",
+  "name_sci": "Lobelia cardinalis",
+  "family": "桔梗科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "加拿大南部至哥伦比亚北部",
+  "life_form": "多年生草本",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，两侧对称，常二唇形",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "大蓝半边莲（库中本阶段）",
+  "caution": "有毒，勿误食",
+  "danger": "有毒",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:142115-2",
+   "https://plants.ces.ncsu.edu/plants/lobelia-cardinalis/"
+  ],
+  "notes": "NC State 本种评为中毒，称大量误食才会中毒，症状包括恶心、呕吐、瞳孔散大、抽搐和心律失常。POWO 的“用作毒药”标记未作为依据。"
+ },
+ {
+  "id": "P3884",
+  "name_zh": "南非半边莲（六倍利）",
+  "name_sci": "Lobelia erinus",
+  "family": "桔梗科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲和南部非洲",
+  "life_form": "一年生草本或亚灌木",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，两侧对称，常二唇形",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "半边莲（库中本阶段）",
+  "caution": "有毒，勿误食",
+  "danger": "有毒",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:143240-1",
+   "https://plants.ces.ncsu.edu/plants/lobelia-erinus/"
+  ],
+  "notes": "NC State 本种评为中毒。"
+ },
+ {
+  "id": "P3885",
+  "name_zh": "大蓝半边莲",
+  "name_sci": "Lobelia siphilitica",
+  "family": "桔梗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中南部和东南部至美国中西部和东部",
+  "life_form": "多年生草本",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，两侧对称，常二唇形",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "红花半边莲（库中本阶段）",
+  "caution": "勿误食",
+  "danger": "注意",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:143861-1",
+   "https://plants.ces.ncsu.edu/plants/lobelia-siphilitica/"
+  ],
+  "notes": "NC State 本种评为低毒。"
+ },
+ {
+  "id": "P3886",
+  "name_zh": "柔毛半边莲",
+  "name_sci": "Lobelia puberula",
+  "family": "桔梗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，两侧对称，常二唇形",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "大蓝半边莲（库中本阶段）",
+  "caution": "勿误食",
+  "danger": "注意",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:143720-1",
+   "https://plants.ces.ncsu.edu/plants/lobelia-puberula/"
+  ],
+  "notes": "NC State 本种评为低毒，称含山梗菜碱等生物碱，误食可致恶心、呕吐、腹泻等。"
+ },
+ {
+  "id": "P3887",
+  "name_zh": "穗花半边莲",
+  "name_sci": "Lobelia spicata",
+  "family": "桔梗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，两侧对称，常二唇形",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "柔毛半边莲（库中本阶段）",
+  "caution": "勿误食",
+  "danger": "注意",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:143875-1",
+   "https://plants.ces.ncsu.edu/plants/lobelia-spicata/"
+  ],
+  "notes": "NC State 本种评为低毒。页面关于小型哺乳动物的说明未作为依据。"
+ },
+ {
+  "id": "P3888",
+  "name_zh": "囊果半边莲",
+  "name_sci": "Lobelia inflata",
+  "family": "桔梗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中北部和东部",
+  "life_form": "一年生或二年生草本",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，两侧对称，常二唇形",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "穗花半边莲（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:143415-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属各种的 NC State 评级不一致（低毒与中毒都有），按规则未借用。"
+ },
+ {
+  "id": "P3889",
+  "name_zh": "半边莲",
+  "name_sci": "Lobelia chinensis",
+  "family": "桔梗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅中部至日本",
+  "life_form": "多年生草本",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，两侧对称，常二唇形",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "南非半边莲（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:143086-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属各种的 NC State 评级不一致（低毒与中毒都有），按规则未借用。"
+ },
+ {
+  "id": "P3890",
+  "name_zh": "图帕半边莲",
+  "name_sci": "Lobelia tupa",
+  "family": "桔梗科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "智利中南部",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，两侧对称，常二唇形",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "红花半边莲（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:142431-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属各种的 NC State 评级不一致（低毒与中毒都有），按规则未借用。"
+ },
+ {
+  "id": "P3891",
+  "name_zh": "西南山梗菜",
+  "name_sci": "Lobelia seguinii",
+  "family": "桔梗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至中南半岛北部、台湾",
+  "life_form": "亚灌木或灌木",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，两侧对称，常二唇形",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "德氏半边莲（库中P516）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:143837-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属各种的 NC State 评级不一致（低毒与中毒都有），按规则未借用。"
+ },
+ {
+  "id": "P3892",
+  "name_zh": "雷氏半边莲",
+  "name_sci": "Lobelia reverchonii",
+  "family": "桔梗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "得克萨斯、路易斯安那",
+  "life_form": "多年生草本",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，两侧对称，常二唇形",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "柔毛半边莲（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:288433-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属各种的 NC State 评级不一致（低毒与中毒都有），按规则未借用。"
+ },
+ {
+  "id": "P3893",
+  "name_zh": "卡尔姆半边莲",
+  "name_sci": "Lobelia kalmii",
+  "family": "桔梗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚北极美洲至美国北部",
+  "life_form": "多年生草本",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，两侧对称，常二唇形",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "穗花半边莲（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:143437-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属各种的 NC State 评级不一致（低毒与中毒都有），按规则未借用。"
+ },
+ {
+  "id": "P3894",
+  "name_zh": "水生半边莲",
+  "name_sci": "Lobelia dortmanna",
+  "family": "桔梗科",
+  "continents": [
+   "北美洲",
+   "欧洲"
+  ],
+  "distribution": "加拿大至美国中北部和东北部、北欧和西欧",
+  "life_form": "水生多年生草本",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，两侧对称，常二唇形",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "卡尔姆半边莲（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:143206-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属各种的 NC State 评级不一致（低毒与中毒都有），按规则未借用。"
+ },
+ {
+  "id": "P3895",
+  "name_zh": "溪边同瓣花",
+  "name_sci": "Isotoma fluviatilis",
+  "family": "桔梗科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部和东南部",
+  "life_form": "多年生草本",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，两侧对称，常二唇形",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "长星花（库中本阶段）",
+  "caution": "勿误食",
+  "danger": "注意",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:142613-1",
+   "https://plants.ces.ncsu.edu/plants/isotoma-fluviatilis/"
+  ],
+  "notes": "NC State 本种评为低毒。"
+ },
+ {
+  "id": "P3896",
+  "name_zh": "长星花",
+  "name_sci": "Hippobroma longiflora",
+  "family": "桔梗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "牙买加",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，两侧对称，常二唇形",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "溪边同瓣花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1133957-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒药”标记未作为依据。"
+ },
+ {
+  "id": "P3897",
+  "name_zh": "丽唐氏草",
+  "name_sci": "Downingia elegans",
+  "family": "桔梗科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西南部至加利福尼亚北部",
+  "life_form": "一年生草本",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，两侧对称，常二唇形",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "水生半边莲（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:142434-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3898",
+  "name_zh": "桃叶风铃草",
+  "name_sci": "Campanula persicifolia",
+  "family": "桔梗科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西西伯利亚、土耳其至北高加索",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，常钟状，辐射对称",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "阔叶风铃草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:140828-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3899",
+  "name_zh": "圆叶风铃草",
+  "name_sci": "Campanula rotundifolia",
+  "family": "桔梗科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至俄罗斯远东",
+  "life_form": "多年生草本",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，常钟状，辐射对称",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "舒氏风铃草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30036649-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3900",
+  "name_zh": "风铃草",
+  "name_sci": "Campanula medium",
+  "family": "桔梗科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "法国东南部至意大利北部和中部",
+  "life_form": "二年生草本",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，常钟状，辐射对称",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "桃叶风铃草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:140670-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3901",
+  "name_zh": "舒氏风铃草",
+  "name_sci": "Campanula scheuchzeri",
+  "family": "桔梗科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲山地",
+  "life_form": "多年生草本",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，常钟状，辐射对称",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "圆叶风铃草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:141057-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3902",
+  "name_zh": "塞尔维亚风铃草",
+  "name_sci": "Campanula poscharskyana",
+  "family": "桔梗科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "克罗地亚至黑山",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，常钟状，辐射对称",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "达尔马提亚风铃草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:140870-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3903",
+  "name_zh": "蔓延风铃草",
+  "name_sci": "Campanula rapunculoides",
+  "family": "桔梗科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至中亚",
+  "life_form": "多年生草本",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，常钟状，辐射对称",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "荨麻叶风铃草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:140949-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3904",
+  "name_zh": "达尔马提亚风铃草",
+  "name_sci": "Campanula portenschlagiana",
+  "family": "桔梗科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "克罗地亚至黑塞哥维那",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，常钟状，辐射对称",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "塞尔维亚风铃草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:140868-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3905",
+  "name_zh": "荨麻叶风铃草",
+  "name_sci": "Campanula trachelium",
+  "family": "桔梗科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至中亚、地中海至伊朗",
+  "life_form": "多年生草本",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，常钟状，辐射对称",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "蔓延风铃草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:141236-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3906",
+  "name_zh": "喀尔巴阡风铃草",
+  "name_sci": "Campanula carpatica",
+  "family": "桔梗科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "喀尔巴阡山脉",
+  "life_form": "多年生草本",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，常钟状，辐射对称",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "佐伊斯风铃草（库中P769）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:140068-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3907",
+  "name_zh": "阔叶风铃草",
+  "name_sci": "Campanula latifolia",
+  "family": "桔梗科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西南西伯利亚、西亚至喜马拉雅中部",
+  "life_form": "多年生草本",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，常钟状，辐射对称",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "荨麻叶风铃草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:140562-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3908",
+  "name_zh": "乳白风铃草",
+  "name_sci": "Campanula lactiflora",
+  "family": "桔梗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其东北部至伊朗西北部",
+  "life_form": "多年生草本",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，常钟状，辐射对称",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "阔叶风铃草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:140535-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3909",
+  "name_zh": "紫斑风铃草",
+  "name_sci": "Campanula punctata",
+  "family": "桔梗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "东西伯利亚至中国和日本",
+  "life_form": "多年生草本",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，常钟状，辐射对称",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "风铃草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:140913-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3910",
+  "name_zh": "卡尔帕索斯风铃草",
+  "name_sci": "Campanula carpatha",
+  "family": "桔梗科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "希腊卡尔帕索斯岛、卡索斯岛和萨里亚岛",
+  "life_form": "二年生草本",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，常钟状，辐射对称",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "风铃草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:140067-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3911",
+  "name_zh": "罗马尼亚风铃草",
+  "name_sci": "Campanula romanica",
+  "family": "桔梗科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "罗马尼亚东南部（多布罗加）",
+  "life_form": "多年生草本",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，常钟状，辐射对称",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "喀尔巴阡风铃草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77176736-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3912",
+  "name_zh": "轮叶沙参",
+  "name_sci": "Adenophora triphylla",
+  "family": "桔梗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "南西伯利亚至萨哈林和中南半岛北部",
+  "life_form": "多年生草本",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，常钟状，辐射对称",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "桔梗（库中P431）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:139531-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3913",
+  "name_zh": "党参",
+  "name_sci": "Codonopsis pilosula",
+  "family": "桔梗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "蒙古至朝鲜半岛和中国",
+  "life_form": "攀援块茎地下芽植物",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，常钟状，辐射对称",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "羊乳（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:141829-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3914",
+  "name_zh": "羊乳",
+  "name_sci": "Codonopsis lanceolata",
+  "family": "桔梗科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国、朝鲜半岛、日本",
+  "life_form": "攀援块茎地下芽植物",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，常钟状，辐射对称",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "党参（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:141808-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3915",
+  "name_zh": "羊须草",
+  "name_sci": "Jasione montana",
+  "family": "桔梗科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至非洲西北部",
+  "life_form": "一年生或二年生草本",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，常钟状，辐射对称",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "圆头牧根草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:142679-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3916",
+  "name_zh": "蓝花参",
+  "name_sci": "Wahlenbergia marginata",
+  "family": "桔梗科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带亚洲",
+  "life_form": "一年生草本或亚灌木",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，常钟状，辐射对称",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "维纳斯镜草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:145830-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3917",
+  "name_zh": "穗花牧根草",
+  "name_sci": "Phyteuma spicatum",
+  "family": "桔梗科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲",
+  "life_form": "多年生草本",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，常钟状，辐射对称",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "魔爪花（库中P768）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:144490-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3918",
+  "name_zh": "圆头牧根草",
+  "name_sci": "Phyteuma orbiculare",
+  "family": "桔梗科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲",
+  "life_form": "多年生草本",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，常钟状，辐射对称",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "羊须草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:144438-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3919",
+  "name_zh": "维纳斯镜草",
+  "name_sci": "Legousia speculum-veneris",
+  "family": "桔梗科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至伊朗",
+  "life_form": "一年生草本",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，常钟状，辐射对称",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "穿叶异檐花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60457789-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3920",
+  "name_zh": "夕雾",
+  "name_sci": "Trachelium caeruleum",
+  "family": "桔梗科",
+  "continents": [
+   "非洲",
+   "欧洲"
+  ],
+  "distribution": "马卡罗尼西亚、地中海西部",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，常钟状，辐射对称",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "西西里夕雾（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:145511-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3921",
+  "name_zh": "西西里夕雾",
+  "name_sci": "Trachelium lanceolatum",
+  "family": "桔梗科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "西西里岛",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，常钟状，辐射对称",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "夕雾（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:145515-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3922",
+  "name_zh": "穿叶异檐花",
+  "name_sci": "Triodanis perfoliata",
+  "family": "桔梗科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "北美至南美南部",
+  "life_form": "一年生草本",
+  "key_features": "常具白色乳汁",
+  "leaf": "单叶，常互生",
+  "flower": "花冠合瓣，常钟状，辐射对称",
+  "fruit": "蒴果，稀浆果",
+  "confusables": "维纳斯镜草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P98",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:258447-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
