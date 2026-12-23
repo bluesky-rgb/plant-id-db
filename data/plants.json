@@ -109228,5 +109228,982 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:540426-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4403",
+  "name_zh": "好望角芦荟",
+  "name_sci": "Aloe ferox",
+  "family": "阿福花科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省至莱索托",
+  "life_form": "肉质灌木或乔木",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "库拉索芦荟（库中P284）",
+  "caution": "误食可致轻度不适",
+  "danger": "注意",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:529449-1",
+   "https://plants.ces.ncsu.edu/plants/aloe/"
+  ],
+  "notes": "毒性评级借自 NC State 芦荟属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4404",
+  "name_zh": "山地芦荟",
+  "name_sci": "Aloe marlothii",
+  "family": "阿福花科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "博茨瓦纳东南部至夸祖鲁-纳塔尔",
+  "life_form": "肉质灌木或乔木",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "好望角芦荟（库中本阶段）",
+  "caution": "误食可致轻度不适",
+  "danger": "注意",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:529640-1",
+   "https://plants.ces.ncsu.edu/plants/aloe/"
+  ],
+  "notes": "毒性评级借自 NC State 芦荟属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4405",
+  "name_zh": "皂芦荟",
+  "name_sci": "Aloe maculata",
+  "family": "阿福花科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南部非洲",
+  "life_form": "肉质亚灌木",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "库拉索芦荟（库中P284）",
+  "caution": "误食可致轻度不适",
+  "danger": "注意",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77122815-1",
+   "https://plants.ces.ncsu.edu/plants/aloe/"
+  ],
+  "notes": "毒性评级借自 NC State 芦荟属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4406",
+  "name_zh": "短叶芦荟",
+  "name_sci": "Aloe brevifolia",
+  "family": "阿福花科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "肉质亚灌木",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "帝王锦（库中本阶段）",
+  "caution": "误食可致轻度不适",
+  "danger": "注意",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:529274-1",
+   "https://plants.ces.ncsu.edu/plants/aloe/"
+  ],
+  "notes": "毒性评级借自 NC State 芦荟属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4407",
+  "name_zh": "珊瑚芦荟",
+  "name_sci": "Aloe striata",
+  "family": "阿福花科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省",
+  "life_form": "肉质多年生草本",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "皂芦荟（库中本阶段）",
+  "caution": "误食可致轻度不适",
+  "danger": "注意",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:529928-1",
+   "https://plants.ces.ncsu.edu/plants/aloe/"
+  ],
+  "notes": "毒性评级借自 NC State 芦荟属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4408",
+  "name_zh": "尤文纳芦荟",
+  "name_sci": "Aloe juvenna",
+  "family": "阿福花科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "肯尼亚西南部至坦桑尼亚北部",
+  "life_form": "肉质亚灌木",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "螺旋芦荟（库中P1029）",
+  "caution": "误食可致轻度不适",
+  "danger": "注意",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:529555-1",
+   "https://plants.ces.ncsu.edu/plants/aloe/"
+  ],
+  "notes": "毒性评级借自 NC State 芦荟属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4409",
+  "name_zh": "帝王锦",
+  "name_sci": "Aloe humilis",
+  "family": "阿福花科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省南部",
+  "life_form": "肉质多年生草本",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "短叶芦荟（库中本阶段）",
+  "caution": "误食可致轻度不适",
+  "danger": "注意",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:529528-1",
+   "https://plants.ces.ncsu.edu/plants/aloe/"
+  ],
+  "notes": "毒性评级借自 NC State 芦荟属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4410",
+  "name_zh": "范巴伦芦荟",
+  "name_sci": "Aloe vanbalenii",
+  "family": "阿福花科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "夸祖鲁-纳塔尔至埃斯瓦蒂尼",
+  "life_form": "肉质亚灌木",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "山地芦荟（库中本阶段）",
+  "caution": "误食可致轻度不适",
+  "danger": "注意",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:530002-1",
+   "https://plants.ces.ncsu.edu/plants/aloe/"
+  ],
+  "notes": "毒性评级借自 NC State 芦荟属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4411",
+  "name_zh": "绫锦",
+  "name_sci": "Aristaloe aristata",
+  "family": "阿福花科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南部非洲",
+  "life_form": "肉质多年生草本",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "帝王锦（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77142512-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 属于芦荟近缘的独立属，按规则不跨属借用芦荟属评级。"
+ },
+ {
+  "id": "P4412",
+  "name_zh": "扇芦荟",
+  "name_sci": "Kumara plicatilis",
+  "family": "阿福花科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "肉质灌木或乔木",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "箭袋树（库中P501）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77137999-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 属于芦荟近缘的独立属，按规则不跨属借用芦荟属评级。"
+ },
+ {
+  "id": "P4413",
+  "name_zh": "攀援芦荟",
+  "name_sci": "Aloiampelos ciliaris",
+  "family": "阿福花科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省南部",
+  "life_form": "肉质灌木",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "木立芦荟（库中P1027）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77125496-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 属于芦荟近缘的独立属，按规则不跨属借用芦荟属评级。"
+ },
+ {
+  "id": "P4414",
+  "name_zh": "杜氏萱草",
+  "name_sci": "Hemerocallis dumortieri",
+  "family": "阿福花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（吉林南部）？、朝鲜",
+  "life_form": "多年生草本",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "大苞萱草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:536328-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 萱草属页面仅提到对猫有毒，宠物信息不计入。"
+ },
+ {
+  "id": "P4415",
+  "name_zh": "北黄花菜",
+  "name_sci": "Hemerocallis lilioasphodelus",
+  "family": "阿福花科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "阿尔卑斯山东南部、阿尔巴尼亚东北部、西伯利亚西南部至韩国南部",
+  "life_form": "多年生草本或块茎地下芽植物",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "萱草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:536346-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 萱草属页面仅提到对猫有毒，宠物信息不计入。"
+ },
+ {
+  "id": "P4416",
+  "name_zh": "萱草",
+  "name_sci": "Hemerocallis fulva",
+  "family": "阿福花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至温带东亚",
+  "life_form": "多年生草本或根茎地下芽植物",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "北黄花菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:536335-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 本种页面仅提到对猫有毒，宠物信息不计入。"
+ },
+ {
+  "id": "P4417",
+  "name_zh": "大苞萱草",
+  "name_sci": "Hemerocallis middendorffii",
+  "family": "阿福花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国和日本",
+  "life_form": "多年生草本或块茎地下芽植物",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "杜氏萱草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:536353-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 萱草属页面仅提到对猫有毒，宠物信息不计入。"
+ },
+ {
+  "id": "P4418",
+  "name_zh": "北海道萱草",
+  "name_sci": "Hemerocallis thunbergii",
+  "family": "阿福花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本（北海道东部和南部）",
+  "life_form": "多年生草本或块茎地下芽植物",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "北黄花菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:536372-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 萱草属页面仅提到对猫有毒，宠物信息不计入。"
+ },
+ {
+  "id": "P4419",
+  "name_zh": "火炬花",
+  "name_sci": "Kniphofia uvaria",
+  "family": "阿福花科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部和南部",
+  "life_form": "多年生草本",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "鲁珀火炬花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:537112-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4420",
+  "name_zh": "鲁珀火炬花",
+  "name_sci": "Kniphofia rooperi",
+  "family": "阿福花科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省东南部至夸祖鲁-纳塔尔",
+  "life_form": "多年生草本",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "火炬花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:537087-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4421",
+  "name_zh": "诺斯火炬花",
+  "name_sci": "Kniphofia northiae",
+  "family": "阿福花科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "东开普至夸祖鲁-纳塔尔",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "有茎火炬花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:537063-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4422",
+  "name_zh": "有茎火炬花",
+  "name_sci": "Kniphofia caulescens",
+  "family": "阿福花科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "东开普至夸祖鲁-纳塔尔西部",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "诺斯火炬花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:536999-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4423",
+  "name_zh": "须尾草",
+  "name_sci": "Bulbine frutescens",
+  "family": "阿福花科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南部非洲",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "库拉索芦荟（库中P284）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:532169-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4424",
+  "name_zh": "斜叶鲨鱼掌",
+  "name_sci": "Gasteria obliqua",
+  "family": "阿福花科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省东南部",
+  "life_form": "肉质多年生草本",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "卧牛（库中P1032）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:535810-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4425",
+  "name_zh": "京之华",
+  "name_sci": "Haworthia cymbiformis",
+  "family": "阿福花科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省南部和东南部",
+  "life_form": "肉质多年生草本",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "玉露（库中P1028）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:536035-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4426",
+  "name_zh": "琉璃殿",
+  "name_sci": "Haworthiopsis limifolia",
+  "family": "阿福花科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "莫桑比克南部至普马兰加南部",
+  "life_form": "肉质多年生草本",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "十二之卷（库中P1039）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77138013-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4427",
+  "name_zh": "黄日光兰",
+  "name_sci": "Asphodeline lutea",
+  "family": "阿福花科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "地中海至高加索",
+  "life_form": "多年生草本",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "分枝日光兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:531414-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4428",
+  "name_zh": "分枝日光兰",
+  "name_sci": "Asphodelus ramosus",
+  "family": "阿福花科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "加那利群岛、地中海至伊拉克",
+  "life_form": "块茎地下芽植物",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "白花日光兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:531548-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4429",
+  "name_zh": "白花日光兰",
+  "name_sci": "Asphodelus albus",
+  "family": "阿福花科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "法国西部至西班牙中西部和阿尔卑斯山西部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "分枝日光兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:531456-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4430",
+  "name_zh": "管叶日光兰",
+  "name_sci": "Asphodelus fistulosus",
+  "family": "阿福花科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚、地中海至阿拉伯半岛、毛里求斯",
+  "life_form": "根茎地下芽植物",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "分枝日光兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:531496-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4431",
+  "name_zh": "窄叶独尾草",
+  "name_sci": "Eremurus stenophyllus",
+  "family": "阿福花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "伊朗至巴基斯坦和中亚",
+  "life_form": "多年生草本或块茎地下芽植物",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "粗壮独尾草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:534738-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4432",
+  "name_zh": "喜马拉雅独尾草",
+  "name_sci": "Eremurus himalaicus",
+  "family": "阿福花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿富汗至西喜马拉雅",
+  "life_form": "多年生草本或块茎地下芽植物",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "艾奇逊独尾草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:534701-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4433",
+  "name_zh": "粗壮独尾草",
+  "name_sci": "Eremurus robustus",
+  "family": "阿福花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中亚",
+  "life_form": "多年生草本或块茎地下芽植物",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "窄叶独尾草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:534729-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4434",
+  "name_zh": "艾奇逊独尾草",
+  "name_sci": "Eremurus aitchisonii",
+  "family": "阿福花科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中亚至巴基斯坦",
+  "life_form": "多年生草本或块茎地下芽植物",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "喜马拉雅独尾草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:534666-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4435",
+  "name_zh": "反卷山菅兰",
+  "name_sci": "Dianella revoluta",
+  "family": "阿福花科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部和南部",
+  "life_form": "亚灌木",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "山菅兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:533863-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4436",
+  "name_zh": "山菅兰",
+  "name_sci": "Dianella ensifolia",
+  "family": "阿福花科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带非洲南部（奇马尼马尼山）至热带和亚热带亚洲",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "反卷山菅兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:533828-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4437",
+  "name_zh": "短茎山菅兰",
+  "name_sci": "Dianella brevicaulis",
+  "family": "阿福花科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚南部",
+  "life_form": "亚灌木",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "反卷山菅兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:984160-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4438",
+  "name_zh": "黑果山菅兰",
+  "name_sci": "Dianella nigra",
+  "family": "阿福花科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰",
+  "life_form": "亚灌木",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "山菅兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:533851-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4439",
+  "name_zh": "塔斯马尼亚山菅兰",
+  "name_sci": "Dianella tasmanica",
+  "family": "阿福花科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新南威尔士东南部至塔斯马尼亚",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "反卷山菅兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:533871-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4440",
+  "name_zh": "南方黄脂木",
+  "name_sci": "Xanthorrhoea australis",
+  "family": "阿福花科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东南部",
+  "life_form": "灌木",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "黄脂木（库中P024）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:444046-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4441",
+  "name_zh": "普氏黄脂木",
+  "name_sci": "Xanthorrhoea preissii",
+  "family": "阿福花科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "西澳大利亚西部",
+  "life_form": "灌木",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "南方黄脂木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:444058-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4442",
+  "name_zh": "山麻兰",
+  "name_sci": "Phormium colensoi",
+  "family": "阿福花科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰（含斯图尔特岛）",
+  "life_form": "多年生草本",
+  "key_features": "叶常基生成丛，部分属肉质",
+  "leaf": "叶线形或剑形，部分属肉质多汁",
+  "flower": "花被片六枚",
+  "fruit": "蒴果或浆果",
+  "confusables": "新西兰麻（库中P316）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P111",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:539914-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
