@@ -103303,5 +103303,982 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:321280-2"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4163",
+  "name_zh": "黄独",
+  "name_sci": "Dioscorea bulbifera",
+  "family": "薯蓣科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "旧世界热带和亚热带至澳大利亚",
+  "life_form": "攀援块茎地下芽植物",
+  "key_features": "多为缠绕藤本，具块茎或根状茎",
+  "leaf": "叶互生，常心形，具弧形基出脉",
+  "flower": "花小，单性，多雌雄异株",
+  "fruit": "蒴果常具三翅，或为浆果",
+  "confusables": "薯蓣（库中P377）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323908-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 本种页面未给出毒性评级（NR）。 POWO 标注“用作毒药”，非人体毒性评级，未采用。"
+ },
+ {
+  "id": "P4164",
+  "name_zh": "龟甲龙",
+  "name_sci": "Dioscorea elephantipes",
+  "family": "薯蓣科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省",
+  "life_form": "攀援茎基地下芽植物",
+  "key_features": "多为缠绕藤本，具块茎或根状茎",
+  "leaf": "叶互生，常心形，具弧形基出脉",
+  "flower": "花小，单性，多雌雄异株",
+  "fruit": "蒴果常具三翅，或为浆果",
+  "confusables": "墨西哥龟甲龙（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:317936-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4165",
+  "name_zh": "参薯",
+  "name_sci": "Dioscorea alata",
+  "family": "薯蓣科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带亚洲",
+  "life_form": "攀援块茎地下芽植物",
+  "key_features": "多为缠绕藤本，具块茎或根状茎",
+  "leaf": "叶互生，常心形，具弧形基出脉",
+  "flower": "花小，单性，多雌雄异株",
+  "fruit": "蒴果常具三翅，或为浆果",
+  "confusables": "薯蓣（库中P377）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:317625-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 标注“用作毒药”，非人体毒性评级，未采用。"
+ },
+ {
+  "id": "P4166",
+  "name_zh": "北美野山药",
+  "name_sci": "Dioscorea villosa",
+  "family": "薯蓣科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "安大略南部至美国中东部",
+  "life_form": "攀援根茎地下芽植物",
+  "key_features": "多为缠绕藤本，具块茎或根状茎",
+  "leaf": "叶互生，常心形，具弧形基出脉",
+  "flower": "花小，单性，多雌雄异株",
+  "fruit": "蒴果常具三翅，或为浆果",
+  "confusables": "薯蓣（库中P377）",
+  "caution": "药用据报可致肾损伤",
+  "danger": "注意",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:318778-1",
+   "https://plants.ces.ncsu.edu/plants/dioscorea-villosa/"
+  ],
+  "notes": "NC State 本种页面未给出评级（NR），但提到药用据报可致肾损伤，按警告标为注意。"
+ },
+ {
+  "id": "P4167",
+  "name_zh": "欧洲薯蓣",
+  "name_sci": "Dioscorea communis",
+  "family": "薯蓣科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "亚速尔群岛、西欧至地中海和伊朗北部",
+  "life_form": "攀援块茎地下芽植物",
+  "key_features": "多为缠绕藤本，具块茎或根状茎",
+  "leaf": "叶互生，常心形，具弧形基出脉",
+  "flower": "花小，单性，多雌雄异株",
+  "fruit": "蒴果常具三翅，或为浆果",
+  "confusables": "高加索薯蓣（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:20005752-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4168",
+  "name_zh": "甜薯",
+  "name_sci": "Dioscorea esculenta",
+  "family": "薯蓣科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带亚洲",
+  "life_form": "攀援块茎地下芽植物",
+  "key_features": "多为缠绕藤本，具块茎或根状茎",
+  "leaf": "叶互生，常心形，具弧形基出脉",
+  "flower": "花小，单性，多雌雄异株",
+  "fruit": "蒴果常具三翅，或为浆果",
+  "confusables": "参薯（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:317946-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4169",
+  "name_zh": "卡宴薯蓣",
+  "name_sci": "Dioscorea cayenensis",
+  "family": "薯蓣科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲西部和中西部",
+  "life_form": "攀援块茎地下芽植物",
+  "key_features": "多为缠绕藤本，具块茎或根状茎",
+  "leaf": "叶互生，常心形，具弧形基出脉",
+  "flower": "花小，单性，多雌雄异株",
+  "fruit": "蒴果常具三翅，或为浆果",
+  "confusables": "非洲苦薯（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:317788-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4170",
+  "name_zh": "日本薯蓣",
+  "name_sci": "Dioscorea japonica",
+  "family": "薯蓣科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿萨姆至日本",
+  "life_form": "攀援块茎地下芽植物",
+  "key_features": "多为缠绕藤本，具块茎或根状茎",
+  "leaf": "叶互生，常心形，具弧形基出脉",
+  "flower": "花小，单性，多雌雄异株",
+  "fruit": "蒴果常具三翅，或为浆果",
+  "confusables": "薯蓣（库中P377）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927492-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4171",
+  "name_zh": "三裂薯蓣",
+  "name_sci": "Dioscorea trifida",
+  "family": "薯蓣科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带美洲",
+  "life_form": "攀援块茎地下芽植物",
+  "key_features": "多为缠绕藤本，具块茎或根状茎",
+  "leaf": "叶互生，常心形，具弧形基出脉",
+  "flower": "花小，单性，多雌雄异株",
+  "fruit": "蒴果常具三翅，或为浆果",
+  "confusables": "参薯（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323927-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4172",
+  "name_zh": "穿龙薯蓣",
+  "name_sci": "Dioscorea nipponica",
+  "family": "薯蓣科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国北部和中部至日本北部和中部",
+  "life_form": "攀援根茎地下芽植物",
+  "key_features": "多为缠绕藤本，具块茎或根状茎",
+  "leaf": "叶互生，常心形，具弧形基出脉",
+  "flower": "花小，单性，多雌雄异株",
+  "fruit": "蒴果常具三翅，或为浆果",
+  "confusables": "盾叶薯蓣（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:318323-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4173",
+  "name_zh": "墨西哥复叶薯蓣",
+  "name_sci": "Dioscorea composita",
+  "family": "薯蓣科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至中美洲",
+  "life_form": "攀援块茎地下芽植物",
+  "key_features": "多为缠绕藤本，具块茎或根状茎",
+  "leaf": "叶互生，常心形，具弧形基出脉",
+  "flower": "花小，单性，多雌雄异株",
+  "fruit": "蒴果常具三翅，或为浆果",
+  "confusables": "墨西哥龟甲龙（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:317823-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4174",
+  "name_zh": "非洲苦薯",
+  "name_sci": "Dioscorea dumetorum",
+  "family": "薯蓣科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带和南部非洲",
+  "life_form": "攀援块茎地下芽植物",
+  "key_features": "多为缠绕藤本，具块茎或根状茎",
+  "leaf": "叶互生，常心形，具弧形基出脉",
+  "flower": "花小，单性，多雌雄异株",
+  "fruit": "蒴果常具三翅，或为浆果",
+  "confusables": "卡宴薯蓣（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:317919-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4175",
+  "name_zh": "墨西哥龟甲龙",
+  "name_sci": "Dioscorea mexicana",
+  "family": "薯蓣科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至哥伦比亚北部",
+  "life_form": "攀援茎基地下芽植物",
+  "key_features": "多为缠绕藤本，具块茎或根状茎",
+  "leaf": "叶互生，常心形，具弧形基出脉",
+  "flower": "花小，单性，多雌雄异株",
+  "fruit": "蒴果常具三翅，或为浆果",
+  "confusables": "龟甲龙（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:318262-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4176",
+  "name_zh": "五叶薯蓣",
+  "name_sci": "Dioscorea pentaphylla",
+  "family": "薯蓣科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带亚洲至澳大利亚北部",
+  "life_form": "攀援块茎地下芽植物",
+  "key_features": "多为缠绕藤本，具块茎或根状茎",
+  "leaf": "叶互生，常心形，具弧形基出脉",
+  "flower": "花小，单性，多雌雄异株",
+  "fruit": "蒴果常具三翅，或为浆果",
+  "confusables": "黄独（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:318398-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4177",
+  "name_zh": "桑给巴尔薯蓣",
+  "name_sci": "Dioscorea sansibarensis",
+  "family": "薯蓣科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲、科摩罗、马达加斯加",
+  "life_form": "攀援块茎地下芽植物",
+  "key_features": "多为缠绕藤本，具块茎或根状茎",
+  "leaf": "叶互生，常心形，具弧形基出脉",
+  "flower": "花小，单性，多雌雄异株",
+  "fruit": "蒴果常具三翅，或为浆果",
+  "confusables": "黄独（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:318552-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4178",
+  "name_zh": "盾叶薯蓣",
+  "name_sci": "Dioscorea zingiberensis",
+  "family": "薯蓣科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至越南",
+  "life_form": "攀援根茎地下芽植物",
+  "key_features": "多为缠绕藤本，具块茎或根状茎",
+  "leaf": "叶互生，常心形，具弧形基出脉",
+  "flower": "花小，单性，多雌雄异株",
+  "fruit": "蒴果常具三翅，或为浆果",
+  "confusables": "穿龙薯蓣（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:318807-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4179",
+  "name_zh": "对叶薯蓣",
+  "name_sci": "Dioscorea oppositifolia",
+  "family": "薯蓣科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至缅甸",
+  "life_form": "攀援块茎地下芽植物",
+  "key_features": "多为缠绕藤本，具块茎或根状茎",
+  "leaf": "叶互生，常心形，具弧形基出脉",
+  "flower": "花小，单性，多雌雄异株",
+  "fruit": "蒴果常具三翅，或为浆果",
+  "confusables": "薯蓣（库中P377）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:318348-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4180",
+  "name_zh": "高加索薯蓣",
+  "name_sci": "Dioscorea caucasica",
+  "family": "薯蓣科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "高加索西部",
+  "life_form": "攀援根茎地下芽植物",
+  "key_features": "多为缠绕藤本，具块茎或根状茎",
+  "leaf": "叶互生，常心形，具弧形基出脉",
+  "flower": "花小，单性，多雌雄异株",
+  "fruit": "蒴果常具三翅，或为浆果",
+  "confusables": "欧洲薯蓣（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:317786-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4181",
+  "name_zh": "繁花薯蓣",
+  "name_sci": "Dioscorea floribunda",
+  "family": "薯蓣科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥中部至中美洲",
+  "life_form": "攀援块茎地下芽植物",
+  "key_features": "多为缠绕藤本，具块茎或根状茎",
+  "leaf": "叶互生，常心形，具弧形基出脉",
+  "flower": "花小，单性，多雌雄异株",
+  "fruit": "蒴果常具三翅，或为浆果",
+  "confusables": "墨西哥复叶薯蓣（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:317970-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4182",
+  "name_zh": "蒟蒻薯",
+  "name_sci": "Tacca leontopetaloides",
+  "family": "薯蓣科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "旧世界热带至太平洋",
+  "life_form": "块茎地下芽植物",
+  "key_features": "多为缠绕藤本，具块茎或根状茎",
+  "leaf": "叶互生，常心形，具弧形基出脉",
+  "flower": "花小，单性，多雌雄异株",
+  "fruit": "蒴果常具三翅，或为浆果",
+  "confusables": "掌叶箭根薯（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:827910-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4183",
+  "name_zh": "箭根薯",
+  "name_sci": "Tacca chantrieri",
+  "family": "薯蓣科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿萨姆至中国南部和马来半岛",
+  "life_form": "根茎地下芽植物",
+  "key_features": "多为缠绕藤本，具块茎或根状茎",
+  "leaf": "叶互生，常心形，具弧形基出脉",
+  "flower": "花小，单性，多雌雄异株",
+  "fruit": "蒴果常具三翅，或为浆果",
+  "confusables": "全缘叶箭根薯（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:827891-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4184",
+  "name_zh": "全缘叶箭根薯",
+  "name_sci": "Tacca integrifolia",
+  "family": "薯蓣科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "不丹至西马来西亚地区",
+  "life_form": "多年生草本或根茎地下芽植物",
+  "key_features": "多为缠绕藤本，具块茎或根状茎",
+  "leaf": "叶互生，常心形，具弧形基出脉",
+  "flower": "花小，单性，多雌雄异株",
+  "fruit": "蒴果常具三翅，或为浆果",
+  "confusables": "箭根薯（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:827904-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4185",
+  "name_zh": "掌叶箭根薯",
+  "name_sci": "Tacca palmata",
+  "family": "薯蓣科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中南半岛至马来西亚地区和加罗林群岛（帕劳）",
+  "life_form": "块茎地下芽植物",
+  "key_features": "多为缠绕藤本，具块茎或根状茎",
+  "leaf": "叶互生，常心形，具弧形基出脉",
+  "flower": "花小，单性，多雌雄异株",
+  "fruit": "蒴果常具三翅，或为浆果",
+  "confusables": "蒟蒻薯（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:827919-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4186",
+  "name_zh": "圆叶菝葜",
+  "name_sci": "Smilax rotundifolia",
+  "family": "菝葜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中东部",
+  "life_form": "块茎水生地下芽植物",
+  "key_features": "攀援灌木，叶柄常具卷须",
+  "leaf": "叶互生，具弧形主脉，细脉网状",
+  "flower": "伞形花序，花单性异株",
+  "fruit": "浆果",
+  "confusables": "月桂叶菝葜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:541806-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4187",
+  "name_zh": "菝葜",
+  "name_sci": "Smilax china",
+  "family": "菝葜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至日本和菲律宾",
+  "life_form": "攀援植物",
+  "key_features": "攀援灌木，叶柄常具卷须",
+  "leaf": "叶互生，具弧形主脉，细脉网状",
+  "flower": "伞形花序，花单性异株",
+  "fruit": "浆果",
+  "confusables": "土茯苓（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:541353-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4188",
+  "name_zh": "土茯苓",
+  "name_sci": "Smilax glabra",
+  "family": "菝葜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿萨姆至台湾和中南半岛",
+  "life_form": "攀援块茎地下芽植物",
+  "key_features": "攀援灌木，叶柄常具卷须",
+  "leaf": "叶互生，具弧形主脉，细脉网状",
+  "flower": "伞形花序，花单性异株",
+  "fruit": "浆果",
+  "confusables": "菝葜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:541462-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4189",
+  "name_zh": "美洲刺菝葜",
+  "name_sci": "Smilax bona-nox",
+  "family": "菝葜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中东部至墨西哥、百慕大",
+  "life_form": "鳞茎地下芽植物或沼生植物",
+  "key_features": "攀援灌木，叶柄常具卷须",
+  "leaf": "叶互生，具弧形主脉，细脉网状",
+  "flower": "伞形花序，花单性异株",
+  "fruit": "浆果",
+  "confusables": "圆叶菝葜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:541314-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4190",
+  "name_zh": "粗糙菝葜",
+  "name_sci": "Smilax aspera",
+  "family": "菝葜科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚、地中海至缅甸和热带非洲南部",
+  "life_form": "攀援植物",
+  "key_features": "攀援灌木，叶柄常具卷须",
+  "leaf": "叶互生，具弧形主脉，细脉网状",
+  "flower": "伞形花序，花单性异株",
+  "fruit": "浆果",
+  "confusables": "高大菝葜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:541279-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4191",
+  "name_zh": "草本菝葜",
+  "name_sci": "Smilax herbacea",
+  "family": "菝葜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国东部",
+  "life_form": "攀援多年生草本",
+  "key_features": "攀援灌木，叶柄常具卷须",
+  "leaf": "叶互生，具弧形主脉，细脉网状",
+  "flower": "伞形花序，花单性异株",
+  "fruit": "浆果",
+  "confusables": "多刺北美菝葜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:541496-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4192",
+  "name_zh": "加州菝葜",
+  "name_sci": "Smilax californica",
+  "family": "菝葜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "俄勒冈西南部至加利福尼亚西北部",
+  "life_form": "块茎水生地下芽植物",
+  "key_features": "攀援灌木，叶柄常具卷须",
+  "leaf": "叶互生，具弧形主脉，细脉网状",
+  "flower": "伞形花序，花单性异株",
+  "fruit": "浆果",
+  "confusables": "圆叶菝葜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:541329-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4193",
+  "name_zh": "华中菝葜",
+  "name_sci": "Smilax chinensis",
+  "family": "菝葜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中南部（至广东）",
+  "life_form": "攀援植物",
+  "key_features": "攀援灌木，叶柄常具卷须",
+  "leaf": "叶互生，具弧形主脉，细脉网状",
+  "flower": "伞形花序，花单性异株",
+  "fruit": "浆果",
+  "confusables": "菝葜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77130555-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4194",
+  "name_zh": "月桂叶菝葜",
+  "name_sci": "Smilax laurifolia",
+  "family": "菝葜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部至得克萨斯东部、巴哈马、古巴",
+  "life_form": "块茎水生地下芽植物",
+  "key_features": "攀援灌木，叶柄常具卷须",
+  "leaf": "叶互生，具弧形主脉，细脉网状",
+  "flower": "伞形花序，花单性异株",
+  "fruit": "浆果",
+  "confusables": "圆叶菝葜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:317919-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4195",
+  "name_zh": "多刺北美菝葜",
+  "name_sci": "Smilax tamnoides",
+  "family": "菝葜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "安大略南部至美国中东部和墨西哥东北部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "攀援灌木，叶柄常具卷须",
+  "leaf": "叶互生，具弧形主脉，细脉网状",
+  "flower": "伞形花序，花单性异株",
+  "fruit": "浆果",
+  "confusables": "美洲刺菝葜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:541894-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4196",
+  "name_zh": "墨西哥菝葜",
+  "name_sci": "Smilax ornata",
+  "family": "菝葜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥东部和南部至中美洲",
+  "life_form": "攀援植物",
+  "key_features": "攀援灌木，叶柄常具卷须",
+  "leaf": "叶互生，具弧形主脉，细脉网状",
+  "flower": "伞形花序，花单性异株",
+  "fruit": "浆果",
+  "confusables": "美洲刺菝葜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:541693-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4197",
+  "name_zh": "高大菝葜",
+  "name_sci": "Smilax excelsa",
+  "family": "菝葜科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "巴尔干半岛东部至伊朗北部",
+  "life_form": "攀援植物",
+  "key_features": "攀援灌木，叶柄常具卷须",
+  "leaf": "叶互生，具弧形主脉，细脉网状",
+  "flower": "伞形花序，花单性异株",
+  "fruit": "浆果",
+  "confusables": "粗糙菝葜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:541432-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4198",
+  "name_zh": "芳香菝葜",
+  "name_sci": "Smilax odoratissima",
+  "family": "菝葜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "东喜马拉雅至冲绳岛和西、中马来西亚地区",
+  "life_form": "攀援植物",
+  "key_features": "攀援灌木，叶柄常具卷须",
+  "leaf": "叶互生，具弧形主脉，细脉网状",
+  "flower": "伞形花序，花单性异株",
+  "fruit": "浆果",
+  "confusables": "菝葜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:541684-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4199",
+  "name_zh": "直立百部",
+  "name_sci": "Stemona sessilifolia",
+  "family": "百部科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和东部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "常具肉质块根",
+  "leaf": "叶具弧形主脉及密集横脉",
+  "flower": "花被片四枚",
+  "fruit": "蒴果",
+  "confusables": "蔓生百部（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77176996-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4200",
+  "name_zh": "蔓生百部",
+  "name_sci": "Stemona japonica",
+  "family": "百部科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东部（至湖北）",
+  "life_form": "攀援植物",
+  "key_features": "常具肉质块根",
+  "leaf": "叶具弧形主脉及密集横脉",
+  "flower": "花被片四枚",
+  "fruit": "蒴果",
+  "confusables": "大百部（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77177376-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4201",
+  "name_zh": "大百部",
+  "name_sci": "Stemona tuberosa",
+  "family": "百部科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带亚洲",
+  "life_form": "攀援块茎地下芽植物",
+  "key_features": "常具肉质块根",
+  "leaf": "叶具弧形主脉及密集横脉",
+  "flower": "花被片四枚",
+  "fruit": "蒴果",
+  "confusables": "蔓生百部（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:742815-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4202",
+  "name_zh": "金刚大",
+  "name_sci": "Croomia japonica",
+  "family": "百部科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部、日本中南部和南部至琉球群岛北部",
+  "life_form": "多年生草本或根茎地下芽植物",
+  "key_features": "常具肉质块根",
+  "leaf": "叶具弧形主脉及密集横脉",
+  "flower": "花被片四枚",
+  "fruit": "蒴果",
+  "confusables": "直立百部（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P105",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:742784-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
