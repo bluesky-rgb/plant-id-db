@@ -116102,5 +116102,965 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262444-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4683",
+  "name_zh": "黄山木兰",
+  "name_sci": "Magnolia cylindrica",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东部（安徽、福建、江西、浙江）",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "玉兰（库中P046）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554671-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4684",
+  "name_zh": "宝华玉兰",
+  "name_sci": "Magnolia zenii",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（河南、江苏）",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "玉兰（库中P046）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554885-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4685",
+  "name_zh": "球花木兰",
+  "name_sci": "Magnolia globosa",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中国中南部",
+  "life_form": "灌木或乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "天女花（库中P2341）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554718-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4686",
+  "name_zh": "天目玉兰",
+  "name_sci": "Magnolia amoena",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（安徽南部、江苏南部、浙江）",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "紫玉兰（库中P2343）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554632-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4687",
+  "name_zh": "南亚含笑",
+  "name_sci": "Magnolia doltsopa",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中国（云南）",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "含笑（库中P2350）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:20011686-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4688",
+  "name_zh": "红花木莲",
+  "name_sci": "Magnolia insignis",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中国南部",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "木莲（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554743-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4689",
+  "name_zh": "金叶含笑",
+  "name_sci": "Magnolia foveolata",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南北部",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "深山含笑（库中P2356）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:20011693-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4690",
+  "name_zh": "云南含笑",
+  "name_sci": "Magnolia laevifolia",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南、四川、贵州）",
+  "life_form": "灌木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "含笑（库中P2350）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77087225-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4691",
+  "name_zh": "乐昌含笑",
+  "name_sci": "Magnolia chapensis",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南北部",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "深山含笑（库中P2356）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:20012313-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4692",
+  "name_zh": "木莲",
+  "name_sci": "Magnolia fordiana",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "红花木莲（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554706-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4693",
+  "name_zh": "山玉兰",
+  "name_sci": "Magnolia delavayi",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川、云南）",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "荷花玉兰（库中P045）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554677-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4694",
+  "name_zh": "长喙厚朴",
+  "name_sci": "Magnolia rostrata",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "缅甸东北部、西藏东南部、中国（云南西部）",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "厚朴（库中P2351）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554827-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4695",
+  "name_zh": "大果木莲",
+  "name_sci": "Magnolia grandis",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南东南部、广西西南部）",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "木莲（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77074656-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4696",
+  "name_zh": "恒春木兰",
+  "name_sci": "Magnolia kachirachirai",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "台湾东南部",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "乌心石（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554747-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4697",
+  "name_zh": "乌心石",
+  "name_sci": "Magnolia compressa",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南东部和南部）、日本西南部至台湾",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "含笑（库中P2350）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554664-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4698",
+  "name_zh": "光叶拟单性木兰",
+  "name_sci": "Magnolia nitida",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "缅甸东北部、西藏东南部、越南、中国（云南西北部）",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "乐东拟单性木兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554781-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4699",
+  "name_zh": "乐东拟单性木兰",
+  "name_sci": "Magnolia lotungensis",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至海南",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "光叶拟单性木兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554764-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4700",
+  "name_zh": "乳源木莲",
+  "name_sci": "Magnolia yuyuanensis",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（安徽、浙江南部、湖南、江西、福建、广东北部）",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "木莲（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77074671-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4701",
+  "name_zh": "卵果木莲",
+  "name_sci": "Magnolia ovoidea",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南东南部）",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "木莲（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77074665-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4702",
+  "name_zh": "中缅木莲",
+  "name_sci": "Magnolia hookeri",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿鲁纳恰尔邦至中国（云南、贵州）和泰国北部",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "红花木莲（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:941896-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4703",
+  "name_zh": "丹氏木莲",
+  "name_sci": "Magnolia dandyi",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南东南部至广西西部）、老挝、越南",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "大果木莲（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554672-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4704",
+  "name_zh": "桂南木莲",
+  "name_sci": "Magnolia conifera",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南北部",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "木莲（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77074647-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4705",
+  "name_zh": "铁氏木兰",
+  "name_sci": "Magnolia tiepii",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南）至越南",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "丹氏木莲（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77150281-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4706",
+  "name_zh": "合果木",
+  "name_sci": "Magnolia baillonii",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿萨姆至中国（云南南部）和中南半岛",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "黄兰（库中P2347）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554644-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4707",
+  "name_zh": "多花含笑",
+  "name_sci": "Magnolia floribunda",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至中南半岛北部",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "深山含笑（库中P2356）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:20011691-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4708",
+  "name_zh": "醉香含笑",
+  "name_sci": "Magnolia macclurei",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南北部",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "乐昌含笑（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:20011704-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4709",
+  "name_zh": "山地含笑",
+  "name_sci": "Magnolia montana",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "马来西亚区西部至小巽他群岛（巴厘岛）",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "黄兰（库中P2347）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:20011710-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4710",
+  "name_zh": "翅果木兰",
+  "name_sci": "Magnolia pterocarpa",
+  "family": "木兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "北阿坎德邦至孟加拉国",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "合果木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554815-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4711",
+  "name_zh": "席氏木兰",
+  "name_sci": "Magnolia schiedeana",
+  "family": "木兰科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "墨西哥木兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554833-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4712",
+  "name_zh": "塔毛利帕斯木兰",
+  "name_sci": "Magnolia tamaulipana",
+  "family": "木兰科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（塔毛利帕斯、新莱昂）",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "荷花玉兰（库中P045）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:304467-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4713",
+  "name_zh": "墨西哥大叶木兰",
+  "name_sci": "Magnolia dealbata",
+  "family": "木兰科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（新莱昂中部至瓦哈卡北部）",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "大叶木兰（库中P2353）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:280259-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4714",
+  "name_zh": "墨西哥木兰",
+  "name_sci": "Magnolia mexicana",
+  "family": "木兰科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至危地马拉",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "席氏木兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554774-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4715",
+  "name_zh": "夏普木兰",
+  "name_sci": "Magnolia sharpii",
+  "family": "木兰科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（恰帕斯）",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "墨西哥木兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:149311-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4716",
+  "name_zh": "洪都拉斯木兰",
+  "name_sci": "Magnolia hondurensis",
+  "family": "木兰科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "危地马拉至洪都拉斯",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "墨西哥木兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:149302-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4717",
+  "name_zh": "阿氏木兰",
+  "name_sci": "Magnolia ashei",
+  "family": "木兰科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "佛罗里达西北部",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "大叶木兰（库中P2353）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:149272-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4718",
+  "name_zh": "古巴木兰",
+  "name_sci": "Magnolia cubensis",
+  "family": "木兰科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "古巴东南部",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "波多黎各木兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:149280-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4719",
+  "name_zh": "波多黎各木兰",
+  "name_sci": "Magnolia portoricensis",
+  "family": "木兰科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "波多黎各",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "光亮木兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:554808-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4720",
+  "name_zh": "光亮木兰",
+  "name_sci": "Magnolia splendens",
+  "family": "木兰科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "波多黎各东部",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "波多黎各木兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:149313-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4721",
+  "name_zh": "埃尔南德斯木兰",
+  "name_sci": "Magnolia hernandezii",
+  "family": "木兰科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "哥伦比亚西部",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "哥伦比亚木兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:991421-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4722",
+  "name_zh": "哥伦比亚木兰",
+  "name_sci": "Magnolia colombiana",
+  "family": "木兰科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "哥伦比亚（乌伊拉）",
+  "life_form": "乔木",
+  "key_features": "小枝具环状托叶痕",
+  "leaf": "单叶互生，全缘，常革质",
+  "flower": "花被片多数，雄蕊与心皮螺旋排列",
+  "fruit": "聚合蓇葖果",
+  "confusables": "埃尔南德斯木兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P118",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:991412-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
