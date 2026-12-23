@@ -88461,5 +88461,1004 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:372217-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3563",
+  "name_zh": "紫叶酢浆草",
+  "name_sci": "Oxalis triangularis",
+  "family": "酢浆草科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "秘鲁至巴西和阿根廷北部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "复叶，常三出",
+  "leaf": "复叶，常为三出",
+  "flower": "花五数",
+  "fruit": "蒴果或浆果",
+  "confusables": "红花酢浆草（库中本阶段）",
+  "caution": "勿大量生食",
+  "danger": "注意",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:375478-1",
+   "https://plants.ces.ncsu.edu/plants/oxalis-articulata/"
+  ],
+  "notes": "毒性评级借自同属的节茎酢浆草（NC State 评为低毒：叶含草酸盐），非本种专门记录；同属的山酢浆草、直酢浆草在 NC State 也评为低毒。"
+ },
+ {
+  "id": "P3564",
+  "name_zh": "黄花酢浆草",
+  "name_sci": "Oxalis pes-caprae",
+  "family": "酢浆草科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "纳米比亚至开普省",
+  "life_form": "块茎地下芽植物",
+  "key_features": "复叶，常三出",
+  "leaf": "复叶，常为三出",
+  "flower": "花五数",
+  "fruit": "蒴果或浆果",
+  "confusables": "酢浆草（库中P104）",
+  "caution": "勿大量生食",
+  "danger": "注意",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:375259-1",
+   "https://plants.ces.ncsu.edu/plants/oxalis-articulata/"
+  ],
+  "notes": "毒性评级借自同属的节茎酢浆草（NC State 评为低毒：叶含草酸盐），非本种专门记录；同属的山酢浆草、直酢浆草在 NC State 也评为低毒。"
+ },
+ {
+  "id": "P3565",
+  "name_zh": "白花酢浆草",
+  "name_sci": "Oxalis acetosella",
+  "family": "酢浆草科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至日本、阿尔及利亚",
+  "life_form": "多年生草本",
+  "key_features": "复叶，常三出",
+  "leaf": "复叶，常为三出",
+  "flower": "花五数",
+  "fruit": "蒴果或浆果",
+  "confusables": "山酢浆草（库中本阶段）",
+  "caution": "勿大量生食",
+  "danger": "注意",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30012601-2",
+   "https://plants.ces.ncsu.edu/plants/oxalis-articulata/"
+  ],
+  "notes": "毒性评级借自同属的节茎酢浆草（NC State 评为低毒：叶含草酸盐），非本种专门记录；同属的山酢浆草、直酢浆草在 NC State 也评为低毒。"
+ },
+ {
+  "id": "P3566",
+  "name_zh": "四叶酢浆草",
+  "name_sci": "Oxalis tetraphylla",
+  "family": "酢浆草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至中美洲",
+  "life_form": "块茎地下芽植物",
+  "key_features": "复叶，常三出",
+  "leaf": "复叶，常为三出",
+  "flower": "花五数",
+  "fruit": "蒴果或浆果",
+  "confusables": "红花酢浆草（库中本阶段）",
+  "caution": "勿大量生食",
+  "danger": "注意",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:375466-1",
+   "https://plants.ces.ncsu.edu/plants/oxalis-articulata/"
+  ],
+  "notes": "毒性评级借自同属的节茎酢浆草（NC State 评为低毒：叶含草酸盐），非本种专门记录；同属的山酢浆草、直酢浆草在 NC State 也评为低毒。"
+ },
+ {
+  "id": "P3567",
+  "name_zh": "直酢浆草",
+  "name_sci": "Oxalis stricta",
+  "family": "酢浆草科",
+  "continents": [
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "中国中部和东部至日本北部和中部、北美",
+  "life_form": "一年生或多年生草本",
+  "key_features": "复叶，常三出",
+  "leaf": "复叶，常为三出",
+  "flower": "花五数",
+  "fruit": "蒴果或浆果",
+  "confusables": "酢浆草（库中P104）",
+  "caution": "勿大量生食",
+  "danger": "注意",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:178499-2",
+   "https://plants.ces.ncsu.edu/plants/oxalis-stricta/"
+  ],
+  "notes": "NC State 本种评为低毒（含可溶性草酸盐），并称可食但应少量。"
+ },
+ {
+  "id": "P3568",
+  "name_zh": "红花酢浆草",
+  "name_sci": "Oxalis debilis",
+  "family": "酢浆草科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "中美洲至热带南美",
+  "life_form": "块茎地下芽植物",
+  "key_features": "复叶，常三出",
+  "leaf": "复叶，常为三出",
+  "flower": "花五数",
+  "fruit": "蒴果或浆果",
+  "confusables": "紫叶酢浆草（库中本阶段）",
+  "caution": "勿大量生食",
+  "danger": "注意",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:374833-1",
+   "https://plants.ces.ncsu.edu/plants/oxalis-articulata/"
+  ],
+  "notes": "毒性评级借自同属的节茎酢浆草（NC State 评为低毒：叶含草酸盐），非本种专门记录；同属的山酢浆草、直酢浆草在 NC State 也评为低毒。"
+ },
+ {
+  "id": "P3569",
+  "name_zh": "彩条酢浆草",
+  "name_sci": "Oxalis versicolor",
+  "family": "酢浆草科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省西南部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "复叶，常三出",
+  "leaf": "复叶，常为三出",
+  "flower": "花五数",
+  "fruit": "蒴果或浆果",
+  "confusables": "光酢浆草（库中本阶段）",
+  "caution": "勿大量生食",
+  "danger": "注意",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:375512-1",
+   "https://plants.ces.ncsu.edu/plants/oxalis-articulata/"
+  ],
+  "notes": "毒性评级借自同属的节茎酢浆草（NC State 评为低毒：叶含草酸盐），非本种专门记录；同属的山酢浆草、直酢浆草在 NC State 也评为低毒。"
+ },
+ {
+  "id": "P3570",
+  "name_zh": "俄勒冈酢浆草",
+  "name_sci": "Oxalis oregana",
+  "family": "酢浆草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "不列颠哥伦比亚西南部至加利福尼亚西北部",
+  "life_form": "多年生草本或根状茎地下芽植物",
+  "key_features": "复叶，常三出",
+  "leaf": "复叶，常为三出",
+  "flower": "花五数",
+  "fruit": "蒴果或浆果",
+  "confusables": "北美山酢浆草（库中本阶段）",
+  "caution": "勿大量生食",
+  "danger": "注意",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:178283-2",
+   "https://plants.ces.ncsu.edu/plants/oxalis-articulata/"
+  ],
+  "notes": "毒性评级借自同属的节茎酢浆草（NC State 评为低毒：叶含草酸盐），非本种专门记录；同属的山酢浆草、直酢浆草在 NC State 也评为低毒。"
+ },
+ {
+  "id": "P3571",
+  "name_zh": "堇色酢浆草",
+  "name_sci": "Oxalis violacea",
+  "family": "酢浆草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部至墨西哥北部",
+  "life_form": "根状茎地下芽植物",
+  "key_features": "复叶，常三出",
+  "leaf": "复叶，常为三出",
+  "flower": "花五数",
+  "fruit": "蒴果或浆果",
+  "confusables": "红花酢浆草（库中本阶段）",
+  "caution": "勿大量生食",
+  "danger": "注意",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:178590-2",
+   "https://plants.ces.ncsu.edu/plants/oxalis-articulata/"
+  ],
+  "notes": "毒性评级借自同属的节茎酢浆草（NC State 评为低毒：叶含草酸盐），非本种专门记录；同属的山酢浆草、直酢浆草在 NC State 也评为低毒。"
+ },
+ {
+  "id": "P3572",
+  "name_zh": "块茎酢浆草",
+  "name_sci": "Oxalis tuberosa",
+  "family": "酢浆草科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "南美西部至阿根廷西北部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "复叶，常三出",
+  "leaf": "复叶，常为三出",
+  "flower": "花五数",
+  "fruit": "蒴果或浆果",
+  "confusables": "紫叶酢浆草（库中本阶段）",
+  "caution": "勿大量生食",
+  "danger": "注意",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:178566-2",
+   "https://plants.ces.ncsu.edu/plants/oxalis-articulata/"
+  ],
+  "notes": "毒性评级借自同属的节茎酢浆草（NC State 评为低毒：叶含草酸盐），非本种专门记录；同属的山酢浆草、直酢浆草在 NC State 也评为低毒。"
+ },
+ {
+  "id": "P3573",
+  "name_zh": "北美山酢浆草",
+  "name_sci": "Oxalis montana",
+  "family": "酢浆草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国东部",
+  "life_form": "多年生草本或根状茎地下芽植物",
+  "key_features": "复叶，常三出",
+  "leaf": "复叶，常为三出",
+  "flower": "花五数",
+  "fruit": "蒴果或浆果",
+  "confusables": "白花酢浆草（库中本阶段）",
+  "caution": "勿大量生食",
+  "danger": "注意",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1062559-2",
+   "https://plants.ces.ncsu.edu/plants/oxalis-montana/"
+  ],
+  "notes": "NC State 本种评为低毒（含草酸），并称少量可食。"
+ },
+ {
+  "id": "P3574",
+  "name_zh": "节茎酢浆草",
+  "name_sci": "Oxalis articulata",
+  "family": "酢浆草科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西南部至阿根廷北部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "复叶，常三出",
+  "leaf": "复叶，常为三出",
+  "flower": "花五数",
+  "fruit": "蒴果或浆果",
+  "confusables": "红花酢浆草（库中本阶段）",
+  "caution": "勿大量生食",
+  "danger": "注意",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:374673-1",
+   "https://plants.ces.ncsu.edu/plants/oxalis-articulata/"
+  ],
+  "notes": "NC State 本种评为低毒：叶含草酸盐，影响为局部性。"
+ },
+ {
+  "id": "P3575",
+  "name_zh": "腺叶酢浆草",
+  "name_sci": "Oxalis adenophylla",
+  "family": "酢浆草科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "智利中部和南部至阿根廷西部和南部",
+  "life_form": "假鳞茎地下芽植物",
+  "key_features": "复叶，常三出",
+  "leaf": "复叶，常为三出",
+  "flower": "花五数",
+  "fruit": "蒴果或浆果",
+  "confusables": "节茎酢浆草（库中本阶段）",
+  "caution": "勿大量生食",
+  "danger": "注意",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:374618-1",
+   "https://plants.ces.ncsu.edu/plants/oxalis-articulata/"
+  ],
+  "notes": "毒性评级借自同属的节茎酢浆草（NC State 评为低毒：叶含草酸盐），非本种专门记录；同属的山酢浆草、直酢浆草在 NC State 也评为低毒。"
+ },
+ {
+  "id": "P3576",
+  "name_zh": "钝叶酢浆草",
+  "name_sci": "Oxalis obtusa",
+  "family": "酢浆草科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省至夸祖鲁-纳塔尔",
+  "life_form": "块茎地下芽植物",
+  "key_features": "复叶，常三出",
+  "leaf": "复叶，常为三出",
+  "flower": "花五数",
+  "fruit": "蒴果或浆果",
+  "confusables": "紫酢浆草（库中本阶段）",
+  "caution": "勿大量生食",
+  "danger": "注意",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:375212-1",
+   "https://plants.ces.ncsu.edu/plants/oxalis-articulata/"
+  ],
+  "notes": "毒性评级借自同属的节茎酢浆草（NC State 评为低毒：叶含草酸盐），非本种专门记录；同属的山酢浆草、直酢浆草在 NC State 也评为低毒。"
+ },
+ {
+  "id": "P3577",
+  "name_zh": "狄氏酢浆草",
+  "name_sci": "Oxalis dillenii",
+  "family": "酢浆草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至墨西哥东部",
+  "life_form": "多年生草本",
+  "key_features": "复叶，常三出",
+  "leaf": "复叶，常为三出",
+  "flower": "花五数",
+  "fruit": "蒴果或浆果",
+  "confusables": "直酢浆草（库中本阶段）",
+  "caution": "勿大量生食",
+  "danger": "注意",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:177944-2",
+   "https://plants.ces.ncsu.edu/plants/oxalis-articulata/"
+  ],
+  "notes": "毒性评级借自同属的节茎酢浆草（NC State 评为低毒：叶含草酸盐），非本种专门记录；同属的山酢浆草、直酢浆草在 NC State 也评为低毒。"
+ },
+ {
+  "id": "P3578",
+  "name_zh": "紫酢浆草",
+  "name_sci": "Oxalis purpurea",
+  "family": "酢浆草科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南部非洲",
+  "life_form": "块茎地下芽植物",
+  "key_features": "复叶，常三出",
+  "leaf": "复叶，常为三出",
+  "flower": "花五数",
+  "fruit": "蒴果或浆果",
+  "confusables": "钝叶酢浆草（库中本阶段）",
+  "caution": "勿大量生食",
+  "danger": "注意",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:375321-1",
+   "https://plants.ces.ncsu.edu/plants/oxalis-articulata/"
+  ],
+  "notes": "毒性评级借自同属的节茎酢浆草（NC State 评为低毒：叶含草酸盐），非本种专门记录；同属的山酢浆草、直酢浆草在 NC State 也评为低毒。"
+ },
+ {
+  "id": "P3579",
+  "name_zh": "毛酢浆草",
+  "name_sci": "Oxalis hirta",
+  "family": "酢浆草科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省西南部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "复叶，常三出",
+  "leaf": "复叶，常为三出",
+  "flower": "花五数",
+  "fruit": "蒴果或浆果",
+  "confusables": "光酢浆草（库中本阶段）",
+  "caution": "勿大量生食",
+  "danger": "注意",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:375003-1",
+   "https://plants.ces.ncsu.edu/plants/oxalis-articulata/"
+  ],
+  "notes": "毒性评级借自同属的节茎酢浆草（NC State 评为低毒：叶含草酸盐），非本种专门记录；同属的山酢浆草、直酢浆草在 NC State 也评为低毒。"
+ },
+ {
+  "id": "P3580",
+  "name_zh": "山酢浆草",
+  "name_sci": "Oxalis griffithii",
+  "family": "酢浆草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "巴基斯坦至中国和菲律宾（吕宋北部）",
+  "life_form": "根状茎地下芽植物",
+  "key_features": "复叶，常三出",
+  "leaf": "复叶，常为三出",
+  "flower": "花五数",
+  "fruit": "蒴果或浆果",
+  "confusables": "白花酢浆草（库中本阶段）",
+  "caution": "勿大量生食",
+  "danger": "注意",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:374978-1",
+   "https://plants.ces.ncsu.edu/plants/oxalis-articulata/"
+  ],
+  "notes": "毒性评级借自同属的节茎酢浆草（NC State 评为低毒：叶含草酸盐），非本种专门记录；同属的山酢浆草、直酢浆草在 NC State 也评为低毒。"
+ },
+ {
+  "id": "P3581",
+  "name_zh": "德州酢浆草",
+  "name_sci": "Oxalis drummondii",
+  "family": "酢浆草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "得克萨斯中部和南部至墨西哥北部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "复叶，常三出",
+  "leaf": "复叶，常为三出",
+  "flower": "花五数",
+  "fruit": "蒴果或浆果",
+  "confusables": "堇色酢浆草（库中本阶段）",
+  "caution": "勿大量生食",
+  "danger": "注意",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:374872-1",
+   "https://plants.ces.ncsu.edu/plants/oxalis-articulata/"
+  ],
+  "notes": "毒性评级借自同属的节茎酢浆草（NC State 评为低毒：叶含草酸盐），非本种专门记录；同属的山酢浆草、直酢浆草在 NC State 也评为低毒。"
+ },
+ {
+  "id": "P3582",
+  "name_zh": "墨西哥酢浆草",
+  "name_sci": "Oxalis lasiandra",
+  "family": "酢浆草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（瓦哈卡）",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "复叶，常三出",
+  "leaf": "复叶，常为三出",
+  "flower": "花五数",
+  "fruit": "蒴果或浆果",
+  "confusables": "四叶酢浆草（库中本阶段）",
+  "caution": "勿大量生食",
+  "danger": "注意",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:375047-1",
+   "https://plants.ces.ncsu.edu/plants/oxalis-articulata/"
+  ],
+  "notes": "毒性评级借自同属的节茎酢浆草（NC State 评为低毒：叶含草酸盐），非本种专门记录；同属的山酢浆草、直酢浆草在 NC State 也评为低毒。"
+ },
+ {
+  "id": "P3583",
+  "name_zh": "光酢浆草",
+  "name_sci": "Oxalis glabra",
+  "family": "酢浆草科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "开普省西南部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "复叶，常三出",
+  "leaf": "复叶，常为三出",
+  "flower": "花五数",
+  "fruit": "蒴果或浆果",
+  "confusables": "毛酢浆草（库中本阶段）",
+  "caution": "勿大量生食",
+  "danger": "注意",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60455979-2",
+   "https://plants.ces.ncsu.edu/plants/oxalis-articulata/"
+  ],
+  "notes": "毒性评级借自同属的节茎酢浆草（NC State 评为低毒：叶含草酸盐），非本种专门记录；同属的山酢浆草、直酢浆草在 NC State 也评为低毒。"
+ },
+ {
+  "id": "P3584",
+  "name_zh": "三敛",
+  "name_sci": "Averrhoa bilimbi",
+  "family": "酢浆草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "马来西亚中部和东部",
+  "life_form": "乔木",
+  "key_features": "复叶，常三出",
+  "leaf": "复叶，常为三出",
+  "flower": "花五数",
+  "fruit": "蒴果或浆果",
+  "confusables": "杨桃（库中P189）",
+  "caution": "肾病患者勿食果实",
+  "danger": "注意",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:371869-1",
+   "https://www3.ha.org.hk/toxicplant/en/averrhoa_carambola.html"
+  ],
+  "notes": "警示借自同属的杨桃（香港医院管理局毒性植物资料：主要风险针对肾病患者），非本种专门记录。"
+ },
+ {
+  "id": "P3585",
+  "name_zh": "感应草",
+  "name_sci": "Biophytum sensitivum",
+  "family": "酢浆草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "热带及亚热带亚洲",
+  "life_form": "一年生草本",
+  "key_features": "复叶，常三出",
+  "leaf": "复叶，常为三出",
+  "flower": "花五数",
+  "fruit": "蒴果或浆果",
+  "confusables": "酢浆草（库中P104）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:371965-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3586",
+  "name_zh": "药用愈创木",
+  "name_sci": "Guaiacum officinale",
+  "family": "蒺藜科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "佛罗里达至加勒比、巴拿马至委内瑞拉和秘鲁",
+  "life_form": "乔木",
+  "key_features": "叶常对生",
+  "leaf": "叶常对生，复叶或单叶",
+  "flower": "花常五数",
+  "fruit": "蒴果、分果或核果",
+  "confusables": "神圣愈创木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:873252-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3587",
+  "name_zh": "神圣愈创木",
+  "name_sci": "Guaiacum sanctum",
+  "family": "蒺藜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥南部至中美洲、佛罗里达至加勒比",
+  "life_form": "乔木",
+  "key_features": "叶常对生",
+  "leaf": "叶常对生，复叶或单叶",
+  "flower": "花常五数",
+  "fruit": "蒴果、分果或核果",
+  "confusables": "药用愈创木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:873256-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3588",
+  "name_zh": "库氏愈创木",
+  "name_sci": "Guaiacum coulteri",
+  "family": "蒺藜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至危地马拉",
+  "life_form": "乔木",
+  "key_features": "叶常对生",
+  "leaf": "叶常对生，复叶或单叶",
+  "flower": "花常五数",
+  "fruit": "蒴果、分果或核果",
+  "confusables": "神圣愈创木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:873243-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3589",
+  "name_zh": "卤刺树",
+  "name_sci": "Balanites aegyptiaca",
+  "family": "蒺藜科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "非洲、以色列至阿拉伯半岛",
+  "life_form": "乔木",
+  "key_features": "叶常对生",
+  "leaf": "叶常对生，复叶或单叶",
+  "flower": "花常五数",
+  "fruit": "蒴果、分果或核果",
+  "confusables": "药用愈创木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:813589-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3590",
+  "name_zh": "豆叶霸王",
+  "name_sci": "Zygophyllum fabago",
+  "family": "蒺藜科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "罗马尼亚至中国西部和北部、埃及",
+  "life_form": "多年生草本",
+  "key_features": "叶常对生",
+  "leaf": "叶常对生，复叶或单叶",
+  "flower": "花常五数",
+  "fruit": "蒴果、分果或核果",
+  "confusables": "霸王（库中P505）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:873557-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3591",
+  "name_zh": "白霸王",
+  "name_sci": "Zygophyllum album",
+  "family": "蒺藜科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "西班牙东北部、地中海南部和东部至阿拉伯半岛和索马里",
+  "life_form": "亚灌木",
+  "key_features": "叶常对生",
+  "leaf": "叶常对生，复叶或单叶",
+  "flower": "花常五数",
+  "fruit": "蒴果、分果或核果",
+  "confusables": "单叶霸王（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:873500-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3592",
+  "name_zh": "单叶霸王",
+  "name_sci": "Zygophyllum simplex",
+  "family": "蒺藜科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "佛得角、撒哈拉至坦桑尼亚和印度西北部、安哥拉至南非",
+  "life_form": "一年生草本或亚灌木",
+  "key_features": "叶常对生",
+  "leaf": "叶常对生，复叶或单叶",
+  "flower": "花常五数",
+  "fruit": "蒴果、分果或核果",
+  "confusables": "白霸王（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:873693-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3593",
+  "name_zh": "大花霸王",
+  "name_sci": "Zygophyllum potaninii",
+  "family": "蒺藜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "哈萨克斯坦至蒙古和中国北部",
+  "life_form": "多年生草本",
+  "key_features": "叶常对生",
+  "leaf": "叶常对生，复叶或单叶",
+  "flower": "花常五数",
+  "fruit": "蒴果、分果或核果",
+  "confusables": "霸王（库中P505）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:873660-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3594",
+  "name_zh": "大花蒺藜",
+  "name_sci": "Tribulus cistoides",
+  "family": "蒺藜科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "佛得角、厄立特里亚至莫桑比克及太平洋",
+  "life_form": "一年生草本或亚灌木",
+  "key_features": "叶常对生",
+  "leaf": "叶常对生，复叶或单叶",
+  "flower": "花常五数",
+  "fruit": "蒴果、分果或核果",
+  "confusables": "蒺藜（库中P118）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:873411-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3595",
+  "name_zh": "毛蒺藜",
+  "name_sci": "Tribulus hirsutus",
+  "family": "蒺藜科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚西北部和中北部",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "叶常对生",
+  "leaf": "叶常对生，复叶或单叶",
+  "flower": "花常五数",
+  "fruit": "蒴果、分果或核果",
+  "confusables": "蒺藜（库中P118）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:873428-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3596",
+  "name_zh": "南非蒺藜",
+  "name_sci": "Tribulus zeyheri",
+  "family": "蒺藜科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "肯尼亚至南非",
+  "life_form": "多年生草本",
+  "key_features": "叶常对生",
+  "leaf": "叶常对生，复叶或单叶",
+  "flower": "花常五数",
+  "fruit": "蒴果、分果或核果",
+  "confusables": "蒺藜（库中P118）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:873495-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3597",
+  "name_zh": "大卡斯蒺藜",
+  "name_sci": "Kallstroemia maxima",
+  "family": "蒺藜科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "得克萨斯至南美北部、巴西东北部、美国东南部至加勒比",
+  "life_form": "一年生草本",
+  "key_features": "叶常对生",
+  "leaf": "叶常对生，复叶或单叶",
+  "flower": "花常五数",
+  "fruit": "蒴果、分果或核果",
+  "confusables": "毛卡斯蒺藜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77076481-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3598",
+  "name_zh": "毛卡斯蒺藜",
+  "name_sci": "Kallstroemia pubescens",
+  "family": "蒺藜科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带美洲",
+  "life_form": "一年生草本",
+  "key_features": "叶常对生",
+  "leaf": "叶常对生，复叶或单叶",
+  "flower": "花常五数",
+  "fruit": "蒴果、分果或核果",
+  "confusables": "大卡斯蒺藜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:873297-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3599",
+  "name_zh": "大花卡斯蒺藜",
+  "name_sci": "Kallstroemia grandiflora",
+  "family": "蒺藜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚利桑那至得克萨斯和墨西哥",
+  "life_form": "一年生草本",
+  "key_features": "叶常对生",
+  "leaf": "叶常对生，复叶或单叶",
+  "flower": "花常五数",
+  "fruit": "蒴果、分果或核果",
+  "confusables": "大卡斯蒺藜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:873277-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3600",
+  "name_zh": "雷塔马布氏木",
+  "name_sci": "Bulnesia retama",
+  "family": "蒺藜科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "秘鲁、阿根廷北部",
+  "life_form": "灌木",
+  "key_features": "叶常对生",
+  "leaf": "叶常对生，复叶或单叶",
+  "flower": "花常五数",
+  "fruit": "蒴果、分果或核果",
+  "confusables": "叉枝拉瑞阿（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:873135-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3601",
+  "name_zh": "叉枝拉瑞阿",
+  "name_sci": "Larrea divaricata",
+  "family": "蒺藜科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "秘鲁、玻利维亚中南部至南美南部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常对生",
+  "leaf": "叶常对生，复叶或单叶",
+  "flower": "花常五数",
+  "fruit": "蒴果、分果或核果",
+  "confusables": "三齿拉瑞阿（库中P483）",
+  "caution": "勿内服",
+  "danger": "有毒",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:873316-1",
+   "https://plants.ces.ncsu.edu/plants/larrea-tridentata/"
+  ],
+  "notes": "毒性评级借自同属的三齿拉瑞阿（NC State 评为中毒：食用可致急性肝炎），非本种专门记录。"
+ },
+ {
+  "id": "P3602",
+  "name_zh": "东方塞岑草",
+  "name_sci": "Seetzenia orientalis",
+  "family": "蒺藜科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "撒哈拉至印度西北部",
+  "life_form": "多年生草本",
+  "key_features": "叶常对生",
+  "leaf": "叶常对生，复叶或单叶",
+  "flower": "花常五数",
+  "fruit": "蒴果、分果或核果",
+  "confusables": "单叶霸王（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P90",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:873377-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
