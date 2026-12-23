@@ -100301,5 +100301,992 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1008678-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4043",
+  "name_zh": "紫露草",
+  "name_sci": "Tradescantia virginiana",
+  "family": "鸭跖草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "安大略至美国中东部和东部、古巴",
+  "life_form": "多年生草本",
+  "key_features": "叶基部具闭合叶鞘",
+  "leaf": "叶互生，基部具膜质闭合叶鞘",
+  "flower": "花常为三基数，花瓣三枚",
+  "fruit": "蒴果，少数为浆果",
+  "confusables": "吊竹梅（库中P343）",
+  "caution": "误食可致口腔和胃部不适；接触汁液可致皮肤发红刺激",
+  "danger": "注意",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30042868-2",
+   "https://plants.ces.ncsu.edu/plants/tradescantia-virginiana/"
+  ],
+  "notes": "NC State 本种评为低毒。"
+ },
+ {
+  "id": "P4044",
+  "name_zh": "白花紫露草",
+  "name_sci": "Tradescantia fluminensis",
+  "family": "鸭跖草科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东南部和南部至阿根廷北部",
+  "life_form": "半附生亚灌木",
+  "key_features": "叶基部具闭合叶鞘",
+  "leaf": "叶互生，基部具膜质闭合叶鞘",
+  "flower": "花常为三基数，花瓣三枚",
+  "fruit": "蒴果，少数为浆果",
+  "confusables": "吊竹梅（库中P343）",
+  "caution": "误食可致口腔和胃部不适；接触汁液可致皮肤发红刺激",
+  "danger": "注意",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30090792-2",
+   "https://plants.ces.ncsu.edu/plants/tradescantia-fluminensis/"
+  ],
+  "notes": "NC State 本种评为低毒。"
+ },
+ {
+  "id": "P4045",
+  "name_zh": "俄亥俄紫露草",
+  "name_sci": "Tradescantia ohiensis",
+  "family": "鸭跖草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "安大略至美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "叶基部具闭合叶鞘",
+  "leaf": "叶互生，基部具膜质闭合叶鞘",
+  "flower": "花常为三基数，花瓣三枚",
+  "fruit": "蒴果，少数为浆果",
+  "confusables": "紫露草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:173408-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 本种页面未给出评级，称其据报对人和宠物无毒（NR）。"
+ },
+ {
+  "id": "P4046",
+  "name_zh": "紫背万年青",
+  "name_sci": "Tradescantia spathacea",
+  "family": "鸭跖草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥南部至危地马拉",
+  "life_form": "亚灌木",
+  "key_features": "叶基部具闭合叶鞘",
+  "leaf": "叶互生，基部具膜质闭合叶鞘",
+  "flower": "花常为三基数，花瓣三枚",
+  "fruit": "蒴果，少数为浆果",
+  "confusables": "吊竹梅（库中P343）",
+  "caution": "误食可致口腔和胃部不适；接触汁液可致皮肤发红刺激",
+  "danger": "注意",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:173471-1",
+   "https://plants.ces.ncsu.edu/plants/tradescantia-spathacea/"
+  ],
+  "notes": "NC State 本种评为低毒。 POWO 标注“用作毒药”，非人体毒性评级，未采用。"
+ },
+ {
+  "id": "P4047",
+  "name_zh": "紫竹梅",
+  "name_sci": "Tradescantia pallida",
+  "family": "鸭跖草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥",
+  "life_form": "块茎亚灌木",
+  "key_features": "叶基部具闭合叶鞘",
+  "leaf": "叶互生，基部具膜质闭合叶鞘",
+  "flower": "花常为三基数，花瓣三枚",
+  "fruit": "蒴果，少数为浆果",
+  "confusables": "吊竹梅（库中P343）",
+  "caution": "误食可致口腔和胃部不适；接触汁液可致皮肤发红刺激",
+  "danger": "注意",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:256037-2",
+   "https://plants.ces.ncsu.edu/plants/tradescantia-pallida/"
+  ],
+  "notes": "NC State 本种评为低毒。"
+ },
+ {
+  "id": "P4048",
+  "name_zh": "伞花紫露草",
+  "name_sci": "Tradescantia umbraculifera",
+  "family": "鸭跖草科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东南部和南部至阿根廷东北部",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "叶基部具闭合叶鞘",
+  "leaf": "叶互生，基部具膜质闭合叶鞘",
+  "flower": "花常为三基数，花瓣三枚",
+  "fruit": "蒴果，少数为浆果",
+  "confusables": "白花紫露草（库中本阶段）",
+  "caution": "误食可致口腔和胃部不适；接触汁液可致皮肤发红刺激",
+  "danger": "注意",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:256104-2",
+   "https://plants.ces.ncsu.edu/plants/tradescantia/"
+  ],
+  "notes": "毒性评级借自 NC State 紫露草属页面（低毒），非本种专门记录；注意同属俄亥俄紫露草的本种页面称其据报无毒。"
+ },
+ {
+  "id": "P4049",
+  "name_zh": "厚叶紫露草",
+  "name_sci": "Tradescantia crassifolia",
+  "family": "鸭跖草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至洪都拉斯",
+  "life_form": "块茎亚灌木",
+  "key_features": "叶基部具闭合叶鞘",
+  "leaf": "叶互生，基部具膜质闭合叶鞘",
+  "flower": "花常为三基数，花瓣三枚",
+  "fruit": "蒴果，少数为浆果",
+  "confusables": "紫竹梅（库中本阶段）",
+  "caution": "误食可致口腔和胃部不适；接触汁液可致皮肤发红刺激",
+  "danger": "注意",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:173264-1",
+   "https://plants.ces.ncsu.edu/plants/tradescantia/"
+  ],
+  "notes": "毒性评级借自 NC State 紫露草属页面（低毒），非本种专门记录；注意同属俄亥俄紫露草的本种页面称其据报无毒。"
+ },
+ {
+  "id": "P4050",
+  "name_zh": "白雪姬",
+  "name_sci": "Tradescantia sillamontana",
+  "family": "鸭跖草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（新莱昂）",
+  "life_form": "块茎亚灌木",
+  "key_features": "叶基部具闭合叶鞘",
+  "leaf": "叶互生，基部具膜质闭合叶鞘",
+  "flower": "花常为三基数，花瓣三枚",
+  "fruit": "蒴果，少数为浆果",
+  "confusables": "厚叶紫露草（库中本阶段）",
+  "caution": "误食可致口腔和胃部不适；接触汁液可致皮肤发红刺激",
+  "danger": "注意",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:256078-2",
+   "https://plants.ces.ncsu.edu/plants/tradescantia-sillamontana/"
+  ],
+  "notes": "NC State 本种评为低毒。"
+ },
+ {
+  "id": "P4051",
+  "name_zh": "糙叶紫露草",
+  "name_sci": "Tradescantia subaspera",
+  "family": "鸭跖草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中东部和东部",
+  "life_form": "多年生草本",
+  "key_features": "叶基部具闭合叶鞘",
+  "leaf": "叶互生，基部具膜质闭合叶鞘",
+  "flower": "花常为三基数，花瓣三枚",
+  "fruit": "蒴果，少数为浆果",
+  "confusables": "紫露草（库中本阶段）",
+  "caution": "误食可致口腔和胃部不适；接触汁液可致皮肤发红刺激",
+  "danger": "注意",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:173481-1",
+   "https://plants.ces.ncsu.edu/plants/tradescantia/"
+  ],
+  "notes": "毒性评级借自 NC State 紫露草属页面（低毒），非本种专门记录；注意同属俄亥俄紫露草的本种页面称其据报无毒。"
+ },
+ {
+  "id": "P4052",
+  "name_zh": "绒叶紫露草",
+  "name_sci": "Tradescantia cerinthoides",
+  "family": "鸭跖草科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东南部和南部至阿根廷东北部",
+  "life_form": "亚灌木",
+  "key_features": "叶基部具闭合叶鞘",
+  "leaf": "叶互生，基部具膜质闭合叶鞘",
+  "flower": "花常为三基数，花瓣三枚",
+  "fruit": "蒴果，少数为浆果",
+  "confusables": "白花紫露草（库中本阶段）",
+  "caution": "误食可致口腔和胃部不适；接触汁液可致皮肤发红刺激",
+  "danger": "注意",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:173245-1",
+   "https://plants.ces.ncsu.edu/plants/tradescantia/"
+  ],
+  "notes": "毒性评级借自 NC State 紫露草属页面（低毒），非本种专门记录；注意同属俄亥俄紫露草的本种页面称其据报无毒。"
+ },
+ {
+  "id": "P4053",
+  "name_zh": "苞片紫露草",
+  "name_sci": "Tradescantia bracteata",
+  "family": "鸭跖草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国北部和中东部",
+  "life_form": "多年生草本",
+  "key_features": "叶基部具闭合叶鞘",
+  "leaf": "叶互生，基部具膜质闭合叶鞘",
+  "flower": "花常为三基数，花瓣三枚",
+  "fruit": "蒴果，少数为浆果",
+  "confusables": "俄亥俄紫露草（库中本阶段）",
+  "caution": "误食可致口腔和胃部不适；接触汁液可致皮肤发红刺激",
+  "danger": "注意",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:255906-2",
+   "https://plants.ces.ncsu.edu/plants/tradescantia/"
+  ],
+  "notes": "毒性评级借自 NC State 紫露草属页面（低毒），非本种专门记录；注意同属俄亥俄紫露草的本种页面称其据报无毒。"
+ },
+ {
+  "id": "P4054",
+  "name_zh": "撒普紫露草",
+  "name_sci": "Tradescantia tharpii",
+  "family": "鸭跖草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中北部",
+  "life_form": "多年生草本",
+  "key_features": "叶基部具闭合叶鞘",
+  "leaf": "叶互生，基部具膜质闭合叶鞘",
+  "flower": "花常为三基数，花瓣三枚",
+  "fruit": "蒴果，少数为浆果",
+  "confusables": "苞片紫露草（库中本阶段）",
+  "caution": "误食可致口腔和胃部不适；接触汁液可致皮肤发红刺激",
+  "danger": "注意",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:256097-2",
+   "https://plants.ces.ncsu.edu/plants/tradescantia/"
+  ],
+  "notes": "毒性评级借自 NC State 紫露草属页面（低毒），非本种专门记录；注意同属俄亥俄紫露草的本种页面称其据报无毒。"
+ },
+ {
+  "id": "P4055",
+  "name_zh": "饭包草",
+  "name_sci": "Commelina benghalensis",
+  "family": "鸭跖草科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "旧世界热带和亚热带",
+  "life_form": "一年生草本",
+  "key_features": "叶基部具闭合叶鞘",
+  "leaf": "叶互生，基部具膜质闭合叶鞘",
+  "flower": "花常为三基数，花瓣三枚",
+  "fruit": "蒴果，少数为浆果",
+  "confusables": "鸭跖草（库中P105）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:332090-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 标注“用作毒药”，非人体毒性评级，未采用。"
+ },
+ {
+  "id": "P4056",
+  "name_zh": "竹节菜",
+  "name_sci": "Commelina diffusa",
+  "family": "鸭跖草科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "旧世界热带和亚热带",
+  "life_form": "一年生草本或亚灌木",
+  "key_features": "叶基部具闭合叶鞘",
+  "leaf": "叶互生，基部具膜质闭合叶鞘",
+  "flower": "花常为三基数，花瓣三枚",
+  "fruit": "蒴果，少数为浆果",
+  "confusables": "饭包草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:172020-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4057",
+  "name_zh": "直立鸭跖草",
+  "name_sci": "Commelina erecta",
+  "family": "鸭跖草科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美洲",
+  "life_form": "多年生草本或块茎地下芽植物",
+  "key_features": "叶基部具闭合叶鞘",
+  "leaf": "叶互生，基部具膜质闭合叶鞘",
+  "flower": "花常为三基数，花瓣三枚",
+  "fruit": "蒴果，少数为浆果",
+  "confusables": "鸭跖草（库中P105）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:172048-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4058",
+  "name_zh": "弗吉尼亚鸭跖草",
+  "name_sci": "Commelina virginica",
+  "family": "鸭跖草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "叶基部具闭合叶鞘",
+  "leaf": "叶互生，基部具膜质闭合叶鞘",
+  "flower": "花常为三基数，花瓣三枚",
+  "fruit": "蒴果，少数为浆果",
+  "confusables": "直立鸭跖草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:172418-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4059",
+  "name_zh": "匍匐锦竹草",
+  "name_sci": "Callisia repens",
+  "family": "鸭跖草科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "得克萨斯东南部至热带美洲",
+  "life_form": "一年生草本或亚灌木",
+  "key_features": "叶基部具闭合叶鞘",
+  "leaf": "叶互生，基部具膜质闭合叶鞘",
+  "flower": "花常为三基数，花瓣三枚",
+  "fruit": "蒴果，少数为浆果",
+  "confusables": "吊竹梅（库中P343）",
+  "caution": "误食可致不适；汁液可致皮肤刺激",
+  "danger": "有毒",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:171826-1",
+   "https://plants.ces.ncsu.edu/plants/callisia-repens/"
+  ],
+  "notes": "NC State 本种评为中毒。"
+ },
+ {
+  "id": "P4060",
+  "name_zh": "香锦竹草",
+  "name_sci": "Callisia fragrans",
+  "family": "鸭跖草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥",
+  "life_form": "半肉质亚灌木",
+  "key_features": "叶基部具闭合叶鞘",
+  "leaf": "叶互生，基部具膜质闭合叶鞘",
+  "flower": "花常为三基数，花瓣三枚",
+  "fruit": "蒴果，少数为浆果",
+  "confusables": "匍匐锦竹草（库中本阶段）",
+  "caution": "误食可致不适；汁液可致皮肤刺激",
+  "danger": "有毒",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:42441-2",
+   "https://plants.ces.ncsu.edu/plants/callisia-repens/"
+  ],
+  "notes": "毒性评级借自同属匍匐锦竹草（NC State 评为中毒），非本种专门记录。"
+ },
+ {
+  "id": "P4061",
+  "name_zh": "舟叶锦竹草",
+  "name_sci": "Callisia navicularis",
+  "family": "鸭跖草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥",
+  "life_form": "肉质亚灌木",
+  "key_features": "叶基部具闭合叶鞘",
+  "leaf": "叶互生，基部具膜质闭合叶鞘",
+  "flower": "花常为三基数，花瓣三枚",
+  "fruit": "蒴果，少数为浆果",
+  "confusables": "匍匐锦竹草（库中本阶段）",
+  "caution": "误食可致不适；汁液可致皮肤刺激",
+  "danger": "有毒",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:42453-2",
+   "https://plants.ces.ncsu.edu/plants/callisia-repens/"
+  ],
+  "notes": "毒性评级借自同属匍匐锦竹草（NC State 评为中毒），非本种专门记录。"
+ },
+ {
+  "id": "P4062",
+  "name_zh": "新娘草",
+  "name_sci": "Gibasis pellucida",
+  "family": "鸭跖草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至萨尔瓦多",
+  "life_form": "亚灌木",
+  "key_features": "叶基部具闭合叶鞘",
+  "leaf": "叶互生，基部具膜质闭合叶鞘",
+  "flower": "花常为三基数，花瓣三枚",
+  "fruit": "蒴果，少数为浆果",
+  "confusables": "白花紫露草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:109899-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4063",
+  "name_zh": "蓝姜",
+  "name_sci": "Dichorisandra thyrsiflora",
+  "family": "鸭跖草科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（巴伊亚、米纳斯吉拉斯、里约热内卢）",
+  "life_form": "亚灌木或块茎地下芽植物",
+  "key_features": "叶基部具闭合叶鞘",
+  "leaf": "叶互生，基部具膜质闭合叶鞘",
+  "flower": "花常为三基数，花瓣三枚",
+  "fruit": "蒴果，少数为浆果",
+  "confusables": "紫露草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:79533-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4064",
+  "name_zh": "竹叶子",
+  "name_sci": "Streptolirion volubile",
+  "family": "鸭跖草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至滨海边疆区和中南半岛",
+  "life_form": "攀援灌木",
+  "key_features": "叶基部具闭合叶鞘",
+  "leaf": "叶互生，基部具膜质闭合叶鞘",
+  "flower": "花常为三基数，花瓣三枚",
+  "fruit": "蒴果，少数为浆果",
+  "confusables": "鸭跖草（库中P105）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:173139-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4065",
+  "name_zh": "疣草",
+  "name_sci": "Murdannia keisak",
+  "family": "鸭跖草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿萨姆至俄罗斯远东和温带东亚",
+  "life_form": "一年生草本或沼生植物",
+  "key_features": "叶基部具闭合叶鞘",
+  "leaf": "叶互生，基部具膜质闭合叶鞘",
+  "flower": "花常为三基数，花瓣三枚",
+  "fruit": "蒴果，少数为浆果",
+  "confusables": "裸花水竹叶（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:172863-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4066",
+  "name_zh": "日本水竹叶",
+  "name_sci": "Murdannia japonica",
+  "family": "鸭跖草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至日本和西马来西亚地区",
+  "life_form": "多年生草本或块茎地下芽植物",
+  "key_features": "叶基部具闭合叶鞘",
+  "leaf": "叶互生，基部具膜质闭合叶鞘",
+  "flower": "花常为三基数，花瓣三枚",
+  "fruit": "蒴果，少数为浆果",
+  "confusables": "疣草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:172860-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4067",
+  "name_zh": "裸花水竹叶",
+  "name_sci": "Murdannia nudiflora",
+  "family": "鸭跖草科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带亚洲至西太平洋",
+  "life_form": "一年生草本",
+  "key_features": "叶基部具闭合叶鞘",
+  "leaf": "叶互生，基部具膜质闭合叶鞘",
+  "flower": "花常为三基数，花瓣三枚",
+  "fruit": "蒴果，少数为浆果",
+  "confusables": "疣草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:172873-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4068",
+  "name_zh": "长花枝杜若",
+  "name_sci": "Pollia thyrsiflora",
+  "family": "鸭跖草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "热带和亚热带亚洲",
+  "life_form": "多年生草本",
+  "key_features": "叶基部具闭合叶鞘",
+  "leaf": "叶互生，基部具膜质闭合叶鞘",
+  "flower": "花常为三基数，花瓣三枚",
+  "fruit": "蒴果，少数为浆果",
+  "confusables": "竹叶子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:20008182-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4069",
+  "name_zh": "褐毛鸭跖草",
+  "name_sci": "Siderasis fuscata",
+  "family": "鸭跖草科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（里约热内卢）",
+  "life_form": "多年生草本或块茎地下芽植物",
+  "key_features": "叶基部具闭合叶鞘",
+  "leaf": "叶互生，基部具膜质闭合叶鞘",
+  "flower": "花常为三基数，花瓣三枚",
+  "fruit": "蒴果，少数为浆果",
+  "confusables": "蓝姜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:236006-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4070",
+  "name_zh": "巴特浆果鸭跖草",
+  "name_sci": "Palisota barteri",
+  "family": "鸭跖草科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲西部和中西部",
+  "life_form": "多年生草本或根茎地下芽植物",
+  "key_features": "叶基部具闭合叶鞘",
+  "leaf": "叶互生，基部具膜质闭合叶鞘",
+  "flower": "花常为三基数，花瓣三枚",
+  "fruit": "蒴果，少数为浆果",
+  "confusables": "长花枝杜若（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:172909-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4071",
+  "name_zh": "美丽蓝耳草",
+  "name_sci": "Cyanotis speciosa",
+  "family": "鸭跖草科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "坦桑尼亚至南部非洲、马达加斯加",
+  "life_form": "亚灌木",
+  "key_features": "叶基部具闭合叶鞘",
+  "leaf": "叶互生，基部具膜质闭合叶鞘",
+  "flower": "花常为三基数，花瓣三枚",
+  "fruit": "蒴果，少数为浆果",
+  "confusables": "鸭跖草（库中P105）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:172540-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4072",
+  "name_zh": "雨久花",
+  "name_sci": "Pontederia korsakowii",
+  "family": "雨久花科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "克里米亚至日本和西马来西亚地区",
+  "life_form": "水生一年生草本",
+  "key_features": "水生或沼生草本",
+  "leaf": "叶具鞘，常有明显叶柄",
+  "flower": "花被片六枚",
+  "fruit": "蒴果",
+  "confusables": "鸭舌草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77188082-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4073",
+  "name_zh": "箭叶雨久花",
+  "name_sci": "Pontederia hastata",
+  "family": "雨久花科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带亚洲至澳大利亚北部",
+  "life_form": "沼生植物",
+  "key_features": "水生或沼生草本",
+  "leaf": "叶具鞘，常有明显叶柄",
+  "flower": "花被片六枚",
+  "fruit": "蒴果",
+  "confusables": "雨久花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:698153-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4074",
+  "name_zh": "鸭舌草",
+  "name_sci": "Pontederia vaginalis",
+  "family": "雨久花科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "阿富汗至中国和澳大利亚北部",
+  "life_form": "水生多年生草本",
+  "key_features": "水生或沼生草本",
+  "leaf": "叶具鞘，常有明显叶柄",
+  "flower": "花被片六枚",
+  "fruit": "蒴果",
+  "confusables": "雨久花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:327395-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4075",
+  "name_zh": "天蓝凤眼莲",
+  "name_sci": "Pontederia azurea",
+  "family": "雨久花科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥南部至热带美洲",
+  "life_form": "水生多年生草本",
+  "key_features": "水生或沼生草本",
+  "leaf": "叶具鞘，常有明显叶柄",
+  "flower": "花被片六枚",
+  "fruit": "蒴果",
+  "confusables": "凤眼莲（库中P445）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:698138-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4076",
+  "name_zh": "非洲雨久花",
+  "name_sci": "Pontederia africana",
+  "family": "雨久花科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南苏丹至南非北部省",
+  "life_form": "水生一年生草本",
+  "key_features": "水生或沼生草本",
+  "leaf": "叶具鞘，常有明显叶柄",
+  "flower": "花被片六枚",
+  "fruit": "蒴果",
+  "confusables": "鸭舌草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77188080-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4077",
+  "name_zh": "肾叶异蕊草",
+  "name_sci": "Heteranthera reniformis",
+  "family": "雨久花科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美国中部和东部至热带和亚热带美洲",
+  "life_form": "水生一年生草本或沼生植物",
+  "key_features": "水生或沼生草本",
+  "leaf": "叶具鞘，常有明显叶柄",
+  "flower": "花被片六枚",
+  "fruit": "蒴果",
+  "confusables": "梭鱼草（库中P471）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:698080-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4078",
+  "name_zh": "带叶异蕊草",
+  "name_sci": "Heteranthera zosterifolia",
+  "family": "雨久花科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西至阿根廷北部",
+  "life_form": "水生亚灌木",
+  "key_features": "水生或沼生草本",
+  "leaf": "叶具鞘，常有明显叶柄",
+  "flower": "花被片六枚",
+  "fruit": "蒴果",
+  "confusables": "北美异蕊草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:698085-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4079",
+  "name_zh": "北美异蕊草",
+  "name_sci": "Heteranthera dubia",
+  "family": "雨久花科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "北美洲至危地马拉、古巴西部",
+  "life_form": "沼生植物",
+  "key_features": "水生或沼生草本",
+  "leaf": "叶具鞘，常有明显叶柄",
+  "flower": "花被片六枚",
+  "fruit": "蒴果",
+  "confusables": "带叶异蕊草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:121025-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4080",
+  "name_zh": "泥生异蕊草",
+  "name_sci": "Heteranthera limosa",
+  "family": "雨久花科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带和亚热带美洲至美国中部",
+  "life_form": "一年生草本",
+  "key_features": "水生或沼生草本",
+  "leaf": "叶具鞘，常有明显叶柄",
+  "flower": "花被片六枚",
+  "fruit": "蒴果",
+  "confusables": "肾叶异蕊草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:698071-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4081",
+  "name_zh": "多花异蕊草",
+  "name_sci": "Heteranthera multiflora",
+  "family": "雨久花科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美国中部和东部、委内瑞拉至阿根廷北部",
+  "life_form": "一年生草本",
+  "key_features": "水生或沼生草本",
+  "leaf": "叶具鞘，常有明显叶柄",
+  "flower": "花被片六枚",
+  "fruit": "蒴果",
+  "confusables": "泥生异蕊草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:278144-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4082",
+  "name_zh": "墨西哥异蕊草",
+  "name_sci": "Heteranthera mexicana",
+  "family": "雨久花科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "得克萨斯至墨西哥东北部",
+  "life_form": "一年生草本",
+  "key_features": "水生或沼生草本",
+  "leaf": "叶具鞘，常有明显叶柄",
+  "flower": "花被片六枚",
+  "fruit": "蒴果",
+  "confusables": "泥生异蕊草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P102",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:698072-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
