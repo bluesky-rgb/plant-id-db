@@ -97367,5 +97367,990 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:258447-2"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3923",
+  "name_zh": "白蛇根草",
+  "name_sci": "Ageratina altissima",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "紫茎泽兰（库中P1224）",
+  "caution": "全株剧毒，切勿食用",
+  "danger": "剧毒",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:6815-2",
+   "https://plants.ces.ncsu.edu/plants/ageratina-altissima/"
+  ],
+  "notes": "NC State 本种评为高毒，称误食可致命；牛吃了它以后，人喝其奶也会中毒（“乳毒病”）。POWO 的“用作毒药”标记未作为依据。"
+ },
+ {
+  "id": "P3924",
+  "name_zh": "芳香白蛇根草",
+  "name_sci": "Ageratina aromatica",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东部",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "白蛇根草（库中本阶段）",
+  "caution": "全株剧毒，切勿食用",
+  "danger": "剧毒",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1183567-2",
+   "https://plants.ces.ncsu.edu/plants/ageratina/"
+  ],
+  "notes": "毒性评级借自 NC State 紫茎泽兰属页面（属级评为高毒）和同属白蛇根草（高毒），非本种专门记录。"
+ },
+ {
+  "id": "P3925",
+  "name_zh": "秋堆心菊",
+  "name_sci": "Helenium autumnale",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚北极美洲至美国",
+  "life_form": "多年生草本",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "宿根天人菊（库中本阶段）",
+  "caution": "有毒，勿误食",
+  "danger": "有毒",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:211760-1",
+   "https://plants.ces.ncsu.edu/plants/helenium-autumnale/"
+  ],
+  "notes": "NC State 本种评为中毒。"
+ },
+ {
+  "id": "P3926",
+  "name_zh": "贯叶泽兰",
+  "name_sci": "Eupatorium perfoliatum",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大至美国",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "紫泽兰（库中P1242）",
+  "caution": "勿误食",
+  "danger": "注意",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:277036-2",
+   "https://plants.ces.ncsu.edu/plants/eupatorium-perfoliatum/"
+  ],
+  "notes": "NC State 本种评为低毒，称误食可致呕吐。"
+ },
+ {
+  "id": "P3927",
+  "name_zh": "高泽兰",
+  "name_sci": "Eupatorium altissimum",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "贯叶泽兰（库中本阶段）",
+  "caution": "勿误食",
+  "danger": "注意",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:99471-2",
+   "https://plants.ces.ncsu.edu/plants/eupatorium-perfoliatum/"
+  ],
+  "notes": "毒性评级借自同属贯叶泽兰（NC State 低毒），非本种专门记录。"
+ },
+ {
+  "id": "P3928",
+  "name_zh": "金黄狗舌草",
+  "name_sci": "Packera aurea",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大至美国",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "欧洲千里光（库中P1229）",
+  "caution": "勿误食，接触可刺激皮肤",
+  "danger": "注意",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1016222-2",
+   "https://plants.ces.ncsu.edu/plants/packera-aurea/"
+  ],
+  "notes": "NC State 本种评为低毒，称可致肝毒性，接触后皮肤刺激。"
+ },
+ {
+  "id": "P3929",
+  "name_zh": "红花除虫菊",
+  "name_sci": "Tanacetum coccineum",
+  "family": "菊科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "东欧至中亚和伊朗",
+  "life_form": "多年生草本",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "小白菊（库中P441）",
+  "caution": "接触可刺激皮肤",
+  "danger": "注意",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:252277-1",
+   "https://plants.ces.ncsu.edu/plants/tanacetum-coccineum-subsp-coccineum/"
+  ],
+  "notes": "毒性评级借自其指名亚种 subsp. coccineum（NC State 低毒，称接触刺激皮肤），非种级专门记录。"
+ },
+ {
+  "id": "P3930",
+  "name_zh": "龙蒿",
+  "name_sci": "Artemisia dracunculus",
+  "family": "菊科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "温带北半球至热带山地",
+  "life_form": "多年生草本",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "北艾（库中本阶段）",
+  "caution": "不宜大量食用",
+  "danger": "注意",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:307848-2",
+   "https://plants.ces.ncsu.edu/plants/artemisia-dracunculus/"
+  ],
+  "notes": "NC State 本种评为低毒，称少量作调料食用一般安全；页面的宠物中毒症状未作为依据。"
+ },
+ {
+  "id": "P3931",
+  "name_zh": "北艾",
+  "name_sci": "Artemisia vulgaris",
+  "family": "菊科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "温带欧亚至中南半岛、北非",
+  "life_form": "多年生草本",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "艾（库中P110）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:20812-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属各种评级不一致（NC State 龙蒿为低毒，蒿属页面为高毒），按规则未借用。POWO 的“用作毒药”标记未作为依据。"
+ },
+ {
+  "id": "P3932",
+  "name_zh": "甜万寿菊",
+  "name_sci": "Tagetes lucida",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至洪都拉斯",
+  "life_form": "多年生草本",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "万寿菊（库中P258）",
+  "caution": "勿误食",
+  "danger": "注意",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:252121-1",
+   "https://plants.ces.ncsu.edu/plants/tagetes/"
+  ],
+  "notes": "毒性评级借自 NC State 万寿菊属页面（属级评为低毒），非本种专门记录。POWO 的“用作毒药”标记未作为依据。"
+ },
+ {
+  "id": "P3933",
+  "name_zh": "细叶万寿菊",
+  "name_sci": "Tagetes minuta",
+  "family": "菊科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西至南美南部",
+  "life_form": "一年生草本",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "甜万寿菊（库中本阶段）",
+  "caution": "勿误食",
+  "danger": "注意",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:252132-1",
+   "https://plants.ces.ncsu.edu/plants/tagetes/"
+  ],
+  "notes": "毒性评级借自 NC State 万寿菊属页面（属级评为低毒），非本种专门记录。POWO 的“用作毒药”标记未作为依据。"
+ },
+ {
+  "id": "P3934",
+  "name_zh": "金光菊",
+  "name_sci": "Rudbeckia laciniata",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "黑心金光菊（库中P251）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:241716-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒药”标记未作为依据。"
+ },
+ {
+  "id": "P3935",
+  "name_zh": "滨海酒神菊",
+  "name_sci": "Baccharis halimifolia",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至墨西哥、巴哈马、古巴",
+  "life_form": "灌木或乔木",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "高泽兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:319078-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 页面只提到牛大量采食会中毒，未作为人体毒性依据。"
+ },
+ {
+  "id": "P3936",
+  "name_zh": "宿根天人菊",
+  "name_sci": "Gaillardia aristata",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚北极美洲至美国北部",
+  "life_form": "多年生草本",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "天人菊（库中P1210）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:317387-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3937",
+  "name_zh": "赛菊芋",
+  "name_sci": "Heliopsis helianthoides",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中北部和东部",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "菊芋（库中P1235）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:213534-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3938",
+  "name_zh": "马氏向日葵",
+  "name_sci": "Helianthus maximiliani",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大至墨西哥东北部",
+  "life_form": "多年生草本",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "向日葵（库中P253）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:329260-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3939",
+  "name_zh": "轮叶向日葵",
+  "name_sci": "Helianthus verticillatus",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "马氏向日葵（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:119280-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3940",
+  "name_zh": "淡紫松果菊",
+  "name_sci": "Echinacea pallida",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "紫松果菊（库中P250）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:202374-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3941",
+  "name_zh": "两色金鸡菊",
+  "name_sci": "Coreopsis tinctoria",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大至墨西哥东部",
+  "life_form": "一年生草本",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "大花金鸡菊（库中P1209）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:198219-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3942",
+  "name_zh": "轮叶金鸡菊",
+  "name_sci": "Anacis verticillata",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国东部",
+  "life_form": "多年生草本",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "两色金鸡菊（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77340008-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3943",
+  "name_zh": "向日葵叶翼茎菊",
+  "name_sci": "Verbesina helianthoides",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "赛菊芋（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:257431-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3944",
+  "name_zh": "纽约斑鸠菊",
+  "name_sci": "Vernonia noveboracensis",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东部",
+  "life_form": "多年生草本",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "紫泽兰（库中P1242）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:258933-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3945",
+  "name_zh": "琉璃菊",
+  "name_sci": "Stokesia laevis",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部至得克萨斯东部",
+  "life_form": "多年生草本",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "矢车菊（库中P224）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:246388-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3946",
+  "name_zh": "硬叶蓝刺头",
+  "name_sci": "Echinops ritro",
+  "family": "菊科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至蒙古和土耳其",
+  "life_form": "多年生草本",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "飞廉（库中P1232）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:202652-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3947",
+  "name_zh": "银香菊",
+  "name_sci": "Santolina chamaecyparissus",
+  "family": "菊科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "意大利至巴尔干半岛西北部",
+  "life_form": "亚灌木",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "意大利蜡菊（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:241927-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3948",
+  "name_zh": "珠光香青",
+  "name_sci": "Anaphalis margaritacea",
+  "family": "菊科",
+  "continents": [
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "印度次大陆至俄罗斯远东和日本、北美",
+  "life_form": "多年生草本",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "蝶须（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30173179-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3949",
+  "name_zh": "意大利蜡菊",
+  "name_sci": "Helichrysum italicum",
+  "family": "菊科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "地中海地区",
+  "life_form": "亚灌木",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "银香菊（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:212898-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3950",
+  "name_zh": "珠蓍",
+  "name_sci": "Achillea ptarmica",
+  "family": "菊科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲、俄罗斯远东至日本",
+  "life_form": "多年生草本",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "欧蓍（库中P439）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:2336-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3951",
+  "name_zh": "单叶蓍",
+  "name_sci": "Achillea ptarmicoides",
+  "family": "菊科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚至俄罗斯远东和中国北部、日本",
+  "life_form": "多年生草本",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "珠蓍（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:174200-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3952",
+  "name_zh": "高加索蓍",
+  "name_sci": "Achillea ptarmicifolia",
+  "family": "菊科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "高加索",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "珠蓍（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77180924-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3953",
+  "name_zh": "春黄菊",
+  "name_sci": "Cota tinctoria",
+  "family": "菊科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚和伊朗",
+  "life_form": "二年生或多年生草本",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "母菊（库中P434）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:198407-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3954",
+  "name_zh": "胶菀",
+  "name_sci": "Grindelia squarrosa",
+  "family": "菊科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大至墨西哥东北部",
+  "life_form": "一年生、二年生草本或亚灌木",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "宿根天人菊（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:210665-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3955",
+  "name_zh": "毛果一枝黄花",
+  "name_sci": "Solidago virgaurea",
+  "family": "菊科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至西伯利亚中部和喜马拉雅、日本、非洲西北部",
+  "life_form": "多年生草本",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "加拿大一枝黄花（库中P092）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:249947-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3956",
+  "name_zh": "蝶须",
+  "name_sci": "Antennaria dioica",
+  "family": "菊科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "温带欧亚、阿留申群岛",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "珠光香青（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30111520-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3957",
+  "name_zh": "紫鹅绒",
+  "name_sci": "Gynura aurantiaca",
+  "family": "菊科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "苏门答腊至爪哇、苏拉威西",
+  "life_form": "攀援灌木",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "齿叶橐吾（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:211219-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3958",
+  "name_zh": "梳黄菊",
+  "name_sci": "Euryops pectinatus",
+  "family": "菊科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "开普费利菊（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:207466-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3959",
+  "name_zh": "鹅河菊",
+  "name_sci": "Brachyscome iberidifolia",
+  "family": "菊科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚西部和中部",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "开普费利菊（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:185950-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3960",
+  "name_zh": "齿叶橐吾",
+  "name_sci": "Ligularia dentata",
+  "family": "菊科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至缅甸、日本（本州）",
+  "life_form": "多年生草本",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "蜂斗菜（库中P1238）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:230729-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3961",
+  "name_zh": "大滨菊",
+  "name_sci": "Leucanthemum maximum",
+  "family": "菊科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "西班牙西北部至比利牛斯山",
+  "life_form": "多年生草本",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "滨菊（库中P1208）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:230047-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3962",
+  "name_zh": "开普费利菊",
+  "name_sci": "Felicia amoena",
+  "family": "菊科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "头状花序，外有总苞",
+  "leaf": "单叶或复叶，互生或对生",
+  "flower": "多数小花集成头状花序",
+  "fruit": "瘦果，常具冠毛",
+  "confusables": "鹅河菊（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P99",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:207657-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
