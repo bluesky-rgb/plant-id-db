@@ -94415,5 +94415,997 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77100466-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3803",
+  "name_zh": "假连翘",
+  "name_sci": "Duranta erecta",
+  "family": "马鞭草科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至南美北部、佛罗里达南部至加勒比",
+  "life_form": "灌木或乔木",
+  "key_features": "茎常四棱",
+  "leaf": "单叶，对生，稀轮生",
+  "flower": "花冠合瓣，略两侧对称，常排成穗状或头状花序",
+  "fruit": "核果或分果",
+  "confusables": "马缨丹（库中P138）",
+  "caution": "果实剧毒，切勿食用",
+  "danger": "剧毒",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:330606-2",
+   "https://plants.ces.ncsu.edu/plants/duranta-erecta/"
+  ],
+  "notes": "NC State 本种评为高毒，称果实被儿童误食可致命。POWO 的“用作毒药”标记未作为依据。"
+ },
+ {
+  "id": "P3804",
+  "name_zh": "蔓马缨丹",
+  "name_sci": "Lantana montevidensis",
+  "family": "马鞭草科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "玻利维亚至巴西和阿根廷北部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "茎常四棱",
+  "leaf": "单叶，对生，稀轮生",
+  "flower": "花冠合瓣，略两侧对称，常排成穗状或头状花序",
+  "fruit": "核果或分果",
+  "confusables": "马缨丹（库中P138）",
+  "caution": "误食有毒，叶和汁液刺激皮肤",
+  "danger": "有毒",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:135260-2",
+   "https://plants.ces.ncsu.edu/plants/lantana-montevidensis/"
+  ],
+  "notes": "NC State 本种评为中毒，称误食对人有毒，叶和汁液刺激皮肤。POWO 的“用作毒药”标记未作为依据。"
+ },
+ {
+  "id": "P3805",
+  "name_zh": "三叶马缨丹",
+  "name_sci": "Lantana trifolia",
+  "family": "马鞭草科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带美洲",
+  "life_form": "灌木",
+  "key_features": "茎常四棱",
+  "leaf": "单叶，对生，稀轮生",
+  "flower": "花冠合瓣，略两侧对称，常排成穗状或头状花序",
+  "fruit": "核果或分果",
+  "confusables": "马缨丹（库中P138）",
+  "caution": "勿误食",
+  "danger": "有毒",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:135333-2",
+   "https://plants.ces.ncsu.edu/plants/lantana-camara/",
+   "https://plants.ces.ncsu.edu/plants/lantana-montevidensis/"
+  ],
+  "notes": "毒性评级借自同属马缨丹和蔓马缨丹（NC State 均评为中毒），非本种专门记录。"
+ },
+ {
+  "id": "P3806",
+  "name_zh": "苞叶马缨丹",
+  "name_sci": "Lantana involucrata",
+  "family": "马鞭草科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至中美洲、加勒比至委内瑞拉北部",
+  "life_form": "灌木",
+  "key_features": "茎常四棱",
+  "leaf": "单叶，对生，稀轮生",
+  "flower": "花冠合瓣，略两侧对称，常排成穗状或头状花序",
+  "fruit": "核果或分果",
+  "confusables": "三叶马缨丹（库中本阶段）",
+  "caution": "勿误食",
+  "danger": "有毒",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:135206-2",
+   "https://plants.ces.ncsu.edu/plants/lantana-camara/",
+   "https://plants.ces.ncsu.edu/plants/lantana-montevidensis/"
+  ],
+  "notes": "毒性评级借自同属马缨丹和蔓马缨丹（NC State 均评为中毒），非本种专门记录。"
+ },
+ {
+  "id": "P3807",
+  "name_zh": "马鞭草",
+  "name_sci": "Verbena officinalis",
+  "family": "马鞭草科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "旧世界至澳大利亚",
+  "life_form": "多年生草本",
+  "key_features": "茎常四棱",
+  "leaf": "单叶，对生，稀轮生",
+  "flower": "花冠合瓣，略两侧对称，常排成穗状或头状花序",
+  "fruit": "核果或分果",
+  "confusables": "柳叶马鞭草（库中P589）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:330554-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒药”标记未作为依据。"
+ },
+ {
+  "id": "P3808",
+  "name_zh": "荨麻叶马鞭草",
+  "name_sci": "Verbena urticifolia",
+  "family": "马鞭草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大至美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "茎常四棱",
+  "leaf": "单叶，对生，稀轮生",
+  "flower": "花冠合瓣，略两侧对称，常排成穗状或头状花序",
+  "fruit": "核果或分果",
+  "confusables": "马鞭草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:324310-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3809",
+  "name_zh": "巴西马鞭草",
+  "name_sci": "Verbena brasiliensis",
+  "family": "马鞭草科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "秘鲁至巴西东南部和南部、南美南部",
+  "life_form": "一年生或多年生草本",
+  "key_features": "茎常四棱",
+  "leaf": "单叶，对生，稀轮生",
+  "flower": "花冠合瓣，略两侧对称，常排成穗状或头状花序",
+  "fruit": "核果或分果",
+  "confusables": "柳叶马鞭草（库中P589）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:262945-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3810",
+  "name_zh": "硬枝马鞭草",
+  "name_sci": "Verbena rigida",
+  "family": "马鞭草科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "玻利维亚至乌拉圭",
+  "life_form": "多年生草本",
+  "key_features": "茎常四棱",
+  "leaf": "单叶，对生，稀轮生",
+  "flower": "花冠合瓣，略两侧对称，常排成穗状或头状花序",
+  "fruit": "核果或分果",
+  "confusables": "巴西马鞭草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:865431-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3811",
+  "name_zh": "直立马鞭草",
+  "name_sci": "Verbena stricta",
+  "family": "马鞭草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国",
+  "life_form": "一年生或多年生草本",
+  "key_features": "茎常四棱",
+  "leaf": "单叶，对生，稀轮生",
+  "flower": "花冠合瓣，略两侧对称，常排成穗状或头状花序",
+  "fruit": "核果或分果",
+  "confusables": "荨麻叶马鞭草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:865493-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3812",
+  "name_zh": "苞叶马鞭草",
+  "name_sci": "Verbena bracteata",
+  "family": "马鞭草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "北美",
+  "life_form": "多年生草本",
+  "key_features": "茎常四棱",
+  "leaf": "单叶，对生，稀轮生",
+  "flower": "花冠合瓣，略两侧对称，常排成穗状或头状花序",
+  "fruit": "核果或分果",
+  "confusables": "马鞭草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:326709-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3813",
+  "name_zh": "羽裂美女樱",
+  "name_sci": "Glandularia bipinnatifida",
+  "family": "马鞭草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中西部和中部至墨西哥（科阿韦拉）",
+  "life_form": "亚灌木",
+  "key_features": "茎常四棱",
+  "leaf": "单叶，对生，稀轮生",
+  "flower": "花冠合瓣，略两侧对称，常排成穗状或头状花序",
+  "fruit": "核果或分果",
+  "confusables": "秘鲁美女樱（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:862854-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3814",
+  "name_zh": "秘鲁美女樱",
+  "name_sci": "Glandularia peruviana",
+  "family": "马鞭草科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "玻利维亚至巴西南部和阿根廷北部",
+  "life_form": "亚灌木",
+  "key_features": "茎常四棱",
+  "leaf": "单叶，对生，稀轮生",
+  "flower": "花冠合瓣，略两侧对称，常排成穗状或头状花序",
+  "fruit": "核果或分果",
+  "confusables": "羽裂美女樱（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:110637-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3815",
+  "name_zh": "假马鞭",
+  "name_sci": "Stachytarpheta jamaicensis",
+  "family": "马鞭草科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美国东南部至热带美洲",
+  "life_form": "亚灌木",
+  "key_features": "茎常四棱",
+  "leaf": "单叶，对生，稀轮生",
+  "flower": "花冠合瓣，略两侧对称，常排成穗状或头状花序",
+  "fruit": "核果或分果",
+  "confusables": "卡宴假马鞭（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1092351-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3816",
+  "name_zh": "卡宴假马鞭",
+  "name_sci": "Stachytarpheta cayennensis",
+  "family": "马鞭草科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥南部至热带美洲",
+  "life_form": "亚灌木或灌木",
+  "key_features": "茎常四棱",
+  "leaf": "单叶，对生，稀轮生",
+  "flower": "花冠合瓣，略两侧对称，常排成穗状或头状花序",
+  "fruit": "核果或分果",
+  "confusables": "假马鞭（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1126344-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3817",
+  "name_zh": "蓝花藤",
+  "name_sci": "Petrea volubilis",
+  "family": "马鞭草科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带和亚热带美洲",
+  "life_form": "蔓性灌木或木质藤本",
+  "key_features": "茎常四棱",
+  "leaf": "单叶，对生，稀轮生",
+  "flower": "花冠合瓣，略两侧对称，常排成穗状或头状花序",
+  "fruit": "核果或分果",
+  "confusables": "假连翘（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:330591-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3818",
+  "name_zh": "琴木",
+  "name_sci": "Citharexylum spinosum",
+  "family": "马鞭草科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "加勒比、巴拿马至南美北部",
+  "life_form": "灌木或乔木",
+  "key_features": "茎常四棱",
+  "leaf": "单叶，对生，稀轮生",
+  "flower": "花冠合瓣，略两侧对称，常排成穗状或头状花序",
+  "fruit": "核果或分果",
+  "confusables": "假连翘（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:319143-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3819",
+  "name_zh": "柠檬马鞭草",
+  "name_sci": "Aloysia citrodora",
+  "family": "马鞭草科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "玻利维亚南部至阿根廷西北部",
+  "life_form": "灌木",
+  "key_features": "茎常四棱",
+  "leaf": "单叶，对生，稀轮生",
+  "flower": "花冠合瓣，略两侧对称，常排成穗状或头状花序",
+  "fruit": "核果或分果",
+  "confusables": "白花甜舌草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1015994-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 本种页面未给出毒性评级（NR）。"
+ },
+ {
+  "id": "P3820",
+  "name_zh": "白花甜舌草",
+  "name_sci": "Lippia alba",
+  "family": "马鞭草科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带和亚热带美洲",
+  "life_form": "亚灌木或灌木",
+  "key_features": "茎常四棱",
+  "leaf": "单叶，对生，稀轮生",
+  "flower": "花冠合瓣，略两侧对称，常排成穗状或头状花序",
+  "fruit": "核果或分果",
+  "confusables": "柠檬马鞭草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:141020-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3821",
+  "name_zh": "过江藤",
+  "name_sci": "Phyla nodiflora",
+  "family": "马鞭草科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "欧洲",
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "茎常四棱",
+  "leaf": "单叶，对生，稀轮生",
+  "flower": "花冠合瓣，略两侧对称，常排成穗状或头状花序",
+  "fruit": "核果或分果",
+  "confusables": "马鞭草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:194567-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 本种页面未给出毒性评级（NR）。"
+ },
+ {
+  "id": "P3822",
+  "name_zh": "钩果马鞭",
+  "name_sci": "Priva lappulacea",
+  "family": "马鞭草科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "佛罗里达、得克萨斯至热带美洲",
+  "life_form": "一年生草本",
+  "key_features": "茎常四棱",
+  "leaf": "单叶，对生，稀轮生",
+  "flower": "花冠合瓣，略两侧对称，常排成穗状或头状花序",
+  "fruit": "核果或分果",
+  "confusables": "马鞭草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1194372-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3823",
+  "name_zh": "翼叶山牵牛",
+  "name_sci": "Thunbergia alata",
+  "family": "爵床科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲和南部非洲、马达加斯加",
+  "life_form": "攀援灌木",
+  "key_features": "叶对生，常具钟乳体",
+  "leaf": "单叶，对生",
+  "flower": "花冠合瓣，常二唇形，苞片常显著",
+  "fruit": "蒴果，常弹裂",
+  "confusables": "大花山牵牛（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:56177-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒药”标记未作为依据。"
+ },
+ {
+  "id": "P3824",
+  "name_zh": "直立山牵牛",
+  "name_sci": "Thunbergia erecta",
+  "family": "爵床科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "西热带非洲至坦桑尼亚西北部",
+  "life_form": "灌木",
+  "key_features": "叶对生，常具钟乳体",
+  "leaf": "单叶，对生",
+  "flower": "花冠合瓣，常二唇形，苞片常显著",
+  "fruit": "蒴果，常弹裂",
+  "confusables": "翼叶山牵牛（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:56259-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3825",
+  "name_zh": "大花山牵牛",
+  "name_sci": "Thunbergia grandiflora",
+  "family": "爵床科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔中部至中国南部和马来半岛",
+  "life_form": "木质藤本",
+  "key_features": "叶对生，常具钟乳体",
+  "leaf": "单叶，对生",
+  "flower": "花冠合瓣，常二唇形，苞片常显著",
+  "fruit": "蒴果，常弹裂",
+  "confusables": "桂叶山牵牛（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:117460-3"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3826",
+  "name_zh": "桂叶山牵牛",
+  "name_sci": "Thunbergia laurifolia",
+  "family": "爵床科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿鲁纳恰尔邦至马来半岛",
+  "life_form": "木质藤本",
+  "key_features": "叶对生，常具钟乳体",
+  "leaf": "单叶，对生",
+  "flower": "花冠合瓣，常二唇形，苞片常显著",
+  "fruit": "蒴果，常弹裂",
+  "confusables": "大花山牵牛（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:56339-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3827",
+  "name_zh": "虾衣花",
+  "name_sci": "Justicia brandegeeana",
+  "family": "爵床科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至中美洲",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶对生，常具钟乳体",
+  "leaf": "单叶，对生",
+  "flower": "花冠合瓣，常二唇形，苞片常显著",
+  "fruit": "蒴果，常弹裂",
+  "confusables": "金苞花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:289220-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3828",
+  "name_zh": "鸭嘴花",
+  "name_sci": "Justicia adhatoda",
+  "family": "爵床科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿富汗至中南半岛",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生，常具钟乳体",
+  "leaf": "单叶，对生",
+  "flower": "花冠合瓣，常二唇形，苞片常显著",
+  "fruit": "蒴果，常弹裂",
+  "confusables": "小驳骨（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:50237-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3829",
+  "name_zh": "小驳骨",
+  "name_sci": "Justicia gendarussa",
+  "family": "爵床科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带亚洲",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶对生，常具钟乳体",
+  "leaf": "单叶，对生",
+  "flower": "花冠合瓣，常二唇形，苞片常显著",
+  "fruit": "蒴果，常弹裂",
+  "confusables": "鸭嘴花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:50766-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3830",
+  "name_zh": "巴西珊瑚花",
+  "name_sci": "Justicia carnea",
+  "family": "爵床科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东南部和南部至阿根廷（米西奥内斯）",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶对生，常具钟乳体",
+  "leaf": "单叶，对生",
+  "flower": "花冠合瓣，常二唇形，苞片常显著",
+  "fruit": "蒴果，常弹裂",
+  "confusables": "虾衣花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:132826-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3831",
+  "name_zh": "美洲水柳",
+  "name_sci": "Dianthera americana",
+  "family": "爵床科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至墨西哥（奇瓦瓦、科阿韦拉）",
+  "life_form": "沼生植物",
+  "key_features": "叶对生，常具钟乳体",
+  "leaf": "单叶，对生",
+  "flower": "花冠合瓣，常二唇形，苞片常显著",
+  "fruit": "蒴果，常弹裂",
+  "confusables": "蓝花草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:78915-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3832",
+  "name_zh": "蓝花草",
+  "name_sci": "Ruellia simplex",
+  "family": "爵床科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带美洲",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "叶对生，常具钟乳体",
+  "leaf": "单叶，对生",
+  "flower": "花冠合瓣，常二唇形，苞片常显著",
+  "fruit": "蒴果，常弹裂",
+  "confusables": "美洲水柳（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:54585-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3833",
+  "name_zh": "茛力花",
+  "name_sci": "Acanthus mollis",
+  "family": "爵床科",
+  "continents": [
+   "非洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "非洲西北部、撒丁岛至地中海东部",
+  "life_form": "多年生草本",
+  "key_features": "叶对生，常具钟乳体",
+  "leaf": "单叶，对生",
+  "flower": "花冠合瓣，常二唇形，苞片常显著",
+  "fruit": "蒴果，常弹裂",
+  "confusables": "刺老鼠簕（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:44892-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 本种页面未给出毒性评级（NR）。"
+ },
+ {
+  "id": "P3834",
+  "name_zh": "刺老鼠簕",
+  "name_sci": "Acanthus spinosus",
+  "family": "爵床科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "东南欧至土耳其南部",
+  "life_form": "多年生草本",
+  "key_features": "叶对生，常具钟乳体",
+  "leaf": "单叶，对生",
+  "flower": "花冠合瓣，常二唇形，苞片常显著",
+  "fruit": "蒴果，常弹裂",
+  "confusables": "老鼠簕（库中P649）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:44920-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3835",
+  "name_zh": "金苞花",
+  "name_sci": "Pachystachys lutea",
+  "family": "爵床科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "秘鲁至巴西北部",
+  "life_form": "灌木",
+  "key_features": "叶对生，常具钟乳体",
+  "leaf": "单叶，对生",
+  "flower": "花冠合瓣，常二唇形，苞片常显著",
+  "fruit": "蒴果，常弹裂",
+  "confusables": "虾衣花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:52814-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3836",
+  "name_zh": "网纹草",
+  "name_sci": "Fittonia albivenis",
+  "family": "爵床科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "热带南美",
+  "life_form": "亚灌木",
+  "key_features": "叶对生，常具钟乳体",
+  "leaf": "单叶，对生",
+  "flower": "花冠合瓣，常二唇形，苞片常显著",
+  "fruit": "蒴果，常弹裂",
+  "confusables": "嫣红蔓（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:105033-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3837",
+  "name_zh": "嫣红蔓",
+  "name_sci": "Hypoestes phyllostachya",
+  "family": "爵床科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马达加斯加",
+  "life_form": "亚灌木",
+  "key_features": "叶对生，常具钟乳体",
+  "leaf": "单叶，对生",
+  "flower": "花冠合瓣，常二唇形，苞片常显著",
+  "fruit": "蒴果，常弹裂",
+  "confusables": "网纹草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:49962-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 本种页面未给出毒性评级（NR）。 页面的猫狗马无毒标签未作为依据。"
+ },
+ {
+  "id": "P3838",
+  "name_zh": "板蓝",
+  "name_sci": "Strobilanthes cusia",
+  "family": "爵床科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "东喜马拉雅至中国南部和中南半岛、台湾",
+  "life_form": "一年生草本或亚灌木",
+  "key_features": "叶对生，常具钟乳体",
+  "leaf": "单叶，对生",
+  "flower": "花冠合瓣，常二唇形，苞片常显著",
+  "fruit": "蒴果，常弹裂",
+  "confusables": "假杜鹃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:55627-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3839",
+  "name_zh": "宽叶十万错",
+  "name_sci": "Asystasia gangetica",
+  "family": "爵床科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "印度次大陆至澳大利亚北部和东部",
+  "life_form": "蔓性一年生草本或亚灌木",
+  "key_features": "叶对生，常具钟乳体",
+  "leaf": "单叶，对生",
+  "flower": "花冠合瓣，常二唇形，苞片常显著",
+  "fruit": "蒴果，常弹裂",
+  "confusables": "板蓝（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:45742-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3840",
+  "name_zh": "十字爵床",
+  "name_sci": "Crossandra infundibuliformis",
+  "family": "爵床科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "埃塞俄比亚至热带非洲中东部、印度、斯里兰卡、孟加拉国",
+  "life_form": "亚灌木",
+  "key_features": "叶对生，常具钟乳体",
+  "leaf": "单叶，对生",
+  "flower": "花冠合瓣，常二唇形，苞片常显著",
+  "fruit": "蒴果，常弹裂",
+  "confusables": "金苞花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:47014-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3841",
+  "name_zh": "假杜鹃",
+  "name_sci": "Barleria cristata",
+  "family": "爵床科",
+  "continents": [
+   "亚洲",
+   "大洋洲",
+   "北美洲"
+  ],
+  "distribution": "热带和亚热带亚洲",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶对生，常具钟乳体",
+  "leaf": "单叶，对生",
+  "flower": "花冠合瓣，常二唇形，苞片常显著",
+  "fruit": "蒴果，常弹裂",
+  "confusables": "板蓝（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:45927-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3842",
+  "name_zh": "穿心莲",
+  "name_sci": "Andrographis paniculata",
+  "family": "爵床科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆",
+  "life_form": "一年生草本",
+  "key_features": "叶对生，常具钟乳体",
+  "leaf": "单叶，对生",
+  "flower": "花冠合瓣，常二唇形，苞片常显著",
+  "fruit": "蒴果，常弹裂",
+  "confusables": "宽叶十万错（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P96",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:45226-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
