@@ -117062,5 +117062,967 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:991412-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4723",
+  "name_zh": "肉桂",
+  "name_sci": "Cinnamomum aromaticum",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部至越南",
+  "life_form": "乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "锡兰肉桂（库中P396）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:463288-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4724",
+  "name_zh": "柴桂",
+  "name_sci": "Cinnamomum tamala",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国（云南西部）和中南半岛",
+  "life_form": "乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "肉桂（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:463718-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4725",
+  "name_zh": "大叶桂",
+  "name_sci": "Cinnamomum iners",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度至中国（云南南部、广西西南部）和马来西亚区西部及中部",
+  "life_form": "乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "阴香（库中P2323）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:463467-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4726",
+  "name_zh": "香桂",
+  "name_sci": "Cinnamomum subavenium",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "孟加拉国东北部至中国南部和马来西亚区西部及中部",
+  "life_form": "乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "阴香（库中P2323）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:463705-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4727",
+  "name_zh": "川桂",
+  "name_sci": "Cinnamomum wilsonii",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部",
+  "life_form": "乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "天竺桂（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:463765-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4728",
+  "name_zh": "天竺桂",
+  "name_sci": "Cinnamomum chekiangense",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部、韩国南部、日本中南部和南部至台湾",
+  "life_form": "乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "川桂（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:463360-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4729",
+  "name_zh": "瑞香叶桂",
+  "name_sci": "Cinnamomum daphnoides",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本（九州）至琉球群岛、中国（九山岛南部）",
+  "life_form": "乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "天竺桂（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:463392-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4730",
+  "name_zh": "澳洲桂",
+  "name_sci": "Cinnamomum virens",
+  "family": "樟科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰东南部至新南威尔士东部",
+  "life_form": "乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "锡兰肉桂（库中P396）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77865-3"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4731",
+  "name_zh": "黄樟",
+  "name_sci": "Camphora parthenoxylon",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中国南部和马来西亚区西部及南部",
+  "life_form": "乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "樟树（库中P003）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:463145-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4732",
+  "name_zh": "云南樟",
+  "name_sci": "Camphora glandulifera",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中国中南部和马来半岛",
+  "life_form": "乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "黄樟（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:463124-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4733",
+  "name_zh": "豹皮樟",
+  "name_sci": "Litsea coreana",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南和温带东亚",
+  "life_form": "乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "日本木姜子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:465614-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4734",
+  "name_zh": "日本木姜子",
+  "name_sci": "Litsea japonica",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "韩国南部、日本中南部和南部至琉球群岛",
+  "life_form": "乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "豹皮樟（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:465755-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4735",
+  "name_zh": "圆叶豺皮樟",
+  "name_sci": "Litsea rotundifolia",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部至中南半岛、海南、台湾",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "潺槁木姜子（库中P2325）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:465995-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4736",
+  "name_zh": "假柿木姜子",
+  "name_sci": "Litsea monopetala",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中国南部和马来西亚区西部",
+  "life_form": "乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "潺槁木姜子（库中P2325）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:465855-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4737",
+  "name_zh": "黄丹木姜子",
+  "name_sci": "Litsea elongata",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国南部和中南半岛北部",
+  "life_form": "乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "木姜子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:465652-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4738",
+  "name_zh": "木姜子",
+  "name_sci": "Litsea pungens",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏至中国中部和南部及缅甸",
+  "life_form": "乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "山鸡椒（库中P2324）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:465975-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4739",
+  "name_zh": "锡兰新木姜子",
+  "name_sci": "Neolitsea cassia",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度至阿萨姆、斯里兰卡、安达曼群岛北部",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "舟山新木姜子（库中P2333）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:466940-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4740",
+  "name_zh": "大叶新木姜子",
+  "name_sci": "Neolitsea levinei",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南",
+  "life_form": "乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "舟山新木姜子（库中P2333）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:466991-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4741",
+  "name_zh": "白背新木姜子",
+  "name_sci": "Neolitsea dealbata",
+  "family": "樟科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部",
+  "life_form": "乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "锡兰新木姜子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:466955-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4742",
+  "name_zh": "狭叶山胡椒",
+  "name_sci": "Lindera angustifolia",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和东部至朝鲜半岛",
+  "life_form": "灌木或木质藤本",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "山胡椒（库中P2327）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:465322-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4743",
+  "name_zh": "早花钓樟",
+  "name_sci": "Lindera praecox",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（湖北、安徽、浙江）、日本中部和南部",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "钓樟（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:465429-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4744",
+  "name_zh": "山橿",
+  "name_sci": "Lindera reflexa",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "乌药（库中P2326）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:465438-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4745",
+  "name_zh": "黑壳楠",
+  "name_sci": "Lindera megaphylla",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至中南半岛",
+  "life_form": "乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "香叶树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:465396-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4746",
+  "name_zh": "香叶树",
+  "name_sci": "Lindera communis",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至中南半岛、琉球群岛至台湾",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "黑壳楠（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:465346-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4747",
+  "name_zh": "红果山胡椒",
+  "name_sci": "Lindera erythrocarpa",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至朝鲜半岛、日本中南部和南部、台湾",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "山胡椒（库中P2327）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:465359-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4748",
+  "name_zh": "钓樟",
+  "name_sci": "Lindera umbellata",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本北部和中部",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "早花钓樟（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:465469-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4749",
+  "name_zh": "润楠",
+  "name_sci": "Machilus nanmu",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川、云南东北部）",
+  "life_form": "乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "楠木（库中P2331）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:466229-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4750",
+  "name_zh": "浙江润楠",
+  "name_sci": "Machilus chekiangensis",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（香港、福建、浙江）",
+  "life_form": "乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "刨花润楠（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:466149-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4751",
+  "name_zh": "宜昌润楠",
+  "name_sci": "Machilus ichangensis",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至越南",
+  "life_form": "乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "红楠（库中P2329）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:466185-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4752",
+  "name_zh": "刨花润楠",
+  "name_sci": "Machilus pauhoi",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部",
+  "life_form": "乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "浙江润楠（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:466241-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4753",
+  "name_zh": "紫楠",
+  "name_sci": "Phoebe sheareri",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南",
+  "life_form": "乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "闽楠（库中P2332）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:468476-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4754",
+  "name_zh": "浙江楠",
+  "name_sci": "Phoebe chekiangensis",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（江西东部、福建北部、浙江北部）",
+  "life_form": "乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "闽楠（库中P2332）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77067542-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4755",
+  "name_zh": "台湾檫木",
+  "name_sci": "Sassafras randaiense",
+  "family": "樟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "台湾中部和南部",
+  "life_form": "乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "檫木（库中P2335）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:468633-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属北美檫木有 NC State 评级，但按同属仅一种有评级不借用的做法，此处未借用。"
+ },
+ {
+  "id": "P4756",
+  "name_zh": "亚速尔月桂",
+  "name_sci": "Laurus azorica",
+  "family": "樟科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "亚速尔群岛",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "加那利月桂（库中P2340）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:464769-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4757",
+  "name_zh": "臭月桂",
+  "name_sci": "Ocotea foetens",
+  "family": "樟科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马德拉群岛、加那利群岛",
+  "life_form": "乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "巴尔布桂（库中P2336）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:467308-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4758",
+  "name_zh": "伊姆布亚樟",
+  "name_sci": "Ocotea porosa",
+  "family": "樟科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东南部和南部至巴拉圭",
+  "life_form": "乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "臭月桂（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:467533-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4759",
+  "name_zh": "巴西玫瑰木",
+  "name_sci": "Aniba rosodora",
+  "family": "樟科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "南美洲北部至秘鲁北部",
+  "life_form": "乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "伊姆布亚樟（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:13880-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 用途栏的“用作毒药”标注不作为人体毒性评级。"
+ },
+ {
+  "id": "P4760",
+  "name_zh": "沼泽红月桂",
+  "name_sci": "Tamala palustris",
+  "family": "樟科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部、巴哈马",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "北美檫木（库中P618）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:468689-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4761",
+  "name_zh": "光叶厚壳桂",
+  "name_sci": "Cryptocarya laevigata",
+  "family": "樟科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "马来西亚区至澳大利亚东部",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "智利厚壳桂（库中P2339）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:463957-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4762",
+  "name_zh": "垂枝琼楠",
+  "name_sci": "Beilschmiedia pendula",
+  "family": "樟科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "加勒比、中美洲至厄瓜多尔",
+  "life_form": "乔木",
+  "key_features": "单叶常革质，羽状脉或离基三出脉",
+  "leaf": "单叶全缘，多互生",
+  "flower": "花小，花被片少数",
+  "fruit": "浆果或核果状，常具宿存花被筒",
+  "confusables": "塔瓦琼楠（库中P2338）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P119",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1057986-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 用途栏的“用作毒药”标注不作为人体毒性评级。"
  }
 ]
