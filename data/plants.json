@@ -110205,5 +110205,1010 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:539914-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4443",
+  "name_zh": "北美黄杓兰",
+  "name_sci": "Cypripedium parviflorum",
+  "family": "兰科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "北美亚北极地区至美国",
+  "life_form": "根茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "杓兰（库中P1056）",
+  "caution": "接触可致皮肤刺激",
+  "danger": "注意",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:75375-2",
+   "https://plants.ces.ncsu.edu/plants/cypripedium-parviflorum/"
+  ],
+  "notes": "NC State 本种页面未给毒性评级（NR），但标注接触性皮炎，按警告记为注意；该站杓兰属页面评为中毒，此处未借用。"
+ },
+ {
+  "id": "P4444",
+  "name_zh": "扇脉杓兰",
+  "name_sci": "Cypripedium japonicum",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和华中东部、朝鲜半岛中南部、日本",
+  "life_form": "根茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "大花杓兰（库中P1057）",
+  "caution": "避免误食，接触可致皮肤刺激",
+  "danger": "有毒",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927463-1",
+   "https://plants.ces.ncsu.edu/plants/cypripedium/"
+  ],
+  "notes": "毒性评级借自 NC State 杓兰属页面（中毒），非本种专门记录。"
+ },
+ {
+  "id": "P4445",
+  "name_zh": "西藏杓兰",
+  "name_sci": "Cypripedium tibeticum",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "锡金至中国中部和缅甸北部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "大花杓兰（库中P1057）",
+  "caution": "避免误食，接触可致皮肤刺激",
+  "danger": "有毒",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:625992-1",
+   "https://plants.ces.ncsu.edu/plants/cypripedium/"
+  ],
+  "notes": "毒性评级借自 NC State 杓兰属页面（中毒），非本种专门记录。"
+ },
+ {
+  "id": "P4446",
+  "name_zh": "紫点杓兰",
+  "name_sci": "Cypripedium guttatum",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "东欧至朝鲜半岛和缅甸北部、日本本州西北部、阿拉斯加至育空",
+  "life_form": "根茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "西藏杓兰（库中本阶段）",
+  "caution": "避免误食，接触可致皮肤刺激",
+  "danger": "有毒",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:625764-1",
+   "https://plants.ces.ncsu.edu/plants/cypripedium/"
+  ],
+  "notes": "毒性评级借自 NC State 杓兰属页面（中毒），非本种专门记录。"
+ },
+ {
+  "id": "P4447",
+  "name_zh": "白杓兰",
+  "name_sci": "Cypripedium candidum",
+  "family": "兰科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大南部至美国中北部和东部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "北美黄杓兰（库中本阶段）",
+  "caution": "避免误食，接触可致皮肤刺激",
+  "danger": "有毒",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:75351-2",
+   "https://plants.ces.ncsu.edu/plants/cypripedium/"
+  ],
+  "notes": "毒性评级借自 NC State 杓兰属页面（中毒），非本种专门记录。"
+ },
+ {
+  "id": "P4448",
+  "name_zh": "黄花杓兰",
+  "name_sci": "Cypripedium flavum",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏东南部至中国中部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "杓兰（库中P1056）",
+  "caution": "避免误食，接触可致皮肤刺激",
+  "danger": "有毒",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:625745-1",
+   "https://plants.ces.ncsu.edu/plants/cypripedium/"
+  ],
+  "notes": "毒性评级借自 NC State 杓兰属页面（中毒），非本种专门记录。"
+ },
+ {
+  "id": "P4449",
+  "name_zh": "雀杓兰",
+  "name_sci": "Cypripedium passerinum",
+  "family": "兰科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "阿拉斯加至加拿大、蒙大拿",
+  "life_form": "根茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "白杓兰（库中本阶段）",
+  "caution": "避免误食，接触可致皮肤刺激",
+  "danger": "有毒",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:625897-1",
+   "https://plants.ces.ncsu.edu/plants/cypripedium/"
+  ],
+  "notes": "毒性评级借自 NC State 杓兰属页面（中毒），非本种专门记录。"
+ },
+ {
+  "id": "P4450",
+  "name_zh": "紫红门兰",
+  "name_sci": "Orchis purpurea",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至高加索、阿尔及利亚东北部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "士兵红门兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:649036-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4451",
+  "name_zh": "士兵红门兰",
+  "name_sci": "Orchis militaris",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚和阿富汗",
+  "life_form": "块茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "猴红门兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:648875-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4452",
+  "name_zh": "猴红门兰",
+  "name_sci": "Orchis simia",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至伊朗、北非",
+  "life_form": "块茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "意大利红门兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:649128-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4453",
+  "name_zh": "意大利红门兰",
+  "name_sci": "Orchis italica",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "地中海地区",
+  "life_form": "块茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "猴红门兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:648750-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4454",
+  "name_zh": "绿翅红门兰",
+  "name_sci": "Anacamptis morio",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲、地中海至伊朗",
+  "life_form": "块茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "雄红门兰（库中P1060）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:998308-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4455",
+  "name_zh": "蝶红门兰",
+  "name_sci": "Anacamptis papilionacea",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "地中海至伊朗北部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "金字塔红门兰（库中P1062）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:998302-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4456",
+  "name_zh": "罗伯特带舌兰",
+  "name_sci": "Himantoglossum robertianum",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "地中海地区",
+  "life_form": "块茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "蜥蜴兰（库中P1063）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1013943-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4457",
+  "name_zh": "早蜘蛛蜂兰",
+  "name_sci": "Ophrys sphegodes",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲西部和南部至伊朗北部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "蜂兰（库中P1059）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:648128-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4458",
+  "name_zh": "暗色蜂兰",
+  "name_sci": "Ophrys fusca",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "地中海地区",
+  "life_form": "块茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "镜蜂兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:647906-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4459",
+  "name_zh": "锯蜂兰",
+  "name_sci": "Ophrys tenthredinifera",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "地中海地区",
+  "life_form": "块茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "蜂兰（库中P1059）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:648146-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4460",
+  "name_zh": "镜蜂兰",
+  "name_sci": "Ophrys speculum",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "地中海地区",
+  "life_form": "块茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "蝇兰（库中P1081）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:648125-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4461",
+  "name_zh": "宽叶掌裂兰",
+  "name_sci": "Dactylorhiza majalis",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚和土耳其北部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "斑点掌裂兰（库中P1082）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:626644-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4462",
+  "name_zh": "肉色掌裂兰",
+  "name_sci": "Dactylorhiza incarnata",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚和西喜马拉雅",
+  "life_form": "块茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "紫斑掌裂兰（库中P1061）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:626620-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4463",
+  "name_zh": "接骨木掌裂兰",
+  "name_sci": "Dactylorhiza sambucina",
+  "family": "兰科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲",
+  "life_form": "块茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "宽叶掌裂兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:626671-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4464",
+  "name_zh": "舌兰",
+  "name_sci": "Serapias lingua",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "地中海地区",
+  "life_form": "块茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "犁铧舌兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:657644-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4465",
+  "name_zh": "犁铧舌兰",
+  "name_sci": "Serapias vomeracea",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲中南部和南部至土耳其西部、塞浦路斯、摩洛哥西北部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "舌兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:657735-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4466",
+  "name_zh": "沼泽火烧兰",
+  "name_sci": "Epipactis palustris",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至高加索和蒙古",
+  "life_form": "多年生草本或根茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "长叶头蕊兰（库中P1064）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:633289-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4467",
+  "name_zh": "白头蕊兰",
+  "name_sci": "Cephalanthera damasonium",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至伊朗北部、不丹至中国云南",
+  "life_form": "多年生草本",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "长叶头蕊兰（库中P1064）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:622369-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4468",
+  "name_zh": "红头蕊兰",
+  "name_sci": "Cephalanthera rubra",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至叙利亚西部和土库曼斯坦、摩洛哥至阿尔及利亚北部",
+  "life_form": "多年生草本",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "白头蕊兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:622405-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4469",
+  "name_zh": "卵叶对叶兰",
+  "name_sci": "Neottia ovata",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至喜马拉雅",
+  "life_form": "多年生草本",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "鸟巢兰（库中P1065）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:645363-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4470",
+  "name_zh": "绿花舌唇兰",
+  "name_sci": "Platanthera chlorantha",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至伊朗北部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "二叶舌唇兰（库中P1067）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:651693-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4471",
+  "name_zh": "橙穗舌唇兰",
+  "name_sci": "Platanthera ciliaris",
+  "family": "兰科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "安大略南部至美国中部和东部",
+  "life_form": "多年生草本或块茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "绿花舌唇兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:651696-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 有本种页面（https://plants.ces.ncsu.edu/plants/platanthera-ciliaris/），但未给毒性评级（NR）。"
+ },
+ {
+  "id": "P4472",
+  "name_zh": "手参",
+  "name_sci": "Gymnadenia conopsea",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至日本北部和中部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "二叶舌唇兰（库中P1067）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:636509-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4473",
+  "name_zh": "草粉兰",
+  "name_sci": "Calopogon tuberosus",
+  "family": "兰科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中东部和东部、巴哈马至古巴",
+  "life_form": "块茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "北美朱兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:42783-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 仅有其原变种页面，未见毒性评级。"
+ },
+ {
+  "id": "P4474",
+  "name_zh": "北美朱兰",
+  "name_sci": "Pogonia ophioglossoides",
+  "family": "兰科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中东部和东部",
+  "life_form": "多年生草本",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "朱兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1089332-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 有本种页面（https://plants.ces.ncsu.edu/plants/pogonia-ophioglossoides/），但未给毒性评级（NR）。"
+ },
+ {
+  "id": "P4475",
+  "name_zh": "朱兰",
+  "name_sci": "Pogonia japonica",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国和日本",
+  "life_form": "多年生草本或根茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "北美朱兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:654087-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4476",
+  "name_zh": "柔毛斑叶兰",
+  "name_sci": "Goodyera pubescens",
+  "family": "兰科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中东部和东部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "小斑叶兰（库中P1068）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:636186-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 有本种页面（https://plants.ces.ncsu.edu/plants/goodyera-pubescens/），但未给毒性评级（NR）。"
+ },
+ {
+  "id": "P4477",
+  "name_zh": "垂花绶草",
+  "name_sci": "Spiranthes cernua",
+  "family": "兰科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "绶草（库中P1066）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:658193-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 有本种页面（https://plants.ces.ncsu.edu/plants/spiranthes-cernua/），但未给毒性评级（NR）。"
+ },
+ {
+  "id": "P4478",
+  "name_zh": "轮叶伊索兰",
+  "name_sci": "Isotria verticillata",
+  "family": "兰科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "安大略东南部至美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "北美朱兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:639305-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 有本种页面（https://plants.ces.ncsu.edu/plants/isotria-verticillata/），但未给毒性评级（NR）。"
+ },
+ {
+  "id": "P4479",
+  "name_zh": "洛氏羊耳蒜",
+  "name_sci": "Liparis loeselii",
+  "family": "兰科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "欧洲至中亚、萨哈林、加拿大中部和东部至美国中北部和东部",
+  "life_form": "假鳞茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "卵叶对叶兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:641004-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4480",
+  "name_zh": "红花迪萨兰",
+  "name_sci": "Disa uniflora",
+  "family": "兰科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "块茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "金字塔红门兰（库中P1062）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:630282-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4481",
+  "name_zh": "短盔兰",
+  "name_sci": "Pterostylis curta",
+  "family": "兰科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部和东南部、豪勋爵岛、新喀里多尼亚",
+  "life_form": "块茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "鸟巢兰（库中P1065）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:655303-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4482",
+  "name_zh": "黄花白及",
+  "name_sci": "Bletilla ochracea",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至越南",
+  "life_form": "根茎地下芽植物",
+  "key_features": "地生兰，花具唇瓣和合蕊柱",
+  "leaf": "叶全缘，具平行脉",
+  "flower": "花两侧对称，唇瓣常特化",
+  "fruit": "蒴果，种子微小",
+  "confusables": "白及（库中P1049）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P112",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:617800-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
