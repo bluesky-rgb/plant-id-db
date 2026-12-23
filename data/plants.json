@@ -111210,5 +111210,967 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:617800-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4483",
+  "name_zh": "鼓槌石斛",
+  "name_sci": "Dendrobium chrysotoxum",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿鲁纳恰尔邦至中国云南和中南半岛",
+  "life_form": "假鳞茎附生植物",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "石斛（库中P823）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:627099-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4484",
+  "name_zh": "兜唇石斛",
+  "name_sci": "Dendrobium aphyllum",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中国南部和马来半岛",
+  "life_form": "假鳞茎附生或石生植物",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "细茎石斛（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:626817-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4485",
+  "name_zh": "流苏石斛",
+  "name_sci": "Dendrobium fimbriatum",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国南部和中南半岛",
+  "life_form": "假鳞茎附生或石生植物",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "鼓槌石斛（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:627426-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4486",
+  "name_zh": "法默石斛",
+  "name_sci": "Dendrobium farmeri",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至马来半岛",
+  "life_form": "假鳞茎附生植物",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "球花石斛（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:627414-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4487",
+  "name_zh": "球花石斛",
+  "name_sci": "Dendrobium thyrsiflorum",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿萨姆至中国云南东南部和中南半岛",
+  "life_form": "假鳞茎附生植物",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "法默石斛（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60456844-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4488",
+  "name_zh": "美花石斛",
+  "name_sci": "Dendrobium loddigesii",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至中南半岛",
+  "life_form": "假鳞茎附生或石生植物",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "铁皮石斛（库中P1050）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:627875-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4489",
+  "name_zh": "细茎石斛",
+  "name_sci": "Dendrobium moniliforme",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至温带东亚",
+  "life_form": "假鳞茎附生植物",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "铁皮石斛（库中P1050）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:628025-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4490",
+  "name_zh": "双峰石斛",
+  "name_sci": "Dendrobium bigibbum",
+  "family": "兰科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "小巽他群岛（塔宁巴尔群岛）、新几内亚南部至昆士兰（约克角半岛北部和西部）",
+  "life_form": "假鳞茎附生或石生植物",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "澳洲石斛（库中P1075）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:626928-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4491",
+  "name_zh": "国王兜兰",
+  "name_sci": "Paphiopedilum rothschildianum",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "婆罗洲（沙巴）",
+  "life_form": "多年生草本",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "美丽兜兰（库中P1052）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:649825-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 兜兰属页面未给毒性评级；兜兰属与杓兰属不同属，不借用杓兰属评级。"
+ },
+ {
+  "id": "P4492",
+  "name_zh": "同色兜兰",
+  "name_sci": "Paphiopedilum concolor",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南南部、贵州南部、广西西部）至中南半岛",
+  "life_form": "多年生草本或石生植物",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "杏黄兜兰（库中P787）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:649740-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 兜兰属页面未给毒性评级；兜兰属与杓兰属不同属，不借用杓兰属评级。"
+ },
+ {
+  "id": "P4493",
+  "name_zh": "麻栗坡兜兰",
+  "name_sci": "Paphiopedilum malipoense",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南北部",
+  "life_form": "多年生草本或石生植物",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "硬叶兜兰（库中P788）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:904845-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 兜兰属页面未给毒性评级；兜兰属与杓兰属不同属，不借用杓兰属评级。"
+ },
+ {
+  "id": "P4494",
+  "name_zh": "苏氏兜兰",
+  "name_sci": "Paphiopedilum sukhakulii",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "泰国东北部",
+  "life_form": "多年生草本",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "胼胝兜兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:649841-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 兜兰属页面未给毒性评级；兜兰属与杓兰属不同属，不借用杓兰属评级。"
+ },
+ {
+  "id": "P4495",
+  "name_zh": "胼胝兜兰",
+  "name_sci": "Paphiopedilum callosum",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中南半岛至马来半岛西北部",
+  "life_form": "多年生草本",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "髯毛兜兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:649729-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 兜兰属页面未给毒性评级；兜兰属与杓兰属不同属，不借用杓兰属评级。"
+ },
+ {
+  "id": "P4496",
+  "name_zh": "髯毛兜兰",
+  "name_sci": "Paphiopedilum barbatum",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "泰国半岛至苏门答腊北部",
+  "life_form": "多年生草本",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "胼胝兜兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:649717-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 兜兰属页面未给毒性评级；兜兰属与杓兰属不同属，不借用杓兰属评级。"
+ },
+ {
+  "id": "P4497",
+  "name_zh": "带叶兜兰",
+  "name_sci": "Paphiopedilum hirsutissimum",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿萨姆至中国南部",
+  "life_form": "附生植物",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "美丽兜兰（库中P1052）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:649776-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 兜兰属页面未给毒性评级；兜兰属与杓兰属不同属，不借用杓兰属评级。"
+ },
+ {
+  "id": "P4498",
+  "name_zh": "洛氏兜兰",
+  "name_sci": "Paphiopedilum lowii",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "马来西亚区西部和中部",
+  "life_form": "附生或石生植物",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "国王兜兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:649794-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 兜兰属页面未给毒性评级；兜兰属与杓兰属不同属，不借用杓兰属评级。"
+ },
+ {
+  "id": "P4499",
+  "name_zh": "小兰屿蝴蝶兰",
+  "name_sci": "Phalaenopsis equestris",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "台湾南部（小兰屿、兰屿）至菲律宾",
+  "life_form": "附生植物",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "蝴蝶兰（库中P179）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:650531-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4500",
+  "name_zh": "西蕾丽蝴蝶兰",
+  "name_sci": "Phalaenopsis schilleriana",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "菲律宾（吕宋）",
+  "life_form": "附生植物",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "斯氏蝴蝶兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:650591-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4501",
+  "name_zh": "斯氏蝴蝶兰",
+  "name_sci": "Phalaenopsis stuartiana",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "菲律宾（棉兰老）",
+  "life_form": "附生植物",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "美丽蝴蝶兰（库中P1043）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:650596-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4502",
+  "name_zh": "三色万代兰",
+  "name_sci": "Vanda tricolor",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "爪哇西部",
+  "life_form": "附生亚灌木",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "大花万代兰（库中P1055）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:661089-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4503",
+  "name_zh": "桑德万代兰",
+  "name_sci": "Vanda sanderiana",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "菲律宾（棉兰老）",
+  "life_form": "附生亚灌木",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "大花万代兰（库中P1055）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:661063-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4504",
+  "name_zh": "小蓝万代兰",
+  "name_sci": "Vanda coerulescens",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿鲁纳恰尔邦至中国云南西南部和南部、泰国北部",
+  "life_form": "附生亚灌木",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "大花万代兰（库中P1055）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:660988-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4505",
+  "name_zh": "圣诞卡特兰",
+  "name_sci": "Cattleya trianae",
+  "family": "兰科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "哥伦比亚东北部和中部",
+  "life_form": "假鳞茎附生植物",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "卡特兰（库中P1053）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:622257-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 卡特兰属页面仅标注对猫狗马无毒，宠物信息不计入。"
+ },
+ {
+  "id": "P4506",
+  "name_zh": "复活节卡特兰",
+  "name_sci": "Cattleya mossiae",
+  "family": "兰科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "委内瑞拉北部",
+  "life_form": "假鳞茎附生植物",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "卡特兰（库中P1053）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:50274-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 卡特兰属页面仅标注对猫狗马无毒，宠物信息不计入。"
+ },
+ {
+  "id": "P4507",
+  "name_zh": "沃克卡特兰",
+  "name_sci": "Cattleya walkeriana",
+  "family": "兰科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西中西部和东南部",
+  "life_form": "假鳞茎附生或石生植物",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "圣诞卡特兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:622278-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 卡特兰属页面仅标注对猫狗马无毒，宠物信息不计入。"
+ },
+ {
+  "id": "P4508",
+  "name_zh": "海南钻喙兰",
+  "name_sci": "Rhynchostylis gigantea",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "海南至马来西亚区",
+  "life_form": "附生亚灌木",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "钻喙兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:655695-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4509",
+  "name_zh": "钻喙兰",
+  "name_sci": "Rhynchostylis retusa",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南南部、贵州西南部）至热带亚洲",
+  "life_form": "附生亚灌木",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "香花指甲兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:655701-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4510",
+  "name_zh": "香花指甲兰",
+  "name_sci": "Aerides odorata",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南西部、广东）至热带亚洲",
+  "life_form": "附生亚灌木",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "钻喙兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:615287-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4511",
+  "name_zh": "章鱼兰",
+  "name_sci": "Prosthechea cochleata",
+  "family": "兰科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "佛罗里达南部、加勒比、墨西哥至南美洲北部",
+  "life_form": "假鳞茎附生或地下芽植物",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "双棱蕾丽兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1001247-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4512",
+  "name_zh": "双棱蕾丽兰",
+  "name_sci": "Laelia anceps",
+  "family": "兰科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至洪都拉斯",
+  "life_form": "假鳞茎附生植物",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "卡特兰（库中P1053）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30210722-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4513",
+  "name_zh": "旗瓣堇花兰",
+  "name_sci": "Miltoniopsis vexillaria",
+  "family": "兰科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "南美洲西部",
+  "life_form": "假鳞茎附生植物",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "蝴蝶兰（库中P179）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:161453-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4514",
+  "name_zh": "罗比石豆兰",
+  "name_sci": "Bulbophyllum lobbii",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿鲁纳恰尔邦至马来西亚区西部和中部",
+  "life_form": "假鳞茎附生植物",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "串珠石豆兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:619351-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4515",
+  "name_zh": "串珠石豆兰",
+  "name_sci": "Bulbophyllum moniliforme",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔中部至中国云南和中南半岛",
+  "life_form": "假鳞茎附生植物",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "罗比石豆兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:619569-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4516",
+  "name_zh": "纹瓣兰",
+  "name_sci": "Cymbidium aloifolium",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至马来西亚区西部",
+  "life_form": "假鳞茎附生或石生植物",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "建兰（库中P1045）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:624936-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4517",
+  "name_zh": "独占春",
+  "name_sci": "Cymbidium eburneum",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至海南",
+  "life_form": "假鳞茎附生植物",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "建兰（库中P1045）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:624989-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4518",
+  "name_zh": "象牙白风兰",
+  "name_sci": "Angraecum eburneum",
+  "family": "兰科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "肯尼亚东南部至坦桑尼亚东部（含奔巴、桑给巴尔）、西印度洋岛屿",
+  "life_form": "附生植物",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "大彗星风兰（库中P736）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:616096-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4519",
+  "name_zh": "芳香薄叶兰",
+  "name_sci": "Lycaste aromatica",
+  "family": "兰科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至中美洲",
+  "life_form": "假鳞茎附生植物",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "双棱蕾丽兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:641859-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4520",
+  "name_zh": "席氏贝母兰",
+  "name_sci": "Coelogyne schilleriana",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "缅甸至泰国",
+  "life_form": "假鳞茎附生植物",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "贝母兰（库中P1072）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:624046-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4521",
+  "name_zh": "桑德贝母兰",
+  "name_sci": "Coelogyne sanderiana",
+  "family": "兰科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "马来西亚区西部",
+  "life_form": "假鳞茎地下芽或附生植物",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "贝母兰（库中P1072）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:624043-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4522",
+  "name_zh": "席氏奇唇兰",
+  "name_sci": "Stanhopea schilleriana",
+  "family": "兰科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "哥伦比亚",
+  "life_form": "假鳞茎附生植物",
+  "key_features": "多为附生或石生兰，常具假鳞茎或气生根",
+  "leaf": "叶常肉质或革质，全缘",
+  "flower": "花两侧对称，具唇瓣和合蕊柱",
+  "fruit": "蒴果，种子微小",
+  "confusables": "芳香薄叶兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P113",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:658608-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
