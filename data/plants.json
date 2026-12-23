@@ -105267,5 +105267,985 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:532310-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4243",
+  "name_zh": "郁金香",
+  "name_sci": "Tulipa gesneriana",
+  "family": "百合科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "作为栽培种起源于土耳其",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "林生郁金香（库中P1611）",
+  "caution": "误食可致胃肠不适；接触鳞茎可致过敏性皮炎",
+  "danger": "注意",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:542923-1",
+   "https://plants.ces.ncsu.edu/plants/tulipa/"
+  ],
+  "notes": "毒性评级借自 NC State 郁金香属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4244",
+  "name_zh": "多头郁金香",
+  "name_sci": "Tulipa praestans",
+  "family": "百合科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "塔吉克斯坦",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "福氏郁金香（库中本阶段）",
+  "caution": "误食可致胃肠不适；接触鳞茎可致过敏性皮炎",
+  "danger": "注意",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:543045-1",
+   "https://plants.ces.ncsu.edu/plants/tulipa/"
+  ],
+  "notes": "毒性评级借自 NC State 郁金香属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4245",
+  "name_zh": "福氏郁金香",
+  "name_sci": "Tulipa fosteriana",
+  "family": "百合科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中亚至阿富汗",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "格里郁金香（库中本阶段）",
+  "caution": "误食可致胃肠不适；接触鳞茎可致过敏性皮炎",
+  "danger": "注意",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:542916-1",
+   "https://plants.ces.ncsu.edu/plants/tulipa-fosteriana/"
+  ],
+  "notes": "NC State 本种评为低毒。"
+ },
+ {
+  "id": "P4246",
+  "name_zh": "考夫曼郁金香",
+  "name_sci": "Tulipa kaufmanniana",
+  "family": "百合科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中亚",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "格里郁金香（库中本阶段）",
+  "caution": "误食可致胃肠不适；接触鳞茎可致过敏性皮炎",
+  "danger": "注意",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:542962-1",
+   "https://plants.ces.ncsu.edu/plants/tulipa-kaufmanniana/"
+  ],
+  "notes": "NC State 本种评为低毒。"
+ },
+ {
+  "id": "P4247",
+  "name_zh": "格里郁金香",
+  "name_sci": "Tulipa greigii",
+  "family": "百合科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "伊朗东北部至中亚",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "考夫曼郁金香（库中本阶段）",
+  "caution": "误食可致胃肠不适；接触鳞茎可致过敏性皮炎",
+  "danger": "注意",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:542931-1",
+   "https://plants.ces.ncsu.edu/plants/tulipa-greigii/"
+  ],
+  "notes": "NC State 本种评为低毒。"
+ },
+ {
+  "id": "P4248",
+  "name_zh": "迟花郁金香",
+  "name_sci": "Tulipa tarda",
+  "family": "百合科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "伊朗西北部、中亚",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "林生郁金香（库中P1611）",
+  "caution": "误食可致胃肠不适；接触鳞茎可致过敏性皮炎",
+  "danger": "注意",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:543112-1",
+   "https://plants.ces.ncsu.edu/plants/tulipa/"
+  ],
+  "notes": "毒性评级借自 NC State 郁金香属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4249",
+  "name_zh": "矮郁金香",
+  "name_sci": "Tulipa humilis",
+  "family": "百合科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其东南部至前黎巴嫩山和阿富汗",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "克氏郁金香（库中P1612）",
+  "caution": "误食可致胃肠不适；接触鳞茎可致过敏性皮炎",
+  "danger": "注意",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:542952-1",
+   "https://plants.ces.ncsu.edu/plants/tulipa/"
+  ],
+  "notes": "毒性评级借自 NC State 郁金香属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4250",
+  "name_zh": "沼泽百合",
+  "name_sci": "Lilium superbum",
+  "family": "百合科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中东部和东部",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "加拿大百合（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:537809-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 库中百合属各种评级不一（注意、有毒并存），按规则不借用。 NC State 本种页面未给出人体毒性评级（NR）。"
+ },
+ {
+  "id": "P4251",
+  "name_zh": "加拿大百合",
+  "name_sci": "Lilium canadense",
+  "family": "百合科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国东部",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "沼泽百合（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:537510-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 库中百合属各种评级不一（注意、有毒并存），按规则不借用。"
+ },
+ {
+  "id": "P4252",
+  "name_zh": "费城百合",
+  "name_sci": "Lilium philadelphicum",
+  "family": "百合科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大至美国中西部和东部",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "山丹（库中P1609）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:537725-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 库中百合属各种评级不一（注意、有毒并存），按规则不借用。 NC State 本种页面未给出人体毒性评级（NR）。"
+ },
+ {
+  "id": "P4253",
+  "name_zh": "豹纹百合",
+  "name_sci": "Lilium pardalinum",
+  "family": "百合科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "俄勒冈至墨西哥（下加利福尼亚北部）",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "卷丹（库中P1603）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323883-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 库中百合属各种评级不一（注意、有毒并存），按规则不借用。"
+ },
+ {
+  "id": "P4254",
+  "name_zh": "天香百合",
+  "name_sci": "Lilium auratum",
+  "family": "百合科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "鹿子百合（库中P1610）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:537467-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 库中百合属各种评级不一（注意、有毒并存），按规则不借用。"
+ },
+ {
+  "id": "P4255",
+  "name_zh": "密歇根百合",
+  "name_sci": "Lilium michiganense",
+  "family": "百合科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "安大略至美国中北部和中东部",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "加拿大百合（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:140138-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 库中百合属各种评级不一（注意、有毒并存），按规则不借用。"
+ },
+ {
+  "id": "P4256",
+  "name_zh": "橙花百合",
+  "name_sci": "Lilium bulbiferum",
+  "family": "百合科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "中欧至罗马尼亚、科西嘉",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "卷丹（库中P1603）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:537496-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 库中百合属各种评级不一（注意、有毒并存），按规则不借用。"
+ },
+ {
+  "id": "P4257",
+  "name_zh": "湖北百合",
+  "name_sci": "Lilium henryi",
+  "family": "百合科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（贵州、湖北、江西）",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "川百合（库中P1608）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:537595-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 库中百合属各种评级不一（注意、有毒并存），按规则不借用。"
+ },
+ {
+  "id": "P4258",
+  "name_zh": "日本百合",
+  "name_sci": "Lilium japonicum",
+  "family": "百合科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中部和南部",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "天香百合（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:537613-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 库中百合属各种评级不一（注意、有毒并存），按规则不借用。"
+ },
+ {
+  "id": "P4259",
+  "name_zh": "黑百合",
+  "name_sci": "Fritillaria camschatcensis",
+  "family": "百合科",
+  "continents": [
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "俄罗斯远东至日本北部和中部、美国西北部",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "花格贝母（库中P1614）",
+  "caution": "生鳞茎有毒",
+  "danger": "注意",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:535082-1",
+   "https://plants.ces.ncsu.edu/plants/fritillaria-imperialis/"
+  ],
+  "notes": "毒性评级借自同属皇冠贝母（NC State 评为低毒；库中贝母属各种均为注意），非本种专门记录。"
+ },
+ {
+  "id": "P4260",
+  "name_zh": "波斯贝母",
+  "name_sci": "Fritillaria persica",
+  "family": "百合科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其南部至伊朗和以色列",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "皇冠贝母（库中P1613）",
+  "caution": "生鳞茎有毒",
+  "danger": "注意",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:535268-1",
+   "https://plants.ces.ncsu.edu/plants/fritillaria-imperialis/"
+  ],
+  "notes": "毒性评级借自同属皇冠贝母（NC State 评为低毒；库中贝母属各种均为注意），非本种专门记录。"
+ },
+ {
+  "id": "P4261",
+  "name_zh": "黄花贝母",
+  "name_sci": "Fritillaria pudica",
+  "family": "百合科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至美国西部",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "尖瓣贝母（库中本阶段）",
+  "caution": "生鳞茎有毒",
+  "danger": "注意",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1109810-2",
+   "https://plants.ces.ncsu.edu/plants/fritillaria-imperialis/"
+  ],
+  "notes": "毒性评级借自同属皇冠贝母（NC State 评为低毒；库中贝母属各种均为注意），非本种专门记录。"
+ },
+ {
+  "id": "P4262",
+  "name_zh": "川贝母",
+  "name_sci": "Fritillaria cirrhosa",
+  "family": "百合科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "巴基斯坦至中国中部",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "浙贝母（库中P1615）",
+  "caution": "生鳞茎有毒",
+  "danger": "注意",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:535094-1",
+   "https://plants.ces.ncsu.edu/plants/fritillaria-imperialis/"
+  ],
+  "notes": "毒性评级借自同属皇冠贝母（NC State 评为低毒；库中贝母属各种均为注意），非本种专门记录。"
+ },
+ {
+  "id": "P4263",
+  "name_zh": "伊贝母",
+  "name_sci": "Fritillaria pallidiflora",
+  "family": "百合科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中亚至新疆",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "川贝母（库中本阶段）",
+  "caution": "生鳞茎有毒",
+  "danger": "注意",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:535262-1",
+   "https://plants.ces.ncsu.edu/plants/fritillaria-imperialis/"
+  ],
+  "notes": "毒性评级借自同属皇冠贝母（NC State 评为低毒；库中贝母属各种均为注意），非本种专门记录。"
+ },
+ {
+  "id": "P4264",
+  "name_zh": "尖瓣贝母",
+  "name_sci": "Fritillaria acmopetala",
+  "family": "百合科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其西南部和南部至以色列",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "米氏贝母（库中本阶段）",
+  "caution": "生鳞茎有毒",
+  "danger": "注意",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:535046-1",
+   "https://plants.ces.ncsu.edu/plants/fritillaria-imperialis/"
+  ],
+  "notes": "毒性评级借自同属皇冠贝母（NC State 评为低毒；库中贝母属各种均为注意），非本种专门记录。"
+ },
+ {
+  "id": "P4265",
+  "name_zh": "米氏贝母",
+  "name_sci": "Fritillaria michailovskyi",
+  "family": "百合科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其东部",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "尖瓣贝母（库中本阶段）",
+  "caution": "生鳞茎有毒",
+  "danger": "注意",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:535225-1",
+   "https://plants.ces.ncsu.edu/plants/fritillaria-imperialis/"
+  ],
+  "notes": "毒性评级借自同属皇冠贝母（NC State 评为低毒；库中贝母属各种均为注意），非本种专门记录。"
+ },
+ {
+  "id": "P4266",
+  "name_zh": "欧洲猪牙花",
+  "name_sci": "Erythronium dens-canis",
+  "family": "百合科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "中欧和南欧至乌克兰",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "猪牙花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:534921-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4267",
+  "name_zh": "猪牙花",
+  "name_sci": "Erythronium japonicum",
+  "family": "百合科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东北至朝鲜、萨哈林岛南部至日本",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "欧洲猪牙花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:534936-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4268",
+  "name_zh": "图奥勒米猪牙花",
+  "name_sci": "Erythronium tuolumnense",
+  "family": "百合科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚中部（图奥勒米县）",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "大花猪牙花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:96861-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4269",
+  "name_zh": "粉花猪牙花",
+  "name_sci": "Erythronium revolutum",
+  "family": "百合科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "不列颠哥伦比亚西南部至加利福尼亚西北部",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "白花猪牙花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:96854-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4270",
+  "name_zh": "白花猪牙花",
+  "name_sci": "Erythronium albidum",
+  "family": "百合科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中东部",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "美洲猪牙花（库中P633）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:534904-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4271",
+  "name_zh": "大花猪牙花",
+  "name_sci": "Erythronium grandiflorum",
+  "family": "百合科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至加利福尼亚西北部和新墨西哥北部",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "图奥勒米猪牙花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:296483-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4272",
+  "name_zh": "抱茎扭柄花",
+  "name_sci": "Streptopus amplexifolius",
+  "family": "百合科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "北温带",
+  "life_form": "根茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "披针叶扭柄花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1160363-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 本种页面未给出人体毒性评级（NR）。"
+ },
+ {
+  "id": "P4273",
+  "name_zh": "披针叶扭柄花",
+  "name_sci": "Streptopus lanceolatus",
+  "family": "百合科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "阿拉斯加至美国西北部、加拿大中东部至北卡罗来纳",
+  "life_form": "根茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "抱茎扭柄花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1071939-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4274",
+  "name_zh": "北方七筋姑",
+  "name_sci": "Clintonia borealis",
+  "family": "百合科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中东部至美国中北部和东部",
+  "life_form": "多年生草本",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "单花七筋姑（库中本阶段）",
+  "caution": "浆果有毒，勿误食",
+  "danger": "注意",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30082120-2",
+   "https://plants.ces.ncsu.edu/plants/clintonia-borealis/"
+  ],
+  "notes": "NC State 本种评为低毒。"
+ },
+ {
+  "id": "P4275",
+  "name_zh": "单花七筋姑",
+  "name_sci": "Clintonia uniflora",
+  "family": "百合科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "阿拉斯加南部至加利福尼亚东部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "北方七筋姑（库中本阶段）",
+  "caution": "勿误食浆果",
+  "danger": "注意",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:533180-1",
+   "https://plants.ces.ncsu.edu/plants/clintonia-borealis/"
+  ],
+  "notes": "毒性评级借自同属北方七筋姑（NC State 评为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4276",
+  "name_zh": "顶冰花",
+  "name_sci": "Gagea lutea",
+  "family": "百合科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至日本",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "老鸦瓣（库中P1617）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:535577-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4277",
+  "name_zh": "美洲轮叶百合",
+  "name_sci": "Medeola virginiana",
+  "family": "百合科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中东部和东部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "四叶重楼（库中P638）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:328550-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4278",
+  "name_zh": "黄蝴蝶百合",
+  "name_sci": "Calochortus luteus",
+  "family": "百合科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "丽蝴蝶百合（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:532428-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4279",
+  "name_zh": "单叶蝴蝶百合",
+  "name_sci": "Calochortus monophyllus",
+  "family": "百合科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚北部和中北部",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "黄蝴蝶百合（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:532438-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4280",
+  "name_zh": "丽蝴蝶百合",
+  "name_sci": "Calochortus venustus",
+  "family": "百合科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "黄蝴蝶百合（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:532481-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4281",
+  "name_zh": "毛油点草",
+  "name_sci": "Tricyrtis hirta",
+  "family": "百合科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中部和南部",
+  "life_form": "多年生草本",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "台湾油点草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:542478-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4282",
+  "name_zh": "台湾油点草",
+  "name_sci": "Tricyrtis formosana",
+  "family": "百合科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "琉球群岛（西表岛）至台湾",
+  "life_form": "多年生草本或根茎地下芽植物",
+  "key_features": "具鳞茎或根状茎",
+  "leaf": "叶互生或轮生，脉平行",
+  "flower": "花被片六枚，常大而显著",
+  "fruit": "蒴果或浆果",
+  "confusables": "毛油点草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P107",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:542477-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
