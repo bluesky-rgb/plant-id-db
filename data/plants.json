@@ -91455,5 +91455,975 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:555379-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3683",
+  "name_zh": "地中海马桑",
+  "name_sci": "Coriaria myrtifolia",
+  "family": "马桑科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "地中海西部至希腊西部",
+  "life_form": "灌木",
+  "key_features": "单叶对生，常排成二列",
+  "leaf": "单叶，对生",
+  "flower": "花小，花瓣果期增大肉质",
+  "fruit": "瘦果，为肉质花瓣包被",
+  "confusables": "马桑（库中本阶段）",
+  "caution": "全株有毒，切勿食用",
+  "danger": "注意",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271361-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9684332/"
+  ],
+  "notes": "PMC 文献称本种全株含马桑内酯（coriamyrtin），误食茎叶或果实可致人和牲畜神经中毒；有警示无评级，按警示规则标注意。"
+ },
+ {
+  "id": "P3684",
+  "name_zh": "马桑",
+  "name_sci": "Coriaria napalensis",
+  "family": "马桑科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "巴基斯坦至中国中部和南部、缅甸北部",
+  "life_form": "灌木",
+  "key_features": "单叶对生，常排成二列",
+  "leaf": "单叶，对生",
+  "flower": "花小，花瓣果期增大肉质",
+  "fruit": "瘦果，为肉质花瓣包被",
+  "confusables": "草马桑（库中本阶段）",
+  "caution": "全株有毒，切勿食用",
+  "danger": "注意",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271362-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13504047/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13511735/"
+  ],
+  "notes": "PMC 文献从本种花中分离出马桑内酯、羟基马桑毒素（tutin）等神经毒性成分，并记录其毒素可转移到寄生其上的桑寄生；有警示无评级，按警示规则标注意。"
+ },
+ {
+  "id": "P3685",
+  "name_zh": "南美马桑",
+  "name_sci": "Coriaria ruscifolia",
+  "family": "马桑科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "大洋洲"
+  ],
+  "distribution": "新几内亚至南太平洋、墨西哥至阿根廷西南部",
+  "life_form": "灌木",
+  "key_features": "单叶对生，常排成二列",
+  "leaf": "单叶，对生",
+  "flower": "花小，花瓣果期增大肉质",
+  "fruit": "瘦果，为肉质花瓣包被",
+  "confusables": "地中海马桑（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271369-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属地中海马桑、马桑有中毒文献，但只是警示不是评级，按规则未借用；马桑属植物普遍含神经毒性内酯，切勿食用。 POWO 的“用作毒药”标记未作为依据。"
+ },
+ {
+  "id": "P3686",
+  "name_zh": "日本马桑",
+  "name_sci": "Coriaria japonica",
+  "family": "马桑科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本北部和中部",
+  "life_form": "灌木",
+  "key_features": "单叶对生，常排成二列",
+  "leaf": "单叶，对生",
+  "flower": "花小，花瓣果期增大肉质",
+  "fruit": "瘦果，为肉质花瓣包被",
+  "confusables": "马桑（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271356-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属地中海马桑、马桑有中毒文献，但只是警示不是评级，按规则未借用；马桑属植物普遍含神经毒性内酯，切勿食用。"
+ },
+ {
+  "id": "P3687",
+  "name_zh": "新西兰蔓马桑",
+  "name_sci": "Coriaria sarmentosa",
+  "family": "马桑科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "单叶对生，常排成二列",
+  "leaf": "单叶，对生",
+  "flower": "花小，花瓣果期增大肉质",
+  "fruit": "瘦果，为肉质花瓣包被",
+  "confusables": "蕨叶马桑（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60471364-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属地中海马桑、马桑有中毒文献，但只是警示不是评级，按规则未借用；马桑属植物普遍含神经毒性内酯，切勿食用。"
+ },
+ {
+  "id": "P3688",
+  "name_zh": "草马桑",
+  "name_sci": "Coriaria terminalis",
+  "family": "马桑科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅中部和东部至中国（四川西部、云南西北部）",
+  "life_form": "多年生草本",
+  "key_features": "单叶对生，常排成二列",
+  "leaf": "单叶，对生",
+  "flower": "花小，花瓣果期增大肉质",
+  "fruit": "瘦果，为肉质花瓣包被",
+  "confusables": "马桑（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271375-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属地中海马桑、马桑有中毒文献，但只是警示不是评级，按规则未借用；马桑属植物普遍含神经毒性内酯，切勿食用。"
+ },
+ {
+  "id": "P3689",
+  "name_zh": "蕨叶马桑",
+  "name_sci": "Coriaria pteridoides",
+  "family": "马桑科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰北岛",
+  "life_form": "灌木",
+  "key_features": "单叶对生，常排成二列",
+  "leaf": "单叶，对生",
+  "flower": "花小，花瓣果期增大肉质",
+  "fruit": "瘦果，为肉质花瓣包被",
+  "confusables": "新西兰蔓马桑（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271368-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属地中海马桑、马桑有中毒文献，但只是警示不是评级，按规则未借用；马桑属植物普遍含神经毒性内酯，切勿食用。"
+ },
+ {
+  "id": "P3690",
+  "name_zh": "泡花树",
+  "name_sci": "Meliosma cuneifolia",
+  "family": "清风藤科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏南部至中国中部和东部",
+  "life_form": "灌木或乔木",
+  "key_features": "木本，叶互生",
+  "leaf": "单叶或羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "多花泡花树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776196-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3691",
+  "name_zh": "多花泡花树",
+  "name_sci": "Meliosma myriantha",
+  "family": "清风藤科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部至韩国、日本中部和南部",
+  "life_form": "乔木",
+  "key_features": "木本，叶互生",
+  "leaf": "单叶或羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "泡花树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776279-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3692",
+  "name_zh": "单叶泡花树",
+  "name_sci": "Meliosma simplicifolia",
+  "family": "清风藤科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中国（云南西部）和中南半岛、苏门答腊北部、爪哇西部",
+  "life_form": "乔木",
+  "key_features": "木本，叶互生",
+  "leaf": "单叶或羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "笔罗子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776329-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3693",
+  "name_zh": "红柴枝",
+  "name_sci": "Meliosma oldhamii",
+  "family": "清风藤科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至韩国、日本（本州西部、九州）",
+  "life_form": "乔木",
+  "key_features": "木本，叶互生",
+  "leaf": "单叶或羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "羽叶泡花树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776291-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3694",
+  "name_zh": "南亚泡花树",
+  "name_sci": "Meliosma dilleniifolia",
+  "family": "清风藤科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国（云南）和缅甸",
+  "life_form": "乔木",
+  "key_features": "木本，叶互生",
+  "leaf": "单叶或羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "泡花树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776202-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3695",
+  "name_zh": "暖木",
+  "name_sci": "Meliosma veitchiorum",
+  "family": "清风藤科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部",
+  "life_form": "乔木",
+  "key_features": "木本，叶互生",
+  "leaf": "单叶或羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "红柴枝（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776355-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3696",
+  "name_zh": "垂枝泡花树",
+  "name_sci": "Meliosma flexuosa",
+  "family": "清风藤科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部",
+  "life_form": "乔木",
+  "key_features": "木本，叶互生",
+  "leaf": "单叶或羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "泡花树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776219-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3697",
+  "name_zh": "香皮树",
+  "name_sci": "Meliosma fordii",
+  "family": "清风藤科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至中南半岛",
+  "life_form": "乔木",
+  "key_features": "木本，叶互生",
+  "leaf": "单叶或羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "笔罗子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776222-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3698",
+  "name_zh": "羽叶泡花树",
+  "name_sci": "Meliosma pinnata",
+  "family": "清风藤科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "印度至西藏南部和缅甸北部、马来西亚至巴布亚",
+  "life_form": "乔木",
+  "key_features": "木本，叶互生",
+  "leaf": "单叶或羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "红柴枝（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776309-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3699",
+  "name_zh": "笔罗子",
+  "name_sci": "Meliosma rigida",
+  "family": "清风藤科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至中南半岛、日本中南部和南部至菲律宾（吕宋）",
+  "life_form": "乔木",
+  "key_features": "木本，叶互生",
+  "leaf": "单叶或羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "香皮树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776320-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3700",
+  "name_zh": "珂楠树",
+  "name_sci": "Meliosma beaniana",
+  "family": "清风藤科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至缅甸北部",
+  "life_form": "乔木",
+  "key_features": "木本，叶互生",
+  "leaf": "单叶或羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "暖木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776173-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3701",
+  "name_zh": "灌丛泡花树",
+  "name_sci": "Meliosma dumicola",
+  "family": "清风藤科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏南部至中国（云南西南部、广东）和中南半岛北部",
+  "life_form": "乔木",
+  "key_features": "木本，叶互生",
+  "leaf": "单叶或羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "单叶泡花树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776208-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3702",
+  "name_zh": "光叶美洲泡花树",
+  "name_sci": "Meliosma glabrata",
+  "family": "清风藤科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥（韦拉克鲁斯、瓦哈卡）至热带南美南部",
+  "life_form": "乔木",
+  "key_features": "木本，叶互生",
+  "leaf": "单叶或羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "齿叶美洲泡花树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:156683-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3703",
+  "name_zh": "齿叶美洲泡花树",
+  "name_sci": "Meliosma dentata",
+  "family": "清风藤科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至中美洲",
+  "life_form": "乔木",
+  "key_features": "木本，叶互生",
+  "leaf": "单叶或羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "光叶美洲泡花树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:156678-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3704",
+  "name_zh": "蛇果木",
+  "name_sci": "Ophiocaryon paradoxum",
+  "family": "清风藤科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "圭亚那地区",
+  "life_form": "乔木",
+  "key_features": "木本，叶互生",
+  "leaf": "单叶或羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "光叶美洲泡花树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776390-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3705",
+  "name_zh": "清风藤",
+  "name_sci": "Sabia japonica",
+  "family": "清风藤科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部、日本南部",
+  "life_form": "攀援灌木",
+  "key_features": "木本，叶互生",
+  "leaf": "单叶或羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "凹萼清风藤（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776427-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3706",
+  "name_zh": "钟花清风藤",
+  "name_sci": "Sabia campanulata",
+  "family": "清风藤科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国（云南）",
+  "life_form": "木质藤本",
+  "key_features": "木本，叶互生",
+  "leaf": "单叶或羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "小花清风藤（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776402-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3707",
+  "name_zh": "小花清风藤",
+  "name_sci": "Sabia parviflora",
+  "family": "清风藤科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中国南部和中南半岛、婆罗洲北部",
+  "life_form": "攀援灌木或木质藤本",
+  "key_features": "木本，叶互生",
+  "leaf": "单叶或羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "钟花清风藤（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776446-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3708",
+  "name_zh": "凹萼清风藤",
+  "name_sci": "Sabia emarginata",
+  "family": "清风藤科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川中部和东部至湖南西部）",
+  "life_form": "攀援灌木",
+  "key_features": "木本，叶互生",
+  "leaf": "单叶或羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "清风藤（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776415-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3709",
+  "name_zh": "柠檬清风藤",
+  "name_sci": "Sabia limoniacea",
+  "family": "清风藤科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度西南部、阿萨姆至中国南部和马来西亚西部",
+  "life_form": "木质藤本",
+  "key_features": "木本，叶互生",
+  "leaf": "单叶或羽状复叶，互生",
+  "flower": "花小",
+  "fruit": "核果",
+  "confusables": "小花清风藤（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776434-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3710",
+  "name_zh": "野鸦椿",
+  "name_sci": "Staphylea japonica",
+  "family": "省沽油科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至越南北部、东亚温带",
+  "life_form": "乔木",
+  "key_features": "复叶对生",
+  "leaf": "奇数羽状复叶或三出复叶，对生",
+  "flower": "花两性，五数",
+  "fruit": "蒴果、蓇葖果或浆果",
+  "confusables": "省沽油（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77164257-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3711",
+  "name_zh": "省沽油",
+  "name_sci": "Staphylea bumalda",
+  "family": "省沽油科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至韩国、日本",
+  "life_form": "灌木或乔木",
+  "key_features": "复叶对生",
+  "leaf": "奇数羽状复叶或三出复叶，对生",
+  "flower": "花两性，五数",
+  "fruit": "蒴果、蓇葖果或浆果",
+  "confusables": "膀胱果（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:785249-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3712",
+  "name_zh": "羽叶省沽油",
+  "name_sci": "Staphylea pinnata",
+  "family": "省沽油科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲中东部和东南部至高加索",
+  "life_form": "灌木或乔木",
+  "key_features": "复叶对生",
+  "leaf": "奇数羽状复叶或三出复叶，对生",
+  "flower": "花两性，五数",
+  "fruit": "蒴果、蓇葖果或浆果",
+  "confusables": "高加索省沽油（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:785263-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3713",
+  "name_zh": "美洲省沽油",
+  "name_sci": "Staphylea trifolia",
+  "family": "省沽油科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中北部和东部",
+  "life_form": "灌木",
+  "key_features": "复叶对生",
+  "leaf": "奇数羽状复叶或三出复叶，对生",
+  "flower": "花两性，五数",
+  "fruit": "蒴果、蓇葖果或浆果",
+  "confusables": "羽叶省沽油（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:785267-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NCSU 有本种页面但无毒性评级（NR）。"
+ },
+ {
+  "id": "P3714",
+  "name_zh": "膀胱果",
+  "name_sci": "Staphylea holocarpa",
+  "family": "省沽油科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏东部至中国中部和南部",
+  "life_form": "灌木或乔木",
+  "key_features": "复叶对生",
+  "leaf": "奇数羽状复叶或三出复叶，对生",
+  "flower": "花两性，五数",
+  "fruit": "蒴果、蓇葖果或浆果",
+  "confusables": "省沽油（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:785259-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3715",
+  "name_zh": "高加索省沽油",
+  "name_sci": "Staphylea colchica",
+  "family": "省沽油科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "高加索西部",
+  "life_form": "灌木或乔木",
+  "key_features": "复叶对生",
+  "leaf": "奇数羽状复叶或三出复叶，对生",
+  "flower": "花两性，五数",
+  "fruit": "蒴果、蓇葖果或浆果",
+  "confusables": "羽叶省沽油（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:785251-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3716",
+  "name_zh": "西喜马拉雅省沽油",
+  "name_sci": "Staphylea emodi",
+  "family": "省沽油科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿富汗东部至尼泊尔西部",
+  "life_form": "灌木或乔木",
+  "key_features": "复叶对生",
+  "leaf": "奇数羽状复叶或三出复叶，对生",
+  "flower": "花两性，五数",
+  "fruit": "蒴果、蓇葖果或浆果",
+  "confusables": "膀胱果（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77123600-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3717",
+  "name_zh": "台湾山香圆",
+  "name_sci": "Staphylea formosana",
+  "family": "省沽油科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "台湾",
+  "life_form": "乔木",
+  "key_features": "复叶对生",
+  "leaf": "奇数羽状复叶或三出复叶，对生",
+  "flower": "花两性，五数",
+  "fruit": "蒴果、蓇葖果或浆果",
+  "confusables": "越南山香圆（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77183847-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3718",
+  "name_zh": "广西山香圆",
+  "name_sci": "Staphylea affinis",
+  "family": "省沽油科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中南部（至广西）至越南北部",
+  "life_form": "乔木",
+  "key_features": "复叶对生",
+  "leaf": "奇数羽状复叶或三出复叶，对生",
+  "flower": "花两性，五数",
+  "fruit": "蒴果、蓇葖果或浆果",
+  "confusables": "越南山香圆（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77184063-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3719",
+  "name_zh": "越南山香圆",
+  "name_sci": "Staphylea cochinchinensis",
+  "family": "省沽油科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中国南部和中南半岛",
+  "life_form": "乔木",
+  "key_features": "复叶对生",
+  "leaf": "奇数羽状复叶或三出复叶，对生",
+  "flower": "花两性，五数",
+  "fruit": "蒴果、蓇葖果或浆果",
+  "confusables": "广西山香圆（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77183826-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3720",
+  "name_zh": "墨西哥省沽油",
+  "name_sci": "Staphylea insignis",
+  "family": "省沽油科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至危地马拉",
+  "life_form": "乔木",
+  "key_features": "复叶对生",
+  "leaf": "奇数羽状复叶或三出复叶，对生",
+  "flower": "花两性，五数",
+  "fruit": "蒴果、蓇葖果或浆果",
+  "confusables": "美洲山香圆（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77183581-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3721",
+  "name_zh": "美洲山香圆",
+  "name_sci": "Turpinia occidentalis",
+  "family": "省沽油科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带美洲",
+  "life_form": "乔木",
+  "key_features": "复叶对生",
+  "leaf": "奇数羽状复叶或三出复叶，对生",
+  "flower": "花两性，五数",
+  "fruit": "蒴果、蓇葖果或浆果",
+  "confusables": "墨西哥省沽油（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:785554-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P3722",
+  "name_zh": "大果山香圆",
+  "name_sci": "Dalrympelea pomifera",
+  "family": "省沽油科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南南部、广西西部和南部）至热带亚洲",
+  "life_form": "灌木或乔木",
+  "key_features": "复叶对生",
+  "leaf": "奇数羽状复叶或三出复叶，对生",
+  "flower": "花两性，五数",
+  "fruit": "蒴果、蓇葖果或浆果",
+  "confusables": "越南山香圆（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P93",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:782698-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
