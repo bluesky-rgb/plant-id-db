@@ -134726,5 +134726,984 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:715115-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5443",
+  "name_zh": "摩洛哥罂粟",
+  "name_sci": "Papaver atlanticum",
+  "family": "罂粟科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "摩洛哥",
+  "life_form": "多年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "东方罂粟（库中P1724）",
+  "caution": "全株汁液有毒，勿误食",
+  "danger": "注意",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:673414-1",
+   "https://plants.ces.ncsu.edu/plants/papaver/",
+   "https://plants.ces.ncsu.edu/plants/papaver-orientale/"
+  ],
+  "notes": "毒性依据 NC State 罂粟属页面及东方罂粟（低毒，称全株含汁液均有毒），非本种专门记录。"
+ },
+ {
+  "id": "P5444",
+  "name_zh": "砖红罂粟",
+  "name_sci": "Papaver lateritium",
+  "family": "罂粟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其东部至外高加索西部",
+  "life_form": "多年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "东方罂粟（库中P1724）",
+  "caution": "全株汁液有毒，勿误食",
+  "danger": "注意",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:673579-1",
+   "https://plants.ces.ncsu.edu/plants/papaver/",
+   "https://plants.ces.ncsu.edu/plants/papaver-orientale/"
+  ],
+  "notes": "毒性依据 NC State 罂粟属页面及东方罂粟（低毒，称全株含汁液均有毒），非本种专门记录。"
+ },
+ {
+  "id": "P5445",
+  "name_zh": "毛罂粟",
+  "name_sci": "Papaver pilosum",
+  "family": "罂粟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其西北部",
+  "life_form": "多年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "砖红罂粟（库中本阶段）",
+  "caution": "全株汁液有毒，勿误食",
+  "danger": "注意",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:673657-1",
+   "https://plants.ces.ncsu.edu/plants/papaver/",
+   "https://plants.ces.ncsu.edu/plants/papaver-orientale/"
+  ],
+  "notes": "毒性依据 NC State 罂粟属页面及东方罂粟（低毒，称全株含汁液均有毒），非本种专门记录。"
+ },
+ {
+  "id": "P5446",
+  "name_zh": "南非刺罂粟",
+  "name_sci": "Papaver aculeatum",
+  "family": "罂粟科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非",
+  "life_form": "一年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "长荚罂粟（库中P1726）",
+  "caution": "全株汁液有毒，勿误食",
+  "danger": "注意",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:673377-1",
+   "https://plants.ces.ncsu.edu/plants/papaver/",
+   "https://plants.ces.ncsu.edu/plants/papaver-orientale/"
+  ],
+  "notes": "毒性依据 NC State 罂粟属页面及东方罂粟（低毒，称全株含汁液均有毒），非本种专门记录。"
+ },
+ {
+  "id": "P5447",
+  "name_zh": "风罂粟",
+  "name_sci": "Papaver heterophyllum",
+  "family": "罂粟科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚至墨西哥下加利福尼亚西部",
+  "life_form": "一年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "虞美人（库中P223）",
+  "caution": "全株汁液有毒，勿误食",
+  "danger": "注意",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:182757-2",
+   "https://plants.ces.ncsu.edu/plants/papaver/",
+   "https://plants.ces.ncsu.edu/plants/papaver-orientale/"
+  ],
+  "notes": "毒性依据 NC State 罂粟属页面及东方罂粟（低毒，称全株含汁液均有毒），非本种专门记录。"
+ },
+ {
+  "id": "P5448",
+  "name_zh": "尼泊尔绿绒蒿",
+  "name_sci": "Meconopsis napaulensis",
+  "family": "罂粟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔中部",
+  "life_form": "一次结实多年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "多刺绿绒蒿（库中P512）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323870-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5449",
+  "name_zh": "五脉绿绒蒿",
+  "name_sci": "Meconopsis quintuplinervia",
+  "family": "罂粟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏东北部至中国北部和中部",
+  "life_form": "多年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "多刺绿绒蒿（库中P512）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:673334-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5450",
+  "name_zh": "粉紫堇",
+  "name_sci": "Capnoides sempervirens",
+  "family": "罂粟科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "阿拉斯加至美国中北部和东部",
+  "life_form": "一年生或二年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "紫堇（库中P1736）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:671943-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5451",
+  "name_zh": "空心紫堇",
+  "name_sci": "Corydalis cava",
+  "family": "罂粟科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至高加索",
+  "life_form": "块茎草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "坚实紫堇（库中P1735）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:672129-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 紫堇属库中各种评级不一致（注意与无均有），按规则未借用。"
+ },
+ {
+  "id": "P5452",
+  "name_zh": "地丁草",
+  "name_sci": "Corydalis bungeana",
+  "family": "罂粟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "蒙古东南部至俄罗斯远东和朝鲜北部",
+  "life_form": "一年生或二年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "紫堇（库中P1736）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:672108-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 紫堇属库中各种评级不一致（注意与无均有），按规则未借用。"
+ },
+ {
+  "id": "P5453",
+  "name_zh": "蓝花紫堇",
+  "name_sci": "Corydalis flexuosa",
+  "family": "罂粟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国四川中部",
+  "life_form": "根茎草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "延胡索（库中P1734）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:672229-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 紫堇属库中各种评级不一致（注意与无均有），按规则未借用。"
+ },
+ {
+  "id": "P5454",
+  "name_zh": "烟堇状紫堇",
+  "name_sci": "Corydalis capnoides",
+  "family": "罂粟科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "东阿尔卑斯、喀尔巴阡、俄罗斯欧洲部分东北部至蒙古",
+  "life_form": "一年生或二年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "地丁草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:672122-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 紫堇属库中各种评级不一致（注意与无均有），按规则未借用。"
+ },
+ {
+  "id": "P5455",
+  "name_zh": "小花紫堇",
+  "name_sci": "Corydalis microflora",
+  "family": "罂粟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国四川",
+  "life_form": "多年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "蓝花紫堇（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77090056-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 紫堇属库中各种评级不一致（注意与无均有），按规则未借用。"
+ },
+ {
+  "id": "P5456",
+  "name_zh": "地锦苗",
+  "name_sci": "Corydalis sheareri",
+  "family": "罂粟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至越南",
+  "life_form": "多年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "紫堇（库中P1736）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:672499-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 紫堇属库中各种评级不一致（注意与无均有），按规则未借用。"
+ },
+ {
+  "id": "P5457",
+  "name_zh": "刻叶紫堇",
+  "name_sci": "Corydalis incisa",
+  "family": "罂粟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和东部至东亚温带",
+  "life_form": "一年生或二年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "地锦苗（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:672291-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 紫堇属库中各种评级不一致（注意与无均有），按规则未借用。"
+ },
+ {
+  "id": "P5458",
+  "name_zh": "夏天无",
+  "name_sci": "Corydalis decumbens",
+  "family": "罂粟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部、济州岛、日本中南部至台湾",
+  "life_form": "块茎草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "延胡索（库中P1734）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:672178-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 紫堇属库中各种评级不一致（注意与无均有），按规则未借用。"
+ },
+ {
+  "id": "P5459",
+  "name_zh": "黄堇",
+  "name_sci": "Corydalis racemosa",
+  "family": "罂粟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏至中国中部和南部、日本南部、台湾",
+  "life_form": "一年生或二年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "刻叶紫堇（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:672461-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 紫堇属库中各种评级不一致（注意与无均有），按规则未借用。"
+ },
+ {
+  "id": "P5460",
+  "name_zh": "鄂霍次克紫堇",
+  "name_sci": "Corydalis ochotensis",
+  "family": "罂粟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国北部",
+  "life_form": "二年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "地丁草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:672388-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 紫堇属库中各种评级不一致（注意与无均有），按规则未借用。"
+ },
+ {
+  "id": "P5461",
+  "name_zh": "黄花假烟堇",
+  "name_sci": "Pseudo-fumaria lutea",
+  "family": "罂粟科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "阿尔卑斯西南部和中部",
+  "life_form": "多年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "烟堇（库中P1737）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:673928-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5462",
+  "name_zh": "草原蓟罂粟",
+  "name_sci": "Argemone polyanthemos",
+  "family": "罂粟科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中西部和中部",
+  "life_form": "一年生或二年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "蓟罂粟（库中P1728）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:18861-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅一种有评级，按同属仅一种有评级不借用的做法未借用。"
+ },
+ {
+  "id": "P5463",
+  "name_zh": "白花蓟罂粟",
+  "name_sci": "Argemone ochroleuca",
+  "family": "罂粟科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥",
+  "life_form": "一年生或多年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "蓟罂粟（库中P1728）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:671710-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅一种有评级，按同属仅一种有评级不借用的做法未借用。"
+ },
+ {
+  "id": "P5464",
+  "name_zh": "粉花蓟罂粟",
+  "name_sci": "Argemone rosea",
+  "family": "罂粟科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "智利中北部",
+  "life_form": "一年生或多年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "白花蓟罂粟（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:671717-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅一种有评级，按同属仅一种有评级不借用的做法未借用。"
+ },
+ {
+  "id": "P5465",
+  "name_zh": "松鼠玉米",
+  "name_sci": "Dicentra canadensis",
+  "family": "罂粟科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中北部和东部",
+  "life_form": "多年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "兜状荷包牡丹（库中P1731）",
+  "caution": "全株大量误食有毒",
+  "danger": "注意",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:672637-1",
+   "https://plants.ces.ncsu.edu/plants/dicentra-canadensis/"
+  ],
+  "notes": "NC State 本种页面评为低毒，称大量误食全株有毒。"
+ },
+ {
+  "id": "P5466",
+  "name_zh": "驹草",
+  "name_sci": "Dicentra peregrina",
+  "family": "罂粟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚东部至日本北部和中部",
+  "life_form": "多年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "松鼠玉米（库中本阶段）",
+  "caution": "全株有毒，勿误食",
+  "danger": "有毒",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:672652-1",
+   "https://plants.ces.ncsu.edu/plants/dicentra/"
+  ],
+  "notes": "毒性依据 NC State 荷包牡丹属页面（中毒），非本种专门记录。"
+ },
+ {
+  "id": "P5467",
+  "name_zh": "奶油杯",
+  "name_sci": "Platystemon californicus",
+  "family": "罂粟科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "俄勒冈西南部至墨西哥下加利福尼亚西北部和索诺拉",
+  "life_form": "一年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "花菱草（库中P601）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:201884-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5468",
+  "name_zh": "墨西哥金杯花",
+  "name_sci": "Hunnemannia fumariifolia",
+  "family": "罂粟科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "得克萨斯西部至墨西哥",
+  "life_form": "多年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "花菱草（库中P601）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:673220-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5469",
+  "name_zh": "丛生花菱草",
+  "name_sci": "Eschscholzia caespitosa",
+  "family": "罂粟科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "俄勒冈西南部至墨西哥下加利福尼亚北部",
+  "life_form": "一年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "花菱草（库中P601）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:672739-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5470",
+  "name_zh": "洛氏花菱草",
+  "name_sci": "Eschscholzia lobbii",
+  "family": "罂粟科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚",
+  "life_form": "一年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "丛生花菱草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:97290-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5471",
+  "name_zh": "红花海罂粟",
+  "name_sci": "Glaucium corniculatum",
+  "family": "罂粟科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚、地中海至伊朗",
+  "life_form": "一年生或多年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "黄花海罂粟（库中P666）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:673158-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5472",
+  "name_zh": "灌木罂粟",
+  "name_sci": "Dendromecon rigida",
+  "family": "罂粟科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚至墨西哥下加利福尼亚北部",
+  "life_form": "灌木",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "树罂粟（库中P1739）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:672634-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5473",
+  "name_zh": "毛萼树罂粟",
+  "name_sci": "Romneya trichocalyx",
+  "family": "罂粟科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚南部至墨西哥下加利福尼亚北部",
+  "life_form": "灌木",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "树罂粟（库中P1739）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:221845-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5474",
+  "name_zh": "金耳坠",
+  "name_sci": "Ehrendorferia chrysantha",
+  "family": "罂粟科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚至墨西哥下加利福尼亚北部",
+  "life_form": "多年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "荷包牡丹（库中P1730）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:995843-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5475",
+  "name_zh": "白耳坠",
+  "name_sci": "Ehrendorferia ochroleuca",
+  "family": "罂粟科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚西南部",
+  "life_form": "多年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "金耳坠（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:995844-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5476",
+  "name_zh": "熊罂粟",
+  "name_sci": "Arctomecon californica",
+  "family": "罂粟科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "内华达南部至犹他西南部",
+  "life_form": "多年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "黄花海罂粟（库中P666）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:304099-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5477",
+  "name_zh": "白花烟堇",
+  "name_sci": "Fumaria capreolata",
+  "family": "罂粟科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "加那利群岛、欧洲西北部至地中海",
+  "life_form": "一年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "烟堇（库中P1737）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:672920-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5478",
+  "name_zh": "墙烟堇",
+  "name_sci": "Fumaria muralis",
+  "family": "罂粟科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚、地中海西部",
+  "life_form": "一年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "白花烟堇（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:673038-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5479",
+  "name_zh": "攀援紫堇",
+  "name_sci": "Ceratocapnos claviculata",
+  "family": "罂粟科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲西部",
+  "life_form": "一年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "烟堇（库中P1737）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:913782-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5480",
+  "name_zh": "紫金龙",
+  "name_sci": "Dactylicapnos scandens",
+  "family": "罂粟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中国云南南部、广西西部和中南半岛北部",
+  "life_form": "攀援多年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "藤荷包牡丹（库中P1741）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:672611-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5481",
+  "name_zh": "蕨叶草",
+  "name_sci": "Pteridophyllum racemosum",
+  "family": "罂粟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本（本州北部和中部）",
+  "life_form": "多年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "荷青花（库中P1738）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:673933-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5482",
+  "name_zh": "小果博落回",
+  "name_sci": "Macleaya microcarpa",
+  "family": "罂粟科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和中东部",
+  "life_form": "多年生草本",
+  "key_features": "植株常具有色或白色汁液，或无汁液而叶多裂",
+  "leaf": "叶互生或基生，常羽状或掌状分裂",
+  "flower": "花辐射对称或两侧对称，萼片常早落，花瓣四至六枚或具距",
+  "fruit": "蒴果，孔裂或瓣裂，少数为坚果状",
+  "confusables": "博落回（库中P1727）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P137",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:673260-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅一种有评级，按同属仅一种有评级不借用的做法未借用。"
  }
 ]
