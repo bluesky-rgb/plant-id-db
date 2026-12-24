@@ -142614,5 +142614,1008 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:541136-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5763",
+  "name_zh": "纸白水仙",
+  "name_sci": "Narcissus papyraceus",
+  "family": "石蒜科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "地中海地区",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "水仙（库中P144）",
+  "caution": "鳞茎误食有毒，汁液可致皮炎",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:66149-1",
+   "https://plants.ces.ncsu.edu/plants/narcissus-pseudonarcissus/"
+  ],
+  "notes": "毒性评级借自同属多种（库中水仙属各种均为注意），非本种专门记录。"
+ },
+ {
+  "id": "P5764",
+  "name_zh": "白箍裙水仙",
+  "name_sci": "Narcissus cantabricus",
+  "family": "石蒜科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "西班牙南部、非洲西北部",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "围裙水仙（库中P4339）",
+  "caution": "鳞茎误食有毒，汁液可致皮炎",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:65959-1",
+   "https://plants.ces.ncsu.edu/plants/narcissus-pseudonarcissus/"
+  ],
+  "notes": "毒性评级借自同属多种（库中水仙属各种均为注意），非本种专门记录。"
+ },
+ {
+  "id": "P5765",
+  "name_zh": "秋水仙状水仙（晚花水仙）",
+  "name_sci": "Narcissus serotinus",
+  "family": "石蒜科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "伊比利亚半岛西南部、巴利阿里福门特拉岛、摩洛哥西部",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "纸白水仙（库中本阶段）",
+  "caution": "鳞茎误食有毒，汁液可致皮炎",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:66213-1",
+   "https://plants.ces.ncsu.edu/plants/narcissus-pseudonarcissus/"
+  ],
+  "notes": "毒性评级借自同属多种（库中水仙属各种均为注意），非本种专门记录。"
+ },
+ {
+  "id": "P5766",
+  "name_zh": "岩生水仙",
+  "name_sci": "Narcissus rupicola",
+  "family": "石蒜科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "葡萄牙北部至西班牙西部和中部",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "丁香水仙（库中P1619）",
+  "caution": "鳞茎误食有毒，汁液可致皮炎",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:66206-1",
+   "https://plants.ces.ncsu.edu/plants/narcissus-pseudonarcissus/"
+  ],
+  "notes": "毒性评级借自同属多种（库中水仙属各种均为注意），非本种专门记录。"
+ },
+ {
+  "id": "P5767",
+  "name_zh": "罗氏水仙",
+  "name_sci": "Narcissus romieuxii",
+  "family": "石蒜科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "摩洛哥",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "白箍裙水仙（库中本阶段）",
+  "caution": "鳞茎误食有毒，汁液可致皮炎",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:66202-1",
+   "https://plants.ces.ncsu.edu/plants/narcissus-pseudonarcissus/"
+  ],
+  "notes": "毒性评级借自同属多种（库中水仙属各种均为注意），非本种专门记录。"
+ },
+ {
+  "id": "P5768",
+  "name_zh": "双色水仙",
+  "name_sci": "Narcissus bicolor",
+  "family": "石蒜科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "比利牛斯山",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "喇叭水仙（库中P1618）",
+  "caution": "鳞茎误食有毒，汁液可致皮炎",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:65928-1",
+   "https://plants.ces.ncsu.edu/plants/narcissus-pseudonarcissus/"
+  ],
+  "notes": "毒性评级借自同属多种（库中水仙属各种均为注意），非本种专门记录。"
+ },
+ {
+  "id": "P5769",
+  "name_zh": "阿索水仙",
+  "name_sci": "Narcissus assoanus",
+  "family": "石蒜科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "法国南部至西班牙东部和南部",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "岩生水仙（库中本阶段）",
+  "caution": "鳞茎误食有毒，汁液可致皮炎",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:65905-1",
+   "https://plants.ces.ncsu.edu/plants/narcissus-pseudonarcissus/"
+  ],
+  "notes": "毒性评级借自同属多种（库中水仙属各种均为注意），非本种专门记录。"
+ },
+ {
+  "id": "P5770",
+  "name_zh": "小水仙",
+  "name_sci": "Narcissus minor",
+  "family": "石蒜科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "比利牛斯山至西班牙北部",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "双色水仙（库中本阶段）",
+  "caution": "鳞茎误食有毒，汁液可致皮炎",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:66111-1",
+   "https://plants.ces.ncsu.edu/plants/narcissus-pseudonarcissus/"
+  ],
+  "notes": "毒性评级借自同属多种（库中水仙属各种均为注意），非本种专门记录。"
+ },
+ {
+  "id": "P5771",
+  "name_zh": "沃氏雪滴花",
+  "name_sci": "Galanthus woronowii",
+  "family": "石蒜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其东北部至高加索西部和中部",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "雪滴花（库中P227）",
+  "caution": "鳞茎误食有毒，汁液可致皮炎",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:64515-1",
+   "https://plants.ces.ncsu.edu/plants/galanthus-nivalis/"
+  ],
+  "notes": "毒性评级借自同属多种（雪滴花、大雪滴花均为注意），非本种专门记录。"
+ },
+ {
+  "id": "P5772",
+  "name_zh": "福氏雪滴花",
+  "name_sci": "Galanthus fosteri",
+  "family": "石蒜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其中部至约旦",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "大雪滴花（库中P4343）",
+  "caution": "鳞茎误食有毒，汁液可致皮炎",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:64479-1",
+   "https://plants.ces.ncsu.edu/plants/galanthus-nivalis/"
+  ],
+  "notes": "毒性评级借自同属多种（雪滴花、大雪滴花均为注意），非本种专门记录。"
+ },
+ {
+  "id": "P5773",
+  "name_zh": "欧洲蔬菜葱（田葱）",
+  "name_sci": "Allium oleraceum",
+  "family": "石蒜科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至高加索",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "葡萄园葱（库中P4328）",
+  "caution": "大量生食可致肠胃不适",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:528525-1",
+   "https://plants.ces.ncsu.edu/plants/allium/"
+  ],
+  "notes": "毒性依据 NC State 葱属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5774",
+  "name_zh": "龙骨葱",
+  "name_sci": "Allium carinatum",
+  "family": "石蒜科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至土耳其北部",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "圆头葱（库中P4333）",
+  "caution": "大量生食可致肠胃不适",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:527777-1",
+   "https://plants.ces.ncsu.edu/plants/allium/"
+  ],
+  "notes": "毒性依据 NC State 葱属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5775",
+  "name_zh": "奇异葱（少花葱）",
+  "name_sci": "Allium paradoxum",
+  "family": "石蒜科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "乌克兰东部、高加索至伊朗",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "三棱葱（库中P4330）",
+  "caution": "大量生食可致肠胃不适",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:528578-1",
+   "https://plants.ces.ncsu.edu/plants/allium/"
+  ],
+  "notes": "毒性依据 NC State 葱属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5776",
+  "name_zh": "黑葱",
+  "name_sci": "Allium nigrum",
+  "family": "石蒜科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "地中海地区",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "星花葱（库中P4332）",
+  "caution": "大量生食可致肠胃不适",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:528486-1",
+   "https://plants.ces.ncsu.edu/plants/allium/"
+  ],
+  "notes": "毒性依据 NC State 葱属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5777",
+  "name_zh": "草原星葱",
+  "name_sci": "Allium stellatum",
+  "family": "石蒜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东南部至美国中部",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "垂花葱（库中P4335）",
+  "caution": "大量生食可致肠胃不适",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:528906-1",
+   "https://plants.ces.ncsu.edu/plants/allium/"
+  ],
+  "notes": "毒性依据 NC State 葱属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5778",
+  "name_zh": "尖瓣葱",
+  "name_sci": "Allium acuminatum",
+  "family": "石蒜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西南部至美国西部",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "草原星葱（库中本阶段）",
+  "caution": "大量生食可致肠胃不适",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:527518-1",
+   "https://plants.ces.ncsu.edu/plants/allium/"
+  ],
+  "notes": "毒性依据 NC State 葱属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5779",
+  "name_zh": "单叶葱（美洲单叶葱）",
+  "name_sci": "Allium unifolium",
+  "family": "石蒜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "俄勒冈至加利福尼亚西部、墨西哥下加利福尼亚北部",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "尖瓣葱（库中本阶段）",
+  "caution": "大量生食可致肠胃不适",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:529083-1",
+   "https://plants.ces.ncsu.edu/plants/allium/"
+  ],
+  "notes": "毒性依据 NC State 葱属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5780",
+  "name_zh": "野韭",
+  "name_sci": "Allium ramosum",
+  "family": "石蒜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中亚至俄罗斯远东",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "韭（库中P415）",
+  "caution": "大量生食可致肠胃不适",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:528711-1",
+   "https://plants.ces.ncsu.edu/plants/allium/"
+  ],
+  "notes": "毒性依据 NC State 葱属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5781",
+  "name_zh": "黎巴嫩白花葱",
+  "name_sci": "Allium zebdanense",
+  "family": "石蒜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其东北部至黎巴嫩和外高加索",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "那不勒斯葱（库中P4338）",
+  "caution": "大量生食可致肠胃不适",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:529163-1",
+   "https://plants.ces.ncsu.edu/plants/allium/"
+  ],
+  "notes": "毒性依据 NC State 葱属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5782",
+  "name_zh": "拟山地葱",
+  "name_sci": "Allium oreophiloides",
+  "family": "石蒜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中亚至阿富汗",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "卡拉套葱（库中P4327）",
+  "caution": "大量生食可致肠胃不适",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:528539-1",
+   "https://plants.ces.ncsu.edu/plants/allium/"
+  ],
+  "notes": "毒性依据 NC State 葱属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5783",
+  "name_zh": "天蓝韭",
+  "name_sci": "Allium cyaneum",
+  "family": "石蒜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至西藏",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "山韭（库中P4334）",
+  "caution": "大量生食可致肠胃不适",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:527902-1",
+   "https://plants.ces.ncsu.edu/plants/allium/"
+  ],
+  "notes": "毒性依据 NC State 葱属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5784",
+  "name_zh": "高山韭",
+  "name_sci": "Allium sikkimense",
+  "family": "石蒜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅中部至中国",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "天蓝韭（库中本阶段）",
+  "caution": "大量生食可致肠胃不适",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:528870-1",
+   "https://plants.ces.ncsu.edu/plants/allium/"
+  ],
+  "notes": "毒性依据 NC State 葱属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5785",
+  "name_zh": "球序韭",
+  "name_sci": "Allium thunbergii",
+  "family": "石蒜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中东部至东亚温带",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "山韭（库中P4334）",
+  "caution": "大量生食可致肠胃不适",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:529010-1",
+   "https://plants.ces.ncsu.edu/plants/allium/"
+  ],
+  "notes": "毒性依据 NC State 葱属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5786",
+  "name_zh": "长筒石蒜",
+  "name_sci": "Lycoris longituba",
+  "family": "石蒜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "换锦花（库中P4344）",
+  "caution": "鳞茎有毒，误食可致呕吐腹泻",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:65803-1",
+   "https://plants.ces.ncsu.edu/plants/lycoris/"
+  ],
+  "notes": "毒性依据 NC State 石蒜属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5787",
+  "name_zh": "中国石蒜",
+  "name_sci": "Lycoris chinensis",
+  "family": "石蒜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "忽地笑（库中P1623）",
+  "caution": "鳞茎有毒，误食可致呕吐腹泻",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:65792-1",
+   "https://plants.ces.ncsu.edu/plants/lycoris/"
+  ],
+  "notes": "毒性依据 NC State 石蒜属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5788",
+  "name_zh": "香石蒜",
+  "name_sci": "Lycoris incarnata",
+  "family": "石蒜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（湖北、云南）",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "鹿葱（库中P4345）",
+  "caution": "鳞茎有毒，误食可致呕吐腹泻",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:65798-1",
+   "https://plants.ces.ncsu.edu/plants/lycoris/"
+  ],
+  "notes": "毒性依据 NC State 石蒜属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5789",
+  "name_zh": "江苏石蒜",
+  "name_sci": "Lycoris caldwellii",
+  "family": "石蒜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "长筒石蒜（库中本阶段）",
+  "caution": "鳞茎有毒，误食可致呕吐腹泻",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:65791-1",
+   "https://plants.ces.ncsu.edu/plants/lycoris/"
+  ],
+  "notes": "毒性依据 NC State 石蒜属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5790",
+  "name_zh": "长叶石蒜",
+  "name_sci": "Lycoris longifolia",
+  "family": "石蒜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川）",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "香石蒜（库中本阶段）",
+  "caution": "鳞茎有毒，误食可致呕吐腹泻",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77306298-1",
+   "https://plants.ces.ncsu.edu/plants/lycoris/"
+  ],
+  "notes": "毒性依据 NC State 石蒜属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5791",
+  "name_zh": "穆尔文殊兰",
+  "name_sci": "Crinum moorei",
+  "family": "石蒜科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省东部至夸祖鲁-纳塔尔",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "南非文殊兰（库中P4347）",
+  "caution": "鳞茎有毒，误食可致呕吐腹泻",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:63990-1",
+   "https://plants.ces.ncsu.edu/plants/crinum/"
+  ],
+  "notes": "毒性依据 NC State 文殊兰属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5792",
+  "name_zh": "阿拉伯文殊兰",
+  "name_sci": "Crinum album",
+  "family": "石蒜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿拉伯半岛西南部",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "文殊兰（库中P1625）",
+  "caution": "鳞茎有毒，误食可致呕吐腹泻",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:63770-1",
+   "https://plants.ces.ncsu.edu/plants/crinum/"
+  ],
+  "notes": "毒性依据 NC State 文殊兰属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5793",
+  "name_zh": "埃塞俄比亚文殊兰",
+  "name_sci": "Crinum abyssinicum",
+  "family": "石蒜科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲东北部",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "阿拉伯文殊兰（库中本阶段）",
+  "caution": "鳞茎有毒，误食可致呕吐腹泻",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:63766-1",
+   "https://plants.ces.ncsu.edu/plants/crinum/"
+  ],
+  "notes": "毒性依据 NC State 文殊兰属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5794",
+  "name_zh": "星状文殊兰（紫红文殊兰）",
+  "name_sci": "Crinum purpurascens",
+  "family": "石蒜科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带西非至苏丹和安哥拉",
+  "life_form": "鳞茎草本或湿生草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "美洲文殊兰（库中P4346）",
+  "caution": "鳞茎有毒，误食可致呕吐腹泻",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:64033-1",
+   "https://plants.ces.ncsu.edu/plants/crinum/"
+  ],
+  "notes": "毒性依据 NC State 文殊兰属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5795",
+  "name_zh": "加勒比水鬼蕉",
+  "name_sci": "Hymenocallis caribaea",
+  "family": "石蒜科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加勒比地区",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "水鬼蕉（库中P1626）",
+  "caution": "鳞茎有毒，误食可致呕吐腹泻",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:65212-1",
+   "https://plants.ces.ncsu.edu/plants/hymenocallis/"
+  ],
+  "notes": "毒性依据 NC State 水鬼蕉属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5796",
+  "name_zh": "垂花百子莲",
+  "name_sci": "Agapanthus inapertus",
+  "family": "石蒜科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "豪登至莫桑比克西南部和斯威士兰",
+  "life_form": "多年生草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "钟花百子莲（库中P4359）",
+  "caution": "全株误食有毒，汁液可刺激皮肤",
+  "danger": "注意",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:527274-1",
+   "https://plants.ces.ncsu.edu/plants/agapanthus/"
+  ],
+  "notes": "毒性依据 NC State 百子莲属页面，属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5797",
+  "name_zh": "亚马逊百合（南美水仙）",
+  "name_sci": "Urceolina amazonica",
+  "family": "石蒜科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "秘鲁东北部（瓦亚加河谷）",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "水鬼蕉（库中P1626）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77182693-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5798",
+  "name_zh": "假葱（香假葱）",
+  "name_sci": "Nothoscordum bivalve",
+  "family": "石蒜科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美洲温带和亚热带",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "春星韭（库中P4353）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:170498-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5799",
+  "name_zh": "约瑟芬烛台花",
+  "name_sci": "Brunsvigia josephinae",
+  "family": "石蒜科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "布风花（库中P4352）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:63499-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5800",
+  "name_zh": "波叶烛台花",
+  "name_sci": "Brunsvigia undulata",
+  "family": "石蒜科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非夸祖鲁-纳塔尔",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "约瑟芬烛台花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:63523-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5801",
+  "name_zh": "波瓣尼润",
+  "name_sci": "Nerine undulata",
+  "family": "石蒜科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省东部",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "鲍登尼润（库中P4351）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:66348-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5802",
+  "name_zh": "红血百合",
+  "name_sci": "Haemanthus coccineus",
+  "family": "石蒜科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "纳米比亚至南非开普省",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，常具鳞茎，部分具葱蒜类气息",
+  "leaf": "叶基生，线形或带状，叶脉平行",
+  "flower": "伞形花序生于花葶顶端，下具总苞片；花被片六枚",
+  "fruit": "蒴果，少数为浆果状",
+  "confusables": "白血百合（库中P4360）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P145",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:64715-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
