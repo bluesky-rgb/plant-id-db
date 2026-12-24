@@ -135705,5 +135705,989 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:673260-1"
   ],
   "notes": "未见本种的毒性评级来源。 同属仅一种有评级，按同属仅一种有评级不借用的做法未借用。"
+ },
+ {
+  "id": "P5483",
+  "name_zh": "西部毒芹",
+  "name_sci": "Cicuta douglasii",
+  "family": "伞形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至美国西部、墨西哥奇瓦瓦",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "斑点毒芹（库中P1454）",
+  "caution": "全株剧毒，块根尤甚，误食可致抽搐死亡",
+  "danger": "剧毒",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:58598-2",
+   "https://www.ars.usda.gov/Research/docs.htm?docid=9996",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC1306130"
+  ],
+  "notes": "美国农业部农业研究局称本种是北美毒性最猛烈的植物；PMC 病例报告记录了误食后癫痫发作和死亡。"
+ },
+ {
+  "id": "P5484",
+  "name_zh": "珠芽毒芹",
+  "name_sci": "Cicuta bulbifera",
+  "family": "伞形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚北极美洲、加拿大至美国东北部",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "西部毒芹（库中本阶段）",
+  "caution": "全株剧毒，勿误食",
+  "danger": "剧毒",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:58590-2",
+   "https://plants.ces.ncsu.edu/plants/cicuta-maculata/"
+  ],
+  "notes": "毒性评级借自同属多种（斑点毒芹 NC State 评为高毒，毒芹、西部毒芹均为剧毒），非本种专门记录。"
+ },
+ {
+  "id": "P5485",
+  "name_zh": "太平洋水芹",
+  "name_sci": "Oenanthe sarmentosa",
+  "family": "伞形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "阿拉斯加至加利福尼亚",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "毒水芹（库中P1455）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:845373-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属库中各种评级不一致，按规则未借用。"
+ },
+ {
+  "id": "P5486",
+  "name_zh": "管状水芹",
+  "name_sci": "Oenanthe fistulosa",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至地中海和伊朗西北部",
+  "life_form": "多年生湿生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "细叶水芹（库中P1456）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:845277-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属库中各种评级不一致，按规则未借用。"
+ },
+ {
+  "id": "P5487",
+  "name_zh": "宽叶泽芹",
+  "name_sci": "Sium latifolium",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚和新疆",
+  "life_form": "多年生湿生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "泽芹（库中P1475）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:849010-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5488",
+  "name_zh": "直立天山泽芹",
+  "name_sci": "Berula erecta",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西西伯利亚和西喜马拉雅",
+  "life_form": "多年生湿生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "宽叶泽芹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:31836-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5489",
+  "name_zh": "紫茎当归",
+  "name_sci": "Angelica atropurpurea",
+  "family": "伞形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中北部和东部",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "林当归（库中P1447）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:837563-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属库中各种评级不一致，按规则未借用。"
+ },
+ {
+  "id": "P5490",
+  "name_zh": "东当归",
+  "name_sci": "Angelica acutiloba",
+  "family": "伞形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中南部",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "当归（库中P425）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:837548-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属库中各种评级不一致，按规则未借用。"
+ },
+ {
+  "id": "P5491",
+  "name_zh": "明日叶",
+  "name_sci": "Angelica keiskei",
+  "family": "伞形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本（本州中南部、伊豆诸岛）",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "东当归（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:837661-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属库中各种评级不一致，按规则未借用。"
+ },
+ {
+  "id": "P5492",
+  "name_zh": "厚果当归",
+  "name_sci": "Angelica pachycarpa",
+  "family": "伞形科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "西班牙西北部、葡萄牙伯朗加岛",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "欧白芷（库中P1446）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:837722-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属库中各种评级不一致，按规则未借用。"
+ },
+ {
+  "id": "P5493",
+  "name_zh": "重齿当归",
+  "name_sci": "Angelica biserrata",
+  "family": "伞形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "白芷（库中P1448）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:914819-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属库中各种评级不一致，按规则未借用。"
+ },
+ {
+  "id": "P5494",
+  "name_zh": "波斯独活",
+  "name_sci": "Heracleum persicum",
+  "family": "伞形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其东部和东南部至伊朗",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "巨独活（库中P147）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:843131-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属库中各种评级不一致，按规则未借用。"
+ },
+ {
+  "id": "P5495",
+  "name_zh": "索氏独活",
+  "name_sci": "Heracleum sosnowskyi",
+  "family": "伞形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其东北部至高加索",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "巨独活（库中P147）",
+  "caution": "汁液沾肤后经日晒可致严重光敏性灼伤",
+  "danger": "注意",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:843172-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC12821576/"
+  ],
+  "notes": "PMC 综述称本种含呋喃香豆素，皮肤接触后经日晒可引起严重光敏性皮炎；有警告但无评级，故定为注意（仅涉及皮肤，见待定问题）。"
+ },
+ {
+  "id": "P5496",
+  "name_zh": "短毛独活",
+  "name_sci": "Heracleum moellendorffii",
+  "family": "伞形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东南部至中国和日本",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "北美独活（库中P1453）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:843093-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属库中各种评级不一致，按规则未借用。"
+ },
+ {
+  "id": "P5497",
+  "name_zh": "刺芫荽",
+  "name_sci": "Eryngium foetidum",
+  "family": "伞形科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "亚洲"
+  ],
+  "distribution": "墨西哥至热带美洲，POWO 亦列爪哇、苏门答腊",
+  "life_form": "二年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "芫荽（库中P397）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:841793-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒药”标签不计为人类毒性。"
+ },
+ {
+  "id": "P5498",
+  "name_zh": "比利牛斯刺芹",
+  "name_sci": "Eryngium bourgatii",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "比利牛斯山至摩洛哥",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "扁叶刺芹（库中P1463）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:326383-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5499",
+  "name_zh": "龙舌兰叶刺芹",
+  "name_sci": "Eryngium agavifolium",
+  "family": "伞形科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "阿根廷中北部",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "丝兰叶刺芹（库中P1464）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:841629-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5500",
+  "name_zh": "高山刺芹",
+  "name_sci": "Eryngium alpinum",
+  "family": "伞形科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "汝拉山、阿尔卑斯至巴尔干半岛西北部",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "大刺芹（库中P1465）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:841634-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5501",
+  "name_zh": "镰叶柴胡",
+  "name_sci": "Bupleurum falcatum",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至高加索",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "北柴胡（库中P1460）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:839147-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5502",
+  "name_zh": "灌木柴胡",
+  "name_sci": "Bupleurum fruticosum",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "地中海西部和中部至利比亚东北部",
+  "life_form": "灌木",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "镰叶柴胡（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:839164-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5503",
+  "name_zh": "红柴胡",
+  "name_sci": "Bupleurum scorzonerifolium",
+  "family": "伞形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚至朝鲜、中国北部和东部、日本中南部",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "北柴胡（库中P1460）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:839388-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5504",
+  "name_zh": "裂叶罗马芹",
+  "name_sci": "Lomatium dissectum",
+  "family": "伞形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西南部（温哥华岛南部）至加利福尼亚北部",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "欧洲防风（库中P1444）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:143068-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5505",
+  "name_zh": "加氏芹",
+  "name_sci": "Perideridia gairdneri",
+  "family": "伞形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "俄勒冈南部至加利福尼亚",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "毒参（库中P029）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:190327-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5506",
+  "name_zh": "秘鲁胡萝卜",
+  "name_sci": "Arracacia xanthorrhiza",
+  "family": "伞形科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "南美洲西部",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "旱芹（库中P1443）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:838272-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5507",
+  "name_zh": "土栗芹",
+  "name_sci": "Conopodium majus",
+  "family": "伞形科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲西部至意大利",
+  "life_form": "块茎草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "羊角芹（库中P1451）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:840717-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5508",
+  "name_zh": "大花奥拉芹",
+  "name_sci": "Orlaya grandiflora",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至土耳其北部和外高加索西部",
+  "life_form": "一年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "野胡萝卜（库中P115）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:845513-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5509",
+  "name_zh": "针果芹",
+  "name_sci": "Scandix pecten-veneris",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲、马卡罗尼西亚至印度西北部",
+  "life_form": "一年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "雪维菜（库中P1450）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:848035-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5510",
+  "name_zh": "宽叶拉瑟芹",
+  "name_sci": "Laserpitium latifolium",
+  "family": "伞形科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "欧当归（库中P1445）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:844027-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5511",
+  "name_zh": "苏格兰藁本",
+  "name_sci": "Ligusticum scothicum",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "北美洲",
+   "亚洲"
+  ],
+  "distribution": "北半球亚北极和亚高山地区",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "海茴香（库中P658）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:844602-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5512",
+  "name_zh": "欧洲前胡",
+  "name_sci": "Peucedanum ostruthium",
+  "family": "伞形科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲中部和南部",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "欧当归（库中P1445）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:846311-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5513",
+  "name_zh": "块根细叶芹",
+  "name_sci": "Chaerophyllum bulbosum",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至土耳其北部和中亚",
+  "life_form": "二年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "毒细叶芹（库中P1480）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:840155-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5514",
+  "name_zh": "虎耳茴芹",
+  "name_sci": "Pimpinella saxifraga",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚中部和伊朗西北部",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "茴芹（库中P1459）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:847025-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5515",
+  "name_zh": "镰叶芹",
+  "name_sci": "Falcaria vulgaris",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲中部至地中海和中亚",
+  "life_form": "一年生或多年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "羊角芹（库中P1451）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:842163-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5516",
+  "name_zh": "加拿大变豆菜",
+  "name_sci": "Sanicula canadensis",
+  "family": "伞形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中部和东部",
+  "life_form": "二年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "欧洲变豆菜（库中P1478）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:284601-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5517",
+  "name_zh": "三出草原芹",
+  "name_sci": "Thaspium trifoliatum",
+  "family": "伞形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中东部和东部",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "金色亚历山大（库中P1476）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:288371-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5518",
+  "name_zh": "大齿山芹",
+  "name_sci": "Ostericum grosseserratum",
+  "family": "伞形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "蒙古至朝鲜和中国",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "白芷（库中P1448）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:845576-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5519",
+  "name_zh": "刺果峨参",
+  "name_sci": "Anthriscus caucalis",
+  "family": "伞形科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚至非洲西北部、欧洲至高加索",
+  "life_form": "一年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "峨参（库中P1449）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:837912-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5520",
+  "name_zh": "心叶金花芹",
+  "name_sci": "Zizia aptera",
+  "family": "伞形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大至美国",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "金色亚历山大（库中P1476）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271187-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5521",
+  "name_zh": "全缘黄芹",
+  "name_sci": "Taenidia integerrima",
+  "family": "伞形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "心叶金花芹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:249038-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5522",
+  "name_zh": "石防风",
+  "name_sci": "Kitagawia terebinthacea",
+  "family": "伞形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚南部至日本和中国北部",
+  "life_form": "一次结实多年生草本",
+  "key_features": "草本为主，茎常中空具纵棱",
+  "leaf": "叶互生，常羽状复叶或多裂，叶柄基部扩大成鞘",
+  "flower": "复伞形或单伞形花序，花小，花瓣五枚",
+  "fruit": "双悬果，成熟时分为两个分果",
+  "confusables": "防风（库中P1461）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P138",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:942884-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
