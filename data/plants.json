@@ -139653,5 +139653,975 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:546101-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5643",
+  "name_zh": "大牛角瓜",
+  "name_sci": "Calotropis gigantea",
+  "family": "夹竹桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至热带亚洲",
+  "life_form": "灌木或小乔木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "牛角瓜（库中P3741）",
+  "caution": "乳汁有毒，入眼可伤角膜，误食可致心脏毒性",
+  "danger": "注意",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:95173-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4767196/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7586564/"
+  ],
+  "notes": "PMC 综述把本种列为强心苷来源；另一 PMC 病例报告称牛角瓜属全株有毒、可致严重心脏毒性。有警告但无评级，故定为注意。 POWO 的“用作毒药”标签不计为人类毒性。"
+ },
+ {
+  "id": "P5644",
+  "name_zh": "大花桉叶藤（橡胶藤）",
+  "name_sci": "Cryptostegia grandiflora",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马达加斯加南部和西南部",
+  "life_form": "攀援植物",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "白蛾藤（库中P5310）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:95962-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒药”标签不计为人类毒性。"
+ },
+ {
+  "id": "P5645",
+  "name_zh": "马达加斯加桉叶藤",
+  "name_sci": "Cryptostegia madagascariensis",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马达加斯加北部和西部",
+  "life_form": "攀援灌木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "大花桉叶藤（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:95963-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒药”标签不计为人类毒性。"
+ },
+ {
+  "id": "P5646",
+  "name_zh": "夜来香（夜香花）",
+  "name_sci": "Telosma cordata",
+  "family": "夹竹桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "巴基斯坦至中国广西、广东",
+  "life_form": "攀援灌木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "球兰（库中P355）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:102157-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5647",
+  "name_zh": "光叶鹅绒藤",
+  "name_sci": "Cynanchum laeve",
+  "family": "夹竹桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "攀援亚灌木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "白蛾藤（库中P5310）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:96315-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5648",
+  "name_zh": "伊博格木",
+  "name_sci": "Tabernanthe iboga",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲中西部至安哥拉",
+  "life_form": "灌木或小乔木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "狗牙花（库中P5301）",
+  "caution": "含伊博格碱，可致心律失常，有致死报告",
+  "danger": "注意",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:56090-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13840443"
+  ],
+  "notes": "PMC 综述称取自本种的伊博格碱有可重复的心脏风险并有致死报告；有警告但无评级，故定为注意（是否上调见待定问题）。"
+ },
+ {
+  "id": "P5649",
+  "name_zh": "非洲马铃果",
+  "name_sci": "Voacanga africana",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲",
+  "life_form": "灌木或小乔木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "伊博格木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:82719-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5650",
+  "name_zh": "希氏毒箭木",
+  "name_sci": "Acokanthera schimperi",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "东北和东部热带非洲至刚果东部、阿拉伯半岛",
+  "life_form": "灌木或小乔木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "长叶毒箭木（库中P5304）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60447729-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5651",
+  "name_zh": "对叶毒箭木",
+  "name_sci": "Acokanthera oppositifolia",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "肯尼亚至南非",
+  "life_form": "灌木或小乔木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "希氏毒箭木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:76349-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5652",
+  "name_zh": "白破斧木",
+  "name_sci": "Aspidosperma quebracho-blanco",
+  "family": "夹竹桃科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "玻利维亚东南部至乌拉圭",
+  "life_form": "乔木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "糖胶树（库中P5303）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77440-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5653",
+  "name_zh": "康毗毒毛旋花",
+  "name_sci": "Strophanthus kombe",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "肯尼亚至南非",
+  "life_form": "蔓性灌木或小乔木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "箭毒羊角拗（库中P5315）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:81909-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5654",
+  "name_zh": "纳马夸棒槌树（光堂）",
+  "name_sci": "Pachypodium namaquanum",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "纳米比亚南部至南非开普省西北部",
+  "life_form": "茎干型灌木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "密花棒槌树（库中P5319）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:80709-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5655",
+  "name_zh": "白马城",
+  "name_sci": "Pachypodium saundersii",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "非洲南部热带至南非",
+  "life_form": "茎干型灌木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "纳马夸棒槌树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:80714-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5656",
+  "name_zh": "天马空",
+  "name_sci": "Pachypodium succulentum",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非",
+  "life_form": "茎干型灌木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "白马城（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:80716-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5657",
+  "name_zh": "惠比须笑",
+  "name_sci": "Pachypodium rosulatum",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马达加斯加",
+  "life_form": "茎干型灌木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "密花棒槌树（库中P5319）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:80712-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5658",
+  "name_zh": "斯威士沙漠玫瑰",
+  "name_sci": "Adenium swazicum",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "莫桑比克南部至南非",
+  "life_form": "半肉质灌木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "沙漠玫瑰（库中P1036）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:76374-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅一种有评级，按同属仅一种有评级不借用的做法未借用。"
+ },
+ {
+  "id": "P5659",
+  "name_zh": "纽扣眼树莲",
+  "name_sci": "Dischidia nummularia",
+  "family": "夹竹桃科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中国南部至热带亚洲和昆士兰北部",
+  "life_form": "攀援附生植物",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "大瓶眼树莲（库中P828）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:96997-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5660",
+  "name_zh": "豹皮花",
+  "name_sci": "Orbea variegata",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部和南部",
+  "life_form": "多肉亚灌木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "大花犀角（库中P1037）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:99924-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5661",
+  "name_zh": "圆叶球兰",
+  "name_sci": "Hoya nummularia",
+  "family": "夹竹桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿萨姆至中南半岛",
+  "life_form": "攀援附生植物",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "球兰（库中P355）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:98585-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5662",
+  "name_zh": "凹叶球兰",
+  "name_sci": "Hoya lacunosa",
+  "family": "夹竹桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "缅甸南部至马来西亚西部和中部",
+  "life_form": "攀援附生植物",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "圆叶球兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:98519-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5663",
+  "name_zh": "缘毛水甘草",
+  "name_sci": "Amsonia ciliata",
+  "family": "夹竹桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部至得克萨斯",
+  "life_form": "多年生草本",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "北美水甘草（库中P3739）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:76904-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属库中各种评级不一致，按规则未借用。"
+ },
+ {
+  "id": "P5664",
+  "name_zh": "大花黄蝉",
+  "name_sci": "Allamanda blanchetii",
+  "family": "夹竹桃科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东北部",
+  "life_form": "蔓性灌木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "软枝黄蝉（库中P3733）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:76468-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅一种有评级，按同属仅一种有评级不借用的做法未借用。"
+ },
+ {
+  "id": "P5665",
+  "name_zh": "黄蝉",
+  "name_sci": "Allamanda schottii",
+  "family": "夹竹桃科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "法属圭亚那、巴西东南部和南部至阿根廷",
+  "life_form": "蔓性灌木或小乔木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "大花黄蝉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:76487-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅一种有评级，按同属仅一种有评级不借用的做法未借用。"
+ },
+ {
+  "id": "P5666",
+  "name_zh": "刺假虎刺",
+  "name_sci": "Carissa spinarum",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "非洲至中南半岛",
+  "life_form": "蔓性灌木或小乔木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "刺黄果（库中P3735）",
+  "caution": "果实以外部位勿误食",
+  "danger": "注意",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77756-1",
+   "https://plants.ces.ncsu.edu/plants/carissa-macrocarpa/"
+  ],
+  "notes": "毒性评级借自同属多种（大花假虎刺、刺黄果均为注意），非本种专门记录。"
+ },
+ {
+  "id": "P5667",
+  "name_zh": "黄钟藤",
+  "name_sci": "Pentalinon luteum",
+  "family": "夹竹桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "佛罗里达南部至加勒比",
+  "life_form": "攀援灌木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "软枝黄蝉（库中P3733）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:942487-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5668",
+  "name_zh": "红花蕊木",
+  "name_sci": "Kopsia fruticosa",
+  "family": "夹竹桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "安达曼群岛、缅甸南部",
+  "life_form": "灌木或小乔木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "狗牙花（库中P5301）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:79497-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5669",
+  "name_zh": "四叶萝芙木",
+  "name_sci": "Rauvolfia tetraphylla",
+  "family": "夹竹桃科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带美洲",
+  "life_form": "灌木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "蛇根木（库中P3744）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:81663-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5670",
+  "name_zh": "催吐萝芙木",
+  "name_sci": "Rauvolfia vomitoria",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带西非至坦桑尼亚和安哥拉",
+  "life_form": "灌木或小乔木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "四叶萝芙木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:81673-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5671",
+  "name_zh": "蓝靛水梅（染料倒吊笔）",
+  "name_sci": "Wrightia tinctoria",
+  "family": "夹竹桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度至缅甸",
+  "life_form": "乔木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "水梅（库中P5305）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:82890-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5672",
+  "name_zh": "苦皮鸡骨常山",
+  "name_sci": "Alstonia constricta",
+  "family": "夹竹桃科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部",
+  "life_form": "乔木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "糖胶树（库中P5303）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:76518-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5673",
+  "name_zh": "火地亚（丽杯角）",
+  "name_sci": "Hoodia gordonii",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "纳米比亚至南非自由州",
+  "life_form": "多肉亚灌木或灌木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "大花犀角（库中P1037）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:98342-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5674",
+  "name_zh": "优雅狗牙花",
+  "name_sci": "Tabernaemontana elegans",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "索马里南部至南非",
+  "life_form": "灌木或小乔木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "狗牙花（库中P5301）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:82109-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5675",
+  "name_zh": "降落伞吊灯花",
+  "name_sci": "Ceropegia sandersonii",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "莫桑比克至南非开普省东部",
+  "life_form": "攀援多肉植物",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "爱之蔓（库中P350）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:95757-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5676",
+  "name_zh": "恶魔夜来香（德米亚萝藦）",
+  "name_sci": "Pergularia daemia",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "热带和南部非洲、西奈至阿拉伯半岛、伊朗至中南半岛西部",
+  "life_form": "攀援植物",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "白蛾藤（库中P5310）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:100371-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5677",
+  "name_zh": "印度菝葜萝藦",
+  "name_sci": "Hemidesmus indicus",
+  "family": "夹竹桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中南半岛和马来半岛",
+  "life_form": "攀援灌木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "匙羹藤（库中P5318）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60443873-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5678",
+  "name_zh": "大花豹皮花",
+  "name_sci": "Stapelia grandiflora",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非",
+  "life_form": "多肉亚灌木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "大花犀角（库中P1037）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:101605-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5679",
+  "name_zh": "白鸡蛋花",
+  "name_sci": "Plumeria alba",
+  "family": "夹竹桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "波多黎各至向风群岛",
+  "life_form": "乔木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "红鸡蛋花（库中P3740）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:81171-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒药”标签不计为人类毒性。"
+ },
+ {
+  "id": "P5680",
+  "name_zh": "新西兰雪藤",
+  "name_sci": "Parsonsia heterophylla",
+  "family": "夹竹桃科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰",
+  "life_form": "攀援植物",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "络石（库中P3736）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:80926-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5681",
+  "name_zh": "沙漠扫帚萝藦",
+  "name_sci": "Leptadenia pyrotechnica",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "撒哈拉至伊朗和印度西北部",
+  "life_form": "灌木或小乔木",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "牛角瓜（库中P3741）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:98980-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5682",
+  "name_zh": "伞花蛇藤",
+  "name_sci": "Echites umbellatus",
+  "family": "夹竹桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "佛罗里达南部至加勒比、墨西哥东南部至洪都拉斯",
+  "life_form": "攀援植物",
+  "key_features": "植株常具白色乳汁",
+  "leaf": "叶对生或轮生，全缘",
+  "flower": "花冠合瓣，五裂，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果常成对，种子常具种毛；少数为浆果或核果",
+  "confusables": "黄钟藤（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P142",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:78821-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
