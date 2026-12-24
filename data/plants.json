@@ -117861,7 +117861,7 @@
   "name_sci": "Laurus azorica",
   "family": "樟科",
   "continents": [
-   "欧洲"
+   "非洲"
   ],
   "distribution": "亚速尔群岛",
   "life_form": "灌木或乔木",
@@ -122880,6 +122880,980 @@
   "status": "已核实",
   "sources": [
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:149512-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4963",
+  "name_zh": "银边南洋参",
+  "name_sci": "Polyscias guilfoylei",
+  "family": "五加科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "栽培起源，马来西亚区东部至西南太平洋",
+  "life_form": "灌木或乔木",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "南洋参（库中本阶段）",
+  "caution": "避免误食，接触汁液可能刺激皮肤",
+  "danger": "注意",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:91773-1",
+   "https://plants.ces.ncsu.edu/plants/polyscias-guilfoylei/"
+  ],
+  "notes": "NC State 本种页面评为低毒。POWO 用途栏的“用作毒药”标注不作为人体毒性评级。"
+ },
+ {
+  "id": "P4964",
+  "name_zh": "南洋参",
+  "name_sci": "Polyscias fruticosa",
+  "family": "五加科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "栽培起源，马来西亚区中部至西南太平洋",
+  "life_form": "灌木或乔木",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "银边南洋参（库中本阶段）",
+  "caution": "避免误食，接触汁液可能刺激皮肤",
+  "danger": "注意",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:847351-1",
+   "https://plants.ces.ncsu.edu/plants/polyscias/"
+  ],
+  "notes": "评级借自 NC State 南洋参属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4965",
+  "name_zh": "穆氏南洋参",
+  "name_sci": "Polyscias murrayi",
+  "family": "五加科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰东部至维多利亚",
+  "life_form": "灌木或乔木",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "南洋参（库中本阶段）",
+  "caution": "避免误食，接触汁液可能刺激皮肤",
+  "danger": "注意",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:107960-3",
+   "https://plants.ces.ncsu.edu/plants/polyscias/"
+  ],
+  "notes": "评级借自 NC State 南洋参属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4966",
+  "name_zh": "蕨叶南洋参",
+  "name_sci": "Polyscias filicifolia",
+  "family": "五加科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "栽培起源，新几内亚至西南太平洋",
+  "life_form": "灌木或乔木",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "南洋参（库中本阶段）",
+  "caution": "避免误食，接触汁液可能刺激皮肤",
+  "danger": "注意",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:91760-1",
+   "https://plants.ces.ncsu.edu/plants/polyscias/"
+  ],
+  "notes": "评级借自 NC State 南洋参属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4967",
+  "name_zh": "圆叶南洋参",
+  "name_sci": "Polyscias scutellaria",
+  "family": "五加科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "栽培起源，马来西亚区东部至西南太平洋",
+  "life_form": "灌木或乔木",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "银边南洋参（库中本阶段）",
+  "caution": "避免误食，接触汁液可能刺激皮肤",
+  "danger": "注意",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:91817-1",
+   "https://plants.ces.ncsu.edu/plants/polyscias/"
+  ],
+  "notes": "评级借自 NC State 南洋参属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4968",
+  "name_zh": "加那利常春藤",
+  "name_sci": "Hedera canariensis",
+  "family": "五加科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "加那利群岛",
+  "life_form": "攀援植物",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "洋常春藤（库中P152）",
+  "caution": "避免误食，接触可能引起皮肤过敏",
+  "danger": "有毒",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90665-1",
+   "https://plants.ces.ncsu.edu/plants/hedera-canariensis/"
+  ],
+  "notes": "NC State 本种页面评为中毒。"
+ },
+ {
+  "id": "P4969",
+  "name_zh": "阿尔及利亚常春藤",
+  "name_sci": "Hedera algeriensis",
+  "family": "五加科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "阿尔及利亚北部至突尼斯",
+  "life_form": "攀援植物",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "加那利常春藤（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90646-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属在 NC State 的评级不一致（洋常春藤、加那利常春藤为中毒，日本常春藤为低毒），按规则未借用。"
+ },
+ {
+  "id": "P4970",
+  "name_zh": "亚速尔常春藤",
+  "name_sci": "Hedera azorica",
+  "family": "五加科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "亚速尔群岛",
+  "life_form": "攀援植物",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "加那利常春藤（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90661-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属在 NC State 的评级不一致（洋常春藤、加那利常春藤为中毒，日本常春藤为低毒），按规则未借用。"
+ },
+ {
+  "id": "P4971",
+  "name_zh": "摩洛哥常春藤",
+  "name_sci": "Hedera maroccana",
+  "family": "五加科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "非洲西北部",
+  "life_form": "攀援植物",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "阿尔及利亚常春藤（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:973016-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属在 NC State 的评级不一致（洋常春藤、加那利常春藤为中毒，日本常春藤为低毒），按规则未借用。"
+ },
+ {
+  "id": "P4972",
+  "name_zh": "尼泊尔常春藤",
+  "name_sci": "Hedera nepalensis",
+  "family": "五加科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿富汗至泰国",
+  "life_form": "木质藤本",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "洋常春藤（库中P152）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90752-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属在 NC State 的评级不一致（洋常春藤、加那利常春藤为中毒，日本常春藤为低毒），按规则未借用。"
+ },
+ {
+  "id": "P4973",
+  "name_zh": "伊比利亚常春藤",
+  "name_sci": "Hedera iberica",
+  "family": "五加科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "葡萄牙至西班牙南部、摩洛哥北部",
+  "life_form": "攀援植物",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "爱尔兰常春藤（库中P2043）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:20010529-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属在 NC State 的评级不一致（洋常春藤、加那利常春藤为中毒，日本常春藤为低毒），按规则未借用。"
+ },
+ {
+  "id": "P4974",
+  "name_zh": "塞浦路斯常春藤",
+  "name_sci": "Hedera cypria",
+  "family": "五加科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "塞浦路斯（特罗多斯山）",
+  "life_form": "攀援植物",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "高加索常春藤（库中P2044）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:973011-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属在 NC State 的评级不一致（洋常春藤、加那利常春藤为中毒，日本常春藤为低毒），按规则未借用。"
+ },
+ {
+  "id": "P4975",
+  "name_zh": "辐叶鹅掌柴",
+  "name_sci": "Heptapleurum actinophyllum",
+  "family": "五加科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新几内亚南部至澳大利亚北部",
+  "life_form": "蔓生乔木",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "鹅掌藤（库中P341）",
+  "caution": "避免误食，汁液可能刺激皮肤",
+  "danger": "有毒",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77213393-1",
+   "https://plants.ces.ncsu.edu/plants/heptapleurum-actinophyllum/"
+  ],
+  "notes": "NC State 本种页面评为中毒。"
+ },
+ {
+  "id": "P4976",
+  "name_zh": "穗序鹅掌柴",
+  "name_sci": "Heptapleurum delavayi",
+  "family": "五加科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南西北部",
+  "life_form": "乔木",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "中华鹅掌柴（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90861-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属在 NC State 的评级不一致（辐叶鹅掌柴为中毒，鹅掌藤为低毒），按规则未借用。"
+ },
+ {
+  "id": "P4977",
+  "name_zh": "中华鹅掌柴",
+  "name_sci": "Heptapleurum chinense",
+  "family": "五加科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南西南部、江西）",
+  "life_form": "乔木",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "穗序鹅掌柴（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77196878-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属在 NC State 的评级不一致（辐叶鹅掌柴为中毒，鹅掌藤为低毒），按规则未借用。"
+ },
+ {
+  "id": "P4978",
+  "name_zh": "雷氏鹅掌柴",
+  "name_sci": "Heptapleurum wrayi",
+  "family": "五加科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "泰国半岛至马来半岛",
+  "life_form": "乔木",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "鹅掌藤（库中P341）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90946-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属在 NC State 的评级不一致（辐叶鹅掌柴为中毒，鹅掌藤为低毒），按规则未借用。"
+ },
+ {
+  "id": "P4979",
+  "name_zh": "布氏鹅掌柴",
+  "name_sci": "Heptapleurum blancoi",
+  "family": "五加科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "菲律宾",
+  "life_form": "蔓生乔木",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "辐叶鹅掌柴（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77213416-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属在 NC State 的评级不一致（辐叶鹅掌柴为中毒，鹅掌藤为低毒），按规则未借用。"
+ },
+ {
+  "id": "P4980",
+  "name_zh": "新西兰鹅掌柴",
+  "name_sci": "Schefflera digitata",
+  "family": "五加科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰",
+  "life_form": "灌木或乔木",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "剑叶木（库中P744）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:92041-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4981",
+  "name_zh": "孔雀木",
+  "name_sci": "Plerandra elegantissima",
+  "family": "五加科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新喀里多尼亚东南部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "鹅掌藤（库中P341）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77131172-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4982",
+  "name_zh": "刺通草",
+  "name_sci": "Trevesia palmata",
+  "family": "五加科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中国（云南南部、贵州、广西南部）至中南半岛",
+  "life_form": "乔木",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "八角金盘（库中P2045）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:92662-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4983",
+  "name_zh": "罗伞",
+  "name_sci": "Brassaiopsis glomerulata",
+  "family": "五加科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中国南部和爪哇西部",
+  "life_form": "乔木",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "刺通草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90063-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4984",
+  "name_zh": "三叶人参",
+  "name_sci": "Panax trifolius",
+  "family": "五加科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中北部和东部",
+  "life_form": "多年生草本",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "西洋参（库中P2049）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:281988-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4985",
+  "name_zh": "竹节参",
+  "name_sci": "Panax japonicus",
+  "family": "五加科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "朝鲜半岛、日本",
+  "life_form": "多年生草本",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "三七（库中P422）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:91487-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4986",
+  "name_zh": "假人参",
+  "name_sci": "Panax pseudoginseng",
+  "family": "五加科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏南部至尼泊尔",
+  "life_form": "多年生草本",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "三七（库中P422）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:91543-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4987",
+  "name_zh": "加州楤木",
+  "name_sci": "Aralia californica",
+  "family": "五加科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "俄勒冈至加利福尼亚",
+  "life_form": "多年生草本",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "总序楤木（库中P2047）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:89597-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅刺楤有 NC State 低毒评级，按同属仅一种有评级不借用的做法，此处未借用。"
+ },
+ {
+  "id": "P4988",
+  "name_zh": "楤木",
+  "name_sci": "Aralia chinensis",
+  "family": "五加科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南、婆罗洲",
+  "life_form": "灌木或乔木",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "辽东楤木（库中P625）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:89608-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅刺楤有 NC State 低毒评级，按同属仅一种有评级不借用的做法，此处未借用。"
+ },
+ {
+  "id": "P4989",
+  "name_zh": "白簕",
+  "name_sci": "Eleutherococcus trifoliatus",
+  "family": "五加科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中国南部和中南半岛北部、台湾至菲律宾",
+  "life_form": "蔓生灌木或乔木",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "细柱五加（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90440-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4990",
+  "name_zh": "五叶五加",
+  "name_sci": "Eleutherococcus sieboldianus",
+  "family": "五加科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（安徽）",
+  "life_form": "灌木",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "刺五加（库中P2050）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90437-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4991",
+  "name_zh": "细柱五加",
+  "name_sci": "Eleutherococcus nodiflorus",
+  "family": "五加科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部、韩国南部、台湾",
+  "life_form": "蔓生灌木",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "刺五加（库中P2050）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90427-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4992",
+  "name_zh": "美洲树参",
+  "name_sci": "Dendropanax arboreus",
+  "family": "五加科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加勒比地区",
+  "life_form": "乔木",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "树参（库中P2052）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1133937-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4993",
+  "name_zh": "球头山参木",
+  "name_sci": "Oreopanax echinops",
+  "family": "五加科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至中美洲",
+  "life_form": "乔木",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "异色山参木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:91188-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4994",
+  "name_zh": "异色山参木",
+  "name_sci": "Oreopanax discolor",
+  "family": "五加科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "委内瑞拉西北部至秘鲁",
+  "life_form": "乔木",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "球头山参木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:91182-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4995",
+  "name_zh": "厄瓜多尔山参木",
+  "name_sci": "Oreopanax ecuadoriensis",
+  "family": "五加科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "厄瓜多尔",
+  "life_form": "乔木",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "异色山参木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:91189-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4996",
+  "name_zh": "裂叶山参木",
+  "name_sci": "Oreopanax sectifolius",
+  "family": "五加科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "哥伦比亚",
+  "life_form": "乔木",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "异色山参木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:176238-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4997",
+  "name_zh": "穗状甘蓝树",
+  "name_sci": "Cussonia spicata",
+  "family": "五加科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南苏丹至南部非洲、科摩罗",
+  "life_form": "乔木",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "圆锥甘蓝树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90185-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4998",
+  "name_zh": "圆锥甘蓝树",
+  "name_sci": "Cussonia paniculata",
+  "family": "五加科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南部非洲",
+  "life_form": "乔木",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "穗状甘蓝树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90178-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4999",
+  "name_zh": "普卡树",
+  "name_sci": "Meryta sinclairii",
+  "family": "五加科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰（三王群岛、母鸡与小鸡群岛）",
+  "life_form": "乔木",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "剑叶木（库中P744）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:91039-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5000",
+  "name_zh": "莱氏假人参",
+  "name_sci": "Pseudopanax lessonii",
+  "family": "五加科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰北岛",
+  "life_form": "灌木",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "剑叶木（库中P744）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:91865-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5001",
+  "name_zh": "天胡荽",
+  "name_sci": "Hydrocotyle sibthorpioides",
+  "family": "五加科",
+  "continents": [
+   "亚洲",
+   "非洲",
+   "大洋洲"
+  ],
+  "distribution": "旧世界热带和亚热带至澳大利亚",
+  "life_form": "湿生亚灌木",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "欧洲天胡荽（库中P2053）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:843698-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5002",
+  "name_zh": "南美天胡荽",
+  "name_sci": "Hydrocotyle bonariensis",
+  "family": "五加科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带和亚热带美洲",
+  "life_form": "亚灌木",
+  "key_features": "叶互生，常为掌状或羽状复叶，或掌状分裂",
+  "leaf": "叶互生，叶柄基部常扩大",
+  "flower": "伞形花序或头状花序，再组成圆锥状",
+  "fruit": "浆果或核果",
+  "confusables": "伞花天胡荽（库中P2054）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P125",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:125117-2"
   ],
   "notes": "未见本种的毒性评级来源。"
  }
