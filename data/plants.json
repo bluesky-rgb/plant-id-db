@@ -125824,5 +125824,978 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1034036-2"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5083",
+  "name_zh": "火樱桃",
+  "name_sci": "Prunus pensylvanica",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚北极美洲至美国",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "北美黑樱桃（库中P1248）",
+  "caution": "仅种子、叶、茎含氰苷，避免误食",
+  "danger": "有毒",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30291523-2",
+   "https://plants.ces.ncsu.edu/plants/prunus-pensylvanica/"
+  ],
+  "notes": "NC State 本种页面评为中毒，毒性成分为氰苷（苦杏仁苷）。"
+ },
+ {
+  "id": "P5084",
+  "name_zh": "美洲李",
+  "name_sci": "Prunus americana",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "海滨李（库中本阶段）",
+  "caution": "仅种子、叶、茎含氰苷，避免误食",
+  "danger": "有毒",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:210717-2",
+   "https://plants.ces.ncsu.edu/plants/prunus-americana/"
+  ],
+  "notes": "NC State 本种页面评为中毒，有毒部位为叶、种子和茎。"
+ },
+ {
+  "id": "P5085",
+  "name_zh": "卡罗来纳桂樱",
+  "name_sci": "Prunus caroliniana",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部至得克萨斯",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "桂樱（库中P1249）",
+  "caution": "全株含氰苷，严禁误食叶和种子",
+  "danger": "剧毒",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:729552-1",
+   "https://plants.ces.ncsu.edu/plants/prunus-caroliniana/"
+  ],
+  "notes": "NC State 本种页面评为高毒。"
+ },
+ {
+  "id": "P5086",
+  "name_zh": "葡萄牙桂樱",
+  "name_sci": "Prunus lusitanica",
+  "family": "蔷薇科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "欧洲西南部、摩洛哥及马卡罗尼西亚",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "桂樱（库中P1249）",
+  "caution": "果实须充分成熟，苦味果实不可食",
+  "danger": "注意",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:324746-2",
+   "https://plants.ces.ncsu.edu/plants/prunus-lusitanica/"
+  ],
+  "notes": "NC State 本种页面评为低毒。"
+ },
+ {
+  "id": "P5087",
+  "name_zh": "麦李",
+  "name_sci": "Prunus glandulosa",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至朝鲜半岛西南部",
+  "life_form": "灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "毛樱桃（库中P1253）",
+  "caution": "仅种子、叶、茎含氰苷，避免误食",
+  "danger": "注意",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:729748-1",
+   "https://plants.ces.ncsu.edu/plants/prunus-glandulosa/"
+  ],
+  "notes": "NC State 本种页面评为低毒。"
+ },
+ {
+  "id": "P5088",
+  "name_zh": "斑叶稠李",
+  "name_sci": "Prunus maackii",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至朝鲜半岛",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "稠李（库中P1250）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:729924-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 李属各种在 NC State 的评级高低不一（低至高），按规则未借用。"
+ },
+ {
+  "id": "P5089",
+  "name_zh": "海滨李",
+  "name_sci": "Prunus maritima",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东北部至弗吉尼亚",
+  "life_form": "灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "美洲李（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30034170-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 李属各种在 NC State 的评级高低不一（低至高），按规则未借用。"
+ },
+ {
+  "id": "P5090",
+  "name_zh": "圆叶樱桃",
+  "name_sci": "Prunus mahaleb",
+  "family": "蔷薇科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至中亚和巴基斯坦北部、摩洛哥",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "欧洲酸樱桃（库中P1244）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:729931-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 李属各种在 NC State 的评级高低不一（低至高），按规则未借用。"
+ },
+ {
+  "id": "P5091",
+  "name_zh": "冬青叶樱",
+  "name_sci": "Prunus ilicifolia",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚至墨西哥下加利福尼亚",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "卡罗来纳桂樱（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30123157-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 李属各种在 NC State 的评级高低不一（低至高），按规则未借用。"
+ },
+ {
+  "id": "P5092",
+  "name_zh": "苦樱桃",
+  "name_sci": "Prunus emarginata",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至美国西部和墨西哥北下加利福尼亚",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "火樱桃（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30051006-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 李属各种在 NC State 的评级高低不一（低至高），按规则未借用。"
+ },
+ {
+  "id": "P5093",
+  "name_zh": "西伯利亚杏",
+  "name_sci": "Prunus sibirica",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚南部至中国北部和朝鲜半岛中北部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "杏（库中P391）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:324747-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 李属各种在 NC State 的评级高低不一（低至高），按规则未借用。"
+ },
+ {
+  "id": "P5094",
+  "name_zh": "山桃",
+  "name_sci": "Prunus davidiana",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至朝鲜半岛",
+  "life_form": "灌木或乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "桃（库中P063）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:729634-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 李属各种在 NC State 的评级高低不一（低至高），按规则未借用。"
+ },
+ {
+  "id": "P5095",
+  "name_zh": "东北杏",
+  "name_sci": "Prunus mandshurica",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东南部至朝鲜半岛",
+  "life_form": "灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "西伯利亚杏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:729939-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 李属各种在 NC State 的评级高低不一（低至高），按规则未借用。"
+ },
+ {
+  "id": "P5096",
+  "name_zh": "钟花樱",
+  "name_sci": "Prunus campanulata",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿鲁纳恰尔邦至中国南部和越南、台湾",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "山樱花（库中P1251）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:729533-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 李属各种在 NC State 的评级高低不一（低至高），按规则未借用。"
+ },
+ {
+  "id": "P5097",
+  "name_zh": "鸡脚山楂",
+  "name_sci": "Crataegus crus-galli",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至墨西哥东北部",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "单子山楂（库中P624）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:68112-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5098",
+  "name_zh": "绿山楂",
+  "name_sci": "Crataegus viridis",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国北部、中部和东部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "华盛顿山楂（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:724481-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5099",
+  "name_zh": "华盛顿山楂",
+  "name_sci": "Crataegus phaenopyrum",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国北部和东部",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "绿山楂（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30065973-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5100",
+  "name_zh": "钝裂叶山楂",
+  "name_sci": "Crataegus laevigata",
+  "family": "蔷薇科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲",
+  "life_form": "灌木或乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "单子山楂（库中P624）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:723644-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5101",
+  "name_zh": "软毛山楂",
+  "name_sci": "Crataegus mollis",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中部和东部",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "山楂（库中P1280）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:723817-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5102",
+  "name_zh": "黑山楂",
+  "name_sci": "Crataegus douglasii",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "阿拉斯加西南部至美国北部和西部",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "鸡脚山楂（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:723298-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5103",
+  "name_zh": "山荆子",
+  "name_sci": "Malus baccata",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚至日本北部和中部及喜马拉雅",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "三叶海棠（库中P1264）",
+  "caution": "借用同属评级：种子和叶避免误食",
+  "danger": "注意",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:726243-1"
+  ],
+  "notes": "本种无自身评级；借用同属 NC State 评级一致的欧洲野苹果、滇池海棠（均为低毒）标为注意。属内多种一致借用的做法待确认。"
+ },
+ {
+  "id": "P5104",
+  "name_zh": "湖北海棠",
+  "name_sci": "Malus hupehensis",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "山荆子（库中本阶段）",
+  "caution": "借用同属评级：种子和叶避免误食",
+  "danger": "注意",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:726310-1"
+  ],
+  "notes": "本种无自身评级；借用同属 NC State 评级一致的欧洲野苹果、滇池海棠（均为低毒）标为注意。属内多种一致借用的做法待确认。"
+ },
+ {
+  "id": "P5105",
+  "name_zh": "楸子",
+  "name_sci": "Malus prunifolia",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国北部至青海",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "苹果（库中P389）",
+  "caution": "借用同属评级：种子和叶避免误食",
+  "danger": "注意",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:726369-1"
+  ],
+  "notes": "本种无自身评级；借用同属 NC State 评级一致的欧洲野苹果、滇池海棠（均为低毒）标为注意。属内多种一致借用的做法待确认。"
+ },
+ {
+  "id": "P5106",
+  "name_zh": "滇池海棠",
+  "name_sci": "Malus yunnanensis",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏至中国中部和缅甸",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "湖北海棠（库中本阶段）",
+  "caution": "种子和叶避免误食",
+  "danger": "注意",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:726436-1",
+   "https://plants.ces.ncsu.edu/plants/malus-yunnanensis/"
+  ],
+  "notes": "NC State 本种页面评为低毒。"
+ },
+ {
+  "id": "P5107",
+  "name_zh": "北美冠状海棠",
+  "name_sci": "Malus coronaria",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中北部和东部",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "狭叶海棠（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:726269-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 本种页面未给出人体毒性评级（NR），其宠物毒性信息不计入。"
+ },
+ {
+  "id": "P5108",
+  "name_zh": "狭叶海棠",
+  "name_sci": "Malus angustifolia",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中北部和东部",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "北美冠状海棠（库中本阶段）",
+  "caution": "借用同属评级：种子和叶避免误食",
+  "danger": "注意",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1087697-2"
+  ],
+  "notes": "本种无自身评级；借用同属 NC State 评级一致的欧洲野苹果、滇池海棠（均为低毒）标为注意。属内多种一致借用的做法待确认。"
+ },
+ {
+  "id": "P5109",
+  "name_zh": "草原海棠",
+  "name_sci": "Malus ioensis",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和中东部",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "北美冠状海棠（库中本阶段）",
+  "caution": "借用同属评级：种子和叶避免误食",
+  "danger": "注意",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:150119-2"
+  ],
+  "notes": "本种无自身评级；借用同属 NC State 评级一致的欧洲野苹果、滇池海棠（均为低毒）标为注意。属内多种一致借用的做法待确认。"
+ },
+ {
+  "id": "P5110",
+  "name_zh": "俄勒冈海棠",
+  "name_sci": "Malus fusca",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "阿拉斯加至加利福尼亚",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "欧洲野苹果（库中P1263）",
+  "caution": "借用同属评级：种子和叶避免误食",
+  "danger": "注意",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:150114-2"
+  ],
+  "notes": "本种无自身评级；借用同属 NC State 评级一致的欧洲野苹果、滇池海棠（均为低毒）标为注意。属内多种一致借用的做法待确认。"
+ },
+ {
+  "id": "P5111",
+  "name_zh": "海棠花",
+  "name_sci": "Malus spectabilis",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "三叶海棠（库中P1264）",
+  "caution": "借用同属评级：种子和叶避免误食",
+  "danger": "注意",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:726406-1"
+  ],
+  "notes": "本种无自身评级；借用同属 NC State 评级一致的欧洲野苹果、滇池海棠（均为低毒）标为注意。属内多种一致借用的做法待确认。"
+ },
+ {
+  "id": "P5112",
+  "name_zh": "柳叶梨",
+  "name_sci": "Pyrus salicifolia",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其至伊朗",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "西洋梨（库中P1266）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:731196-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5113",
+  "name_zh": "雪叶梨",
+  "name_sci": "Pyrus nivalis",
+  "family": "蔷薇科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲中部和南部至土耳其",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "西洋梨（库中P1266）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:731076-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5114",
+  "name_zh": "秋子梨",
+  "name_sci": "Pyrus ussuriensis",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国北部和东部至朝鲜半岛、俄罗斯远东至日本北部",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "沙梨（库中P1265）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:731337-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5115",
+  "name_zh": "杜梨",
+  "name_sci": "Pyrus betulifolia",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至老挝",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "豆梨（库中P918）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:730718-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5116",
+  "name_zh": "胡颓子叶梨",
+  "name_sci": "Pyrus elaeagrifolia",
+  "family": "蔷薇科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "巴尔干半岛西部、克里米亚、土耳其至伊朗",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "柳叶梨（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60456017-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5117",
+  "name_zh": "桤叶唐棣",
+  "name_sci": "Amelanchier alnifolia",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚北极美洲至美国西部和中部",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "加拿大唐棣（库中P899）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:721172-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5118",
+  "name_zh": "卵叶唐棣",
+  "name_sci": "Amelanchier ovalis",
+  "family": "蔷薇科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至高加索、非洲西北部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "加拿大唐棣（库中P899）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:721244-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5119",
+  "name_zh": "树状唐棣",
+  "name_sci": "Amelanchier arborea",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中部和东部",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "平滑唐棣（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:11133-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5120",
+  "name_zh": "平滑唐棣",
+  "name_sci": "Amelanchier laevis",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中北部和东部",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "树状唐棣（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:721220-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5121",
+  "name_zh": "日本木瓜",
+  "name_sci": "Chaenomeles japonica",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "朝鲜半岛中南部、日本（本州、九州）",
+  "life_form": "灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "贴梗海棠（库中P1267）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77105966-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5122",
+  "name_zh": "毛叶石楠",
+  "name_sci": "Pourthiaea villosa",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至朝鲜半岛、日本、台湾北部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "核果或梨果",
+  "confusables": "托英（库中P602）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P128",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:729390-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
