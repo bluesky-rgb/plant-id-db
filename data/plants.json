@@ -145583,5 +145583,1017 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:638021-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5883",
+  "name_zh": "多年生黑麦草",
+  "name_sci": "Lolium perenne",
+  "family": "禾本科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚、北非、欧洲至西伯利亚和喜马拉雅",
+  "life_form": "二年生或多年生草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "多花黑麦草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:407493-1",
+   "https://plants.ces.ncsu.edu/plants/lolium-perenne/"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 本种页面未给出毒性评级（NR）。"
+ },
+ {
+  "id": "P5884",
+  "name_zh": "多花黑麦草（意大利黑麦草）",
+  "name_sci": "Lolium multiflorum",
+  "family": "禾本科",
+  "continents": [
+   "非洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚、撒哈拉、地中海至中亚和喜马拉雅",
+  "life_form": "二年生或多年生草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "多年生黑麦草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:407486-1",
+   "https://plants.ces.ncsu.edu/plants/lolium-multiflorum/"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 本种页面未给出毒性评级（NR）。"
+ },
+ {
+  "id": "P5885",
+  "name_zh": "毒麦",
+  "name_sci": "Lolium temulentum",
+  "family": "禾本科",
+  "continents": [
+   "非洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚、北非、温带欧亚",
+  "life_form": "一年生草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "普通小麦（库中P364）",
+  "caution": "籽实混入粮食误食可致中毒",
+  "danger": "注意",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:407516-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC9686299/"
+  ],
+  "notes": "未见本种评级；PMC 文献称混有本种籽实的谷物被食用后可致头晕、呕吐乃至死亡，给出警示但无评级，记为注意。POWO 的“用作毒药”标记未计入。"
+ },
+ {
+  "id": "P5886",
+  "name_zh": "苇状羊茅（高羊茅）",
+  "name_sci": "Lolium arundinaceum",
+  "family": "禾本科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至新疆和喜马拉雅、马卡罗尼西亚至北非",
+  "life_form": "多年生草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "多年生黑麦草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:973267-1",
+   "https://plants.ces.ncsu.edu/plants/lolium-arundinaceum/"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 本种页面未给出毒性评级（NR）。"
+ },
+ {
+  "id": "P5887",
+  "name_zh": "紫羊茅（红狐茅）",
+  "name_sci": "Festuca rubra",
+  "family": "禾本科",
+  "continents": [
+   "北美洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "亚北极和北半球温带至墨西哥",
+  "life_form": "多年生草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "蓝羊茅（库中P943）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30010036-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5888",
+  "name_zh": "鸭茅（果园草）",
+  "name_sci": "Dactylis glomerata",
+  "family": "禾本科",
+  "continents": [
+   "非洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚、地中海至温带欧亚",
+  "life_form": "多年生草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "梯牧草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:397309-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒药”标记未计入。"
+ },
+ {
+  "id": "P5889",
+  "name_zh": "梯牧草（猫尾草）",
+  "name_sci": "Phleum pratense",
+  "family": "禾本科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "亚速尔群岛、摩洛哥、欧洲至西伯利亚和西喜马拉雅",
+  "life_form": "多年生草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "芒颖大麦草（库中P951）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:415868-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5890",
+  "name_zh": "草地早熟禾（肯塔基蓝草）",
+  "name_sci": "Poa pratensis",
+  "family": "禾本科",
+  "continents": [
+   "北美洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "亚北极至北半球温带和墨西哥北部",
+  "life_form": "多年生根茎草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "紫羊茅（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:417792-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5891",
+  "name_zh": "黄花茅（香草）",
+  "name_sci": "Anthoxanthum odoratum",
+  "family": "禾本科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚、欧洲至蒙古、西北非",
+  "life_form": "多年生草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "绒毛草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:389034-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒药”标记未计入。"
+ },
+ {
+  "id": "P5892",
+  "name_zh": "绒毛草",
+  "name_sci": "Holcus lanatus",
+  "family": "禾本科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚、地中海至欧洲和高加索",
+  "life_form": "多年生草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "黄花茅（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:405034-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒药”标记未计入。"
+ },
+ {
+  "id": "P5893",
+  "name_zh": "偃麦草（匍匐冰草）",
+  "name_sci": "Elymus repens",
+  "family": "禾本科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "温带欧亚、北非",
+  "life_form": "多年生根茎草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "羊草（库中P566）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:90320-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5894",
+  "name_zh": "黑麦",
+  "name_sci": "Secale cereale",
+  "family": "禾本科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "栽培种，起源于土耳其南部",
+  "life_form": "一年生或二年生草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "普通小麦（库中P364）",
+  "caution": "可食用（籽粒）",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:421164-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒药”标记未计入。"
+ },
+ {
+  "id": "P5895",
+  "name_zh": "野燕麦",
+  "name_sci": "Avena fatua",
+  "family": "禾本科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚、温带欧亚、北非",
+  "life_form": "一年生草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "燕麦草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:391443-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒药”标记未计入。"
+ },
+ {
+  "id": "P5896",
+  "name_zh": "燕麦草（高燕麦草）",
+  "name_sci": "Arrhenatherum elatius",
+  "family": "禾本科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚、欧洲至中亚和伊朗、西北非",
+  "life_form": "多年生草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "野燕麦（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:389923-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5897",
+  "name_zh": "匍匐翦股颖",
+  "name_sci": "Agrostis stolonifera",
+  "family": "禾本科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马德拉、温带欧亚、北非至乍得",
+  "life_form": "多年生匍匐草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "草地早熟禾（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:386353-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5898",
+  "name_zh": "无芒雀麦",
+  "name_sci": "Bromus inermis",
+  "family": "禾本科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "温带欧亚",
+  "life_form": "多年生根茎草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "羊草（库中P566）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:393784-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5899",
+  "name_zh": "虉草（草芦）",
+  "name_sci": "Phalaris arundinacea",
+  "family": "禾本科",
+  "continents": [
+   "北美洲",
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "北半球温带和亚热带至热带山地",
+  "life_form": "多年生根茎草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "芦苇（库中P081）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:415571-1",
+   "https://plants.ces.ncsu.edu/plants/phalaris-arundinacea/"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 本种页面未给出毒性评级（NR）。"
+ },
+ {
+  "id": "P5900",
+  "name_zh": "稗",
+  "name_sci": "Echinochloa crus-galli",
+  "family": "禾本科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲南部和东部至亚洲、热带非洲西部、东部和南部至南非、马达加斯加",
+  "life_form": "一年生草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "水稻（库中P363）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:399660-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5901",
+  "name_zh": "毛花雀稗（大理草）",
+  "name_sci": "Paspalum dilatatum",
+  "family": "禾本科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东南部和南部至阿根廷北部",
+  "life_form": "多年生根茎草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "百喜草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:414070-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒药”标记未计入。"
+ },
+ {
+  "id": "P5902",
+  "name_zh": "百喜草（巴哈雀稗）",
+  "name_sci": "Paspalum notatum",
+  "family": "禾本科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "秘鲁至巴西和阿根廷北部",
+  "life_form": "多年生根茎草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "毛花雀稗（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:414477-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5903",
+  "name_zh": "钝叶草（圣奥古斯丁草）",
+  "name_sci": "Stenotaphrum secundatum",
+  "family": "禾本科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "非洲"
+  ],
+  "distribution": "美国东南部至南美洲东部和南部、热带非洲西部至乍得",
+  "life_form": "多年生匍匐草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "狗牙根（库中P079）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:423051-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5904",
+  "name_zh": "结缕草",
+  "name_sci": "Zoysia japonica",
+  "family": "禾本科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东南部至中国东部和温带东亚",
+  "life_form": "多年生匍匐草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "狗牙根（库中P079）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271349-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5905",
+  "name_zh": "苔麸（埃塞俄比亚画眉草）",
+  "name_sci": "Eragrostis tef",
+  "family": "禾本科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "热带非洲东北部和东部、阿拉伯半岛",
+  "life_form": "一年生草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "龙爪稷（库中本阶段）",
+  "caution": "可食用（籽粒）",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1105499-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5906",
+  "name_zh": "龙爪稷（䅟子）",
+  "name_sci": "Eleusine coracana",
+  "family": "禾本科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "非洲至阿拉伯半岛",
+  "life_form": "一年生草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "牛筋草（库中P102）",
+  "caution": "可食用（籽粒）",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:399945-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5907",
+  "name_zh": "石茅（约翰逊草）",
+  "name_sci": "Sorghum halepense",
+  "family": "禾本科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚至中亚和中南半岛",
+  "life_form": "多年生根茎草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "高粱（库中P367）",
+  "caution": "幼嫩植株或受霜冻、干旱后的植株勿食",
+  "danger": "注意",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:422139-1",
+   "https://plants.ces.ncsu.edu/plants/sorghum-halepense/"
+  ],
+  "notes": "NC State 本种页面评为低毒。"
+ },
+ {
+  "id": "P5908",
+  "name_zh": "稷（黍、糜子）",
+  "name_sci": "Panicum miliaceum",
+  "family": "禾本科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至缅甸",
+  "life_form": "一年生草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "粟（库中P370）",
+  "caution": "可食用（籽粒）",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:412217-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5909",
+  "name_zh": "香根草",
+  "name_sci": "Chrysopogon zizanioides",
+  "family": "禾本科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度东北部至中南半岛",
+  "life_form": "多年生草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "柠檬草（库中P412）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:396213-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒药”标记未计入。"
+ },
+ {
+  "id": "P5910",
+  "name_zh": "黄背草（阿拉伯黄背草）",
+  "name_sci": "Themeda triandra",
+  "family": "禾本科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "非洲、热带和亚热带亚洲至澳大利亚",
+  "life_form": "多年生草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "大须芒草（库中P575）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:424213-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5911",
+  "name_zh": "象草（紫狼尾草）",
+  "name_sci": "Cenchrus purpureus",
+  "family": "禾本科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "撒哈拉至热带非洲、阿尔达布拉、阿拉伯半岛",
+  "life_form": "多年生根茎草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "狼尾草（库中P939）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77106033-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5912",
+  "name_zh": "珍珠粟（御谷）",
+  "name_sci": "Cenchrus americanus",
+  "family": "禾本科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "贝宁至热带非洲南部",
+  "life_form": "一年生草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "象草（库中本阶段）",
+  "caution": "可食用（籽粒）",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77105978-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5913",
+  "name_zh": "铺地狼尾草（克育草）",
+  "name_sci": "Cenchrus clandestinus",
+  "family": "禾本科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "厄立特里亚至热带非洲南部",
+  "life_form": "多年生根茎草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "狗牙根（库中P079）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77105989-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5914",
+  "name_zh": "箱根草（风知草）",
+  "name_sci": "Hakonechloa macra",
+  "family": "禾本科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本（本州南部）",
+  "life_form": "多年生根茎草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "发草（库中P950）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:404498-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5915",
+  "name_zh": "五节芒",
+  "name_sci": "Miscanthus floridulus",
+  "family": "禾本科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中南半岛至日本中南部和南部、太平洋岛屿",
+  "life_form": "多年生草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "芒（库中P937）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:408736-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5916",
+  "name_zh": "甜根子草",
+  "name_sci": "Saccharum spontaneum",
+  "family": "禾本科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "西西里、非洲、亚洲至澳大利亚北部和东北部",
+  "life_form": "多年生根茎草本",
+  "key_features": "草本，秆圆柱形，节明显，节间常中空",
+  "leaf": "叶互生，二列，具叶鞘和叶舌，叶片条形",
+  "flower": "小穗组成穗状、总状或圆锥花序，具颖和稃",
+  "fruit": "颖果",
+  "confusables": "甘蔗（库中P400）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:420031-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5917",
+  "name_zh": "箬竹（阔叶箬竹）",
+  "name_sci": "Indocalamus tessellatus",
+  "family": "禾本科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（湖南、浙江、江西）",
+  "life_form": "竹类（灌木状）",
+  "key_features": "木质化竹类，秆具节，节间常中空",
+  "leaf": "秆箨包秆，枝叶二列排列，叶片披针形，具短柄",
+  "flower": "花序由小穗组成，开花不常见",
+  "fruit": "颖果或坚果状",
+  "confusables": "矢竹（库中P933）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:405877-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5918",
+  "name_zh": "鹅毛竹（倭竹）",
+  "name_sci": "Shibataea kumasasa",
+  "family": "禾本科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部、日本（九州西部）",
+  "life_form": "竹类（灌木状）",
+  "key_features": "木质化竹类，秆具节，节间常中空",
+  "leaf": "秆箨包秆，枝叶二列排列，叶片披针形，具短柄",
+  "flower": "花序由小穗组成，开花不常见",
+  "fruit": "颖果或坚果状",
+  "confusables": "箬竹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:421885-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5919",
+  "name_zh": "淡竹",
+  "name_sci": "Phyllostachys glauca",
+  "family": "禾本科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部",
+  "life_form": "竹类（乔木状）",
+  "key_features": "木质化竹类，秆具节，节间常中空",
+  "leaf": "秆箨包秆，枝叶二列排列，叶片披针形，具短柄",
+  "flower": "花序由小穗组成，开花不常见",
+  "fruit": "颖果或坚果状",
+  "confusables": "桂竹（库中P925）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:416007-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5920",
+  "name_zh": "青皮竹",
+  "name_sci": "Bambusa textilis",
+  "family": "禾本科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（安徽、广东、广西）至越南",
+  "life_form": "竹类（乔木状）",
+  "key_features": "木质化竹类，秆具节，节间常中空",
+  "leaf": "秆箨包秆，枝叶二列排列，叶片披针形，具短柄",
+  "flower": "花序由小穗组成，开花不常见",
+  "fruit": "颖果或坚果状",
+  "confusables": "孝顺竹（库中P927）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:392542-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5921",
+  "name_zh": "泰竹",
+  "name_sci": "Thyrsostachys siamensis",
+  "family": "禾本科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南南部）至中南半岛",
+  "life_form": "竹类（乔木状）",
+  "key_features": "木质化竹类，秆具节，节间常中空",
+  "leaf": "秆箨包秆，枝叶二列排列，叶片披针形，具短柄",
+  "flower": "花序由小穗组成，开花不常见",
+  "fruit": "颖果或坚果状",
+  "confusables": "青皮竹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:424273-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5922",
+  "name_zh": "智利竹（库雷竹）",
+  "name_sci": "Chusquea culeou",
+  "family": "禾本科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "智利中部和南部至阿根廷西南部",
+  "life_form": "竹类（灌木状）",
+  "key_features": "木质化竹类，秆具节，节间常中空",
+  "leaf": "秆箨包秆，枝叶二列排列，叶片披针形，具短柄",
+  "flower": "花序由小穗组成，开花不常见",
+  "fruit": "颖果或坚果状",
+  "confusables": "神农箭竹（库中P931）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P148",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:316731-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
