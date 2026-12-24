@@ -137688,5 +137688,994 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:496639-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5563",
+  "name_zh": "钩藤",
+  "name_sci": "Uncaria rhynchophylla",
+  "family": "茜草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南、台湾、日本中南部",
+  "life_form": "木质藤本",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "鸡屎藤（库中P3757）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:768297-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5564",
+  "name_zh": "绒毛钩藤（猫爪藤）",
+  "name_sci": "Uncaria tomentosa",
+  "family": "茜草科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "中美洲和热带南美洲至特立尼达",
+  "life_form": "木质藤本",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "钩藤（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:768322-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5565",
+  "name_zh": "儿茶钩藤",
+  "name_sci": "Uncaria gambir",
+  "family": "茜草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "马来西亚西部（婆罗洲、爪哇、马来半岛、苏门答腊）",
+  "life_form": "攀援灌木",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "钩藤（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60458896-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5566",
+  "name_zh": "东方黄胆木",
+  "name_sci": "Nauclea orientalis",
+  "family": "茜草科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带亚洲至澳大利亚北部",
+  "life_form": "乔木",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "团花（库中P3761）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:757181-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5567",
+  "name_zh": "虎刺",
+  "name_sci": "Damnacanthus indicus",
+  "family": "茜草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿萨姆至东亚温带",
+  "life_form": "灌木",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "六月雪（库中P3756）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:748107-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5568",
+  "name_zh": "大叶虎刺",
+  "name_sci": "Damnacanthus major",
+  "family": "茜草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部、济州岛、日本中南部至南西诸岛",
+  "life_form": "灌木",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "虎刺（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:748112-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5569",
+  "name_zh": "白花蓬子菜",
+  "name_sci": "Galium mollugo",
+  "family": "茜草科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至西伯利亚、北非",
+  "life_form": "多年生草本",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "蓬子菜（库中P3750）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:750253-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5570",
+  "name_zh": "沼生拉拉藤",
+  "name_sci": "Galium palustre",
+  "family": "茜草科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "北美洲"
+  ],
+  "distribution": "亚速尔、非洲西北部、欧洲至西伯利亚、格陵兰至马里兰",
+  "life_form": "多年生草本",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "猪殃殃（库中P3749）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:750370-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5571",
+  "name_zh": "石生拉拉藤",
+  "name_sci": "Galium saxatile",
+  "family": "茜草科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "亚速尔、欧洲",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "白花蓬子菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:750586-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5572",
+  "name_zh": "三花拉拉藤",
+  "name_sci": "Galium triflorum",
+  "family": "茜草科",
+  "continents": [
+   "北美洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "亚北极美洲至墨西哥东部、欧洲北部、中国西南、朝鲜至日本",
+  "life_form": "亚灌木",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "香猪殃殃（库中P631）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:750771-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5573",
+  "name_zh": "田茜",
+  "name_sci": "Sherardia arvensis",
+  "family": "茜草科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲、马卡罗尼西亚至伊朗",
+  "life_form": "一年生草本",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "猪殃殃（库中P3749）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:766342-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5574",
+  "name_zh": "十字拉拉藤",
+  "name_sci": "Cruciata laevipes",
+  "family": "茜草科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至伊朗、西伯利亚中部和西喜马拉雅",
+  "life_form": "多年生草本",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "蓬子菜（库中P3750）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:747959-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5575",
+  "name_zh": "岩生车叶草",
+  "name_sci": "Cynanchica pyrenaica",
+  "family": "茜草科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至高加索",
+  "life_form": "多年生草本",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "香猪殃殃（库中P631）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77215416-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5576",
+  "name_zh": "田野车叶草",
+  "name_sci": "Asperula arvensis",
+  "family": "茜草科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "地中海、欧洲中部至中亚",
+  "life_form": "一年生草本",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "岩生车叶草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:743883-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5577",
+  "name_zh": "游走茜草",
+  "name_sci": "Rubia peregrina",
+  "family": "茜草科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "加那利群岛东部、欧洲西北部至地中海",
+  "life_form": "攀援多年生草本",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "染色茜草（库中P3751）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:765320-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5578",
+  "name_zh": "吐根",
+  "name_sci": "Carapichea ipecacuanha",
+  "family": "茜草科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "尼加拉瓜东南部至巴西",
+  "life_form": "亚灌木",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "长隔木（库中P3755）",
+  "caution": "根含吐根碱，可致心脏和肌肉毒性，勿自行服用",
+  "danger": "注意",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1214950-2",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3550246/"
+  ],
+  "notes": "PMC 综述称吐根取自本种干燥根和根茎，所含吐根碱具心脏毒性；有警告但无评级，故定为注意（文献另有致死病例，是否上调见待定问题）。"
+ },
+ {
+  "id": "P5579",
+  "name_zh": "格尼帕树",
+  "name_sci": "Genipa americana",
+  "family": "茜草科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥南部至热带美洲",
+  "life_form": "乔木",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "海滨木巴戟（库中P3759）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:751331-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒药”标签不计为人类毒性。"
+ },
+ {
+  "id": "P5580",
+  "name_zh": "绿九节",
+  "name_sci": "Psychotria viridis",
+  "family": "茜草科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥恰帕斯至热带美洲",
+  "life_form": "灌木或小乔木",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "长隔木（库中P3755）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:763751-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5581",
+  "name_zh": "毛金鸡纳",
+  "name_sci": "Cinchona pubescens",
+  "family": "茜草科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "哥斯达黎加至南美洲西部",
+  "life_form": "乔木",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "药用金鸡纳（库中P271）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:746872-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5582",
+  "name_zh": "野枇杷茜",
+  "name_sci": "Vangueria infausta",
+  "family": "茜草科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "喀麦隆至苏丹和南非",
+  "life_form": "灌木或小乔木",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "海滨木巴戟（库中P3759）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:769741-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5583",
+  "name_zh": "红纸扇",
+  "name_sci": "Mussaenda erythrophylla",
+  "family": "茜草科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲",
+  "life_form": "攀援灌木",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "龙船花（库中P3753）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:756618-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5584",
+  "name_zh": "玉叶金花",
+  "name_sci": "Mussaenda pubescens",
+  "family": "茜草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部至越南、台湾",
+  "life_form": "攀援灌木",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "红纸扇（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:756781-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5585",
+  "name_zh": "滇丁香",
+  "name_sci": "Luculia gratissima",
+  "family": "茜草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅中部至中南半岛北部",
+  "life_form": "灌木或小乔木",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "栀子（库中P3746）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:755396-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5586",
+  "name_zh": "红寒丁子",
+  "name_sci": "Bouvardia ternifolia",
+  "family": "茜草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚利桑那东南部至得克萨斯西南部和洪都拉斯",
+  "life_form": "灌木",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "五星花（库中P3754）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:745109-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5587",
+  "name_zh": "南非吊钟栀子",
+  "name_sci": "Rothmannia globosa",
+  "family": "茜草科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非",
+  "life_form": "乔木",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "栀子（库中P3746）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:765125-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5588",
+  "name_zh": "野石榴茜",
+  "name_sci": "Burchellia bubalina",
+  "family": "茜草科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非",
+  "life_form": "灌木或小乔木",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "长隔木（库中P3755）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:745198-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5589",
+  "name_zh": "中国龙船花",
+  "name_sci": "Ixora chinensis",
+  "family": "茜草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部至中南半岛、菲律宾",
+  "life_form": "灌木",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "龙船花（库中P3753）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:753834-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5590",
+  "name_zh": "红果薄柱草",
+  "name_sci": "Nertera granadensis",
+  "family": "茜草科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲",
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "马达加斯加、热带亚热带亚洲至太平洋、加勒比、墨西哥至南美洲南部",
+  "life_form": "匍匐亚灌木",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "美洲蔓虎刺（库中P3748）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:757486-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5591",
+  "name_zh": "紫休氏茜",
+  "name_sci": "Houstonia purpurea",
+  "family": "茜草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "亚灌木",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "蓝花休氏茜（库中P3762）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:124319-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5592",
+  "name_zh": "弗吉尼亚双角草",
+  "name_sci": "Diodia virginiana",
+  "family": "茜草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部至墨西哥中部、古巴",
+  "life_form": "一年生草本",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "紫休氏茜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:319047-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5593",
+  "name_zh": "巴西墨苜蓿",
+  "name_sci": "Richardia scabra",
+  "family": "茜草科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带和亚热带美洲",
+  "life_form": "一年生草本",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "弗吉尼亚双角草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:764679-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5594",
+  "name_zh": "光亮臭叶木",
+  "name_sci": "Coprosma lucida",
+  "family": "茜草科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰（含斯图尔特岛）",
+  "life_form": "灌木或小乔木",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "亮叶臭叶木（库中P3758）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:747438-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5595",
+  "name_zh": "大臭叶木",
+  "name_sci": "Coprosma robusta",
+  "family": "茜草科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰、查塔姆群岛",
+  "life_form": "灌木或小乔木",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "光亮臭叶木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:747499-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5596",
+  "name_zh": "利比里亚咖啡",
+  "name_sci": "Coffea liberica",
+  "family": "茜草科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "塞拉利昂至尼日利亚西南部",
+  "life_form": "乔木",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "中粒咖啡（库中P523）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77368785-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5597",
+  "name_zh": "大溪地栀子",
+  "name_sci": "Gardenia taitensis",
+  "family": "茜草科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "西南太平洋",
+  "life_form": "灌木或小乔木",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "栀子（库中P3746）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:751281-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅一种有评级，按同属仅一种有评级不借用的做法未借用。"
+ },
+ {
+  "id": "P5598",
+  "name_zh": "夏威夷栀子",
+  "name_sci": "Gardenia brighamii",
+  "family": "茜草科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "夏威夷群岛（毛伊岛西部、夏威夷岛）",
+  "life_form": "乔木",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "大溪地栀子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:750931-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅一种有评级，按同属仅一种有评级不借用的做法未借用。"
+ },
+ {
+  "id": "P5599",
+  "name_zh": "南非栀子",
+  "name_sci": "Gardenia thunbergia",
+  "family": "茜草科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "莫桑比克南部至南非开普省",
+  "life_form": "灌木或小乔木",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "栀子（库中P3746）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:751291-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅一种有评级，按同属仅一种有评级不借用的做法未借用。"
+ },
+ {
+  "id": "P5600",
+  "name_zh": "白灵丹茜",
+  "name_sci": "Randia aculeata",
+  "family": "茜草科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "佛罗里达南部至加勒比、墨西哥至南美洲北部",
+  "life_form": "灌木或小乔木",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "六月雪（库中P3756）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:763958-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5601",
+  "name_zh": "美洲雪果茜",
+  "name_sci": "Chiococca alba",
+  "family": "茜草科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带和亚热带美洲",
+  "life_form": "攀援灌木",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "美洲风箱树（库中P3747）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:56535-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5602",
+  "name_zh": "印度大沙叶",
+  "name_sci": "Pavetta indica",
+  "family": "茜草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆",
+  "life_form": "灌木或小乔木",
+  "key_features": "草本、灌木、乔木或藤本",
+  "leaf": "叶对生或轮生，全缘，常具托叶",
+  "flower": "花冠合瓣，常四至五裂",
+  "fruit": "蒴果、浆果、核果或分果",
+  "confusables": "龙船花（库中P3753）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P140",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:759752-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
