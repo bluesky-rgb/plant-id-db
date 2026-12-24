@@ -143617,5 +143617,991 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:64715-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5803",
+  "name_zh": "冠饰鸢尾（矮冠鸢尾）",
+  "name_sci": "Iris cristata",
+  "family": "鸢尾科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中北部和东部",
+  "life_form": "根状茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "弗吉尼亚鸢尾（库中P4283）",
+  "caution": "根茎和种子误食有毒，汁液可致皮炎",
+  "danger": "注意",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:438515-1",
+   "https://plants.ces.ncsu.edu/plants/iris-cristata/"
+  ],
+  "notes": "NC State 本种页面评为低毒，称误食可致恶心、呕吐、腹痛和腹泻，接触种子、根茎或汁液可刺激皮肤。"
+ },
+ {
+  "id": "P5804",
+  "name_zh": "铜红鸢尾",
+  "name_sci": "Iris fulva",
+  "family": "鸢尾科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中北部和东南部",
+  "life_form": "根状茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "变色鸢尾（库中P4284）",
+  "caution": "根茎和种子误食有毒，汁液可致皮炎",
+  "danger": "注意",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:438620-1",
+   "https://plants.ces.ncsu.edu/plants/iris/"
+  ],
+  "notes": "毒性依据 NC State 鸢尾属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5805",
+  "name_zh": "短茎鸢尾",
+  "name_sci": "Iris brevicaulis",
+  "family": "鸢尾科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "安大略至美国中北部和东部",
+  "life_form": "根状茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "铜红鸢尾（库中本阶段）",
+  "caution": "根茎和种子误食有毒，汁液可致皮炎",
+  "danger": "注意",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:438435-1",
+   "https://plants.ces.ncsu.edu/plants/iris/"
+  ],
+  "notes": "毒性依据 NC State 鸢尾属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5806",
+  "name_zh": "巨蓝鸢尾",
+  "name_sci": "Iris giganticaerulea",
+  "family": "鸢尾科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部",
+  "life_form": "根状茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "短茎鸢尾（库中本阶段）",
+  "caution": "根茎和种子误食有毒，汁液可致皮炎",
+  "danger": "注意",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:130075-2",
+   "https://plants.ces.ncsu.edu/plants/iris/"
+  ],
+  "notes": "毒性依据 NC State 鸢尾属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5807",
+  "name_zh": "坚韧鸢尾",
+  "name_sci": "Iris tenax",
+  "family": "鸢尾科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "华盛顿至加利福尼亚",
+  "life_form": "根状茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "密苏里鸢尾（库中P4288）",
+  "caution": "根茎和种子误食有毒，汁液可致皮炎",
+  "danger": "注意",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:439169-1",
+   "https://plants.ces.ncsu.edu/plants/iris/"
+  ],
+  "notes": "毒性依据 NC State 鸢尾属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5808",
+  "name_zh": "道格拉斯鸢尾",
+  "name_sci": "Iris douglasiana",
+  "family": "鸢尾科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "俄勒冈至加利福尼亚",
+  "life_form": "根状茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "坚韧鸢尾（库中本阶段）",
+  "caution": "根茎和种子误食有毒，汁液可致皮炎",
+  "danger": "注意",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:438555-1",
+   "https://plants.ces.ncsu.edu/plants/iris/"
+  ],
+  "notes": "毒性依据 NC State 鸢尾属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5809",
+  "name_zh": "丹福德鸢尾（黄网脉鸢尾）",
+  "name_sci": "Iris danfordiae",
+  "family": "鸢尾科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其中部和东北部",
+  "life_form": "块茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "网脉鸢尾（库中P1636）",
+  "caution": "根茎和种子误食有毒，汁液可致皮炎",
+  "danger": "注意",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:438532-1",
+   "https://plants.ces.ncsu.edu/plants/iris/"
+  ],
+  "notes": "毒性依据 NC State 鸢尾属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5810",
+  "name_zh": "拟丑角鸢尾",
+  "name_sci": "Iris histrioides",
+  "family": "鸢尾科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其北部",
+  "life_form": "块茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "丹福德鸢尾（库中本阶段）",
+  "caution": "根茎和种子误食有毒，汁液可致皮炎",
+  "danger": "注意",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:438705-1",
+   "https://plants.ces.ncsu.edu/plants/iris/"
+  ],
+  "notes": "毒性依据 NC State 鸢尾属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5811",
+  "name_zh": "奥切鸢尾",
+  "name_sci": "Iris aucheri",
+  "family": "鸢尾科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其中南部和东南部至约旦和伊朗西部",
+  "life_form": "块茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "西班牙鸢尾（库中P4292）",
+  "caution": "根茎和种子误食有毒，汁液可致皮炎",
+  "danger": "注意",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:438376-1",
+   "https://plants.ces.ncsu.edu/plants/iris/"
+  ],
+  "notes": "毒性依据 NC State 鸢尾属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5812",
+  "name_zh": "燕子花",
+  "name_sci": "Iris laevigata",
+  "family": "鸢尾科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚南部至中国中部和日本",
+  "life_form": "根状茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "玉蝉花（库中P467）",
+  "caution": "根茎和种子误食有毒，汁液可致皮炎",
+  "danger": "注意",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:438776-1",
+   "https://plants.ces.ncsu.edu/plants/iris/"
+  ],
+  "notes": "毒性依据 NC State 鸢尾属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5813",
+  "name_zh": "拟鸢尾（欧洲拟鸢尾）",
+  "name_sci": "Iris spuria",
+  "family": "鸢尾科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲中北部和中部至伊朗",
+  "life_form": "根状茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "禾叶鸢尾（库中P4291）",
+  "caution": "根茎和种子误食有毒，汁液可致皮炎",
+  "danger": "注意",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:439117-1",
+   "https://plants.ces.ncsu.edu/plants/iris/"
+  ],
+  "notes": "毒性依据 NC State 鸢尾属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5814",
+  "name_zh": "东方鸢尾",
+  "name_sci": "Iris orientalis",
+  "family": "鸢尾科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "希腊东北部至土耳其西部和中部",
+  "life_form": "根状茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "拟鸢尾（库中本阶段）",
+  "caution": "根茎和种子误食有毒，汁液可致皮炎",
+  "danger": "注意",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:438932-1",
+   "https://plants.ces.ncsu.edu/plants/iris/"
+  ],
+  "notes": "毒性依据 NC State 鸢尾属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5815",
+  "name_zh": "库门鸢尾",
+  "name_sci": "Iris kemaonensis",
+  "family": "鸢尾科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国中南部和缅甸北部",
+  "life_form": "根状茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "鸢尾（库中P1632）",
+  "caution": "根茎和种子误食有毒，汁液可致皮炎",
+  "danger": "注意",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:20008205-1",
+   "https://plants.ces.ncsu.edu/plants/iris/"
+  ],
+  "notes": "毒性依据 NC State 鸢尾属页面（低毒），属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5816",
+  "name_zh": "射干",
+  "name_sci": "Iris domestica",
+  "family": "鸢尾科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至日本和菲律宾",
+  "life_form": "根状茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "蝴蝶花（库中P1633）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60438342-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 本种页面（Iris domestica）未列人体毒性评级（NR），仅标注对猫、狗、马有害及接触性皮炎；按规则本种页面优先，不借用鸢尾属评级。"
+ },
+ {
+  "id": "P5817",
+  "name_zh": "肉色唐菖蒲",
+  "name_sci": "Gladiolus carneus",
+  "family": "鸢尾科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "球茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "黄昏唐菖蒲（库中P4298）",
+  "caution": "球茎误食有毒",
+  "danger": "注意",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:437353-1",
+   "https://plants.ces.ncsu.edu/plants/gladiolus/"
+  ],
+  "notes": "毒性依据 NC State 唐菖蒲属页面，属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5818",
+  "name_zh": "翅瓣唐菖蒲",
+  "name_sci": "Gladiolus alatus",
+  "family": "鸢尾科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "球茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "肉色唐菖蒲（库中本阶段）",
+  "caution": "球茎误食有毒",
+  "danger": "注意",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:437241-1",
+   "https://plants.ces.ncsu.edu/plants/gladiolus/"
+  ],
+  "notes": "毒性依据 NC State 唐菖蒲属页面，属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5819",
+  "name_zh": "蝶形唐菖蒲",
+  "name_sci": "Gladiolus papilio",
+  "family": "鸢尾科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南部非洲",
+  "life_form": "球茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "鹦鹉唐菖蒲（库中P4297）",
+  "caution": "球茎误食有毒",
+  "danger": "注意",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:437710-1",
+   "https://plants.ces.ncsu.edu/plants/gladiolus/"
+  ],
+  "notes": "毒性依据 NC State 唐菖蒲属页面，属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5820",
+  "name_zh": "波瓣唐菖蒲",
+  "name_sci": "Gladiolus undulatus",
+  "family": "鸢尾科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西部和西南部",
+  "life_form": "球茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "肉色唐菖蒲（库中本阶段）",
+  "caution": "球茎误食有毒",
+  "danger": "注意",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:437956-1",
+   "https://plants.ces.ncsu.edu/plants/gladiolus/"
+  ],
+  "notes": "毒性依据 NC State 唐菖蒲属页面，属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5821",
+  "name_zh": "绿花唐菖蒲",
+  "name_sci": "Gladiolus viridiflorus",
+  "family": "鸢尾科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西部",
+  "life_form": "球茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "波瓣唐菖蒲（库中本阶段）",
+  "caution": "球茎误食有毒",
+  "danger": "注意",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:437987-1",
+   "https://plants.ces.ncsu.edu/plants/gladiolus/"
+  ],
+  "notes": "毒性依据 NC State 唐菖蒲属页面，属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5822",
+  "name_zh": "伊利里亚唐菖蒲",
+  "name_sci": "Gladiolus illyricus",
+  "family": "鸢尾科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "意大利东北部至土耳其西部和南部",
+  "life_form": "球茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "意大利唐菖蒲（库中P4296）",
+  "caution": "球茎误食有毒",
+  "danger": "注意",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:20008765-1",
+   "https://plants.ces.ncsu.edu/plants/gladiolus/"
+  ],
+  "notes": "毒性依据 NC State 唐菖蒲属页面，属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5823",
+  "name_zh": "对花唐菖蒲",
+  "name_sci": "Gladiolus oppositiflorus",
+  "family": "鸢尾科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省东部至夸祖鲁-纳塔尔西部",
+  "life_form": "球茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "蝶形唐菖蒲（库中本阶段）",
+  "caution": "球茎误食有毒",
+  "danger": "注意",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:437695-1",
+   "https://plants.ces.ncsu.edu/plants/gladiolus/"
+  ],
+  "notes": "毒性依据 NC State 唐菖蒲属页面，属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5824",
+  "name_zh": "德拉肯斯堡唐菖蒲",
+  "name_sci": "Gladiolus flanaganii",
+  "family": "鸢尾科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非德拉肯斯堡山脉东部",
+  "life_form": "球茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "对花唐菖蒲（库中本阶段）",
+  "caution": "球茎误食有毒",
+  "danger": "注意",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:437454-1",
+   "https://plants.ces.ncsu.edu/plants/gladiolus/"
+  ],
+  "notes": "毒性依据 NC State 唐菖蒲属页面，属级评级，非本种专门记录。"
+ },
+ {
+  "id": "P5825",
+  "name_zh": "波旁沃森花",
+  "name_sci": "Watsonia borbonica",
+  "family": "鸢尾科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "球茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "猩红唐菖蒲（库中P4299）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:944889-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5826",
+  "name_zh": "梅里安沃森花",
+  "name_sci": "Watsonia meriana",
+  "family": "鸢尾科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西部和西南部",
+  "life_form": "球茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "波旁沃森花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:441955-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5827",
+  "name_zh": "皮兰斯沃森花",
+  "name_sci": "Watsonia pillansii",
+  "family": "鸢尾科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省南部和东部至夸祖鲁-纳塔尔",
+  "life_form": "球茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "梅里安沃森花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:441967-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5828",
+  "name_zh": "多花管鸢尾",
+  "name_sci": "Chasmanthe floribunda",
+  "family": "鸢尾科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西部和西南部",
+  "life_form": "球茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "梅森火星花（库中P4313）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:436375-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5829",
+  "name_zh": "绿花谷鸢尾",
+  "name_sci": "Ixia viridiflora",
+  "family": "鸢尾科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "球茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "三色魔杖花（库中P4312）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:439643-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5830",
+  "name_zh": "斑点谷鸢尾",
+  "name_sci": "Ixia maculata",
+  "family": "鸢尾科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "球茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "绿花谷鸢尾（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:439479-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5831",
+  "name_zh": "多穗谷鸢尾",
+  "name_sci": "Ixia polystachia",
+  "family": "鸢尾科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "球茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "斑点谷鸢尾（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:439536-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5832",
+  "name_zh": "大花丽白花（新西兰鸢尾）",
+  "name_sci": "Libertia grandiflora",
+  "family": "鸢尾科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰",
+  "life_form": "根状茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "条纹蓝眼草（库中P4317）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:439850-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5833",
+  "name_zh": "西澳紫鸢尾",
+  "name_sci": "Patersonia occidentalis",
+  "family": "鸢尾科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚西南部、南澳东南部至塔斯马尼亚",
+  "life_form": "根状茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "大花丽白花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:440531-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5834",
+  "name_zh": "地中海乐母丽",
+  "name_sci": "Romulea bulbocodium",
+  "family": "鸢尾科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "地中海地区",
+  "life_form": "球茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "春番红花（库中P4301）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:440687-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5835",
+  "name_zh": "玫红乐母丽",
+  "name_sci": "Romulea rosea",
+  "family": "鸢尾科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部和南部",
+  "life_form": "球茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "地中海乐母丽（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:440828-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5836",
+  "name_zh": "埃氏蓝星鸢尾",
+  "name_sci": "Aristea ecklonii",
+  "family": "鸢尾科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "喀麦隆、乌干达至南非",
+  "life_form": "根状茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "大花离被鸢尾（库中P1642）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:435963-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5837",
+  "name_zh": "道格拉斯紫铃鸢尾",
+  "name_sci": "Olsynium douglasii",
+  "family": "鸢尾科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西南部至美国西部",
+  "life_form": "根状茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "窄叶蓝眼草（库中P1640）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30461260-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5838",
+  "name_zh": "芒尖肖鸢尾（孔雀肖鸢尾）",
+  "name_sci": "Moraea aristata",
+  "family": "鸢尾科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部（开普敦）",
+  "life_form": "球茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "多穗肖鸢尾（库中P4321）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77067648-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5839",
+  "name_zh": "三瓣肖鸢尾",
+  "name_sci": "Moraea tripetala",
+  "family": "鸢尾科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "球茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "芒尖肖鸢尾（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:440303-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5840",
+  "name_zh": "长毛肖鸢尾",
+  "name_sci": "Moraea villosa",
+  "family": "鸢尾科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "球茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "芒尖肖鸢尾（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:440323-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5841",
+  "name_zh": "赫伯特蝶鸢尾",
+  "name_sci": "Cypella herbertii",
+  "family": "鸢尾科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西南部至阿根廷东北部",
+  "life_form": "鳞茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "虎皮花（库中P1641）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:436797-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5842",
+  "name_zh": "红花小苍兰（疏花香雪兰）",
+  "name_sci": "Freesia laxa",
+  "family": "鸢尾科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "肯尼亚西部至南非",
+  "life_form": "球茎草本",
+  "key_features": "多年生草本，具根状茎、球茎或鳞茎",
+  "leaf": "叶常基生，剑形或线形，二列套折",
+  "flower": "花被片六枚，花柱分枝常呈花瓣状",
+  "fruit": "蒴果，室背开裂",
+  "confusables": "小苍兰（库中P1639）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P146",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:983608-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
