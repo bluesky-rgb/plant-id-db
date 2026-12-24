@@ -138677,5 +138677,981 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:759752-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5603",
+  "name_zh": "北美钩吻（卡罗来纳茉莉）",
+  "name_sci": "Gelsemium sempervirens",
+  "family": "钩吻科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部至洪都拉斯",
+  "life_form": "攀援灌木",
+  "key_features": "常绿缠绕木质藤本",
+  "leaf": "叶对生，全缘，具短柄",
+  "flower": "花冠漏斗状，五裂，腋生",
+  "fruit": "蒴果扁平，开裂，种子具翅",
+  "confusables": "钩吻（库中P124）",
+  "caution": "全株剧毒，勿误食；花蜜亦有毒",
+  "danger": "剧毒",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60448812-2",
+   "https://plants.ces.ncsu.edu/plants/gelsemium-sempervirens/"
+  ],
+  "notes": "NC State 本种页面评为高毒。"
+ },
+ {
+  "id": "P5604",
+  "name_zh": "沼泽钩吻",
+  "name_sci": "Gelsemium rankinii",
+  "family": "钩吻科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部",
+  "life_form": "攀援藤本",
+  "key_features": "常绿缠绕木质藤本",
+  "leaf": "叶对生，全缘，具短柄",
+  "flower": "花冠漏斗状，五裂，腋生",
+  "fruit": "蒴果扁平，开裂，种子具翅",
+  "confusables": "北美钩吻（库中本阶段）",
+  "caution": "花、叶、根均有毒",
+  "danger": "剧毒",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:108096-2",
+   "https://plants.ces.ncsu.edu/plants/gelsemium-rankinii/"
+  ],
+  "notes": "NC State 本种页面评为高毒，称花、叶、根均有毒。"
+ },
+ {
+  "id": "P5605",
+  "name_zh": "印第安石竹（马里兰驱虫草）",
+  "name_sci": "Spigelia marilandica",
+  "family": "马钱科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中东部和东南部",
+  "life_form": "多年生草本",
+  "key_features": "乔木、灌木、藤本或草本",
+  "leaf": "叶对生，全缘，常具三至五条基出脉或羽状脉",
+  "flower": "花冠合瓣，四至五裂",
+  "fruit": "浆果、蒴果或核果",
+  "confusables": "钩吻（库中P124）",
+  "caution": "全株误食有毒",
+  "danger": "注意",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:546966-1",
+   "https://plants.ces.ncsu.edu/plants/spigelia-marilandica/"
+  ],
+  "notes": "NC State 本种页面评为低毒。"
+ },
+ {
+  "id": "P5606",
+  "name_zh": "驱虫草",
+  "name_sci": "Spigelia anthelmia",
+  "family": "马钱科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带和亚热带美洲",
+  "life_form": "一年生草本",
+  "key_features": "乔木、灌木、藤本或草本",
+  "leaf": "叶对生，全缘，常具三至五条基出脉或羽状脉",
+  "flower": "花冠合瓣，四至五裂",
+  "fruit": "浆果、蒴果或核果",
+  "confusables": "印第安石竹（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:318920-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅一种有评级，按同属仅一种有评级不借用的做法未借用。 POWO 的“用作毒药”标签不计为人类毒性。"
+ },
+ {
+  "id": "P5607",
+  "name_zh": "吕宋果（伊格那提马钱）",
+  "name_sci": "Strychnos ignatii",
+  "family": "马钱科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国云南至广东、马来西亚西部和中部",
+  "life_form": "木质藤本",
+  "key_features": "乔木、灌木、藤本或草本",
+  "leaf": "叶对生，全缘，常具三至五条基出脉或羽状脉",
+  "flower": "花冠合瓣，四至五裂",
+  "fruit": "浆果、蒴果或核果",
+  "confusables": "马钱子（库中P536）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:547242-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅一种有评级，按同属仅一种有评级不借用的做法未借用。"
+ },
+ {
+  "id": "P5608",
+  "name_zh": "箭毒马钱",
+  "name_sci": "Strychnos toxifera",
+  "family": "马钱科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "哥斯达黎加至热带南美洲",
+  "life_form": "木质藤本",
+  "key_features": "乔木、灌木、藤本或草本",
+  "leaf": "叶对生，全缘，常具三至五条基出脉或羽状脉",
+  "flower": "花冠合瓣，四至五裂",
+  "fruit": "浆果、蒴果或核果",
+  "confusables": "马钱子（库中P536）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:547525-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅一种有评级，按同属仅一种有评级不借用的做法未借用。 POWO 的“用作毒药”标签不计为人类毒性。"
+ },
+ {
+  "id": "P5609",
+  "name_zh": "刺马钱（猴橘）",
+  "name_sci": "Strychnos spinosa",
+  "family": "马钱科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带和南部非洲、西印度洋",
+  "life_form": "灌木或小乔木",
+  "key_features": "乔木、灌木、藤本或草本",
+  "leaf": "叶对生，全缘，常具三至五条基出脉或羽状脉",
+  "flower": "花冠合瓣，四至五裂",
+  "fruit": "浆果、蒴果或核果",
+  "confusables": "马钱子（库中P536）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:547485-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅一种有评级，按同属仅一种有评级不借用的做法未借用。"
+ },
+ {
+  "id": "P5610",
+  "name_zh": "黑猴橘",
+  "name_sci": "Strychnos madagascariensis",
+  "family": "马钱科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "索马里南部至南非、马达加斯加",
+  "life_form": "乔木",
+  "key_features": "乔木、灌木、藤本或草本",
+  "leaf": "叶对生，全缘，常具三至五条基出脉或羽状脉",
+  "flower": "花冠合瓣，四至五裂",
+  "fruit": "浆果、蒴果或核果",
+  "confusables": "刺马钱（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:547300-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅一种有评级，按同属仅一种有评级不借用的做法未借用。"
+ },
+ {
+  "id": "P5611",
+  "name_zh": "华丽龙胆",
+  "name_sci": "Gentiana sino-ornata",
+  "family": "龙胆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏东部至中国四川西部和云南西北部",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "龙胆（库中P1884）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:368930-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5612",
+  "name_zh": "皂草龙胆",
+  "name_sci": "Gentiana saponaria",
+  "family": "龙胆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "闭花龙胆（库中P1886）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:108545-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5613",
+  "name_zh": "达乌里秦艽",
+  "name_sci": "Gentiana dahurica",
+  "family": "龙胆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚东南部至中国北部",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "龙胆（库中P1884）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:368057-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5614",
+  "name_zh": "瓶状龙胆",
+  "name_sci": "Gentiana clausa",
+  "family": "龙胆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "魁北克南部至北卡罗来纳西北部",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "闭花龙胆（库中P1886）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:108256-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5615",
+  "name_zh": "沼生龙胆",
+  "name_sci": "Gentiana pneumonanthe",
+  "family": "龙胆科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚中部和高加索",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "柳叶龙胆（库中P1885）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:368687-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5616",
+  "name_zh": "三花龙胆",
+  "name_sci": "Gentiana triflora",
+  "family": "龙胆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚南部至朝鲜、中国北部和日本",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "龙胆（库中P1884）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:369055-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5617",
+  "name_zh": "匈牙利龙胆",
+  "name_sci": "Gentiana pannonica",
+  "family": "龙胆科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲中部",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "黄龙胆（库中P1883）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:368631-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5618",
+  "name_zh": "斑点龙胆",
+  "name_sci": "Gentiana punctata",
+  "family": "龙胆科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲中部山地至希腊北部",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "匈牙利龙胆（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:368760-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5619",
+  "name_zh": "克氏龙胆",
+  "name_sci": "Gentiana clusii",
+  "family": "龙胆科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "法国南部至德国西南部和喀尔巴阡山",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "无茎龙胆（库中P228）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:367989-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5620",
+  "name_zh": "雪龙胆",
+  "name_sci": "Gentiana nivalis",
+  "family": "龙胆科",
+  "continents": [
+   "北美洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "格陵兰至加拿大东部、欧洲至西伯利亚和土耳其东北部",
+  "life_form": "一年生草本",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "春龙胆（库中P522）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:368570-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5621",
+  "name_zh": "紫花龙胆",
+  "name_sci": "Gentiana purpurea",
+  "family": "龙胆科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "挪威南部、欧洲中部",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "斑点龙胆（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:368772-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5622",
+  "name_zh": "白花龙胆",
+  "name_sci": "Gentiana algida",
+  "family": "龙胆科",
+  "continents": [
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "西伯利亚至喜马拉雅和日本中部、阿留申群岛至阿拉斯加、美国中西部",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "无茎龙胆（库中P228）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:367731-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5623",
+  "name_zh": "柔毛龙胆",
+  "name_sci": "Gentiana puberulenta",
+  "family": "龙胆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中南部至美国中北部和中东部",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "皂草龙胆（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:108513-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5624",
+  "name_zh": "麻花艽",
+  "name_sci": "Gentiana straminea",
+  "family": "龙胆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中国中部",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "达乌里秦艽（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:368966-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5625",
+  "name_zh": "西藏秦艽",
+  "name_sci": "Gentiana tibetica",
+  "family": "龙胆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅中部和东部至西藏南部和东南部",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "麻花艽（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:369036-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5626",
+  "name_zh": "苦龙胆",
+  "name_sci": "Gentianella amarella",
+  "family": "龙胆科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "北半球温带至墨西哥",
+  "life_form": "一年生或二年生草本",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "流苏龙胆（库中P1891）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:108639-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5627",
+  "name_zh": "田野假龙胆",
+  "name_sci": "Gentianella campestris",
+  "family": "龙胆科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲",
+  "life_form": "一年生或二年生草本",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "苦龙胆（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77068283-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5628",
+  "name_zh": "德国假龙胆",
+  "name_sci": "Gentianella germanica",
+  "family": "龙胆科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲",
+  "life_form": "二年生草本",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "苦龙胆（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77068284-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5629",
+  "name_zh": "扁蕾",
+  "name_sci": "Gentianopsis barbata",
+  "family": "龙胆科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲东部至朝鲜北部和喜马拉雅",
+  "life_form": "一年生或二年生草本",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "流苏龙胆（库中P1891）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:369371-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5630",
+  "name_zh": "印度獐牙菜",
+  "name_sci": "Swertia chirayita",
+  "family": "龙胆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至阿萨姆",
+  "life_form": "一年生或二年生草本",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "欧洲百金花（库中P1888）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60447535-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5631",
+  "name_zh": "多年生獐牙菜",
+  "name_sci": "Swertia perennis",
+  "family": "龙胆科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "欧洲至高加索、中国东北、千岛至日本、阿留申至美国西部",
+  "life_form": "多年生草本",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "印度獐牙菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:371026-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5632",
+  "name_zh": "日本獐牙菜",
+  "name_sci": "Swertia japonica",
+  "family": "龙胆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "朝鲜南部、日本",
+  "life_form": "一年生或二年生草本",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "印度獐牙菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:370941-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5633",
+  "name_zh": "獐牙菜",
+  "name_sci": "Swertia bimaculata",
+  "family": "龙胆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔东部至日本和中南半岛北部",
+  "life_form": "一年生或二年生草本",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "日本獐牙菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:370810-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5634",
+  "name_zh": "椭圆叶花锚",
+  "name_sci": "Halenia elliptica",
+  "family": "龙胆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中亚至中国和喜马拉雅",
+  "life_form": "一年生草本",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "流苏龙胆（库中P1891）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:369465-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5635",
+  "name_zh": "美丽百金花",
+  "name_sci": "Centaurium pulchellum",
+  "family": "龙胆科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲、地中海至撒哈拉和新疆",
+  "life_form": "一年生草本",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "欧洲百金花（库中P1888）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:366702-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5636",
+  "name_zh": "加州星龙胆",
+  "name_sci": "Zeltnera venusta",
+  "family": "龙胆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚至墨西哥西北部",
+  "life_form": "一年生草本",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "美丽百金花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77061745-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5637",
+  "name_zh": "山地星龙胆",
+  "name_sci": "Zeltnera calycosa",
+  "family": "龙胆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "犹他、密苏里至墨西哥",
+  "life_form": "一年生或二年生草本",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "加州星龙胆（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77061748-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5638",
+  "name_zh": "草原玫红龙胆",
+  "name_sci": "Sabatia campestris",
+  "family": "龙胆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和中东部",
+  "life_form": "一年生草本",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "玫红沙巴草（库中P1889）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:370512-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5639",
+  "name_zh": "弗吉尼亚巴顿草",
+  "name_sci": "Bartonia virginica",
+  "family": "龙胆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中部和东部",
+  "life_form": "一年生草本",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "贯叶黄花龙胆（库中P1890）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:29697-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5640",
+  "name_zh": "浆果千里光龙胆",
+  "name_sci": "Chironia baccifera",
+  "family": "龙胆科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省至夸祖鲁-纳塔尔",
+  "life_form": "亚灌木",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "紫芳草（库中P1894）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:366779-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5641",
+  "name_zh": "海滨星龙胆",
+  "name_sci": "Orphium frutescens",
+  "family": "龙胆科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "浆果千里光龙胆（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:370294-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5642",
+  "name_zh": "太平洋灰莉",
+  "name_sci": "Fagraea berteroana",
+  "family": "龙胆科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "巴布亚至太平洋",
+  "life_form": "灌木或乔木",
+  "key_features": "草本为主，少数为灌木或乔木",
+  "leaf": "叶对生，全缘，无托叶",
+  "flower": "花冠合瓣，四至五裂，裂片间常具褶",
+  "fruit": "蒴果二瓣裂，种子细小",
+  "confusables": "紫芳草（库中P1894）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P141",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:546101-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
