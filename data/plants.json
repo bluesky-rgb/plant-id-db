@@ -119003,5 +119003,984 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:111769-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4803",
+  "name_zh": "木蜡树",
+  "name_sci": "Toxicodendron sylvestre",
+  "family": "漆树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部、韩国南部、日本中南部和南部至台湾",
+  "life_form": "乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "野漆（库中P2019）",
+  "caution": "避免接触和误食",
+  "danger": "剧毒",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:71795-1",
+   "https://plants.ces.ncsu.edu/plants/toxicodendron-radicans/",
+   "https://plants.ces.ncsu.edu/plants/toxicodendron-pubescens/",
+   "https://plants.ces.ncsu.edu/plants/toxicodendron-vernix/"
+  ],
+  "notes": "毒性评级借自同属的毒漆藤、东方毒栎和毒漆（NC State 均评为高毒），非本种专门记录。"
+ },
+ {
+  "id": "P4804",
+  "name_zh": "毛漆树",
+  "name_sci": "Toxicodendron trichocarpum",
+  "family": "漆树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至朝鲜半岛、千岛群岛至日本",
+  "life_form": "乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "漆树（库中P2018）",
+  "caution": "避免接触和误食",
+  "danger": "剧毒",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:71811-1",
+   "https://plants.ces.ncsu.edu/plants/toxicodendron-radicans/",
+   "https://plants.ces.ncsu.edu/plants/toxicodendron-pubescens/",
+   "https://plants.ces.ncsu.edu/plants/toxicodendron-vernix/"
+  ],
+  "notes": "毒性评级借自同属的毒漆藤、东方毒栎和毒漆（NC State 均评为高毒），非本种专门记录。"
+ },
+ {
+  "id": "P4805",
+  "name_zh": "东亚毒藤",
+  "name_sci": "Toxicodendron orientale",
+  "family": "漆树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中南部和东南部、台湾、朝鲜半岛、日本、千岛群岛、库页岛",
+  "life_form": "攀援灌木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "毒漆藤（库中P012）",
+  "caution": "避免接触和误食",
+  "danger": "剧毒",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:71756-1",
+   "https://plants.ces.ncsu.edu/plants/toxicodendron-radicans/",
+   "https://plants.ces.ncsu.edu/plants/toxicodendron-pubescens/",
+   "https://plants.ces.ncsu.edu/plants/toxicodendron-vernix/"
+  ],
+  "notes": "毒性评级借自同属的毒漆藤、东方毒栎和毒漆（NC State 均评为高毒），非本种专门记录。"
+ },
+ {
+  "id": "P4806",
+  "name_zh": "肉托果",
+  "name_sci": "Semecarpus anacardium",
+  "family": "漆树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至缅甸",
+  "life_form": "乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "网脉肉托果（库中本阶段）",
+  "caution": "避免接触",
+  "danger": "注意",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:71196-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10334126/"
+  ],
+  "notes": "PMC 病例报告记载其果实汁液可致接触性皮炎，但未给毒性评级，按警告记为注意。"
+ },
+ {
+  "id": "P4807",
+  "name_zh": "网脉肉托果",
+  "name_sci": "Semecarpus reticulatus",
+  "family": "漆树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南南部）至中南半岛",
+  "life_form": "乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "肉托果（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:71297-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4808",
+  "name_zh": "毒木",
+  "name_sci": "Metopium toxiferum",
+  "family": "漆树科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "佛罗里达南部至加勒比地区",
+  "life_form": "乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "古巴毒木（库中本阶段）",
+  "caution": "避免接触",
+  "danger": "注意",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:70067-1",
+   "https://www.nps.gov/ever/learn/nature/barkingupatree.htm"
+  ],
+  "notes": "美国国家公园管理局页面称触碰其汁液可致皮肤起疹，但未给毒性评级，按警告记为注意。"
+ },
+ {
+  "id": "P4809",
+  "name_zh": "古巴毒木",
+  "name_sci": "Metopium venosum",
+  "family": "漆树科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "古巴",
+  "life_form": "乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "毒木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:70068-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4810",
+  "name_zh": "西西里漆树",
+  "name_sci": "Rhus coriaria",
+  "family": "漆树科",
+  "continents": [
+   "非洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚、地中海至阿富汗",
+  "life_form": "灌木或乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "盐麸木（库中P2022）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:70477-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4811",
+  "name_zh": "柠檬漆",
+  "name_sci": "Rhus integrifolia",
+  "family": "漆树科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚南部至墨西哥（下加利福尼亚西部、索诺拉、瓜达卢佩岛）",
+  "life_form": "灌木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "糖漆（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30247297-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4812",
+  "name_zh": "糖漆",
+  "name_sci": "Rhus ovata",
+  "family": "漆树科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚至亚利桑那和墨西哥北部",
+  "life_form": "灌木或乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "柠檬漆（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:70748-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4813",
+  "name_zh": "旁遮普盐麸木",
+  "name_sci": "Rhus punjabensis",
+  "family": "漆树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "巴基斯坦北部至中国",
+  "life_form": "乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "盐麸木（库中P2022）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:70803-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4814",
+  "name_zh": "川滇盐麸木",
+  "name_sci": "Rhus wilsonii",
+  "family": "漆树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川西南部、云南东北部）",
+  "life_form": "灌木或乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "旁遮普盐麸木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:70986-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4815",
+  "name_zh": "美国黄栌",
+  "name_sci": "Cotinus obovatus",
+  "family": "漆树科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和中东部",
+  "life_form": "乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "黄栌（库中P891）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:69506-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 有本种页面，但未给出人体毒性评级（NR）。"
+ },
+ {
+  "id": "P4816",
+  "name_zh": "大西洋黄连木",
+  "name_sci": "Pistacia atlantica",
+  "family": "漆树科",
+  "continents": [
+   "非洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "加那利群岛、地中海南部和东部至西喜马拉雅和阿拉伯半岛",
+  "life_form": "乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "笃耨香（库中P2024）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:70236-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4817",
+  "name_zh": "墨西哥黄连木",
+  "name_sci": "Pistacia mexicana",
+  "family": "漆树科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "得克萨斯西南部至洪都拉斯",
+  "life_form": "乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "大西洋黄连木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:200169-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4818",
+  "name_zh": "清香木",
+  "name_sci": "Pistacia weinmanniifolia",
+  "family": "漆树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至马来半岛",
+  "life_form": "灌木或乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "乳香黄连木（库中P594）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:70282-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4819",
+  "name_zh": "镰叶黄连木",
+  "name_sci": "Pistacia falcata",
+  "family": "漆树科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "东北热带非洲、阿拉伯半岛",
+  "life_form": "乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "大西洋黄连木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:70247-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4820",
+  "name_zh": "紫槟榔青",
+  "name_sci": "Spondias purpurea",
+  "family": "漆树科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至哥伦比亚北部",
+  "life_form": "乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "槟榔青（库中P2027）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:71494-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 用途栏的“用作毒药”标注不作为人体毒性评级。"
+ },
+ {
+  "id": "P4821",
+  "name_zh": "岭南酸枣",
+  "name_sci": "Spondias pinnata",
+  "family": "漆树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中国（云南南部、广西南部）和马来西亚区",
+  "life_form": "乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "槟榔青（库中P2027）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:71489-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4822",
+  "name_zh": "太平洋榅桲",
+  "name_sci": "Spondias dulcis",
+  "family": "漆树科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "马来西亚区东部至圣克鲁斯群岛",
+  "life_form": "乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "岭南酸枣（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:71455-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4823",
+  "name_zh": "翁布树",
+  "name_sci": "Spondias tuberosa",
+  "family": "漆树科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（马拉尼昂至米纳斯吉拉斯）",
+  "life_form": "具块根的灌木或乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "紫槟榔青（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:71506-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4824",
+  "name_zh": "细脉槟榔青",
+  "name_sci": "Spondias venulosa",
+  "family": "漆树科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东部",
+  "life_form": "乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "翁布树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:71508-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4825",
+  "name_zh": "南酸枣",
+  "name_sci": "Choerospondias axillaris",
+  "family": "漆树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中国南部和中南半岛、台湾",
+  "life_form": "乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "岭南酸枣（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:69446-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4826",
+  "name_zh": "人面子",
+  "name_sci": "Dracontomelon duperreanum",
+  "family": "漆树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南东南部至广东）至中南半岛",
+  "life_form": "乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "大果人面子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:69528-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4827",
+  "name_zh": "大果人面子",
+  "name_sci": "Dracontomelon macrocarpum",
+  "family": "漆树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南南部）",
+  "life_form": "乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "人面子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:69534-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4828",
+  "name_zh": "士打树",
+  "name_sci": "Bouea macrophylla",
+  "family": "漆树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "安达曼群岛、泰国南部至爪哇西部和中部",
+  "life_form": "乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "芒果（库中P174）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:69262-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4829",
+  "name_zh": "野李漆",
+  "name_sci": "Harpephyllum afrum",
+  "family": "漆树科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南部热带非洲和南部非洲",
+  "life_form": "乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "马鲁拉树（库中P2028）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:69659-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4830",
+  "name_zh": "柳叶漆",
+  "name_sci": "Searsia lancea",
+  "family": "漆树科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "赞比亚至南部非洲",
+  "life_form": "乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "垂枝南非漆（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:71177-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4831",
+  "name_zh": "垂枝南非漆",
+  "name_sci": "Searsia pendulina",
+  "family": "漆树科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "纳米比亚至自由邦",
+  "life_form": "灌木或乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "柳叶漆（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77088519-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4832",
+  "name_zh": "蓝叶南非漆",
+  "name_sci": "Searsia glauca",
+  "family": "漆树科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省",
+  "life_form": "灌木或乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "柳叶漆（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77088424-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4833",
+  "name_zh": "梨叶南非漆",
+  "name_sci": "Searsia pyroides",
+  "family": "漆树科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "埃塞俄比亚至南部非洲",
+  "life_form": "灌木或乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "柳叶漆（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77088533-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4834",
+  "name_zh": "阔叶胡椒木",
+  "name_sci": "Schinus latifolia",
+  "family": "漆树科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "智利中部",
+  "life_form": "乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "秘鲁胡椒木（库中P2025）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:71032-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4835",
+  "name_zh": "文木叶胡椒木",
+  "name_sci": "Schinus weinmanniifolia",
+  "family": "漆树科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西至阿根廷东北部",
+  "life_form": "乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "巴西胡椒木（库中P2026）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:71076-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4836",
+  "name_zh": "多花胡椒木",
+  "name_sci": "Schinus polygama",
+  "family": "漆树科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "智利至阿根廷（门多萨）",
+  "life_form": "灌木或乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "阔叶胡椒木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:71057-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4837",
+  "name_zh": "香杧",
+  "name_sci": "Mangifera odorata",
+  "family": "漆树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中南半岛",
+  "life_form": "乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "芒果（库中P174）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:69943-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4838",
+  "name_zh": "臭杧",
+  "name_sci": "Mangifera foetida",
+  "family": "漆树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中南半岛至马来西亚区西部",
+  "life_form": "乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "香杧（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:69898-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4839",
+  "name_zh": "帝汶杧",
+  "name_sci": "Mangifera timorensis",
+  "family": "漆树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "小巽他群岛至马鲁古群岛",
+  "life_form": "乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "芒果（库中P174）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:69981-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4840",
+  "name_zh": "厚皮树",
+  "name_sci": "Lannea coromandelica",
+  "family": "漆树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中国（云南南部至广东西南部）和中南半岛",
+  "life_form": "乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "南酸枣（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:69758-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4841",
+  "name_zh": "巨腰果",
+  "name_sci": "Anacardium excelsum",
+  "family": "漆树科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "古巴、中美洲至委内瑞拉和厄瓜多尔",
+  "life_form": "乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "腰果（库中P275）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:12224-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4842",
+  "name_zh": "缅甸漆木",
+  "name_sci": "Gluta usitata",
+  "family": "漆树科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿萨姆至泰国",
+  "life_form": "乔木",
+  "key_features": "树皮或枝叶受伤常流出树脂状汁液",
+  "leaf": "叶互生，多为羽状复叶或单叶",
+  "flower": "花小，圆锥花序",
+  "fruit": "核果",
+  "confusables": "漆树（库中P2018）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P121",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:69645-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
