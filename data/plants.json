@@ -149581,5 +149581,969 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:44441-2"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6043",
+  "name_zh": "蜂巢姜",
+  "name_sci": "Zingiber spectabile",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "泰国半岛至马来半岛",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "红球姜（库中P3971）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:798388-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6044",
+  "name_zh": "卡萨蒙纳姜",
+  "name_sci": "Zingiber montanum",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至中南半岛",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "姜（库中P394）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:798367-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6045",
+  "name_zh": "阳荷",
+  "name_sci": "Zingiber striolatum",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "蘘荷（库中P3972）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:798393-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6046",
+  "name_zh": "珊瑚姜",
+  "name_sci": "Zingiber corallinum",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部至中南半岛",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "红球姜（库中P3971）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:798333-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6047",
+  "name_zh": "紫色姜",
+  "name_sci": "Zingiber purpureum",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿鲁纳恰尔邦至中国（云南）和缅甸",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "卡萨蒙纳姜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:798381-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6048",
+  "name_zh": "澳洲姜黄",
+  "name_sci": "Curcuma australasica",
+  "family": "姜科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "马鲁古至新几内亚、北领地北部、昆士兰北部",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "姜荷花（库中P3974）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796428-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6049",
+  "name_zh": "郁金（野姜黄）",
+  "name_sci": "Curcuma aromatica",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中国中南部和中南半岛北部",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "姜黄（库中P395）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796426-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6050",
+  "name_zh": "芒果姜",
+  "name_sci": "Curcuma amada",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度至泰国北部",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "姜黄（库中P395）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796421-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6051",
+  "name_zh": "黑郁金",
+  "name_sci": "Curcuma caesia",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度至不丹和孟加拉",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "莪术（库中P3973）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796430-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6052",
+  "name_zh": "皇后姜黄",
+  "name_sci": "Curcuma petiolata",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中南半岛、爪哇",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "姜荷花（库中P3974）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796463-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6053",
+  "name_zh": "广西莪术",
+  "name_sci": "Curcuma kwangsiensis",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "莪术（库中P3973）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:872373-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6054",
+  "name_zh": "爪哇姜黄",
+  "name_sci": "Curcuma zanthorrhiza",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度西南部",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "姜黄（库中P395）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796485-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6055",
+  "name_zh": "缅甸姜黄（缅甸之宝）",
+  "name_sci": "Curcuma roscoeana",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "安达曼群岛、缅甸至泰国",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "皇后姜黄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796470-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6056",
+  "name_zh": "蓝绿莪术",
+  "name_sci": "Curcuma aeruginosa",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "孟加拉至马来半岛、爪哇",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "莪术（库中P3973）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796418-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6057",
+  "name_zh": "土田七",
+  "name_sci": "Curcuma involucrata",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "大吉岭至中国南部和泰国",
+  "life_form": "块茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "山柰（库中P3975）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77147305-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6058",
+  "name_zh": "海南山姜",
+  "name_sci": "Alpinia hainanensis",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部至越南",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "山姜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:795288-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6059",
+  "name_zh": "益智",
+  "name_sci": "Alpinia oxyphylla",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "高良姜（库中P3966）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:795356-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6060",
+  "name_zh": "山姜",
+  "name_sci": "Alpinia japonica",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部、台湾北部、日本中南部和南部",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "艳山姜（库中P3963）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:795304-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6061",
+  "name_zh": "距花山姜",
+  "name_sci": "Alpinia calcarata",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度南部、中国（广东）至中南半岛",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "高良姜（库中P3966）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:795225-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6062",
+  "name_zh": "澳洲山姜（蓝果山姜）",
+  "name_sci": "Alpinia caerulea",
+  "family": "姜科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "巴布亚新几内亚、昆士兰东部至新南威尔士东北部",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "红豆蔻（库中P3964）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:795224-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6063",
+  "name_zh": "节鞭山姜",
+  "name_sci": "Alpinia conchigera",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "孟加拉东南部至苏门答腊、菲律宾",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "红豆蔻（库中P3964）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:795246-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6064",
+  "name_zh": "黑果山姜",
+  "name_sci": "Alpinia nigra",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中国（云南南部）",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "红豆蔻（库中P3964）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:872010-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6065",
+  "name_zh": "草果药（穗花姜花）",
+  "name_sci": "Hedychium spicatum",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国中南部和中南半岛",
+  "life_form": "附生或石生草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "金姜花（库中P3968）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796894-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6066",
+  "name_zh": "密花姜花",
+  "name_sci": "Hedychium densiflorum",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中国（云南）和泰国北部",
+  "life_form": "附生或石生草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "红姜花（库中P3969）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796838-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6067",
+  "name_zh": "黄姜花",
+  "name_sci": "Hedychium flavescens",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔东部至中国（四川）",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "姜花（库中P3967）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796848-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6068",
+  "name_zh": "椭圆叶姜花",
+  "name_sci": "Hedychium ellipticum",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中南半岛",
+  "life_form": "附生草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "草果药（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796842-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6069",
+  "name_zh": "格林姜花（红叶姜花）",
+  "name_sci": "Hedychium greenii",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅东部至阿萨姆",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "红姜花（库中P3969）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:323400-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6070",
+  "name_zh": "砂仁（阳春砂）",
+  "name_sci": "Wurfbainia villosa",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿鲁纳恰尔邦至中国南部和中南半岛",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "草果（库中本阶段）",
+  "caution": "可食用（果实，香料）",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77178295-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6071",
+  "name_zh": "草果",
+  "name_sci": "Lanxangia tsao-ko",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南）至中南半岛北部",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "砂仁（库中本阶段）",
+  "caution": "可食用（果实，香料）",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77178198-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6072",
+  "name_zh": "香豆蔻（黑豆蔻）",
+  "name_sci": "Amomum subulatum",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中国中部",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "小豆蔻（库中P419）",
+  "caution": "可食用（果实，香料）",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:872166-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6073",
+  "name_zh": "黑姜（泰国黑姜）",
+  "name_sci": "Kaempferia parviflora",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "孟加拉东南部至中南半岛",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "山柰（库中P3975）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:797188-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6074",
+  "name_zh": "孔雀姜",
+  "name_sci": "Kaempferia pulchra",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "泰国南部至马来半岛北部",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "海南三七（库中P3976）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:797196-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6075",
+  "name_zh": "紫花象牙参",
+  "name_sci": "Roscoea purpurea",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅西部和中部",
+  "life_form": "块根草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "早花象牙参（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:798125-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6076",
+  "name_zh": "早花象牙参",
+  "name_sci": "Roscoea cautleyoides",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川、云南）",
+  "life_form": "块根草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "紫花象牙参（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:798111-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6077",
+  "name_zh": "黄花舞花姜",
+  "name_sci": "Globba schomburgkii",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度至中国（云南南部）和中南半岛",
+  "life_form": "多年生草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "温氏舞花姜（库中P3983）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796781-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6078",
+  "name_zh": "珠芽舞花姜",
+  "name_sci": "Globba marantina",
+  "family": "姜科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中国（云南南部）至热带亚洲、昆士兰（默里岛）",
+  "life_form": "多年生草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "黄花舞花姜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796751-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6079",
+  "name_zh": "婆罗洲金姜",
+  "name_sci": "Burbidgea schizocheila",
+  "family": "姜科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "婆罗洲（沙巴、砂拉越）",
+  "life_form": "附生草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "火炬姜（库中P3980）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:872234-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6080",
+  "name_zh": "非洲野姜",
+  "name_sci": "Siphonochilus aethiopicus",
+  "family": "姜科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带和南部非洲",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "姜（库中P394）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:911455-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6081",
+  "name_zh": "埃塞俄比亚豆蔻",
+  "name_sci": "Aframomum corrorima",
+  "family": "姜科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "埃塞俄比亚至布隆迪和坦桑尼亚东北部",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "天堂椒（库中P3981）",
+  "caution": "可食用（种子，香料）",
+  "danger": "无",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:908251-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6082",
+  "name_zh": "美洲瑞内姜",
+  "name_sci": "Renealmia alpinia",
+  "family": "姜科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥中部至热带美洲",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具肉质根状茎",
+  "leaf": "叶二列，具叶鞘和叶舌",
+  "flower": "花两侧对称，唇瓣由退化雄蕊形成而常显著",
+  "fruit": "蒴果，种子常具假种皮",
+  "confusables": "艳山姜（库中P3963）",
+  "caution": "勿误食植株",
+  "danger": "注意",
+  "phase": "P152",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:218583-2",
+   "https://plants.ces.ncsu.edu/plants/renealmia/"
+  ],
+  "notes": "毒性评级借自 NC State 瑞内姜属（Renealmia）属级页面（低毒），非本种专门记录。"
  }
 ]
