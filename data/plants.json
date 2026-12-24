@@ -152477,5 +152477,985 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:667632-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6163",
+  "name_zh": "帕里龙舌兰（吉祥天）",
+  "name_sci": "Agave parryi",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚利桑那东南部至得克萨斯、墨西哥北部和西部",
+  "life_form": "多年生肉质植物",
+  "key_features": "多年生肉质植物，叶聚成莲座状",
+  "leaf": "叶厚而硬，边缘常具刺，顶端具硬尖刺",
+  "flower": "花葶高大，圆锥或穗状花序",
+  "fruit": "蒴果",
+  "confusables": "笹之雪（库中P1030）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:62172-1",
+   "https://plants.ces.ncsu.edu/plants/agave-parryi/"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 本种页面未给出毒性评级（NR）。"
+ },
+ {
+  "id": "P6164",
+  "name_zh": "雷神（甘蓝叶龙舌兰）",
+  "name_sci": "Agave potatorum",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（普埃布拉南部至韦拉克鲁斯中西部和瓦哈卡中部）",
+  "life_form": "多年生肉质植物",
+  "key_features": "多年生肉质植物，叶聚成莲座状",
+  "leaf": "叶厚而硬，边缘常具刺，顶端具硬尖刺",
+  "flower": "花葶高大，圆锥或穗状花序",
+  "fruit": "蒴果",
+  "confusables": "帕里龙舌兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:62198-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅龙舌兰有本种评级来源，按规则不借用（见待定问题 25）。"
+ },
+ {
+  "id": "P6165",
+  "name_zh": "萨尔姆龙舌兰（巨龙舌兰）",
+  "name_sci": "Agave salmiana",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥",
+  "life_form": "多年生肉质植物",
+  "key_features": "多年生肉质植物，叶聚成莲座状",
+  "leaf": "叶厚而硬，边缘常具刺，顶端具硬尖刺",
+  "flower": "花葶高大，圆锥或穗状花序",
+  "fruit": "蒴果",
+  "confusables": "龙舌兰（库中P247）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:62247-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅龙舌兰有本种评级来源，按规则不借用（见待定问题 25）。"
+ },
+ {
+  "id": "P6166",
+  "name_zh": "剑麻",
+  "name_sci": "Agave sisalana",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（尤卡坦半岛）",
+  "life_form": "多年生肉质植物",
+  "key_features": "多年生肉质植物，叶聚成莲座状",
+  "leaf": "叶厚而硬，边缘常具刺，顶端具硬尖刺",
+  "flower": "花葶高大，圆锥或穗状花序",
+  "fruit": "蒴果",
+  "confusables": "狭叶龙舌兰（库中P4399）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:6701-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅龙舌兰有本种评级来源，按规则不借用（见待定问题 25）。"
+ },
+ {
+  "id": "P6167",
+  "name_zh": "双花龙舌兰",
+  "name_sci": "Agave geminiflora",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（纳亚里特）",
+  "life_form": "肉质亚灌木",
+  "key_features": "多年生肉质植物，叶聚成莲座状",
+  "leaf": "叶厚而硬，边缘常具刺，顶端具硬尖刺",
+  "flower": "花葶高大，圆锥或穗状花序",
+  "fruit": "蒴果",
+  "confusables": "狐尾龙舌兰（库中P4398）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:61989-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅龙舌兰有本种评级来源，按规则不借用（见待定问题 25）。"
+ },
+ {
+  "id": "P6168",
+  "name_zh": "鲸须龙舌兰",
+  "name_sci": "Agave ovatifolia",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（新莱昂）",
+  "life_form": "多年生肉质植物",
+  "key_features": "多年生肉质植物，叶聚成莲座状",
+  "leaf": "叶厚而硬，边缘常具刺，顶端具硬尖刺",
+  "flower": "花葶高大，圆锥或穗状花序",
+  "fruit": "蒴果",
+  "confusables": "帕里龙舌兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:325884-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅龙舌兰有本种评级来源，按规则不借用（见待定问题 25）。"
+ },
+ {
+  "id": "P6169",
+  "name_zh": "丝龙舌兰",
+  "name_sci": "Agave schidigera",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥",
+  "life_form": "多年生肉质植物",
+  "key_features": "多年生肉质植物，叶聚成莲座状",
+  "leaf": "叶厚而硬，边缘常具刺，顶端具硬尖刺",
+  "flower": "花葶高大，圆锥或穗状花序",
+  "fruit": "蒴果",
+  "confusables": "双花龙舌兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:62257-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅龙舌兰有本种评级来源，按规则不借用（见待定问题 25）。"
+ },
+ {
+  "id": "P6170",
+  "name_zh": "喙果丝兰",
+  "name_sci": "Yucca rostrata",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "得克萨斯西南部至墨西哥（奇瓦瓦、科阿韦拉）",
+  "life_form": "灌木或乔木",
+  "key_features": "木本或草本植物，叶聚生茎顶或基部",
+  "leaf": "叶剑形，坚硬，常具纤维或刺尖",
+  "flower": "圆锥花序，花钟形，下垂，白色或乳白色",
+  "fruit": "蒴果或浆果",
+  "confusables": "约书亚树（库中P246）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:543772-1",
+   "https://plants.ces.ncsu.edu/plants/yucca-rostrata/"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 本种页面未给出毒性评级（NR）。"
+ },
+ {
+  "id": "P6171",
+  "name_zh": "小丝兰（皂草丝兰）",
+  "name_sci": "Yucca glauca",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "艾伯塔南部至得克萨斯北部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "木本或草本植物，叶聚生茎顶或基部",
+  "leaf": "叶剑形，坚硬，常具纤维或刺尖",
+  "flower": "圆锥花序，花钟形，下垂，白色或乳白色",
+  "fruit": "蒴果或浆果",
+  "confusables": "丝兰（库中P4392）",
+  "caution": "勿误食植株",
+  "danger": "注意",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1189808-2",
+   "https://plants.ces.ncsu.edu/plants/yucca-glauca/"
+  ],
+  "notes": "NC State 本种页面评为低毒。"
+ },
+ {
+  "id": "P6172",
+  "name_zh": "莫哈维丝兰",
+  "name_sci": "Yucca schidigera",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "内华达南部至墨西哥（下加利福尼亚）",
+  "life_form": "灌木或乔木",
+  "key_features": "木本或草本植物，叶聚生茎顶或基部",
+  "leaf": "叶剑形，坚硬，常具纤维或刺尖",
+  "flower": "圆锥花序，花钟形，下垂，白色或乳白色",
+  "fruit": "蒴果或浆果",
+  "confusables": "约书亚树（库中P246）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60445117-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6173",
+  "name_zh": "香蕉丝兰（宽叶丝兰）",
+  "name_sci": "Yucca baccata",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "内华达东南部至墨西哥北部",
+  "life_form": "灌木或乔木",
+  "key_features": "木本或草本植物，叶聚生茎顶或基部",
+  "leaf": "叶剑形，坚硬，常具纤维或刺尖",
+  "flower": "圆锥花序，花钟形，下垂，白色或乳白色",
+  "fruit": "蒴果或浆果",
+  "confusables": "千手兰（库中P4391）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:270284-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6174",
+  "name_zh": "汤普森丝兰",
+  "name_sci": "Yucca thompsoniana",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "得克萨斯西南部至墨西哥东北部",
+  "life_form": "灌木或乔木",
+  "key_features": "木本或草本植物，叶聚生茎顶或基部",
+  "leaf": "叶剑形，坚硬，常具纤维或刺尖",
+  "flower": "圆锥花序，花钟形，下垂，白色或乳白色",
+  "fruit": "蒴果或浆果",
+  "confusables": "喙果丝兰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:270428-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6175",
+  "name_zh": "凤尾丝兰",
+  "name_sci": "Yucca gloriosa",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部",
+  "life_form": "灌木",
+  "key_features": "木本或草本植物，叶聚生茎顶或基部",
+  "leaf": "叶剑形，坚硬，常具纤维或刺尖",
+  "flower": "圆锥花序，花钟形，下垂，白色或乳白色",
+  "fruit": "蒴果或浆果",
+  "confusables": "千手兰（库中P4391）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:325010-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6176",
+  "name_zh": "惠普尔丝兰（主之烛）",
+  "name_sci": "Hesperoyucca whipplei",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚中南部和南部至墨西哥（下加利福尼亚）",
+  "life_form": "多年生草本",
+  "key_features": "木本或草本植物，叶聚生茎顶或基部",
+  "leaf": "叶剑形，坚硬，常具纤维或刺尖",
+  "flower": "圆锥花序，花钟形，下垂，白色或乳白色",
+  "fruit": "蒴果或浆果",
+  "confusables": "丝兰（库中P4392）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:536466-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6177",
+  "name_zh": "红花丝兰",
+  "name_sci": "Hesperaloe parviflora",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "得克萨斯西南部至墨西哥东北部",
+  "life_form": "多年生草本",
+  "key_features": "木本或草本植物，叶聚生茎顶或基部",
+  "leaf": "叶剑形，坚硬，常具纤维或刺尖",
+  "flower": "圆锥花序，花钟形，下垂，白色或乳白色",
+  "fruit": "蒴果或浆果",
+  "confusables": "丝兰（库中P4392）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1213420-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6178",
+  "name_zh": "直叶酒瓶兰",
+  "name_sci": "Beaucarnea stricta",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（瓦哈卡）",
+  "life_form": "具膨大茎基的乔木",
+  "key_features": "木本或草本植物，叶聚生茎顶或基部",
+  "leaf": "叶剑形，坚硬，常具纤维或刺尖",
+  "flower": "圆锥花序，花钟形，下垂，白色或乳白色",
+  "fruit": "蒴果或浆果",
+  "confusables": "酒瓶兰（库中P351）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:531736-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6179",
+  "name_zh": "小果熊草",
+  "name_sci": "Nolina microcarpa",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚利桑那至新墨西哥、墨西哥（奇瓦瓦、索诺拉）",
+  "life_form": "多年生草本",
+  "key_features": "木本或草本植物，叶聚生茎顶或基部",
+  "leaf": "叶剑形，坚硬，常具纤维或刺尖",
+  "flower": "圆锥花序，花钟形，下垂，白色或乳白色",
+  "fruit": "蒴果或浆果",
+  "confusables": "丝兰（库中P4392）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:538748-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6180",
+  "name_zh": "惠勒锯齿龙舌兰（沙漠勺）",
+  "name_sci": "Dasylirion wheeleri",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚利桑那南部至得克萨斯西部、墨西哥（索诺拉、奇瓦瓦）",
+  "life_form": "亚灌木或灌木",
+  "key_features": "木本或草本植物，叶聚生茎顶或基部",
+  "leaf": "叶剑形，坚硬，常具纤维或刺尖",
+  "flower": "圆锥花序，花钟形，下垂，白色或乳白色",
+  "fruit": "蒴果或浆果",
+  "confusables": "小果熊草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:533759-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6181",
+  "name_zh": "星点木（金点木）",
+  "name_sci": "Dracaena surculosa",
+  "family": "天门冬科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲西部和中西部",
+  "life_form": "灌木",
+  "key_features": "灌木、乔木或具根状茎的草本",
+  "leaf": "叶革质，带状、剑形或椭圆形，常聚生或轮生",
+  "flower": "圆锥或总状花序，花小，常夜间开放",
+  "fruit": "浆果，球形",
+  "confusables": "富贵竹（库中P4388）",
+  "caution": "勿误食植株",
+  "danger": "注意",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:534384-1",
+   "https://plants.ces.ncsu.edu/plants/dracaena-surculosa/"
+  ],
+  "notes": "NC State 本种页面评为低毒。"
+ },
+ {
+  "id": "P6182",
+  "name_zh": "树龙血树",
+  "name_sci": "Dracaena arborea",
+  "family": "天门冬科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲西部至安哥拉",
+  "life_form": "乔木",
+  "key_features": "灌木、乔木或具根状茎的草本",
+  "leaf": "叶革质，带状、剑形或椭圆形，常聚生或轮生",
+  "flower": "圆锥或总状花序，花小，常夜间开放",
+  "fruit": "浆果，球形",
+  "confusables": "香龙血树（库中P332）",
+  "caution": "全株勿误食",
+  "danger": "注意",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:534104-1",
+   "https://plants.ces.ncsu.edu/plants/dracaena/"
+  ],
+  "notes": "毒性评级借自 NC State 龙血树属属级页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P6183",
+  "name_zh": "锡兰虎尾兰",
+  "name_sci": "Dracaena zeylanica",
+  "family": "天门冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度南部、斯里兰卡",
+  "life_form": "根茎地下芽植物",
+  "key_features": "灌木、乔木或具根状茎的草本",
+  "leaf": "叶革质，带状、剑形或椭圆形，常聚生或轮生",
+  "flower": "圆锥或总状花序，花小，常夜间开放",
+  "fruit": "浆果，球形",
+  "confusables": "虎尾兰（库中P331）",
+  "caution": "全株勿误食",
+  "danger": "注意",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77164236-1",
+   "https://plants.ces.ncsu.edu/plants/dracaena/"
+  ],
+  "notes": "毒性评级借自 NC State 龙血树属属级页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P6184",
+  "name_zh": "鲸鱼鳍虎尾兰（梅森虎尾兰）",
+  "name_sci": "Dracaena masoniana",
+  "family": "天门冬科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "刚果（金）",
+  "life_form": "根茎地下芽植物",
+  "key_features": "灌木、乔木或具根状茎的草本",
+  "leaf": "叶革质，带状、剑形或椭圆形，常聚生或轮生",
+  "flower": "圆锥或总状花序，花小，常夜间开放",
+  "fruit": "浆果，球形",
+  "confusables": "虎尾兰（库中P331）",
+  "caution": "全株勿误食",
+  "danger": "注意",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77183391-1",
+   "https://plants.ces.ncsu.edu/plants/dracaena/"
+  ],
+  "notes": "毒性评级借自 NC State 龙血树属属级页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P6185",
+  "name_zh": "毛里求斯龙血树",
+  "name_sci": "Dracaena concinna",
+  "family": "天门冬科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "毛里求斯",
+  "life_form": "灌木或乔木",
+  "key_features": "灌木、乔木或具根状茎的草本",
+  "leaf": "叶革质，带状、剑形或椭圆形，常聚生或轮生",
+  "flower": "圆锥或总状花序，花小，常夜间开放",
+  "fruit": "浆果，球形",
+  "confusables": "百合竹（库中P4386）",
+  "caution": "全株勿误食",
+  "danger": "注意",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:534149-1",
+   "https://plants.ces.ncsu.edu/plants/dracaena/"
+  ],
+  "notes": "毒性评级借自 NC State 龙血树属属级页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P6186",
+  "name_zh": "疏花吊兰",
+  "name_sci": "Chlorophytum laxum",
+  "family": "天门冬科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带非洲东北部、阿拉伯半岛、印度至马来西亚西部、澳大利亚北部",
+  "life_form": "多年生草本",
+  "key_features": "多年生草本，具根状茎或块根",
+  "leaf": "叶基生，条形或带状",
+  "flower": "总状或穗状花序，花小，白色、淡紫色或紫褐色",
+  "fruit": "浆果或蒴果",
+  "confusables": "吊兰（库中P333）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:532931-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6187",
+  "name_zh": "山麦冬",
+  "name_sci": "Liriope spicata",
+  "family": "天门冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中部和南部至柬埔寨",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具根状茎或块根",
+  "leaf": "叶基生，条形或带状",
+  "flower": "总状或穗状花序，花小，白色、淡紫色或紫褐色",
+  "fruit": "浆果或蒴果",
+  "confusables": "阔叶山麦冬（库中P4379）",
+  "caution": "勿误食植株",
+  "danger": "注意",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:429757-1",
+   "https://plants.ces.ncsu.edu/plants/liriope-spicata/"
+  ],
+  "notes": "NC State 本种页面评为低毒。"
+ },
+ {
+  "id": "P6188",
+  "name_zh": "九龙盘",
+  "name_sci": "Aspidistra lurida",
+  "family": "天门冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（广东、广西中北部、贵州中南部）",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具根状茎或块根",
+  "leaf": "叶基生，条形或带状",
+  "flower": "总状或穗状花序，花小，白色、淡紫色或紫褐色",
+  "fruit": "浆果或蒴果",
+  "confusables": "蜘蛛抱蛋（库中P342）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:531592-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6189",
+  "name_zh": "吉祥草",
+  "name_sci": "Reineckea carnea",
+  "family": "天门冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国、日本中部和南部",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具根状茎或块根",
+  "leaf": "叶基生，条形或带状",
+  "flower": "总状或穗状花序，花小，白色、淡紫色或紫褐色",
+  "fruit": "浆果或蒴果",
+  "confusables": "麦冬（库中P4380）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:540365-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6190",
+  "name_zh": "扁葶沿阶草（黑龙麦冬）",
+  "name_sci": "Ophiopogon planiscapus",
+  "family": "天门冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中部和南部",
+  "life_form": "多年生草本",
+  "key_features": "多年生草本，具根状茎或块根",
+  "leaf": "叶基生，条形或带状",
+  "flower": "总状或穗状花序，花小，白色、淡紫色或紫褐色",
+  "fruit": "浆果或蒴果",
+  "confusables": "麦冬（库中P4380）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:538935-1",
+   "https://plants.ces.ncsu.edu/plants/ophiopogon-planiscapus/"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 本种页面未给出毒性评级（NR）。"
+ },
+ {
+  "id": "P6191",
+  "name_zh": "黄精",
+  "name_sci": "Polygonatum sibiricum",
+  "family": "天门冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚至朝鲜半岛和不丹",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具根状茎",
+  "leaf": "茎单一，叶互生或轮生，平行脉",
+  "flower": "花生于叶腋或茎顶，钟形或星形，白色或绿白色",
+  "fruit": "浆果，成熟时红色或蓝黑色",
+  "confusables": "玉竹（库中P637）",
+  "caution": "勿误食浆果",
+  "danger": "注意",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:540226-1",
+   "https://plants.ces.ncsu.edu/plants/polygonatum/"
+  ],
+  "notes": "毒性评级借自 NC State 黄精属属级页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P6192",
+  "name_zh": "多花黄精",
+  "name_sci": "Polygonatum cyrtonema",
+  "family": "天门冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具根状茎",
+  "leaf": "茎单一，叶互生或轮生，平行脉",
+  "flower": "花生于叶腋或茎顶，钟形或星形，白色或绿白色",
+  "fruit": "浆果，成熟时红色或蓝黑色",
+  "confusables": "黄精（库中本阶段）",
+  "caution": "勿误食浆果",
+  "danger": "注意",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:540112-1",
+   "https://plants.ces.ncsu.edu/plants/polygonatum/"
+  ],
+  "notes": "毒性评级借自 NC State 黄精属属级页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P6193",
+  "name_zh": "星花舞鹤草",
+  "name_sci": "Maianthemum stellatum",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚北极美洲至墨西哥东北部",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具根状茎",
+  "leaf": "茎单一，叶互生或轮生，平行脉",
+  "flower": "花生于叶腋或茎顶，钟形或星形，白色或绿白色",
+  "fruit": "浆果，成熟时红色或蓝黑色",
+  "confusables": "假黄精（库中P4384）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:538039-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6194",
+  "name_zh": "加拿大舞鹤草",
+  "name_sci": "Maianthemum canadense",
+  "family": "天门冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚北极美洲至美国中北部和中东部",
+  "life_form": "多年生根茎草本",
+  "key_features": "多年生草本，具根状茎",
+  "leaf": "茎单一，叶互生或轮生，平行脉",
+  "flower": "花生于叶腋或茎顶，钟形或星形，白色或绿白色",
+  "fruit": "浆果，成熟时红色或蓝黑色",
+  "confusables": "舞鹤草（库中P4383）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:538030-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6195",
+  "name_zh": "攀援假叶树（加那利假叶树）",
+  "name_sci": "Semele androgyna",
+  "family": "天门冬科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "加那利群岛、马德拉",
+  "life_form": "藤本或根茎地下芽植物",
+  "key_features": "常绿灌木或藤本，具叶状枝",
+  "leaf": "真叶退化为鳞片，具绿色叶状枝",
+  "flower": "花小，生于叶状枝上或枝端",
+  "fruit": "浆果，红色",
+  "confusables": "假叶树（库中P4373）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:541142-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6196",
+  "name_zh": "亚历山大月桂（达那厄）",
+  "name_sci": "Danae racemosa",
+  "family": "天门冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其南部、叙利亚西北部、外高加索东南部、伊朗北部",
+  "life_form": "灌木",
+  "key_features": "常绿灌木或藤本，具叶状枝",
+  "leaf": "真叶退化为鳞片，具绿色叶状枝",
+  "flower": "花小，生于叶状枝上或枝端",
+  "fruit": "浆果，红色",
+  "confusables": "假叶树（库中P4373）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:533709-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6197",
+  "name_zh": "舌状假叶树",
+  "name_sci": "Ruscus hypoglossum",
+  "family": "天门冬科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲中南部和南部至土耳其北部",
+  "life_form": "根茎地下芽植物",
+  "key_features": "常绿灌木或藤本，具叶状枝",
+  "leaf": "真叶退化为鳞片，具绿色叶状枝",
+  "flower": "花小，生于叶状枝上或枝端",
+  "fruit": "浆果，红色",
+  "confusables": "假叶树（库中P4373）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:540452-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6198",
+  "name_zh": "狭叶天门冬（埃塞俄比亚天门冬）",
+  "name_sci": "Asparagus aethiopicus",
+  "family": "天门冬科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省至西北省",
+  "life_form": "攀援多年生植物",
+  "key_features": "常绿灌木或藤本，具叶状枝",
+  "leaf": "真叶退化为鳞片，具绿色叶状枝",
+  "flower": "花小，生于叶状枝上或枝端",
+  "fruit": "浆果，红色",
+  "confusables": "非洲天门冬（库中P4377）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:530994-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属已有评级相互不一致（低毒与中毒均有），按规则不借用。"
+ },
+ {
+  "id": "P6199",
+  "name_zh": "西班牙蓝铃花",
+  "name_sci": "Hyacinthoides hispanica",
+  "family": "天门冬科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "葡萄牙至西班牙西部和南部",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "鳞茎草本",
+  "leaf": "叶基生，条形或带状",
+  "flower": "总状花序，花钟形或星形",
+  "fruit": "蒴果",
+  "confusables": "英国蓝铃花（库中P630）",
+  "caution": "全株有毒，误食危险；接触可致皮炎",
+  "danger": "剧毒",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:536678-1",
+   "https://plants.ces.ncsu.edu/plants/hyacinthoides-hispanica/"
+  ],
+  "notes": "NC State 本种页面评为高毒。"
+ },
+ {
+  "id": "P6200",
+  "name_zh": "橙花虎眼万年青",
+  "name_sci": "Ornithogalum dubium",
+  "family": "天门冬科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省南部",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "鳞茎草本",
+  "leaf": "叶基生，条形或带状",
+  "flower": "总状花序，花钟形或星形",
+  "fruit": "蒴果",
+  "confusables": "好望角虎眼万年青（库中P4371）",
+  "caution": "全株勿误食",
+  "danger": "有毒",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:539181-1",
+   "https://plants.ces.ncsu.edu/plants/ornithogalum-thyrsoides/",
+   "https://plants.ces.ncsu.edu/plants/ornithogalum-umbellatum/"
+  ],
+  "notes": "毒性评级借自同属好望角虎眼万年青与伞花虎眼万年青（NC State 均评为中毒），非本种专门记录。"
+ },
+ {
+  "id": "P6201",
+  "name_zh": "阔叶葡萄风信子",
+  "name_sci": "Muscari latifolium",
+  "family": "天门冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其西部和南部",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "鳞茎草本",
+  "leaf": "叶基生，条形或带状",
+  "flower": "总状花序，花钟形或星形",
+  "fruit": "蒴果",
+  "confusables": "亚美尼亚葡萄风信子（库中P4368）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:538532-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6202",
+  "name_zh": "风信子绵枣儿",
+  "name_sci": "Scilla hyacinthoides",
+  "family": "天门冬科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲南部至伊拉克北部",
+  "life_form": "鳞茎地下芽植物",
+  "key_features": "鳞茎草本",
+  "leaf": "叶基生，条形或带状",
+  "flower": "总状花序，花钟形或星形",
+  "fruit": "蒴果",
+  "confusables": "西伯利亚绵枣儿（库中P4372）",
+  "caution": "全株勿误食",
+  "danger": "剧毒",
+  "phase": "P155",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:540833-1",
+   "https://plants.ces.ncsu.edu/plants/scilla/"
+  ],
+  "notes": "毒性评级借自 NC State 绵枣儿属属级页面（高毒），非本种专门记录。"
  }
 ]
