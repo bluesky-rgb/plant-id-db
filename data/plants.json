@@ -127783,5 +127783,970 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:782824-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5163",
+  "name_zh": "美国南方花椒",
+  "name_sci": "Zanthoxylum clava-herculis",
+  "family": "芸香科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东南部至墨西哥东部",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "美洲花椒（库中P1785）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:775655-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5164",
+  "name_zh": "青花椒",
+  "name_sci": "Zanthoxylum schinifolium",
+  "family": "芸香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和东部至东亚温带",
+  "life_form": "灌木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "花椒（库中P398）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776011-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5165",
+  "name_zh": "美洲野花椒",
+  "name_sci": "Zanthoxylum fagara",
+  "family": "芸香科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带和亚热带美洲",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "美国南方花椒（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:270659-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5166",
+  "name_zh": "椿叶花椒",
+  "name_sci": "Zanthoxylum ailanthoides",
+  "family": "芸香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至东亚温带和菲律宾",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "山椒（库中P1786）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:775558-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5167",
+  "name_zh": "簕欓花椒",
+  "name_sci": "Zanthoxylum avicennae",
+  "family": "芸香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至马来西亚西部和中部",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "椿叶花椒（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:775602-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5168",
+  "name_zh": "西非花椒",
+  "name_sci": "Zanthoxylum zanthoxyloides",
+  "family": "芸香科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲西部",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "花椒（库中P398）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:909846-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5169",
+  "name_zh": "臭常山",
+  "name_sci": "Orixa japonica",
+  "family": "芸香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至朝鲜半岛南部、日本中部和南部",
+  "life_form": "灌木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "吴茱萸（库中P1789）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:162301-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5170",
+  "name_zh": "川黄檗",
+  "name_sci": "Phellodendron chinense",
+  "family": "芸香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "黄檗（库中P616）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:774776-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5171",
+  "name_zh": "棕心波罗尼亚",
+  "name_sci": "Boronia megastigma",
+  "family": "芸香科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚西南部",
+  "life_form": "灌木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "美丽澳洲倒挂金钟（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:771646-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5172",
+  "name_zh": "好望角栗",
+  "name_sci": "Calodendrum capense",
+  "family": "芸香科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "肯尼亚至南非",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "墨西哥橘（库中P1788）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:771766-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5173",
+  "name_zh": "粉花石南芸香",
+  "name_sci": "Coleonema pulchellum",
+  "family": "芸香科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省南部",
+  "life_form": "灌木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "布枯（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:897433-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5174",
+  "name_zh": "木橘",
+  "name_sci": "Aegle marmelos",
+  "family": "芸香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "木苹果（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:770819-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5175",
+  "name_zh": "白柿",
+  "name_sci": "Casimiroa edulis",
+  "family": "芸香科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至中美洲",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "黄皮（库中P1790）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:771774-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5176",
+  "name_zh": "木苹果",
+  "name_sci": "Limonia acidissima",
+  "family": "芸香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至安达曼群岛",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "木橘（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:774113-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5177",
+  "name_zh": "山小橘",
+  "name_sci": "Glycosmis pentaphylla",
+  "family": "芸香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中国云南西南部和南部及马来西亚西部和中部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "九里香（库中P1783）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:773786-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5178",
+  "name_zh": "地中海芸香",
+  "name_sci": "Ruta chalepensis",
+  "family": "芸香科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚、地中海地区",
+  "life_form": "亚灌木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "芸香（库中P1782）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:775070-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒物”标签不计入人体毒性评级。 同属仅芸香有评级，按同属仅一种有评级不借用的做法未借用。"
+ },
+ {
+  "id": "P5179",
+  "name_zh": "酒饼簕",
+  "name_sci": "Atalantia buxifolia",
+  "family": "芸香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至中南半岛、台湾至菲律宾",
+  "life_form": "灌木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "枳（库中P1779）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:771380-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5180",
+  "name_zh": "月桂叶茵芋",
+  "name_sci": "Skimmia laureola",
+  "family": "芸香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "东喜马拉雅至西藏东南部和缅甸",
+  "life_form": "灌木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "墨西哥橘（库中P1788）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:775241-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5181",
+  "name_zh": "三桠苦",
+  "name_sci": "Melicope pteleifolia",
+  "family": "芸香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至中南半岛、台湾",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "美洲榆橘（库中P1791）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:978157-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5182",
+  "name_zh": "山油柑",
+  "name_sci": "Acronychia pedunculata",
+  "family": "芸香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "热带和亚热带亚洲",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "三桠苦（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:770718-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5183",
+  "name_zh": "茴芹叶黄皮",
+  "name_sci": "Clausena anisata",
+  "family": "芸香科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "热带和南部非洲、印度次大陆至中国中南部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "黄皮（库中P1790）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:772111-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5184",
+  "name_zh": "假黄皮",
+  "name_sci": "Clausena excavata",
+  "family": "芸香科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带亚洲",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "黄皮（库中P1790）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:772128-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5185",
+  "name_zh": "布枯",
+  "name_sci": "Agathosma betulina",
+  "family": "芸香科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "灌木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "粉花石南芸香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:770863-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5186",
+  "name_zh": "威尔加树",
+  "name_sci": "Geijera parviflora",
+  "family": "芸香科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部和东南部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "线叶威尔加（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:773711-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5187",
+  "name_zh": "白花腺雄芸香",
+  "name_sci": "Adenandra uniflora",
+  "family": "芸香科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "亚灌木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "毛叶迪奥斯马（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:770807-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5188",
+  "name_zh": "澳洲弗林德斯木",
+  "name_sci": "Flindersia australis",
+  "family": "芸香科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰中东部至新南威尔士东北部",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "威尔加树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:578482-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5189",
+  "name_zh": "柳叶克洛维",
+  "name_sci": "Crowea saligna",
+  "family": "芸香科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰东南部、新南威尔士东北部",
+  "life_form": "灌木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "齿叶光蕊芸香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:772296-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5190",
+  "name_zh": "毛叶迪奥斯马",
+  "name_sci": "Diosma hirsuta",
+  "family": "芸香科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "灌木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "布枯（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:772468-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5191",
+  "name_zh": "小叶毛果芸香",
+  "name_sci": "Pilocarpus microphyllus",
+  "family": "芸香科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西北部和东北部",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "黄皮（库中P1790）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60452903-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5192",
+  "name_zh": "叶柄花",
+  "name_sci": "Cneorum tricoccon",
+  "family": "芸香科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "西班牙至意大利",
+  "life_form": "灌木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "地中海芸香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:813691-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5193",
+  "name_zh": "毛果维普芸香",
+  "name_sci": "Vepris trichocarpa",
+  "family": "芸香科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "肯尼亚至南非",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "披针叶维普芸香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:969512-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5194",
+  "name_zh": "伯氏埃森芸香",
+  "name_sci": "Esenbeckia berlandieri",
+  "family": "芸香科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "得克萨斯南部至墨西哥东部和东南部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "朗氏埃森芸香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:772819-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5195",
+  "name_zh": "朗氏埃森芸香",
+  "name_sci": "Esenbeckia runyonii",
+  "family": "芸香科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "得克萨斯东南部至墨西哥东北部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "伯氏埃森芸香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:97605-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5196",
+  "name_zh": "美丽澳洲倒挂金钟",
+  "name_sci": "Correa pulchella",
+  "family": "芸香科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "南澳大利亚",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "白花澳洲倒挂金钟（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:772260-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5197",
+  "name_zh": "白花澳洲倒挂金钟",
+  "name_sci": "Correa alba",
+  "family": "芸香科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东南部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "美丽澳洲倒挂金钟（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:772233-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5198",
+  "name_zh": "齿叶光蕊芸香",
+  "name_sci": "Leionema dentatum",
+  "family": "芸香科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新南威尔士",
+  "life_form": "灌木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "柳叶克洛维（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1003740-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5199",
+  "name_zh": "大叶维普芸香",
+  "name_sci": "Vepris macrophylla",
+  "family": "芸香科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马达加斯加",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "披针叶维普芸香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:775501-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5200",
+  "name_zh": "披针叶维普芸香",
+  "name_sci": "Vepris lanceolata",
+  "family": "芸香科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "肯尼亚东南部至南非、马斯克林群岛",
+  "life_form": "灌木或乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "毛果维普芸香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:775496-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5201",
+  "name_zh": "楝叶吴茱萸",
+  "name_sci": "Tetradium glabrifolium",
+  "family": "芸香科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "东喜马拉雅至日本中南部和南部及菲律宾",
+  "life_form": "乔木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "吴茱萸（库中P1789）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:909758-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5202",
+  "name_zh": "线叶威尔加",
+  "name_sci": "Geijera linearifolia",
+  "family": "芸香科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "西澳大利亚、南澳大利亚",
+  "life_form": "灌木",
+  "key_features": "叶常具透明油腺点",
+  "leaf": "单叶、三出复叶或羽状复叶，揉碎常有挥发油",
+  "flower": "花辐射对称，花瓣常四至五枚，具花盘",
+  "fruit": "蒴果、蓇葖果、核果或柑果",
+  "confusables": "威尔加树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P130",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:773706-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
