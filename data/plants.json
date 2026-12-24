@@ -118024,5 +118024,984 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1057986-2"
   ],
   "notes": "未见本种的毒性评级来源。 POWO 用途栏的“用作毒药”标注不作为人体毒性评级。"
+ },
+ {
+  "id": "P4763",
+  "name_zh": "欧洲山地柳",
+  "name_sci": "Salix appendiculata",
+  "family": "杨柳科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲山地",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶互生，具托叶，冬芽具单枚芽鳞",
+  "leaf": "单叶互生，多具锯齿",
+  "flower": "葇荑花序，雌雄异株，花无花被",
+  "fruit": "蒴果，种子具丝状长毛",
+  "confusables": "黄花柳（库中P1985）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:777056-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4764",
+  "name_zh": "茶叶柳",
+  "name_sci": "Salix phylicifolia",
+  "family": "杨柳科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲山地至哈萨克斯坦",
+  "life_form": "灌木",
+  "key_features": "单叶互生，具托叶，冬芽具单枚芽鳞",
+  "leaf": "单叶互生，多具锯齿",
+  "flower": "葇荑花序，雌雄异株，花无花被",
+  "fruit": "蒴果，种子具丝状长毛",
+  "confusables": "黑柳（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:300880-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4765",
+  "name_zh": "匍匐柳",
+  "name_sci": "Salix repens",
+  "family": "杨柳科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲",
+  "life_form": "灌木",
+  "key_features": "单叶互生，具托叶，冬芽具单枚芽鳞",
+  "leaf": "单叶互生，多具锯齿",
+  "flower": "葇荑花序，雌雄异株，花无花被",
+  "fruit": "蒴果，种子具丝状长毛",
+  "confusables": "草本柳（库中P697）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:305835-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4766",
+  "name_zh": "戟柳",
+  "name_sci": "Salix hastata",
+  "family": "杨柳科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "欧洲至俄罗斯远东和蒙古、亚北极美洲",
+  "life_form": "灌木",
+  "key_features": "单叶互生，具托叶，冬芽具单枚芽鳞",
+  "leaf": "单叶互生，多具锯齿",
+  "flower": "葇荑花序，雌雄异株，花无花被",
+  "fruit": "蒴果，种子具丝状长毛",
+  "confusables": "绵毛柳（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:302930-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4767",
+  "name_zh": "银柳",
+  "name_sci": "Salix argyracea",
+  "family": "杨柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中亚至新疆",
+  "life_form": "灌木",
+  "key_features": "单叶互生，具托叶，冬芽具单枚芽鳞",
+  "leaf": "单叶互生，多具锯齿",
+  "flower": "葇荑花序，雌雄异株，花无花被",
+  "fruit": "蒴果，种子具丝状长毛",
+  "confusables": "蒿柳（库中P1988）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:777091-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4768",
+  "name_zh": "短果柳",
+  "name_sci": "Salix brachycarpa",
+  "family": "杨柳科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚北极美洲至美国西部和中南部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "单叶互生，具托叶，冬芽具单枚芽鳞",
+  "leaf": "单叶互生，多具锯齿",
+  "flower": "葇荑花序，雌雄异株，花无花被",
+  "fruit": "蒴果，种子具丝状长毛",
+  "confusables": "无柄叶柳（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30029906-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4769",
+  "name_zh": "无柄叶柳",
+  "name_sci": "Salix sessilifolia",
+  "family": "杨柳科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至美国西北部",
+  "life_form": "灌木",
+  "key_features": "单叶互生，具托叶，冬芽具单枚芽鳞",
+  "leaf": "单叶互生，多具锯齿",
+  "flower": "葇荑花序，雌雄异株，花无花被",
+  "fruit": "蒴果，种子具丝状长毛",
+  "confusables": "细叶沙洲柳（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:226180-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4770",
+  "name_zh": "褐柳",
+  "name_sci": "Salix fuscescens",
+  "family": "杨柳科",
+  "continents": [
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "西伯利亚至日本北部、亚北极美洲至加拿大西部",
+  "life_form": "灌木",
+  "key_features": "单叶互生，具托叶，冬芽具单枚芽鳞",
+  "leaf": "单叶互生，多具锯齿",
+  "flower": "葇荑花序，雌雄异株，花无花被",
+  "fruit": "蒴果，种子具丝状长毛",
+  "confusables": "北极柳（库中P698）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:777643-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4771",
+  "name_zh": "胡颓子叶柳",
+  "name_sci": "Salix eleagnos",
+  "family": "杨柳科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至土耳其、摩洛哥",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶互生，具托叶，冬芽具单枚芽鳞",
+  "leaf": "单叶互生，多具锯齿",
+  "flower": "葇荑花序，雌雄异株，花无花被",
+  "fruit": "蒴果，种子具丝状长毛",
+  "confusables": "蒿柳（库中P1988）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:777510-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4772",
+  "name_zh": "腺柳",
+  "name_sci": "Salix chaenomeloides",
+  "family": "杨柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国北部和东部至韩国南部、日本中部和南部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，具托叶，冬芽具单枚芽鳞",
+  "leaf": "单叶互生，多具锯齿",
+  "flower": "葇荑花序，雌雄异株，花无花被",
+  "fruit": "蒴果，种子具丝状长毛",
+  "confusables": "垂柳（库中P037）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:777288-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4773",
+  "name_zh": "三蕊柳",
+  "name_sci": "Salix triandra",
+  "family": "杨柳科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "温带欧亚大陆、非洲西北部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，具托叶，冬芽具单枚芽鳞",
+  "leaf": "单叶互生，多具锯齿",
+  "flower": "葇荑花序，雌雄异株，花无花被",
+  "fruit": "蒴果，种子具丝状长毛",
+  "confusables": "白柳（库中P1984）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:302929-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4774",
+  "name_zh": "绵毛柳",
+  "name_sci": "Salix lanata",
+  "family": "杨柳科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "欧洲北部和东北部至俄罗斯远东、亚北极美洲至加拿大西部",
+  "life_form": "灌木",
+  "key_features": "单叶互生，具托叶，冬芽具单枚芽鳞",
+  "leaf": "单叶互生，多具锯齿",
+  "flower": "葇荑花序，雌雄异株，花无花被",
+  "fruit": "蒴果，种子具丝状长毛",
+  "confusables": "戟柳（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:304306-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4775",
+  "name_zh": "五蕊柳",
+  "name_sci": "Salix pentandra",
+  "family": "杨柳科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至蒙古",
+  "life_form": "乔木",
+  "key_features": "单叶互生，具托叶，冬芽具单枚芽鳞",
+  "leaf": "单叶互生，多具锯齿",
+  "flower": "葇荑花序，雌雄异株，花无花被",
+  "fruit": "蒴果，种子具丝状长毛",
+  "confusables": "三蕊柳（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:312506-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4776",
+  "name_zh": "黑柳",
+  "name_sci": "Salix myrsinifolia",
+  "family": "杨柳科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲和西伯利亚西北部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，具托叶，冬芽具单枚芽鳞",
+  "leaf": "单叶互生，多具锯齿",
+  "flower": "葇荑花序，雌雄异株，花无花被",
+  "fruit": "蒴果，种子具丝状长毛",
+  "confusables": "灰柳（库中P1986）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:778243-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4777",
+  "name_zh": "越橘叶柳",
+  "name_sci": "Salix myrsinites",
+  "family": "杨柳科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲北部和东北部至西伯利亚西部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "单叶互生，具托叶，冬芽具单枚芽鳞",
+  "leaf": "单叶互生，多具锯齿",
+  "flower": "葇荑花序，雌雄异株，花无花被",
+  "fruit": "蒴果，种子具丝状长毛",
+  "confusables": "网脉柳（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:300580-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4778",
+  "name_zh": "微凹柳",
+  "name_sci": "Salix retusa",
+  "family": "杨柳科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲中部和南部山地",
+  "life_form": "亚灌木",
+  "key_features": "单叶互生，具托叶，冬芽具单枚芽鳞",
+  "leaf": "单叶互生，多具锯齿",
+  "flower": "葇荑花序，雌雄异株，花无花被",
+  "fruit": "蒴果，种子具丝状长毛",
+  "confusables": "草本柳（库中P697）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:778676-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4779",
+  "name_zh": "网脉柳",
+  "name_sci": "Salix reticulata",
+  "family": "杨柳科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "北美洲"
+  ],
+  "distribution": "北半球亚北极和亚高山地区",
+  "life_form": "多年生草本或亚灌木",
+  "key_features": "单叶互生，具托叶，冬芽具单枚芽鳞",
+  "leaf": "单叶互生，多具锯齿",
+  "flower": "葇荑花序，雌雄异株，花无花被",
+  "fruit": "蒴果，种子具丝状长毛",
+  "confusables": "北极柳（库中P698）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:304292-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4780",
+  "name_zh": "细叶沙洲柳",
+  "name_sci": "Salix exigua",
+  "family": "杨柳科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至墨西哥北部和东部",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶互生，具托叶，冬芽具单枚芽鳞",
+  "leaf": "单叶互生，多具锯齿",
+  "flower": "葇荑花序，雌雄异株，花无花被",
+  "fruit": "蒴果，种子具丝状长毛",
+  "confusables": "北美黑柳（库中P1990）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:225809-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4781",
+  "name_zh": "贝氏柳",
+  "name_sci": "Salix bebbiana",
+  "family": "杨柳科",
+  "continents": [
+   "北美洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "亚北极地区至美国",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶互生，具托叶，冬芽具单枚芽鳞",
+  "leaf": "单叶互生，多具锯齿",
+  "flower": "葇荑花序，雌雄异株，花无花被",
+  "fruit": "蒴果，种子具丝状长毛",
+  "confusables": "北美黄花柳（库中P1989）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:225654-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4782",
+  "name_zh": "中村柳",
+  "name_sci": "Salix nakamurana",
+  "family": "杨柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至日本（北海道、本州）",
+  "life_form": "亚灌木或灌木",
+  "key_features": "单叶互生，具托叶，冬芽具单枚芽鳞",
+  "leaf": "单叶互生，多具锯齿",
+  "flower": "葇荑花序，雌雄异株，花无花被",
+  "fruit": "蒴果，种子具丝状长毛",
+  "confusables": "北极柳（库中P698）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:778259-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4783",
+  "name_zh": "弗氏杨",
+  "name_sci": "Populus fremontii",
+  "family": "杨柳科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国西北部至墨西哥西北部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，叶柄较长，冬芽具多枚芽鳞",
+  "leaf": "单叶互生，叶缘具齿",
+  "flower": "葇荑花序下垂，雌雄异株",
+  "fruit": "蒴果，种子具丝状长毛",
+  "confusables": "窄叶杨（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:306544-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4784",
+  "name_zh": "窄叶杨",
+  "name_sci": "Populus angustifolia",
+  "family": "杨柳科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中西部至墨西哥北部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，叶柄较长，冬芽具多枚芽鳞",
+  "leaf": "单叶互生，叶缘具齿",
+  "flower": "葇荑花序下垂，雌雄异株",
+  "fruit": "蒴果，种子具丝状长毛",
+  "confusables": "香脂杨（库中P1981）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:208240-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4785",
+  "name_zh": "沼泽杨",
+  "name_sci": "Populus heterophylla",
+  "family": "杨柳科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国东南部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，叶柄较长，冬芽具多枚芽鳞",
+  "leaf": "单叶互生，叶缘具齿",
+  "flower": "葇荑花序下垂，雌雄异株",
+  "fruit": "蒴果，种子具丝状长毛",
+  "confusables": "大齿杨（库中P1982）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776712-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 有本种页面，但未给出人体毒性评级（NR）。"
+ },
+ {
+  "id": "P4786",
+  "name_zh": "大叶杨",
+  "name_sci": "Populus lasiocarpa",
+  "family": "杨柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，叶柄较长，冬芽具多枚芽鳞",
+  "leaf": "单叶互生，叶缘具齿",
+  "flower": "葇荑花序下垂，雌雄异株",
+  "fruit": "蒴果，种子具丝状长毛",
+  "confusables": "椅杨（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776745-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4787",
+  "name_zh": "响叶杨",
+  "name_sci": "Populus adenopoda",
+  "family": "杨柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "东喜马拉雅至中国和缅甸北部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，叶柄较长，冬芽具多枚芽鳞",
+  "leaf": "单叶互生，叶缘具齿",
+  "flower": "葇荑花序下垂，雌雄异株",
+  "fruit": "蒴果，种子具丝状长毛",
+  "confusables": "欧洲山杨（库中P695）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776569-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4788",
+  "name_zh": "椅杨",
+  "name_sci": "Populus wilsonii",
+  "family": "杨柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏至中国中部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，叶柄较长，冬芽具多枚芽鳞",
+  "leaf": "单叶互生，叶缘具齿",
+  "flower": "葇荑花序下垂，雌雄异株",
+  "fruit": "蒴果，种子具丝状长毛",
+  "confusables": "大叶杨（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776922-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4789",
+  "name_zh": "滇杨",
+  "name_sci": "Populus yunnanensis",
+  "family": "杨柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川、云南、贵州）",
+  "life_form": "乔木",
+  "key_features": "单叶互生，叶柄较长，冬芽具多枚芽鳞",
+  "leaf": "单叶互生，叶缘具齿",
+  "flower": "葇荑花序下垂，雌雄异株",
+  "fruit": "蒴果，种子具丝状长毛",
+  "confusables": "小叶杨（库中P1983）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:776932-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4790",
+  "name_zh": "刺篱木",
+  "name_sci": "Flacourtia indica",
+  "family": "杨柳科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "埃塞俄比亚至南部非洲、中国东南部至热带亚洲",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶互生，常具锯齿",
+  "leaf": "单叶互生，羽状脉或基出脉",
+  "flower": "花小，雌雄异株或两性",
+  "fruit": "浆果或蒴果",
+  "confusables": "云南刺篱木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:365348-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4791",
+  "name_zh": "云南刺篱木",
+  "name_sci": "Flacourtia jangomas",
+  "family": "杨柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中国（云南南部、广西西部）和缅甸北部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，常具锯齿",
+  "leaf": "单叶互生，羽状脉或基出脉",
+  "flower": "花小，雌雄异株或两性",
+  "fruit": "浆果或蒴果",
+  "confusables": "刺篱木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:365350-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4792",
+  "name_zh": "柞木",
+  "name_sci": "Xylosma congesta",
+  "family": "杨柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至温带东亚",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶互生，常具锯齿",
+  "leaf": "单叶互生，羽状脉或基出脉",
+  "flower": "花小，雌雄异株或两性",
+  "fruit": "浆果或蒴果",
+  "confusables": "刺篱木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:366060-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4793",
+  "name_zh": "非洲锡兰莓",
+  "name_sci": "Dovyalis afra",
+  "family": "杨柳科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南部热带非洲和南部非洲",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶互生，常具锯齿",
+  "leaf": "单叶互生，羽状脉或基出脉",
+  "flower": "花小，雌雄异株或两性",
+  "fruit": "浆果或蒴果",
+  "confusables": "刺篱木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:111560-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4794",
+  "name_zh": "小叶阿查拉",
+  "name_sci": "Azara microphylla",
+  "family": "杨柳科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "智利中部和南部至阿根廷南部",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶互生，常具锯齿",
+  "leaf": "单叶互生，羽状脉或基出脉",
+  "flower": "花小，雌雄异株或两性",
+  "fruit": "浆果或蒴果",
+  "confusables": "柞木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:111471-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4795",
+  "name_zh": "山拐枣",
+  "name_sci": "Poliothyrsis sinensis",
+  "family": "杨柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，常具锯齿",
+  "leaf": "单叶互生，羽状脉或基出脉",
+  "flower": "花小，雌雄异株或两性",
+  "fruit": "浆果或蒴果",
+  "confusables": "山桐子（库中P1992）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:112013-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4796",
+  "name_zh": "山羊角树",
+  "name_sci": "Carrierea calycina",
+  "family": "杨柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，常具锯齿",
+  "leaf": "单叶互生，羽状脉或基出脉",
+  "flower": "花小，雌雄异株或两性",
+  "fruit": "浆果或蒴果",
+  "confusables": "山拐枣（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:111513-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4797",
+  "name_zh": "箣柊",
+  "name_sci": "Scolopia chinensis",
+  "family": "杨柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部至马来半岛",
+  "life_form": "乔木",
+  "key_features": "单叶互生，常具锯齿",
+  "leaf": "单叶互生，羽状脉或基出脉",
+  "flower": "花小，雌雄异株或两性",
+  "fruit": "浆果或蒴果",
+  "confusables": "广东箣柊（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:112061-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4798",
+  "name_zh": "广东箣柊",
+  "name_sci": "Scolopia saeva",
+  "family": "杨柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南",
+  "life_form": "乔木",
+  "key_features": "单叶互生，常具锯齿",
+  "leaf": "单叶互生，羽状脉或基出脉",
+  "flower": "花小，雌雄异株或两性",
+  "fruit": "浆果或蒴果",
+  "confusables": "箣柊（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:112086-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4799",
+  "name_zh": "黄杨叶箣柊",
+  "name_sci": "Scolopia buxifolia",
+  "family": "杨柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（广西）至中南半岛",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶互生，常具锯齿",
+  "leaf": "单叶互生，羽状脉或基出脉",
+  "flower": "花小，雌雄异株或两性",
+  "fruit": "浆果或蒴果",
+  "confusables": "箣柊（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:365907-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4800",
+  "name_zh": "天料木",
+  "name_sci": "Homalium cochinchinense",
+  "family": "杨柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部至中南半岛",
+  "life_form": "乔木",
+  "key_features": "单叶互生，常具锯齿",
+  "leaf": "单叶互生，羽状脉或基出脉",
+  "flower": "花小，雌雄异株或两性",
+  "fruit": "浆果或蒴果",
+  "confusables": "伊桐（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:365454-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4801",
+  "name_zh": "野脚骨脆",
+  "name_sci": "Casearia sylvestris",
+  "family": "杨柳科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带美洲",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶互生，常具锯齿",
+  "leaf": "单叶互生，羽状脉或基出脉",
+  "flower": "花小，雌雄异株或两性",
+  "fruit": "浆果或蒴果",
+  "confusables": "柞木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:274165-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 用途栏的“用作毒药”标注不作为人体毒性评级。"
+ },
+ {
+  "id": "P4802",
+  "name_zh": "伊桐",
+  "name_sci": "Itoa orientalis",
+  "family": "杨柳科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中南部（至广西）、海南、越南",
+  "life_form": "乔木",
+  "key_features": "单叶互生，常具锯齿",
+  "leaf": "单叶互生，羽状脉或基出脉",
+  "flower": "花小，雌雄异株或两性",
+  "fruit": "浆果或蒴果",
+  "confusables": "山桐子（库中P1992）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P120",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:111769-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
