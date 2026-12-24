@@ -119982,5 +119982,967 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:69645-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4843",
+  "name_zh": "梨果胡桃",
+  "name_sci": "Juglans pyriformis",
+  "family": "胡桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至尼加拉瓜",
+  "life_form": "乔木",
+  "key_features": "羽状复叶互生或对生，常具腺鳞",
+  "leaf": "羽状复叶，小叶多数",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "坚果，外被肉质或具翅的苞片",
+  "confusables": "柔毛胡桃（库中P3108）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:442423-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4844",
+  "name_zh": "小果黑胡桃",
+  "name_sci": "Juglans microcarpa",
+  "family": "胡桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "新墨西哥至堪萨斯南部和墨西哥东北部",
+  "life_form": "乔木",
+  "key_features": "羽状复叶互生或对生，常具腺鳞",
+  "leaf": "羽状复叶，小叶多数",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "坚果，外被肉质或具翅的苞片",
+  "confusables": "亚利桑那胡桃（库中P1926）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:442391-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4845",
+  "name_zh": "玻利维亚胡桃",
+  "name_sci": "Juglans boliviana",
+  "family": "胡桃科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "秘鲁至玻利维亚",
+  "life_form": "乔木",
+  "key_features": "羽状复叶互生或对生，常具腺鳞",
+  "leaf": "羽状复叶，小叶多数",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "坚果，外被肉质或具翅的苞片",
+  "confusables": "安第斯胡桃（库中P3103）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:131749-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4846",
+  "name_zh": "喙核桃",
+  "name_sci": "Carya sinensis",
+  "family": "胡桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南东南部、贵州南部、广西）至越南北部",
+  "life_form": "乔木",
+  "key_features": "羽状复叶互生或对生，常具腺鳞",
+  "leaf": "羽状复叶，小叶多数",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "坚果，外被肉质或具翅的苞片",
+  "confusables": "越南山核桃（库中P3115）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:442199-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4847",
+  "name_zh": "翅果山黄杞",
+  "name_sci": "Oreomunnea pterocarpa",
+  "family": "胡桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "哥斯达黎加至巴拿马",
+  "life_form": "乔木",
+  "key_features": "羽状复叶互生或对生，常具腺鳞",
+  "leaf": "羽状复叶，小叶多数",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "坚果，外被肉质或具翅的苞片",
+  "confusables": "墨西哥山黄杞（库中P3120）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:442456-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4848",
+  "name_zh": "齿叶黄杞",
+  "name_sci": "Engelhardia serrata",
+  "family": "胡桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿萨姆至中国（云南西南部）和马来西亚区",
+  "life_form": "乔木",
+  "key_features": "羽状复叶互生或对生，常具腺鳞",
+  "leaf": "羽状复叶，小叶多数",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "坚果，外被肉质或具翅的苞片",
+  "confusables": "黄杞（库中P3119）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:442231-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4849",
+  "name_zh": "阿氏桦",
+  "name_sci": "Betula ashburneri",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "不丹至中国（四川西南部、云南西北部）",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "糙皮桦（库中P1938）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77113135-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4850",
+  "name_zh": "伊比利亚桦",
+  "name_sci": "Betula celtiberica",
+  "family": "桦木科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "大不列颠西部、西班牙北部和中部至葡萄牙北部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "毛桦（库中P694）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:107737-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4851",
+  "name_zh": "斯氏桦",
+  "name_sci": "Betula skvortsovii",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "青海至中国（四川西北部）",
+  "life_form": "灌木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "狭翅桦（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77128710-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4852",
+  "name_zh": "甸生桦",
+  "name_sci": "Betula humilis",
+  "family": "桦木科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "亚北极和亚高山欧洲至蒙古",
+  "life_form": "灌木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "矮桦（库中P696）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295106-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4853",
+  "name_zh": "柴桦",
+  "name_sci": "Betula fruticosa",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚南部至日本北部和中国北部",
+  "life_form": "灌木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "甸生桦（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295088-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4854",
+  "name_zh": "美洲矮桦",
+  "name_sci": "Betula pumila",
+  "family": "桦木科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "北美洲",
+  "life_form": "灌木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "腺桦（库中P3170）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30003581-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4855",
+  "name_zh": "天山桦",
+  "name_sci": "Betula tianschanica",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中亚至蒙古",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "小叶桦（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295215-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4856",
+  "name_zh": "狭翅桦",
+  "name_sci": "Betula potaninii",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（甘肃东南部、陕西、四川北部和西部）",
+  "life_form": "灌木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "斯氏桦（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295183-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4857",
+  "name_zh": "纽芬兰矮桦",
+  "name_sci": "Betula michauxii",
+  "family": "桦木科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部",
+  "life_form": "灌木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "矮桦（库中P696）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295144-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4858",
+  "name_zh": "岩桦",
+  "name_sci": "Betula calcicola",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川西南部、云南西北部）",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "阿氏桦（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:107733-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4859",
+  "name_zh": "小叶桦",
+  "name_sci": "Betula microphylla",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中亚至新疆、西伯利亚南部至蒙古北部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "天山桦（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295145-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4860",
+  "name_zh": "长穗桦",
+  "name_sci": "Betula cylindrostachya",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国（四川西南部、云南西北部、福建）",
+  "life_form": "乔木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "西南桦（库中P3172）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295069-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4861",
+  "name_zh": "波密桦",
+  "name_sci": "Betula bomiensis",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏东南部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "糙皮桦（库中P1938）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:901592-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4862",
+  "name_zh": "榛叶桦",
+  "name_sci": "Betula corylifolia",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本（本州）",
+  "life_form": "乔木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "岳桦（库中P1939）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295063-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4863",
+  "name_zh": "东方桤木",
+  "name_sci": "Alnus orientalis",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "塞浦路斯、土耳其东南部至以色列、伊朗北部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "欧洲桤木（库中P612）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:294972-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4864",
+  "name_zh": "西氏桤木",
+  "name_sci": "Alnus sieboldiana",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本（本州、四国）、琉球群岛（诹访之濑岛）",
+  "life_form": "乔木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "坚桤木（库中P3180）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:294993-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4865",
+  "name_zh": "垂穗桤木",
+  "name_sci": "Alnus pendula",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本（本州、北海道）",
+  "life_form": "乔木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "西氏桤木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:294976-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4866",
+  "name_zh": "墨西哥桤木",
+  "name_sci": "Alnus jorullensis",
+  "family": "桦木科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至洪都拉斯",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "安第斯桤木（库中P3184）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:294937-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4867",
+  "name_zh": "川滇桤木",
+  "name_sci": "Alnus ferdinandi-coburgii",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南、贵州、四川西南部）",
+  "life_form": "乔木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "桤木（库中P3181）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:107660-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4868",
+  "name_zh": "台湾桤木",
+  "name_sci": "Alnus henryi",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "台湾",
+  "life_form": "乔木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "日本桤木（库中P3182）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:107669-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4869",
+  "name_zh": "佛氏桤木",
+  "name_sci": "Alnus fauriei",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本（本州北部和中部）",
+  "life_form": "乔木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "垂穗桤木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:294915-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4870",
+  "name_zh": "细齿桤木",
+  "name_sci": "Alnus serrulatoides",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本（本州南部、四国）",
+  "life_form": "乔木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "日本桤木（库中P3182）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:107696-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4871",
+  "name_zh": "东方鹅耳枥",
+  "name_sci": "Carpinus orientalis",
+  "family": "桦木科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "匈牙利西南部至欧洲东南部、克里米亚、土耳其至伊朗",
+  "life_form": "灌木或乔木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "欧洲鹅耳枥（库中P605）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295271-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4872",
+  "name_zh": "昌化鹅耳枥",
+  "name_sci": "Carpinus tschonoskii",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部、韩国南部、日本中部和南部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "鹅耳枥（库中P3190）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295285-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4873",
+  "name_zh": "云贵鹅耳枥",
+  "name_sci": "Carpinus viminea",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至西藏东南部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "多脉鹅耳枥（库中P3194）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295290-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4874",
+  "name_zh": "普陀鹅耳枥",
+  "name_sci": "Carpinus putoensis",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（浙江舟山岛）",
+  "life_form": "乔木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "鹅耳枥（库中P3190）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:107993-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4875",
+  "name_zh": "川鄂鹅耳枥",
+  "name_sci": "Carpinus henryana",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "川陕鹅耳枥（库中P3192）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:107964-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4876",
+  "name_zh": "短尾鹅耳枥",
+  "name_sci": "Carpinus londoniana",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至中南半岛北部",
+  "life_form": "乔木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "疏花鹅耳枥（库中P3188）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295266-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4877",
+  "name_zh": "滇鹅耳枥",
+  "name_sci": "Carpinus monbeigiana",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏至中国（云南）",
+  "life_form": "乔木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "云贵鹅耳枥（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:107983-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4878",
+  "name_zh": "阿里山鹅耳枥",
+  "name_sci": "Carpinus kawakamii",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部、台湾",
+  "life_form": "乔木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "兰邯千金榆（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:107969-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4879",
+  "name_zh": "兰邯千金榆",
+  "name_sci": "Carpinus rankanensis",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "台湾",
+  "life_form": "乔木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "千金榆（库中P3191）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:107995-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4880",
+  "name_zh": "榛",
+  "name_sci": "Corylus heterophylla",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚东南部至中国和日本",
+  "life_form": "灌木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "欧洲榛（库中P206）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:295460-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4881",
+  "name_zh": "多脉铁木",
+  "name_sci": "Ostrya chinensis",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川至浙江）",
+  "life_form": "乔木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "天目铁木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77143788-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4882",
+  "name_zh": "天目铁木",
+  "name_sci": "Ostrya rehderiana",
+  "family": "桦木科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（浙江西天目山）",
+  "life_form": "乔木",
+  "key_features": "单叶互生，叶缘常具重锯齿",
+  "leaf": "单叶互生，羽状脉",
+  "flower": "雌雄同株，雄花为下垂葇荑花序",
+  "fruit": "小坚果，具翅或包于叶状总苞内",
+  "confusables": "铁木（库中P3201）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P122",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:108053-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
