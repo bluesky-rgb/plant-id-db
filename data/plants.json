@@ -131728,5 +131728,1014 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:98512-1"
   ],
   "notes": "未见本种的毒性评级来源。 NC State 本种页面仅有宠物无毒标签，不计入人体毒性评级。"
+ },
+ {
+  "id": "P5323",
+  "name_zh": "洋金花",
+  "name_sci": "Datura metel",
+  "family": "茄科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥栽培起源",
+  "life_form": "一年生草本",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "曼陀罗（库中P031）",
+  "caution": "全株含托烷类生物碱，误食可致命，严禁食用",
+  "danger": "剧毒",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:314739-2",
+   "https://plants.ces.ncsu.edu/plants/datura-metel/"
+  ],
+  "notes": "NC State 本种页面评为高毒。POWO 的“用作毒物”标签未作为依据。"
+ },
+ {
+  "id": "P5324",
+  "name_zh": "凶猛曼陀罗",
+  "name_sci": "Datura ferox",
+  "family": "茄科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥",
+  "life_form": "一年生草本",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "曼陀罗（库中P031）",
+  "caution": "全株含托烷类生物碱，误食可致命，严禁食用",
+  "danger": "剧毒",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:815555-1",
+   "https://plants.ces.ncsu.edu/plants/datura-stramonium/",
+   "https://plants.ces.ncsu.edu/plants/datura-innoxia/",
+   "https://plants.ces.ncsu.edu/plants/datura-wrightii/"
+  ],
+  "notes": "本种无自身评级；库中曼陀罗、毛曼陀罗、赖特曼陀罗及本阶段的洋金花在 NC State 均评为高毒，按多种一致借用的做法标为剧毒，此做法待确认。 POWO 的“用作毒物”标签未作为依据。"
+ },
+ {
+  "id": "P5325",
+  "name_zh": "异色曼陀罗",
+  "name_sci": "Datura discolor",
+  "family": "茄科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚至亚利桑那和洪都拉斯",
+  "life_form": "一年生草本",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "毛曼陀罗（库中P1500）",
+  "caution": "全株含托烷类生物碱，误食可致命，严禁食用",
+  "danger": "剧毒",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:815547-1",
+   "https://plants.ces.ncsu.edu/plants/datura-stramonium/",
+   "https://plants.ces.ncsu.edu/plants/datura-innoxia/",
+   "https://plants.ces.ncsu.edu/plants/datura-wrightii/"
+  ],
+  "notes": "本种无自身评级；库中曼陀罗、毛曼陀罗、赖特曼陀罗及本阶段的洋金花在 NC State 均评为高毒，按多种一致借用的做法标为剧毒，此做法待确认。"
+ },
+ {
+  "id": "P5326",
+  "name_zh": "栎叶曼陀罗",
+  "name_sci": "Datura quercifolia",
+  "family": "茄科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "得克萨斯至墨西哥",
+  "life_form": "一年生草本",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "曼陀罗（库中P031）",
+  "caution": "全株含托烷类生物碱，误食可致命，严禁食用",
+  "danger": "剧毒",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:815596-1",
+   "https://plants.ces.ncsu.edu/plants/datura-stramonium/",
+   "https://plants.ces.ncsu.edu/plants/datura-innoxia/",
+   "https://plants.ces.ncsu.edu/plants/datura-wrightii/"
+  ],
+  "notes": "本种无自身评级；库中曼陀罗、毛曼陀罗、赖特曼陀罗及本阶段的洋金花在 NC State 均评为高毒，按多种一致借用的做法标为剧毒，此做法待确认。"
+ },
+ {
+  "id": "P5327",
+  "name_zh": "莱氏曼陀罗",
+  "name_sci": "Datura leichhardtii",
+  "family": "茄科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥中部和西南部",
+  "life_form": "一年生草本",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "异色曼陀罗（库中本阶段）",
+  "caution": "全株含托烷类生物碱，误食可致命，严禁食用",
+  "danger": "剧毒",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30346233-2",
+   "https://plants.ces.ncsu.edu/plants/datura-stramonium/",
+   "https://plants.ces.ncsu.edu/plants/datura-innoxia/",
+   "https://plants.ces.ncsu.edu/plants/datura-wrightii/"
+  ],
+  "notes": "本种无自身评级；库中曼陀罗、毛曼陀罗、赖特曼陀罗及本阶段的洋金花在 NC State 均评为高毒，按多种一致借用的做法标为剧毒，此做法待确认。"
+ },
+ {
+  "id": "P5328",
+  "name_zh": "火山木曼陀罗",
+  "name_sci": "Brugmansia vulcanicola",
+  "family": "茄科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "哥伦比亚西南部至厄瓜多尔中南部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "红花木曼陀罗（库中P1505）",
+  "caution": "全株含托烷类生物碱，误食可致命，严禁食用",
+  "danger": "剧毒",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:37445-2",
+   "https://plants.ces.ncsu.edu/plants/brugmansia/"
+  ],
+  "notes": "毒性依据 NC State 对木曼陀罗属的整体评价（高毒，含阿托品、东莨菪碱等），非本种专门记录。"
+ },
+ {
+  "id": "P5329",
+  "name_zh": "亚马孙木曼陀罗",
+  "name_sci": "Brugmansia insignis",
+  "family": "茄科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "南美洲西部至巴西西北部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "大花曼陀罗（库中P142）",
+  "caution": "全株含托烷类生物碱，误食可致命，严禁食用",
+  "danger": "剧毒",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:814604-1",
+   "https://plants.ces.ncsu.edu/plants/brugmansia/"
+  ],
+  "notes": "毒性依据 NC State 对木曼陀罗属的整体评价（高毒，含阿托品、东莨菪碱等），非本种专门记录。"
+ },
+ {
+  "id": "P5330",
+  "name_zh": "橙花夜香树",
+  "name_sci": "Cestrum aurantiacum",
+  "family": "茄科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至委内瑞拉",
+  "life_form": "灌木或乔木",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "夜香树（库中P1513）",
+  "caution": "全株有毒，浆果尤甚，勿误食",
+  "danger": "剧毒",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:814910-1",
+   "https://plants.ces.ncsu.edu/plants/cestrum/"
+  ],
+  "notes": "毒性依据 NC State 对夜香树属的整体评价（高毒，全株误食有毒，浆果尤甚），非本种专门记录。"
+ },
+ {
+  "id": "P5331",
+  "name_zh": "智利夜香树",
+  "name_sci": "Cestrum parqui",
+  "family": "茄科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "玻利维亚至巴西和南美洲南部",
+  "life_form": "灌木",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "夜香树（库中P1513）",
+  "caution": "全株有毒，浆果尤甚，勿误食",
+  "danger": "剧毒",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30046363-2",
+   "https://plants.ces.ncsu.edu/plants/cestrum/"
+  ],
+  "notes": "毒性依据 NC State 对夜香树属的整体评价（高毒，全株误食有毒，浆果尤甚），非本种专门记录。"
+ },
+ {
+  "id": "P5332",
+  "name_zh": "簇花夜香树",
+  "name_sci": "Cestrum fasciculatum",
+  "family": "茄科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥",
+  "life_form": "灌木",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "紫红夜香树（库中P1514）",
+  "caution": "全株有毒，浆果尤甚，勿误食",
+  "danger": "剧毒",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:815016-1",
+   "https://plants.ces.ncsu.edu/plants/cestrum/"
+  ],
+  "notes": "毒性依据 NC State 对夜香树属的整体评价（高毒，全株误食有毒，浆果尤甚），非本种专门记录。"
+ },
+ {
+  "id": "P5333",
+  "name_zh": "苦蘵",
+  "name_sci": "Physalis angulata",
+  "family": "茄科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带和亚热带美洲",
+  "life_form": "一年生草本",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "灯笼果（库中P1506）",
+  "caution": "未成熟果实和植株有毒，勿误食",
+  "danger": "剧毒",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:195334-2",
+   "https://plants.ces.ncsu.edu/plants/physalis/"
+  ],
+  "notes": "毒性依据 NC State 对酸浆属的整体评价（高毒），非本种专门记录；成熟果实的食用性本库未作判断。"
+ },
+ {
+  "id": "P5334",
+  "name_zh": "灰毛酸浆",
+  "name_sci": "Physalis grisea",
+  "family": "茄科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "一年生草本",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "毛酸浆（库中本阶段）",
+  "caution": "未成熟果实和植株有毒，勿误食",
+  "danger": "剧毒",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:969715-1",
+   "https://plants.ces.ncsu.edu/plants/physalis/"
+  ],
+  "notes": "毒性依据 NC State 对酸浆属的整体评价（高毒），非本种专门记录；成熟果实的食用性本库未作判断。"
+ },
+ {
+  "id": "P5335",
+  "name_zh": "毛酸浆",
+  "name_sci": "Physalis pubescens",
+  "family": "茄科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "美国中部和东部至热带和亚热带美洲",
+  "life_form": "一年生或二年生草本",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "灯笼果（库中P1506）",
+  "caution": "未成熟果实和植株有毒，勿误食",
+  "danger": "剧毒",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:195489-2",
+   "https://plants.ces.ncsu.edu/plants/physalis/"
+  ],
+  "notes": "毒性依据 NC State 对酸浆属的整体评价（高毒），非本种专门记录；成熟果实的食用性本库未作判断。"
+ },
+ {
+  "id": "P5336",
+  "name_zh": "弗吉尼亚酸浆",
+  "name_sci": "Physalis virginiana",
+  "family": "茄科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至墨西哥",
+  "life_form": "多年生草本",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "异叶酸浆（库中本阶段）",
+  "caution": "未成熟果实和植株有毒，勿误食",
+  "danger": "剧毒",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:817614-1",
+   "https://plants.ces.ncsu.edu/plants/physalis/"
+  ],
+  "notes": "毒性依据 NC State 对酸浆属的整体评价（高毒），非本种专门记录；成熟果实的食用性本库未作判断。"
+ },
+ {
+  "id": "P5337",
+  "name_zh": "异叶酸浆",
+  "name_sci": "Physalis heterophylla",
+  "family": "茄科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中西部和东部",
+  "life_form": "多年生草本",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "弗吉尼亚酸浆（库中本阶段）",
+  "caution": "未成熟果实和植株有毒，勿误食",
+  "danger": "剧毒",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:817429-1",
+   "https://plants.ces.ncsu.edu/plants/physalis/"
+  ],
+  "notes": "毒性依据 NC State 对酸浆属的整体评价（高毒），非本种专门记录；成熟果实的食用性本库未作判断。"
+ },
+ {
+  "id": "P5338",
+  "name_zh": "郊狼烟草",
+  "name_sci": "Nicotiana attenuata",
+  "family": "茄科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至墨西哥西北部、瓜达卢佩岛",
+  "life_form": "一年生草本",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "烟草（库中P1495）",
+  "caution": "全株含烟碱，误食可致命",
+  "danger": "剧毒",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:816860-1",
+   "https://plants.ces.ncsu.edu/plants/nicotiana-tabacum/",
+   "https://plants.ces.ncsu.edu/plants/nicotiana-sylvestris/",
+   "https://plants.ces.ncsu.edu/plants/nicotiana-glauca/"
+  ],
+  "notes": "本种无自身评级；库中烟草、林烟草、光烟草在 NC State 均评为高毒，按多种一致借用的做法标为剧毒，此做法待确认。"
+ },
+ {
+  "id": "P5339",
+  "name_zh": "沙漠烟草",
+  "name_sci": "Nicotiana obtusifolia",
+  "family": "茄科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国西南部和中部至墨西哥",
+  "life_form": "一年生或多年生草本",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "郊狼烟草（库中本阶段）",
+  "caution": "全株含烟碱，误食可致命",
+  "danger": "剧毒",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:817008-1",
+   "https://plants.ces.ncsu.edu/plants/nicotiana-tabacum/",
+   "https://plants.ces.ncsu.edu/plants/nicotiana-sylvestris/",
+   "https://plants.ces.ncsu.edu/plants/nicotiana-glauca/"
+  ],
+  "notes": "本种无自身评级；库中烟草、林烟草、光烟草在 NC State 均评为高毒，按多种一致借用的做法标为剧毒，此做法待确认。"
+ },
+ {
+  "id": "P5340",
+  "name_zh": "本氏烟草",
+  "name_sci": "Nicotiana benthamiana",
+  "family": "茄科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "西澳大利亚北部",
+  "life_form": "一年生草本",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "花烟草（库中P1497）",
+  "caution": "全株含烟碱，误食可致命",
+  "danger": "剧毒",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:816868-1",
+   "https://plants.ces.ncsu.edu/plants/nicotiana-tabacum/",
+   "https://plants.ces.ncsu.edu/plants/nicotiana-sylvestris/",
+   "https://plants.ces.ncsu.edu/plants/nicotiana-glauca/"
+  ],
+  "notes": "本种无自身评级；库中烟草、林烟草、光烟草在 NC State 均评为高毒，按多种一致借用的做法标为剧毒，此做法待确认。"
+ },
+ {
+  "id": "P5341",
+  "name_zh": "变色花烟草",
+  "name_sci": "Nicotiana mutabilis",
+  "family": "茄科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西南里奥格兰德东北部",
+  "life_form": "一年生草本或亚灌木",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "花烟草（库中P1497）",
+  "caution": "全株含烟碱，误食可致命",
+  "danger": "剧毒",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:325975-2",
+   "https://plants.ces.ncsu.edu/plants/nicotiana-tabacum/",
+   "https://plants.ces.ncsu.edu/plants/nicotiana-sylvestris/",
+   "https://plants.ces.ncsu.edu/plants/nicotiana-glauca/"
+  ],
+  "notes": "本种无自身评级；库中烟草、林烟草、光烟草在 NC State 均评为高毒，按多种一致借用的做法标为剧毒，此做法待确认。"
+ },
+ {
+  "id": "P5342",
+  "name_zh": "美洲龙葵",
+  "name_sci": "Solanum americanum",
+  "family": "茄科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "加拿大西部至热带和亚热带美洲",
+  "life_form": "一年生或多年生草本",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "龙葵（库中P096）",
+  "caution": "叶和浆果有毒，误食可致命",
+  "danger": "剧毒",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:238279-2",
+   "https://plants.ces.ncsu.edu/plants/solanum-americanum/"
+  ],
+  "notes": "NC State 本种页面评为高毒，含龙葵碱。POWO 的“用作毒物”标签未作为依据。"
+ },
+ {
+  "id": "P5343",
+  "name_zh": "袋鼠苹果",
+  "name_sci": "Solanum aviculare",
+  "family": "茄科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰东部至维多利亚、豪勋爵岛、新西兰",
+  "life_form": "灌木",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "树番茄（库中P1486）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:818376-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 茄属库中各种评级高低不一（无至剧毒），按规则未借用。"
+ },
+ {
+  "id": "P5344",
+  "name_zh": "蒜芥茄",
+  "name_sci": "Solanum sisymbriifolium",
+  "family": "茄科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "热带南美洲南部",
+  "life_form": "一年生草本或亚灌木",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "北美刺茄（库中P1484）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:330681-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 茄属库中各种评级高低不一（无至剧毒），按规则未借用。"
+ },
+ {
+  "id": "P5345",
+  "name_zh": "大花茄",
+  "name_sci": "Solanum wendlandii",
+  "family": "茄科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至热带南美洲",
+  "life_form": "蔓生灌木或木质藤本",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "素馨叶白英（库中P1491）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:240016-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 茄属库中各种评级高低不一（无至剧毒），按规则未借用。"
+ },
+ {
+  "id": "P5346",
+  "name_zh": "悬星花",
+  "name_sci": "Solanum seaforthianum",
+  "family": "茄科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "加勒比地区、墨西哥至委内瑞拉、巴西",
+  "life_form": "木质藤本",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "大花茄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:316949-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 茄属库中各种评级高低不一（无至剧毒），按规则未借用。 POWO 的“用作毒物”标签未作为依据。"
+ },
+ {
+  "id": "P5347",
+  "name_zh": "野烟叶",
+  "name_sci": "Solanum mauritianum",
+  "family": "茄科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东南部和南部至阿根廷",
+  "life_form": "灌木或乔木",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "水茄（库中P1489）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:330666-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 茄属库中各种评级高低不一（无至剧毒），按规则未借用。 POWO 的“用作毒物”标签未作为依据。"
+ },
+ {
+  "id": "P5348",
+  "name_zh": "智利茄",
+  "name_sci": "Solanum crispum",
+  "family": "茄科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "智利中部和南部至阿根廷",
+  "life_form": "蔓生灌木或乔木",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "大花茄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:818846-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 茄属库中各种评级高低不一（无至剧毒），按规则未借用。"
+ },
+ {
+  "id": "P5349",
+  "name_zh": "刺萼龙葵",
+  "name_sci": "Solanum rostratum",
+  "family": "茄科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和南部至墨西哥",
+  "life_form": "一年生草本",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "北美刺茄（库中P1484）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:820804-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 茄属库中各种评级高低不一（无至剧毒），按规则未借用。"
+ },
+ {
+  "id": "P5350",
+  "name_zh": "乳茄",
+  "name_sci": "Solanum mammosum",
+  "family": "茄科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带美洲",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "珊瑚樱（库中P1485）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:285235-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 茄属库中各种评级高低不一（无至剧毒），按规则未借用。 POWO 的“用作毒物”标签未作为依据。"
+ },
+ {
+  "id": "P5351",
+  "name_zh": "非洲红茄",
+  "name_sci": "Solanum aethiopicum",
+  "family": "茄科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "非洲东北部栽培起源",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "茄（库中P378）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:818158-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 茄属库中各种评级高低不一（无至剧毒），按规则未借用。"
+ },
+ {
+  "id": "P5352",
+  "name_zh": "大果茄",
+  "name_sci": "Solanum macrocarpon",
+  "family": "茄科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲、科摩罗、马达加斯加",
+  "life_form": "灌木",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "非洲红茄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:819941-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 茄属库中各种评级高低不一（无至剧毒），按规则未借用。"
+ },
+ {
+  "id": "P5353",
+  "name_zh": "牛茄子",
+  "name_sci": "Solanum capsicoides",
+  "family": "茄科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "热带南美洲南部",
+  "life_form": "一年生草本或亚灌木",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "珊瑚樱（库中P1485）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:330645-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 茄属库中各种评级高低不一（无至剧毒），按规则未借用。 POWO 的“用作毒物”标签未作为依据。"
+ },
+ {
+  "id": "P5354",
+  "name_zh": "白英",
+  "name_sci": "Solanum lyratum",
+  "family": "茄科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至东亚温带和中南半岛",
+  "life_form": "蔓生灌木或藤本",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "欧白英（库中P1483）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:927300-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 茄属库中各种评级高低不一（无至剧毒），按规则未借用。"
+ },
+ {
+  "id": "P5355",
+  "name_zh": "欧洲枸杞",
+  "name_sci": "Lycium europaeum",
+  "family": "茄科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "地中海地区",
+  "life_form": "灌木或乔木",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "枸杞（库中P1502）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:816435-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 枸杞属库中各种评级不一致（无与注意），按规则未借用。"
+ },
+ {
+  "id": "P5356",
+  "name_zh": "橙花茄",
+  "name_sci": "Streptosolen jamesonii",
+  "family": "茄科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "厄瓜多尔至秘鲁",
+  "life_form": "灌木",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "蓝花茄（库中P1518）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:821609-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5357",
+  "name_zh": "紫花茄木",
+  "name_sci": "Iochroma cyaneum",
+  "family": "茄科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "厄瓜多尔至秘鲁",
+  "life_form": "灌木",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "蓝花茄（库中P1518）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:815974-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5358",
+  "name_zh": "白花天仙子",
+  "name_sci": "Hyoscyamus albus",
+  "family": "茄科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚、地中海地区至伊拉克北部和阿拉伯半岛",
+  "life_form": "一年生或二年生草本",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "天仙子（库中P134）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:815886-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅一种有评级，按同属仅一种有评级不借用的做法未借用。"
+ },
+ {
+  "id": "P5359",
+  "name_zh": "金色天仙子",
+  "name_sci": "Hyoscyamus aureus",
+  "family": "茄科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "地中海东部至伊拉克西北部",
+  "life_form": "二年生或多年生草本",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "白花天仙子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:815891-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅一种有评级，按同属仅一种有评级不借用的做法未借用。"
+ },
+ {
+  "id": "P5360",
+  "name_zh": "东莨菪",
+  "name_sci": "Scopolia japonica",
+  "family": "茄科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "朝鲜半岛、日本中部和南部",
+  "life_form": "多年生草本",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "欧赛莨菪（库中P1510）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:818000-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅一种有评级，按同属仅一种有评级不借用的做法未借用。"
+ },
+ {
+  "id": "P5361",
+  "name_zh": "泡囊草",
+  "name_sci": "Physochlaina physaloides",
+  "family": "茄科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚至中国北部",
+  "life_form": "多年生草本",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "山莨菪（库中P1511）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:817642-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5362",
+  "name_zh": "东方泡囊草",
+  "name_sci": "Physochlaina orientalis",
+  "family": "茄科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其东北部至伊朗西北部",
+  "life_form": "多年生草本",
+  "key_features": "叶互生，无托叶",
+  "leaf": "单叶全缘、分裂或为羽状复叶",
+  "flower": "花冠合瓣，辐状、钟状或漏斗状，裂片常五枚",
+  "fruit": "浆果或蒴果",
+  "confusables": "泡囊草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P134",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:817641-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
