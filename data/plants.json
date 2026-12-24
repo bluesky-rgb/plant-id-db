@@ -146595,5 +146595,1039 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:316731-2"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5923",
+  "name_zh": "宾州薹草",
+  "name_sci": "Carex pensylvanica",
+  "family": "莎草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中北部和东部",
+  "life_form": "多年生根茎草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "车前叶薹草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30010283-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5924",
+  "name_zh": "车前叶薹草（泡泡纱薹草）",
+  "name_sci": "Carex plantaginea",
+  "family": "莎草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中北部和东部",
+  "life_form": "多年生丛生草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "宽叶薹草（库中P955）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:301610-1",
+   "https://plants.ces.ncsu.edu/plants/carex-plantaginea/"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 本种页面未给出毒性评级（NR）。"
+ },
+ {
+  "id": "P5925",
+  "name_zh": "蓝绿薹草（灰叶薹草）",
+  "name_sci": "Carex flacca",
+  "family": "莎草科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲、地中海至巴基斯坦",
+  "life_form": "多年生根茎草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "沙生薹草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:299756-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5926",
+  "name_zh": "高秆薹草",
+  "name_sci": "Carex elata",
+  "family": "莎草科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至伊朗",
+  "life_form": "多年生丛生草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "簇生薹草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:299596-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5927",
+  "name_zh": "河岸薹草",
+  "name_sci": "Carex riparia",
+  "family": "莎草科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至中亚",
+  "life_form": "多年生根茎草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "假莎草薹草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30019363-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5928",
+  "name_zh": "沙生薹草",
+  "name_sci": "Carex arenaria",
+  "family": "莎草科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲西部和北部至俄罗斯欧洲部分西北部",
+  "life_form": "多年生根茎草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "蓝绿薹草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:298633-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5929",
+  "name_zh": "发状薹草（新西兰发草）",
+  "name_sci": "Carex comans",
+  "family": "莎草科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰",
+  "life_form": "多年生丛生草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "布氏薹草（库中P957）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:299205-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5930",
+  "name_zh": "橙褐薹草",
+  "name_sci": "Carex testacea",
+  "family": "莎草科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰",
+  "life_form": "多年生丛生草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "发状薹草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:302617-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5931",
+  "name_zh": "崖棕（花叶崖棕）",
+  "name_sci": "Carex siderosticta",
+  "family": "莎草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国北部和东部、日本",
+  "life_form": "多年生根茎草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "宽叶薹草（库中P955）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:302252-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5932",
+  "name_zh": "格氏薹草（钉锤薹草）",
+  "name_sci": "Carex grayi",
+  "family": "莎草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中北部和东部",
+  "life_form": "多年生丛生草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "假莎草薹草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:46283-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5933",
+  "name_zh": "棕榈叶薹草",
+  "name_sci": "Carex muskingumensis",
+  "family": "莎草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中东部",
+  "life_form": "多年生丛生草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "垂穗薹草（库中P954）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:46700-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5934",
+  "name_zh": "假莎草薹草",
+  "name_sci": "Carex pseudocyperus",
+  "family": "莎草科",
+  "continents": [
+   "北美洲",
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "大洋洲"
+  ],
+  "distribution": "北半球温带和亚热带至菲律宾、新西兰",
+  "life_form": "多年生丛生草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "垂穗薹草（库中P954）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:301736-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5935",
+  "name_zh": "簇生薹草（塔丛薹草）",
+  "name_sci": "Carex stricta",
+  "family": "莎草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中部和东部",
+  "life_form": "多年生丛生草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "高秆薹草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30020383-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5936",
+  "name_zh": "黑穗薹草",
+  "name_sci": "Carex nigra",
+  "family": "莎草科",
+  "continents": [
+   "北美洲",
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "北半球温带",
+  "life_form": "多年生根茎草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "灰株薹草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30066383-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5937",
+  "name_zh": "美洲狐薹草",
+  "name_sci": "Carex vulpinoidea",
+  "family": "莎草科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "加拿大南部至墨西哥、伊斯帕尼奥拉岛、哥伦比亚至厄瓜多尔",
+  "life_form": "多年生丛生草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "欧洲狐薹草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:324494-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5938",
+  "name_zh": "灰株薹草（喙果薹草）",
+  "name_sci": "Carex rostrata",
+  "family": "莎草科",
+  "continents": [
+   "北美洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "亚北极和温带欧亚、亚北极美洲至美国北部",
+  "life_form": "多年生根茎草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "黑穗薹草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:302002-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5939",
+  "name_zh": "欧洲狐薹草",
+  "name_sci": "Carex vulpina",
+  "family": "莎草科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至新疆",
+  "life_form": "多年生丛生草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "美洲狐薹草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:302952-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5940",
+  "name_zh": "瓶刷薹草",
+  "name_sci": "Carex comosa",
+  "family": "莎草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大南部至墨西哥",
+  "life_form": "多年生丛生草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "假莎草薹草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:299212-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5941",
+  "name_zh": "黄果薹草",
+  "name_sci": "Carex flava",
+  "family": "莎草科",
+  "continents": [
+   "北美洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至伊朗西北部、西伯利亚、加拿大至美国中北部和东北部",
+  "life_form": "多年生丛生草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "蓝绿薹草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30043428-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5942",
+  "name_zh": "油莎草（虎坚果）",
+  "name_sci": "Cyperus esculentus",
+  "family": "莎草科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带至北美洲",
+  "life_form": "多年生块茎草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "香附子（库中P953）",
+  "caution": "可食用（块茎）",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:300668-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5943",
+  "name_zh": "畦畔莎草",
+  "name_sci": "Cyperus haspan",
+  "family": "莎草科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带",
+  "life_form": "一年生或多年生草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "异型莎草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:304701-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5944",
+  "name_zh": "异型莎草",
+  "name_sci": "Cyperus difformis",
+  "family": "莎草科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "旧世界热带和亚热带至澳大利亚",
+  "life_form": "一年生或多年生草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "碎米莎草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:304311-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5945",
+  "name_zh": "矮纸莎草",
+  "name_sci": "Cyperus prolifer",
+  "family": "莎草科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "索马里至南非、西印度洋岛屿",
+  "life_form": "多年生根茎草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "纸莎草（库中P300）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:305624-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5946",
+  "name_zh": "高秆莎草（美洲莎草）",
+  "name_sci": "Cyperus eragrostis",
+  "family": "莎草科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "大洋洲"
+  ],
+  "distribution": "复活节岛、美洲",
+  "life_form": "多年生根茎草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "风车草（库中P952）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:304426-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5947",
+  "name_zh": "碎米莎草",
+  "name_sci": "Cyperus iria",
+  "family": "莎草科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "旧世界热带和亚热带至中亚",
+  "life_form": "一年生或多年生草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "异型莎草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:304844-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5948",
+  "name_zh": "多脉莎草",
+  "name_sci": "Cyperus diffusus",
+  "family": "莎草科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带亚洲至昆士兰",
+  "life_form": "多年生根茎草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "风车草（库中P952）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:304313-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5949",
+  "name_zh": "断节莎",
+  "name_sci": "Cyperus odoratus",
+  "family": "莎草科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带至北美洲",
+  "life_form": "一年生或多年生草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "扁穗莎草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:74939-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5950",
+  "name_zh": "扁穗莎草",
+  "name_sci": "Cyperus compressus",
+  "family": "莎草科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带",
+  "life_form": "一年生草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "断节莎（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:304155-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5951",
+  "name_zh": "巨莎草",
+  "name_sci": "Cyperus giganteus",
+  "family": "莎草科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带和亚热带美洲",
+  "life_form": "多年生根茎草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "纸莎草（库中P300）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:304595-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5952",
+  "name_zh": "砖子苗",
+  "name_sci": "Cyperus cyperinus",
+  "family": "莎草科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "塞舌尔、热带和亚热带亚洲至太平洋岛屿",
+  "life_form": "多年生根茎草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "香附子（库中P953）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:304256-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5953",
+  "name_zh": "羊毛藨草",
+  "name_sci": "Scirpus cyperinus",
+  "family": "莎草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中南部和东部至美国、墨西哥东部",
+  "life_form": "多年生根茎草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "林生藨草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:313460-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5954",
+  "name_zh": "林生藨草",
+  "name_sci": "Scirpus sylvaticus",
+  "family": "莎草科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至中亚和高加索",
+  "life_form": "多年生草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "羊毛藨草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:314368-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5955",
+  "name_zh": "欧洲水葱（湖生藨草）",
+  "name_sci": "Schoenoplectus lacustris",
+  "family": "莎草科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲、地中海至蒙古、日本中部、南非",
+  "life_form": "多年生根茎草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "水葱（库中P958）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1019162-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5956",
+  "name_zh": "海三棱藨草（扁秆荆三棱）",
+  "name_sci": "Bolboschoenus maritimus",
+  "family": "莎草科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "大洋洲"
+  ],
+  "distribution": "温带和亚热带",
+  "life_form": "多年生挺水草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "欧洲水葱（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:298094-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5957",
+  "name_zh": "两歧飘拂草",
+  "name_sci": "Fimbristylis dichotoma",
+  "family": "莎草科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带",
+  "life_form": "一年生或多年生草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "牛毛毡（库中P959）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:307853-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5958",
+  "name_zh": "克拉莎",
+  "name_sci": "Cladium mariscus",
+  "family": "莎草科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "大洋洲"
+  ],
+  "distribution": "美洲、亚速尔群岛、温带欧亚、北非、澳大利亚至西南太平洋",
+  "life_form": "多年生根茎草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "北美克拉莎（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:303489-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5959",
+  "name_zh": "北美克拉莎",
+  "name_sci": "Cladium mariscoides",
+  "family": "莎草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大南部和东部至美国中东部和东部",
+  "life_form": "多年生根茎草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "克拉莎（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:303487-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5960",
+  "name_zh": "细莞（光纤草）",
+  "name_sci": "Isolepis cernua",
+  "family": "莎草科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "大洋洲"
+  ],
+  "distribution": "温带至安第斯山脉",
+  "life_form": "一年生或多年生草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "牛毛毡（库中P959）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:309238-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5961",
+  "name_zh": "宽叶羊胡子草",
+  "name_sci": "Eriophorum latifolium",
+  "family": "莎草科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至高加索、蒙古、朝鲜北部",
+  "life_form": "多年生丛生草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "东方羊胡子草（库中P714）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:307375-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5962",
+  "name_zh": "沼泽荸荠",
+  "name_sci": "Eleocharis palustris",
+  "family": "莎草科",
+  "continents": [
+   "北美洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "北半球温带至喜马拉雅",
+  "life_form": "多年生根茎草本",
+  "key_features": "草本，秆常三棱形，实心，无节",
+  "leaf": "叶常三列，叶鞘闭合，叶舌不明显",
+  "flower": "小穗由螺旋或二列排列的鳞片组成，花被退化为刚毛或缺",
+  "fruit": "小坚果，常三棱形或双凸状",
+  "confusables": "荸荠（库中P450）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P149",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1094314-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
