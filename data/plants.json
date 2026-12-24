@@ -151513,5 +151513,969 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:119444-2"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6123",
+  "name_zh": "墨西哥箬棕",
+  "name_sci": "Sabal mexicana",
+  "family": "棕榈科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "得克萨斯南部至哥斯达黎加西南部",
+  "life_form": "乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "菜棕（库中P1087）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:669717-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6124",
+  "name_zh": "马氏棕榈",
+  "name_sci": "Trachycarpus martianus",
+  "family": "棕榈科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅中部至中国中南部和缅甸北部",
+  "life_form": "乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "棕榈（库中P1083）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:670185-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6125",
+  "name_zh": "塔基尔棕榈",
+  "name_sci": "Trachycarpus takil",
+  "family": "棕榈科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅西部中段和中部",
+  "life_form": "乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "马氏棕榈（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:670187-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6126",
+  "name_zh": "矮棕竹",
+  "name_sci": "Rhapis humilis",
+  "family": "棕榈科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南东南部、广西、贵州）",
+  "life_form": "灌木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "棕竹（库中P361）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:669582-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6127",
+  "name_zh": "圆叶蒲葵",
+  "name_sci": "Saribus rotundifolius",
+  "family": "棕榈科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "婆罗洲（邦吉群岛）至新几内亚（拉贾安帕特群岛）",
+  "life_form": "乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "蒲葵（库中P1084）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:669832-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6128",
+  "name_zh": "大叶蒲葵",
+  "name_sci": "Livistona saribus",
+  "family": "棕榈科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中南半岛至马来西亚西部和中部",
+  "life_form": "乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "蒲葵（库中P1084）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:668068-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6129",
+  "name_zh": "无刺蒲葵",
+  "name_sci": "Livistona inermis",
+  "family": "棕榈科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "北领地北部和东北部至昆士兰西北部",
+  "life_form": "乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "澳洲蒲葵（库中P1116）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:668040-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6130",
+  "name_zh": "猫尾袖珍椰（瀑布椰）",
+  "name_sci": "Chamaedorea cataractarum",
+  "family": "棕榈科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥南部",
+  "life_form": "灌木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "袖珍椰子（库中P359）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:54852-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅雪佛里椰子有本种评级（NC State 低毒），按规则不借用（见待定问题 25）。"
+ },
+ {
+  "id": "P6131",
+  "name_zh": "金属袖珍椰",
+  "name_sci": "Chamaedorea metallica",
+  "family": "棕榈科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（韦拉克鲁斯、瓦哈卡）",
+  "life_form": "灌木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "袖珍椰子（库中P359）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:54908-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅雪佛里椰子有本种评级（NC State 低毒），按规则不借用（见待定问题 25）。"
+ },
+ {
+  "id": "P6132",
+  "name_zh": "根茎袖珍椰",
+  "name_sci": "Chamaedorea radicalis",
+  "family": "棕榈科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥东北部",
+  "life_form": "灌木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "雪佛里椰子（库中P1122）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:54939-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅雪佛里椰子有本种评级（NC State 低毒），按规则不借用（见待定问题 25）。"
+ },
+ {
+  "id": "P6133",
+  "name_zh": "小穗袖珍椰",
+  "name_sci": "Chamaedorea microspadix",
+  "family": "棕榈科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（克雷塔罗至韦拉克鲁斯和普埃布拉）",
+  "life_form": "灌木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "雪佛里椰子（库中P1122）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:54912-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅雪佛里椰子有本种评级（NC State 低毒），按规则不借用（见待定问题 25）。"
+ },
+ {
+  "id": "P6134",
+  "name_zh": "董棕",
+  "name_sci": "Caryota obtusa",
+  "family": "棕榈科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿鲁纳恰尔邦至中国（云南南部）和中南半岛",
+  "life_form": "乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "孔雀椰子（库中P1103）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:665622-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅短穗鱼尾葵有本种评级（NC State 低毒），按规则不借用（见待定问题 25）。"
+ },
+ {
+  "id": "P6135",
+  "name_zh": "双籽棕",
+  "name_sci": "Arenga caudata",
+  "family": "棕榈科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（广西）至中南半岛和马来半岛",
+  "life_form": "灌木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "桄榔（库中P1102）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:664247-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6136",
+  "name_zh": "三药槟榔",
+  "name_sci": "Areca triandra",
+  "family": "棕榈科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿鲁纳恰尔邦至马来西亚西部和中部",
+  "life_form": "灌木或乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "槟榔（库中P177）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:664230-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅槟榔有评级来源，按规则不借用（见待定问题 25）。"
+ },
+ {
+  "id": "P6137",
+  "name_zh": "红领槟榔",
+  "name_sci": "Areca vestiaria",
+  "family": "棕榈科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "苏拉威西至马鲁古",
+  "life_form": "乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "槟榔（库中P177）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:664234-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅槟榔有评级来源，按规则不借用（见待定问题 25）。"
+ },
+ {
+  "id": "P6138",
+  "name_zh": "维奇椰子",
+  "name_sci": "Veitchia joannis",
+  "family": "棕榈科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "斐济",
+  "life_form": "乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "圣诞椰子（库中P1113）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:670211-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6139",
+  "name_zh": "木匠椰子",
+  "name_sci": "Carpentaria acuminata",
+  "family": "棕榈科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "北领地北部",
+  "life_form": "乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "圣诞椰子（库中P1113）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:665592-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6140",
+  "name_zh": "棍棒椰子",
+  "name_sci": "Hyophorbe verschaffeltii",
+  "family": "棕榈科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "罗德里格斯岛",
+  "life_form": "乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "酒瓶椰子（库中P737）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:667456-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6141",
+  "name_zh": "蓝脉棕",
+  "name_sci": "Latania loddigesii",
+  "family": "棕榈科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "毛里求斯",
+  "life_form": "乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "红脉棕（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:667782-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6142",
+  "name_zh": "红脉棕",
+  "name_sci": "Latania lontaroides",
+  "family": "棕榈科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "留尼汪",
+  "life_form": "乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "蓝脉棕（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:667783-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6143",
+  "name_zh": "瓜达卢佩棕",
+  "name_sci": "Brahea edulis",
+  "family": "棕榈科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "瓜达卢佩岛",
+  "life_form": "乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "蓝棕（库中P1107）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:664901-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6144",
+  "name_zh": "飓风椰子",
+  "name_sci": "Dictyosperma album",
+  "family": "棕榈科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马斯克林群岛",
+  "life_form": "乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "国王椰子（库中P1114）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:666678-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6145",
+  "name_zh": "头状布迪椰",
+  "name_sci": "Butia capitata",
+  "family": "棕榈科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（巴伊亚、戈亚斯、米纳斯吉拉斯）",
+  "life_form": "乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "布迪椰子（库中P1089）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:38705-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6146",
+  "name_zh": "亚塔伊布迪椰",
+  "name_sci": "Butia yatay",
+  "family": "棕榈科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（南里奥格兰德）至阿根廷东北部",
+  "life_form": "乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "头状布迪椰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:38727-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6147",
+  "name_zh": "科胡恩棕",
+  "name_sci": "Attalea cohune",
+  "family": "棕榈科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥南部至洪都拉斯、哥伦比亚（马格达莱纳河谷）",
+  "life_form": "灌木或乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "巴巴苏棕（库中P1109）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:26558-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6148",
+  "name_zh": "墨西哥星果椰",
+  "name_sci": "Astrocaryum mexicanum",
+  "family": "棕榈科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥南部至中美洲",
+  "life_form": "灌木或乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "刺干椰（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:664332-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6149",
+  "name_zh": "刺干椰（大果刺椰）",
+  "name_sci": "Acrocomia aculeata",
+  "family": "棕榈科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥南部至巴西、加勒比地区",
+  "life_form": "乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "桃棕（库中P548）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:663914-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6150",
+  "name_zh": "冠状金山葵",
+  "name_sci": "Syagrus coronata",
+  "family": "棕榈科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东北部（至米纳斯吉拉斯北部）",
+  "life_form": "乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "金山葵（库中P1090）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:246926-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6151",
+  "name_zh": "岩海枣",
+  "name_sci": "Phoenix rupicola",
+  "family": "棕榈科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅东部至孟加拉",
+  "life_form": "乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "林刺葵（库中P1097）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:668946-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6152",
+  "name_zh": "刺葵",
+  "name_sci": "Phoenix loureiroi",
+  "family": "棕榈科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中国南部和菲律宾",
+  "life_form": "灌木或乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "江边刺葵（库中P1096）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:668930-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6153",
+  "name_zh": "蓝灰省藤",
+  "name_sci": "Calamus caesius",
+  "family": "棕榈科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "泰国半岛至菲律宾（巴拉望）",
+  "life_form": "木质藤本",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "印度省藤（库中P538）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:665011-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6154",
+  "name_zh": "高大贝叶棕",
+  "name_sci": "Corypha utan",
+  "family": "棕榈科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "阿萨姆至澳大利亚北部",
+  "life_form": "乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "贝叶棕（库中P1100）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:666349-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6155",
+  "name_zh": "非洲糖棕",
+  "name_sci": "Borassus aethiopum",
+  "family": "棕榈科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带和南部非洲、科摩罗、马达加斯加西北部",
+  "life_form": "乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "糖棕（库中P1099）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:664869-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6156",
+  "name_zh": "白背银棕",
+  "name_sci": "Leucothrinax morrisii",
+  "family": "棕榈科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "佛罗里达群岛至加勒比地区",
+  "life_form": "灌木或乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "银棕（库中P1120）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60448302-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6157",
+  "name_zh": "南非姜果棕",
+  "name_sci": "Hyphaene coriacea",
+  "family": "棕榈科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "埃塞俄比亚至南非、马约特、马达加斯加西部",
+  "life_form": "灌木或乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "埃及姜果棕（库中P1110）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:667492-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6158",
+  "name_zh": "僵尸棕",
+  "name_sci": "Zombia antillarum",
+  "family": "棕榈科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "伊斯帕尼奥拉岛",
+  "life_form": "灌木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "针棕（库中P1117）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:670338-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6159",
+  "name_zh": "肯氏假槟榔",
+  "name_sci": "Archontophoenix cunninghamiana",
+  "family": "棕榈科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部",
+  "life_form": "乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "假槟榔（库中P1094）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:134734-3"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6160",
+  "name_zh": "马扎里棕",
+  "name_sci": "Nannorrhops ritchieana",
+  "family": "棕榈科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿拉伯半岛南部经伊朗至巴基斯坦",
+  "life_form": "灌木或乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "欧洲矮棕（库中P221）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60468188-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6161",
+  "name_zh": "樱桃椰子",
+  "name_sci": "Pseudophoenix sargentii",
+  "family": "棕榈科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "佛罗里达南部至加勒比地区、墨西哥东南部至伯利兹",
+  "life_form": "乔木",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "王棕（库中P1086）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:311149-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6162",
+  "name_zh": "钻石棕",
+  "name_sci": "Johannesteijsmannia altifrons",
+  "family": "棕榈科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "泰国半岛南部至马来西亚西部",
+  "life_form": "无茎棕榈",
+  "key_features": "木本单子叶植物，茎常不分枝，顶生叶丛",
+  "leaf": "叶大型，掌状或羽状分裂，叶柄基部成鞘",
+  "flower": "肉穗状或圆锥状花序生于叶间或叶下，花小",
+  "fruit": "核果或浆果，常具纤维质中果皮",
+  "confusables": "圆叶轴榈（库中P557）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P154",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:667632-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
