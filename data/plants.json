@@ -124849,5 +124849,980 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:330613-1"
   ],
   "notes": "未见本种的毒性评级来源。 NC State 白珠属总页只有“有毒”标签、无评级；按只借评级不借警告的规则未借用。"
+ },
+ {
+  "id": "P5043",
+  "name_zh": "常绿小叶栒子",
+  "name_sci": "Cotoneaster integrifolius",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国（四川、云南、贵州）",
+  "life_form": "灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "平枝栒子（库中P922）",
+  "caution": "果实避免误食",
+  "danger": "有毒",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:722537-1",
+   "https://plants.ces.ncsu.edu/plants/cotoneaster-integrifolius/"
+  ],
+  "notes": "NC State 本种页面评为中毒，称果实误食可致胃肠炎。"
+ },
+ {
+  "id": "P5044",
+  "name_zh": "柳叶栒子",
+  "name_sci": "Cotoneaster salicifolius",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中南部（至湖南）",
+  "life_form": "灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "散生栒子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:722667-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅常绿小叶栒子有 NC State 评级（中毒），按同属仅一种有评级不借用的做法，此处未借用。"
+ },
+ {
+  "id": "P5045",
+  "name_zh": "散生栒子",
+  "name_sci": "Cotoneaster divaricatus",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国",
+  "life_form": "灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "平枝栒子（库中P922）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:722476-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 有本种页面，但未给出人体毒性评级（NR）。"
+ },
+ {
+  "id": "P5046",
+  "name_zh": "矮生栒子",
+  "name_sci": "Cotoneaster dammeri",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "平枝栒子（库中P922）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:722466-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅常绿小叶栒子有 NC State 评级（中毒），按同属仅一种有评级不借用的做法，此处未借用。"
+ },
+ {
+  "id": "P5047",
+  "name_zh": "耐寒栒子",
+  "name_sci": "Cotoneaster frigidus",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至西藏和缅甸北部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "柳叶栒子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:722495-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅常绿小叶栒子有 NC State 评级（中毒），按同属仅一种有评级不借用的做法，此处未借用。"
+ },
+ {
+  "id": "P5048",
+  "name_zh": "全缘栒子",
+  "name_sci": "Cotoneaster integerrimus",
+  "family": "蔷薇科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至朝鲜北部和西喜马拉雅",
+  "life_form": "灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "常绿小叶栒子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:722536-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅常绿小叶栒子有 NC State 评级（中毒），按同属仅一种有评级不借用的做法，此处未借用。"
+ },
+ {
+  "id": "P5049",
+  "name_zh": "北美秀丽花楸",
+  "name_sci": "Sorbus decora",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚北极美洲至美国中北部和东北部",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "美洲花楸（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:240783-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5050",
+  "name_zh": "锡特卡花楸",
+  "name_sci": "Sorbus sitchensis",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "阿拉斯加至美国西部",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "西部花楸（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:741978-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5051",
+  "name_zh": "七灶花楸",
+  "name_sci": "Sorbus commixta",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部至朝鲜半岛、库页岛至日本",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "欧洲花楸（库中P200）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:741676-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5052",
+  "name_zh": "西部花楸",
+  "name_sci": "Sorbus scopulina",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚北极美洲至美国西部和中西部",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "锡特卡花楸（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:240791-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5053",
+  "name_zh": "美洲花楸",
+  "name_sci": "Sorbus americana",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中北部和东部",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "欧洲花楸（库中P200）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:240773-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 有本种页面，但未给出人体毒性评级（NR）。"
+ },
+ {
+  "id": "P5054",
+  "name_zh": "北京花楸",
+  "name_sci": "Sorbus discolor",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国北部和中东部",
+  "life_form": "乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "七灶花楸（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:741708-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5055",
+  "name_zh": "北悬钩子",
+  "name_sci": "Rubus arcticus",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "亚北极地区至美国西北部和日本北部",
+  "life_form": "亚灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "云莓（库中P710）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30013297-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5056",
+  "name_zh": "欧洲木莓",
+  "name_sci": "Rubus caesius",
+  "family": "蔷薇科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至新疆和西喜马拉雅、非洲西北部、阿拉伯半岛西南部",
+  "life_form": "蔓生灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "喜马拉雅黑莓（库中P1260）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:735608-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5057",
+  "name_zh": "石生悬钩子",
+  "name_sci": "Rubus saxatilis",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "格陵兰、欧洲至俄罗斯远东和西喜马拉雅",
+  "life_form": "亚灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "北悬钩子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:739981-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5058",
+  "name_zh": "紫花悬钩子",
+  "name_sci": "Rubus odoratus",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中北部和东部",
+  "life_form": "灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "糙莓（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:223359-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5059",
+  "name_zh": "鲑莓",
+  "name_sci": "Rubus spectabilis",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "阿拉斯加至美国西部",
+  "life_form": "亚灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "红树莓（库中P1259）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:223579-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5060",
+  "name_zh": "红泡刺藤",
+  "name_sci": "Rubus niveus",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿富汗至中国中部和中南半岛、爪哇",
+  "life_form": "蔓生灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "黑树莓（库中P1262）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:738660-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5061",
+  "name_zh": "空心泡",
+  "name_sci": "Rubus rosifolius",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中国中部和南部至热带亚洲",
+  "life_form": "多年生草本",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "茅莓（库中P1261）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:739800-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5062",
+  "name_zh": "糙莓",
+  "name_sci": "Rubus parviflorus",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "阿拉斯加至美国西部和中东部及墨西哥北部",
+  "life_form": "亚灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "紫花悬钩子（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:298093-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5063",
+  "name_zh": "椭圆悬钩子",
+  "name_sci": "Rubus ellipticus",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中国南部和中南半岛、台湾至菲律宾",
+  "life_form": "攀援灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "喜马拉雅黑莓（库中P1260）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:736506-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5064",
+  "name_zh": "插田泡",
+  "name_sci": "Rubus coreanus",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国北部和东部至朝鲜半岛",
+  "life_form": "灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "茅莓（库中P1261）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:736034-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5065",
+  "name_zh": "狗蔷薇",
+  "name_sci": "Rosa canina",
+  "family": "蔷薇科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马德拉、非洲西北部、欧洲至中亚和巴基斯坦",
+  "life_form": "灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "野蔷薇（库中P1255）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:731955-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5066",
+  "name_zh": "草原蔷薇",
+  "name_sci": "Rosa setigera",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中部和东部",
+  "life_form": "灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "野蔷薇（库中P1255）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:734247-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5067",
+  "name_zh": "法国蔷薇",
+  "name_sci": "Rosa gallica",
+  "family": "蔷薇科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至高加索和伊拉克北部",
+  "life_form": "灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "狗蔷薇（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:732569-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5068",
+  "name_zh": "密刺蔷薇",
+  "name_sci": "Rosa spinosissima",
+  "family": "蔷薇科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至西伯利亚中南部、伊朗西北部、阿尔及利亚",
+  "life_form": "灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "玫瑰（库中P1254）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:324822-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5069",
+  "name_zh": "努特卡蔷薇",
+  "name_sci": "Rosa nutkana",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "阿拉斯加至美国西部",
+  "life_form": "灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "草原蔷薇（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30027683-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5070",
+  "name_zh": "欧洲火棘",
+  "name_sci": "Pyracantha coccinea",
+  "family": "蔷薇科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲中南部和南部至伊朗",
+  "life_form": "灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "火棘（库中P1278）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:730611-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 有本种页面，但未给出人体毒性评级（NR）。"
+ },
+ {
+  "id": "P5071",
+  "name_zh": "台湾火棘",
+  "name_sci": "Pyracantha koidzumii",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "台湾",
+  "life_form": "灌木或乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "火棘（库中P1278）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:730619-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 有本种页面，但未给出人体毒性评级（NR）。"
+ },
+ {
+  "id": "P5072",
+  "name_zh": "鸡麻",
+  "name_sci": "Rhodotypos scandens",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国北部和东部至朝鲜半岛、日本中南部",
+  "life_form": "灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "棣棠（库中P1276）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:731425-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5073",
+  "name_zh": "白鹃梅",
+  "name_sci": "Exochorda racemosa",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中亚、俄罗斯远东南部至朝鲜半岛和中国",
+  "life_form": "灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "粉花绣线菊（库中P1277）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:724870-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5074",
+  "name_zh": "麻叶绣线菊",
+  "name_sci": "Spiraea cantoniensis",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部",
+  "life_form": "灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "李叶绣线菊（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:742160-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5075",
+  "name_zh": "李叶绣线菊",
+  "name_sci": "Spiraea prunifolia",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至朝鲜半岛、台湾",
+  "life_form": "灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "珍珠绣线菊（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:742467-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5076",
+  "name_zh": "道格拉斯绣线菊",
+  "name_sci": "Spiraea douglasii",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至美国西部",
+  "life_form": "灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "白花绣线菊（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:742226-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5077",
+  "name_zh": "桦叶绣线菊",
+  "name_sci": "Spiraea betulifolia",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚东部至朝鲜半岛和日本北部及中部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "粉花绣线菊（库中P1277）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30000765-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5078",
+  "name_zh": "珍珠绣线菊",
+  "name_sci": "Spiraea thunbergii",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中部和南部",
+  "life_form": "灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "李叶绣线菊（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:742569-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5079",
+  "name_zh": "白花绣线菊",
+  "name_sci": "Spiraea alba",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中西部和东部至美国中北部和东部",
+  "life_form": "灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "道格拉斯绣线菊（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30043519-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5080",
+  "name_zh": "中华绣线梅",
+  "name_sci": "Neillia sinensis",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部",
+  "life_form": "灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "粉花绣线菊（库中P1277）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:726820-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5081",
+  "name_zh": "海浪花",
+  "name_sci": "Holodiscus discolor",
+  "family": "蔷薇科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至墨西哥",
+  "life_form": "灌木或乔木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "珍珠梅（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1027403-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5082",
+  "name_zh": "珍珠梅",
+  "name_sci": "Sorbaria sorbifolia",
+  "family": "蔷薇科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西伯利亚至俄罗斯远东和内蒙古",
+  "life_form": "灌木",
+  "key_features": "叶互生，常具托叶",
+  "leaf": "单叶或复叶互生，叶缘常具齿",
+  "flower": "花辐射对称，花瓣多为五枚，雄蕊多数",
+  "fruit": "梨果、核果、聚合果或蓇葖果",
+  "confusables": "粉花绣线菊（库中P1277）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P127",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1034036-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
