@@ -147629,5 +147629,985 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1094314-2"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5963",
+  "name_zh": "长苞香蒲（南方香蒲）",
+  "name_sci": "Typha domingensis",
+  "family": "香蒲科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "欧洲",
+   "亚洲",
+   "非洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带",
+  "life_form": "多年生挺水草本",
+  "key_features": "挺水草本，具匍匐根状茎",
+  "leaf": "叶二列，条形，基部具鞘",
+  "flower": "花单性，密集成圆柱形或球形花序",
+  "fruit": "小坚果，具宿存毛或花被片",
+  "confusables": "水烛（库中P4138）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:836837-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5964",
+  "name_zh": "舒氏香蒲",
+  "name_sci": "Typha shuttleworthii",
+  "family": "香蒲科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至伊朗",
+  "life_form": "多年生挺水草本",
+  "key_features": "挺水草本，具匍匐根状茎",
+  "leaf": "叶二列，条形，基部具鞘",
+  "flower": "花单性，密集成圆柱形或球形花序",
+  "fruit": "小坚果，具宿存毛或花被片",
+  "confusables": "宽叶香蒲（库中P447）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:836904-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5965",
+  "name_zh": "里昂香蒲",
+  "name_sci": "Typha lugdunensis",
+  "family": "香蒲科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "法国东部至德国西南部、西亚至中国北部",
+  "life_form": "多年生挺水草本",
+  "key_features": "挺水草本，具匍匐根状茎",
+  "leaf": "叶二列，条形，基部具鞘",
+  "flower": "花单性，密集成圆柱形或球形花序",
+  "fruit": "小坚果，具宿存毛或花被片",
+  "confusables": "小香蒲（库中P4141）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:836873-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5966",
+  "name_zh": "象香蒲",
+  "name_sci": "Typha elephantina",
+  "family": "香蒲科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "撒哈拉至中国（云南）",
+  "life_form": "多年生挺水草本",
+  "key_features": "挺水草本，具匍匐根状茎",
+  "leaf": "叶二列，条形，基部具鞘",
+  "flower": "花单性，密集成圆柱形或球形花序",
+  "fruit": "小坚果，具宿存毛或花被片",
+  "confusables": "长苞香蒲（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:836843-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5967",
+  "name_zh": "达香蒲",
+  "name_sci": "Typha davidiana",
+  "family": "香蒲科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国",
+  "life_form": "多年生挺水草本",
+  "key_features": "挺水草本，具匍匐根状茎",
+  "leaf": "叶二列，条形，基部具鞘",
+  "flower": "花单性，密集成圆柱形或球形花序",
+  "fruit": "小坚果，具宿存毛或花被片",
+  "confusables": "无苞香蒲（库中P4139）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:836836-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5968",
+  "name_zh": "普香蒲",
+  "name_sci": "Typha przewalskii",
+  "family": "香蒲科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东南部至中国东北",
+  "life_form": "多年生挺水草本",
+  "key_features": "挺水草本，具匍匐根状茎",
+  "leaf": "叶二列，条形，基部具鞘",
+  "flower": "花单性，密集成圆柱形或球形花序",
+  "fruit": "小坚果，具宿存毛或花被片",
+  "confusables": "东方香蒲（库中P448）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:836900-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5969",
+  "name_zh": "美洲黑三棱",
+  "name_sci": "Sparganium americanum",
+  "family": "香蒲科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国中部和东部、墨西哥、哥伦比亚",
+  "life_form": "多年生挺水草本",
+  "key_features": "挺水草本，具匍匐根状茎",
+  "leaf": "叶二列，条形，基部具鞘",
+  "flower": "花单性，密集成圆柱形或球形花序",
+  "fruit": "小坚果，具宿存毛或花被片",
+  "confusables": "宽果黑三棱（库中P4142）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:836744-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5970",
+  "name_zh": "狭叶黑三棱",
+  "name_sci": "Sparganium angustifolium",
+  "family": "香蒲科",
+  "continents": [
+   "北美洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "北半球温带",
+  "life_form": "多年生浮叶或挺水草本",
+  "key_features": "挺水草本，具匍匐根状茎",
+  "leaf": "叶二列，条形，基部具鞘",
+  "flower": "花单性，密集成圆柱形或球形花序",
+  "fruit": "小坚果，具宿存毛或花被片",
+  "confusables": "矮黑三棱（库中P4144）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:241071-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5971",
+  "name_zh": "日本黑三棱",
+  "name_sci": "Sparganium japonicum",
+  "family": "香蒲科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯滨海边疆区至日本",
+  "life_form": "多年生挺水草本",
+  "key_features": "挺水草本，具匍匐根状茎",
+  "leaf": "叶二列，条形，基部具鞘",
+  "flower": "花单性，密集成圆柱形或球形花序",
+  "fruit": "小坚果，具宿存毛或花被片",
+  "confusables": "黑三棱（库中P4143）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:821831-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5972",
+  "name_zh": "曲轴黑三棱",
+  "name_sci": "Sparganium fallax",
+  "family": "香蒲科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "喜马拉雅东部至日本、苏门答腊、新几内亚",
+  "life_form": "多年生挺水草本",
+  "key_features": "挺水草本，具匍匐根状茎",
+  "leaf": "叶二列，条形，基部具鞘",
+  "flower": "花单性，密集成圆柱形或球形花序",
+  "fruit": "小坚果，具宿存毛或花被片",
+  "confusables": "日本黑三棱（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:821829-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5973",
+  "name_zh": "短序黑三棱",
+  "name_sci": "Sparganium glomeratum",
+  "family": "香蒲科",
+  "continents": [
+   "北美洲",
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲北部和东部至日本北部和中部、加拿大至美国中北部",
+  "life_form": "多年生挺水草本",
+  "key_features": "挺水草本，具匍匐根状茎",
+  "leaf": "叶二列，条形，基部具鞘",
+  "flower": "花单性，密集成圆柱形或球形花序",
+  "fruit": "小坚果，具宿存毛或花被片",
+  "confusables": "小黑三棱（库中P4145）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:836764-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5974",
+  "name_zh": "毛谷精草",
+  "name_sci": "Eriocaulon australe",
+  "family": "谷精草科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中国南部至澳大利亚",
+  "life_form": "多年生草本",
+  "key_features": "莲座状草本，常生于湿地",
+  "leaf": "叶基生，条形，常具透明格状脉",
+  "flower": "花单性，极小，集成头状花序，生于细长花葶顶端",
+  "fruit": "蒴果，种子细小",
+  "confusables": "华南谷精草（库中P4148）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:335115-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5975",
+  "name_zh": "扁谷精草",
+  "name_sci": "Eriocaulon compressum",
+  "family": "谷精草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国新泽西至得克萨斯",
+  "life_form": "多年生草本",
+  "key_features": "莲座状草本，常生于湿地",
+  "leaf": "叶基生，条形，常具透明格状脉",
+  "flower": "花单性，极小，集成头状花序，生于细长花葶顶端",
+  "fruit": "蒴果，种子细小",
+  "confusables": "十棱谷精草（库中P4146）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:335201-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5976",
+  "name_zh": "南投谷精草",
+  "name_sci": "Eriocaulon nantoense",
+  "family": "谷精草科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至日本九州（日本已灭绝）",
+  "life_form": "一年生草本",
+  "key_features": "莲座状草本，常生于湿地",
+  "leaf": "叶基生，条形，常具透明格状脉",
+  "flower": "花单性，极小，集成头状花序，生于细长花葶顶端",
+  "fruit": "蒴果，种子细小",
+  "confusables": "谷精草（库中P4147）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:335527-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5977",
+  "name_zh": "金花合药谷精草（巴西星点草）",
+  "name_sci": "Syngonanthus chrysanthus",
+  "family": "谷精草科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东南部和南部至乌拉圭",
+  "life_form": "多年生草本",
+  "key_features": "莲座状草本，常生于湿地",
+  "leaf": "叶基生，条形，常具透明格状脉",
+  "flower": "花单性，极小，集成头状花序，生于细长花葶顶端",
+  "fruit": "蒴果，种子细小",
+  "confusables": "亮合药谷精草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:248159-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5978",
+  "name_zh": "亮合药谷精草（金草）",
+  "name_sci": "Syngonanthus nitens",
+  "family": "谷精草科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "南美洲热带南部",
+  "life_form": "多年生根茎草本",
+  "key_features": "莲座状草本，常生于湿地",
+  "leaf": "叶基生，条形，常具透明格状脉",
+  "flower": "花单性，极小，集成头状花序，生于细长花葶顶端",
+  "fruit": "蒴果，种子细小",
+  "confusables": "金花合药谷精草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:248318-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5979",
+  "name_zh": "二棱星谷草",
+  "name_sci": "Paepalanthus anceps",
+  "family": "谷精草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部至得克萨斯、古巴",
+  "life_form": "多年生草本",
+  "key_features": "莲座状草本，常生于湿地",
+  "leaf": "叶基生，条形，常具透明格状脉",
+  "flower": "花单性，极小，集成头状花序，生于细长花葶顶端",
+  "fruit": "蒴果，种子细小",
+  "confusables": "十棱谷精草（库中P4146）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77183665-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5980",
+  "name_zh": "河生星谷草（托尼纳草）",
+  "name_sci": "Paepalanthus fluviatilis",
+  "family": "谷精草科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥南部至热带美洲",
+  "life_form": "水生亚灌木或亚灌木",
+  "key_features": "莲座状草本，常生于湿地",
+  "leaf": "叶基生，条形，常具透明格状脉",
+  "flower": "花单性，极小，集成头状花序，生于细长花葶顶端",
+  "fruit": "蒴果，种子细小",
+  "confusables": "鞘叶星谷草（库中P4154）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77183852-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5981",
+  "name_zh": "卡诺帚灯草",
+  "name_sci": "Cannomois virgata",
+  "family": "帚灯草科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部和南部",
+  "life_form": "多年生草本",
+  "key_features": "丛生草本，茎绿色，常具节",
+  "leaf": "叶退化为鞘，常早落",
+  "flower": "雌雄异株，小穗具干膜质苞片",
+  "fruit": "小坚果或蒴果",
+  "confusables": "好望角帚灯草（库中P4160）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77176774-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5982",
+  "name_zh": "茅屋帚灯草",
+  "name_sci": "Elegia tectorum",
+  "family": "帚灯草科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "多年生根茎草本",
+  "key_features": "丛生草本，茎绿色，常具节",
+  "leaf": "叶退化为鞘，常早落",
+  "flower": "雌雄异株，小穗具干膜质苞片",
+  "fruit": "小坚果或蒴果",
+  "confusables": "好望角帚灯草（库中P4160）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77107900-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5983",
+  "name_zh": "尖叶帚灯草",
+  "name_sci": "Elegia cuspidata",
+  "family": "帚灯草科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "多年生草本",
+  "key_features": "丛生草本，茎绿色，常具节",
+  "leaf": "叶退化为鞘，常早落",
+  "flower": "雌雄异株，小穗具干膜质苞片",
+  "fruit": "小坚果或蒴果",
+  "confusables": "茅屋帚灯草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:715832-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5984",
+  "name_zh": "密穗帚灯草",
+  "name_sci": "Elegia thyrsifera",
+  "family": "帚灯草科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "多年生草本",
+  "key_features": "丛生草本，茎绿色，常具节",
+  "leaf": "叶退化为鞘，常早落",
+  "flower": "雌雄异株，小穗具干膜质苞片",
+  "fruit": "小坚果或蒴果",
+  "confusables": "尖叶帚灯草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:715877-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5985",
+  "name_zh": "大帚灯草（银帚灯草）",
+  "name_sci": "Thamnochortus insignis",
+  "family": "帚灯草科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省",
+  "life_form": "多年生草本",
+  "key_features": "丛生草本，茎绿色，常具节",
+  "leaf": "叶退化为鞘，常早落",
+  "flower": "雌雄异株，小穗具干膜质苞片",
+  "fruit": "小坚果或蒴果",
+  "confusables": "穗状帚灯草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:716518-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5986",
+  "name_zh": "穗状帚灯草",
+  "name_sci": "Thamnochortus spicigerus",
+  "family": "帚灯草科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "多年生根茎草本",
+  "key_features": "丛生草本，茎绿色，常具节",
+  "leaf": "叶退化为鞘，常早落",
+  "flower": "雌雄异株，小穗具干膜质苞片",
+  "fruit": "小坚果或蒴果",
+  "confusables": "大帚灯草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:716549-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5987",
+  "name_zh": "轮枝帚灯草",
+  "name_sci": "Restio subverticillatus",
+  "family": "帚灯草科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省",
+  "life_form": "多年生草本",
+  "key_features": "丛生草本，茎绿色，常具节",
+  "leaf": "叶退化为鞘，常早落",
+  "flower": "雌雄异株，小穗具干膜质苞片",
+  "fruit": "小坚果或蒴果",
+  "confusables": "南非帚灯草（库中P4161）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:716408-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5988",
+  "name_zh": "方茎帚灯草",
+  "name_sci": "Restio quadratus",
+  "family": "帚灯草科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "多年生根茎草本",
+  "key_features": "丛生草本，茎绿色，常具节",
+  "leaf": "叶退化为鞘，常早落",
+  "flower": "雌雄异株，小穗具干膜质苞片",
+  "fruit": "小坚果或蒴果",
+  "confusables": "南非帚灯草（库中P4161）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:716357-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5989",
+  "name_zh": "红穗帚灯草",
+  "name_sci": "Rhodocoma capensis",
+  "family": "帚灯草科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "多年生根茎草本",
+  "key_features": "丛生草本，茎绿色，常具节",
+  "leaf": "叶退化为鞘，常早落",
+  "flower": "雌雄异株，小穗具干膜质苞片",
+  "fruit": "小坚果或蒴果",
+  "confusables": "大帚灯草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:716458-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5990",
+  "name_zh": "曲穗帚灯草",
+  "name_sci": "Willdenowia incurvata",
+  "family": "帚灯草科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "多年生根茎草本",
+  "key_features": "丛生草本，茎绿色，常具节",
+  "leaf": "叶退化为鞘，常早落",
+  "flower": "雌雄异株，小穗具干膜质苞片",
+  "fruit": "小坚果或蒴果",
+  "confusables": "轮枝帚灯草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:942229-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5991",
+  "name_zh": "垂穗帚灯草",
+  "name_sci": "Staberoha cernua",
+  "family": "帚灯草科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省西南部",
+  "life_form": "多年生根茎草本",
+  "key_features": "丛生草本，茎绿色，常具节",
+  "leaf": "叶退化为鞘，常早落",
+  "flower": "雌雄异株，小穗具干膜质苞片",
+  "fruit": "小坚果或蒴果",
+  "confusables": "曲穗帚灯草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:716474-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5992",
+  "name_zh": "线绳草",
+  "name_sci": "Empodisma minus",
+  "family": "帚灯草科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰东南部至澳大利亚东南部、新西兰",
+  "life_form": "多年生根茎草本",
+  "key_features": "丛生草本，茎绿色，常具节",
+  "leaf": "叶退化为鞘，常早落",
+  "flower": "雌雄异株，小穗具干膜质苞片",
+  "fruit": "小坚果或蒴果",
+  "confusables": "帚叶帚灯草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:715884-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5993",
+  "name_zh": "帚叶帚灯草",
+  "name_sci": "Hypolaena fastigiata",
+  "family": "帚灯草科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚南部和东部",
+  "life_form": "多年生根茎草本",
+  "key_features": "丛生草本，茎绿色，常具节",
+  "leaf": "叶退化为鞘，常早落",
+  "flower": "雌雄异株，小穗具干膜质苞片",
+  "fruit": "小坚果或蒴果",
+  "confusables": "线绳草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:715935-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5994",
+  "name_zh": "四叶帚灯草",
+  "name_sci": "Baloskion tetraphyllum",
+  "family": "帚灯草科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰东南部至澳大利亚东南部",
+  "life_form": "多年生根茎草本",
+  "key_features": "丛生草本，茎绿色，常具节",
+  "leaf": "叶退化为鞘，常早落",
+  "flower": "雌雄异株，小穗具干膜质苞片",
+  "fruit": "小坚果或蒴果",
+  "confusables": "帚叶帚灯草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1005476-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5995",
+  "name_zh": "新西兰帚灯草（欧伊欧伊）",
+  "name_sci": "Apodasmia similis",
+  "family": "帚灯草科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰",
+  "life_form": "多年生根茎草本",
+  "key_features": "丛生草本，茎绿色，常具节",
+  "leaf": "叶退化为鞘，常早落",
+  "flower": "雌雄异株，小穗具干膜质苞片",
+  "fruit": "小坚果或蒴果",
+  "confusables": "线绳草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1005468-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5996",
+  "name_zh": "卡罗来纳黄眼草",
+  "name_sci": "Xyris caroliniana",
+  "family": "黄眼草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国新泽西至得克萨斯、古巴西部",
+  "life_form": "多年生草本",
+  "key_features": "湿生草本，叶基生",
+  "leaf": "叶二列，条形或剑形，基部具鞘",
+  "flower": "花葶顶生球状或卵状穗，花瓣黄色，单花短暂开放",
+  "fruit": "蒴果，种子细小",
+  "confusables": "扭叶黄眼草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:321291-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5997",
+  "name_zh": "扭叶黄眼草",
+  "name_sci": "Xyris torta",
+  "family": "黄眼草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "湿生草本，叶基生",
+  "leaf": "叶二列，条形或剑形，基部具鞘",
+  "flower": "花葶顶生球状或卵状穗，花瓣黄色，单花短暂开放",
+  "fruit": "蒴果，种子细小",
+  "confusables": "卡罗来纳黄眼草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:270211-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5998",
+  "name_zh": "异形黄眼草",
+  "name_sci": "Xyris difformis",
+  "family": "黄眼草科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中部和东部、伯利兹、波多黎各",
+  "life_form": "多年生草本",
+  "key_features": "湿生草本，叶基生",
+  "leaf": "叶二列，条形或剑形，基部具鞘",
+  "flower": "花葶顶生球状或卵状穗，花瓣黄色，单花短暂开放",
+  "fruit": "蒴果，种子细小",
+  "confusables": "卡罗来纳黄眼草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:871428-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5999",
+  "name_zh": "硬叶葱草",
+  "name_sci": "Xyris complanata",
+  "family": "黄眼草科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中国（福建）、海南、热带亚洲至澳大利亚北部和东部",
+  "life_form": "多年生草本",
+  "key_features": "湿生草本，叶基生",
+  "leaf": "叶二列，条形或剑形，基部具鞘",
+  "flower": "花葶顶生球状或卵状穗，花瓣黄色，单花短暂开放",
+  "fruit": "蒴果，种子细小",
+  "confusables": "黄眼草（库中P4158）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:871397-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6000",
+  "name_zh": "葱草",
+  "name_sci": "Xyris pauciflora",
+  "family": "黄眼草科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带亚洲至加罗林群岛（帕劳）",
+  "life_form": "一年生草本",
+  "key_features": "湿生草本，叶基生",
+  "leaf": "叶二列，条形或剑形，基部具鞘",
+  "flower": "花葶顶生球状或卵状穗，花瓣黄色，单花短暂开放",
+  "fruit": "蒴果，种子细小",
+  "confusables": "黄眼草（库中P4158）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:871619-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6001",
+  "name_zh": "须叶藤",
+  "name_sci": "Flagellaria indica",
+  "family": "须叶藤科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "坦桑尼亚南部至莫桑比克、西太平洋",
+  "life_form": "攀援植物",
+  "key_features": "攀援植物，茎具节",
+  "leaf": "叶互生，披针形，先端延成卷须",
+  "flower": "圆锥花序顶生，花小，白色",
+  "fruit": "核果球形",
+  "confusables": "竹叶子（库中P4064）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:366164-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6002",
+  "name_zh": "夏威夷拟苇",
+  "name_sci": "Joinvillea ascendens",
+  "family": "拟苇科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "夏威夷群岛",
+  "life_form": "多年生根茎草本",
+  "key_features": "高大草本，茎具节",
+  "leaf": "叶互生，具叶鞘，叶片宽披针形，具褶",
+  "flower": "圆锥花序顶生，花小",
+  "fruit": "核果，成熟时黑色",
+  "confusables": "芦竹（库中P948）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P150",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:366175-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
