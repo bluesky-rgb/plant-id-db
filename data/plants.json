@@ -150545,5 +150545,973 @@
    "https://plants.ces.ncsu.edu/plants/renealmia/"
   ],
   "notes": "毒性评级借自 NC State 瑞内姜属（Renealmia）属级页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P6083",
+  "name_zh": "白鹤望兰（开普鹤望兰）",
+  "name_sci": "Strelitzia alba",
+  "family": "鹤望兰科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南非开普省",
+  "life_form": "乔木状植物",
+  "key_features": "木质茎乔木状植物",
+  "leaf": "叶大，二列排成扇形",
+  "flower": "花序具船形佛焰苞，花全为白色",
+  "fruit": "蒴果，种子具假种皮",
+  "confusables": "大鹤望兰（库中P4036）",
+  "caution": "勿误食植株",
+  "danger": "注意",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:585015-1",
+   "https://plants.ces.ncsu.edu/plants/strelitzia-nicolai/",
+   "https://plants.ces.ncsu.edu/plants/strelitzia-reginae/"
+  ],
+  "notes": "毒性评级借自同属大鹤望兰与鹤望兰（NC State 均评为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P6084",
+  "name_zh": "西非象腿蕉",
+  "name_sci": "Ensete livingstonianum",
+  "family": "芭蕉科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲西部至马拉维",
+  "life_form": "草本状乔木",
+  "key_features": "草本状乔木，假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "埃塞俄比亚象腿蕉（库中P4018）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:584801-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6085",
+  "name_zh": "刚果象腿蕉",
+  "name_sci": "Ensete homblei",
+  "family": "芭蕉科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "刚果（金）东南部至赞比亚北部",
+  "life_form": "草本状乔木",
+  "key_features": "草本状乔木，假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "西非象腿蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:584798-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6086",
+  "name_zh": "缅甸红蕉",
+  "name_sci": "Musa rubra",
+  "family": "芭蕉科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿萨姆至泰国北部",
+  "life_form": "草本状乔木",
+  "key_features": "草本状乔木，假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "紫苞芭蕉（库中P4012）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:584990-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6087",
+  "name_zh": "锡金芭蕉",
+  "name_sci": "Musa sikkimensis",
+  "family": "芭蕉科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "锡金至缅甸北部",
+  "life_form": "草本状乔木",
+  "key_features": "草本状乔木，假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "芭蕉（库中P4010）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:797610-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6088",
+  "name_zh": "红蕉",
+  "name_sci": "Musa coccinea",
+  "family": "芭蕉科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（云南东南部至广东）至越南",
+  "life_form": "草本状乔木",
+  "key_features": "草本状乔木，假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "缅甸红蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:797554-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6089",
+  "name_zh": "橙苞芭蕉",
+  "name_sci": "Musa aurantiaca",
+  "family": "芭蕉科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿萨姆北部至西藏东南部和缅甸北部",
+  "life_form": "草本状乔木",
+  "key_features": "草本状乔木，假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "红蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:797533-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6090",
+  "name_zh": "曼氏芭蕉",
+  "name_sci": "Musa mannii",
+  "family": "芭蕉科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿鲁纳恰尔邦",
+  "life_form": "草本状乔木",
+  "key_features": "草本状乔木，假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "紫苞芭蕉（库中P4012）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:797582-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6091",
+  "name_zh": "黄花芭蕉",
+  "name_sci": "Musa flaviflora",
+  "family": "芭蕉科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿鲁纳恰尔邦至缅甸西北部",
+  "life_form": "草本状乔木",
+  "key_features": "草本状乔木，假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "绒毛芭蕉（库中P4011）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:584941-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6092",
+  "name_zh": "汤姆森芭蕉",
+  "name_sci": "Musa thomsonii",
+  "family": "芭蕉科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "锡金至中国（云南）",
+  "life_form": "草本状乔木",
+  "key_features": "草本状乔木，假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "锡金芭蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:584999-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6093",
+  "name_zh": "巨芭蕉",
+  "name_sci": "Musa ingens",
+  "family": "芭蕉科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新几内亚",
+  "life_form": "大型草本状乔木",
+  "key_features": "草本状乔木，假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "直立果蕉（库中P4016）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:584948-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6094",
+  "name_zh": "麦克莱芭蕉",
+  "name_sci": "Musa maclayi",
+  "family": "芭蕉科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新几内亚、俾斯麦群岛、所罗门群岛",
+  "life_form": "草本状乔木",
+  "key_features": "草本状乔木，假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "直立果蕉（库中P4016）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:584962-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6095",
+  "name_zh": "洛洛达芭蕉",
+  "name_sci": "Musa lolodensis",
+  "family": "芭蕉科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "马鲁古至新几内亚",
+  "life_form": "草本状乔木",
+  "key_features": "草本状乔木，假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "麦克莱芭蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:584961-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6096",
+  "name_zh": "裂果芭蕉",
+  "name_sci": "Musa schizocarpa",
+  "family": "芭蕉科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新几内亚",
+  "life_form": "草本状乔木",
+  "key_features": "草本状乔木，假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "小果野蕉（库中P178）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:584993-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6097",
+  "name_zh": "班克斯芭蕉",
+  "name_sci": "Musa banksii",
+  "family": "芭蕉科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新几内亚、昆士兰东北部、萨摩亚",
+  "life_form": "草本状乔木",
+  "key_features": "草本状乔木，假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "小果野蕉（库中P178）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:797538-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6098",
+  "name_zh": "婆罗洲芭蕉",
+  "name_sci": "Musa borneensis",
+  "family": "芭蕉科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "婆罗洲至苏拉威西",
+  "life_form": "草本状乔木",
+  "key_features": "草本状乔木，假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "贝卡利芭蕉（库中P4013）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:797543-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6099",
+  "name_zh": "博曼芭蕉",
+  "name_sci": "Musa boman",
+  "family": "芭蕉科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新几内亚（西塞皮克）",
+  "life_form": "大型草本状乔木",
+  "key_features": "草本状乔木，假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "巨芭蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:584920-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6100",
+  "name_zh": "暹罗芭蕉",
+  "name_sci": "Musa siamensis",
+  "family": "芭蕉科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "泰国",
+  "life_form": "草本状乔木",
+  "key_features": "草本状乔木，假茎由叶鞘层层包裹而成",
+  "leaf": "叶片巨大，螺旋状排列",
+  "flower": "花序具大型苞片",
+  "fruit": "浆果",
+  "confusables": "小果野蕉（库中P178）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77089497-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6101",
+  "name_zh": "缘苞蝎尾蕉",
+  "name_sci": "Heliconia marginata",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "哥斯达黎加至南美洲热带南部",
+  "life_form": "多年生大型草本",
+  "key_features": "多年生大型草本，具根状茎",
+  "leaf": "叶二列，长椭圆形，具长柄",
+  "flower": "花序直立或下垂，具船形苞片两列排列",
+  "fruit": "核果，成熟时蓝色",
+  "confusables": "红鸟蕉（库中P4023）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:119411-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6102",
+  "name_zh": "粉鸟蝎尾蕉",
+  "name_sci": "Heliconia chartacea",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "南美洲热带南部",
+  "life_form": "多年生大型草本",
+  "key_features": "多年生大型草本，具根状茎",
+  "leaf": "叶二列，长椭圆形，具长柄",
+  "flower": "花序直立或下垂，具船形苞片两列排列",
+  "fruit": "核果，成熟时蓝色",
+  "confusables": "垂花火鸟蕉（库中P528）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:584831-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6103",
+  "name_zh": "密花蝎尾蕉",
+  "name_sci": "Heliconia densiflora",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "特立尼达至南美洲热带南部",
+  "life_form": "多年生大型草本",
+  "key_features": "多年生大型草本，具根状茎",
+  "leaf": "叶二列，长椭圆形，具长柄",
+  "flower": "花序直立或下垂，具船形苞片两列排列",
+  "fruit": "核果，成熟时蓝色",
+  "confusables": "鹦鹉蝎尾蕉（库中P4022）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796941-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6104",
+  "name_zh": "毛苞蝎尾蕉",
+  "name_sci": "Heliconia vellerigera",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "哥伦比亚南部至秘鲁北部",
+  "life_form": "多年生大型草本",
+  "key_features": "多年生大型草本，具根状茎",
+  "leaf": "叶二列，长椭圆形，具长柄",
+  "flower": "花序直立或下垂，具船形苞片两列排列",
+  "fruit": "核果，成熟时蓝色",
+  "confusables": "粗毛蝎尾蕉（库中P4034）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796996-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6105",
+  "name_zh": "曲轴蝎尾蕉",
+  "name_sci": "Heliconia tortuosa",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥南部至中美洲",
+  "life_form": "多年生大型草本",
+  "key_features": "多年生大型草本，具根状茎",
+  "leaf": "叶二列，长椭圆形，具长柄",
+  "flower": "花序直立或下垂，具船形苞片两列排列",
+  "fruit": "核果，成熟时蓝色",
+  "confusables": "阔苞蝎尾蕉（库中P4024）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:119512-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6106",
+  "name_zh": "主教蝎尾蕉",
+  "name_sci": "Heliconia episcopalis",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "南美洲热带南部",
+  "life_form": "多年生大型草本",
+  "key_features": "多年生大型草本，具根状茎",
+  "leaf": "叶二列，长椭圆形，具长柄",
+  "flower": "花序直立或下垂，具船形苞片两列排列",
+  "fruit": "核果，成熟时蓝色",
+  "confusables": "直立蝎尾蕉（库中P4026）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:119355-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6107",
+  "name_zh": "覆瓦蝎尾蕉",
+  "name_sci": "Heliconia imbricata",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "哥斯达黎加至哥伦比亚西北部",
+  "life_form": "多年生大型草本",
+  "key_features": "多年生大型草本，具根状茎",
+  "leaf": "叶二列，长椭圆形，具长柄",
+  "flower": "花序直立或下垂，具船形苞片两列排列",
+  "fruit": "核果，成熟时蓝色",
+  "confusables": "瓦格纳蝎尾蕉（库中P4025）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:119382-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6108",
+  "name_zh": "兰氏蝎尾蕉",
+  "name_sci": "Heliconia lankesteri",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "哥斯达黎加至巴拿马",
+  "life_form": "多年生大型草本",
+  "key_features": "多年生大型草本，具根状茎",
+  "leaf": "叶二列，长椭圆形，具长柄",
+  "flower": "花序直立或下垂，具船形苞片两列排列",
+  "fruit": "核果，成熟时蓝色",
+  "confusables": "金属蝎尾蕉（库中P4028）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:119396-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6109",
+  "name_zh": "墨西哥蝎尾蕉",
+  "name_sci": "Heliconia schiedeana",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥",
+  "life_form": "多年生大型草本",
+  "key_features": "多年生大型草本，具根状茎",
+  "leaf": "叶二列，长椭圆形，具长柄",
+  "flower": "花序直立或下垂，具船形苞片两列排列",
+  "fruit": "核果，成熟时蓝色",
+  "confusables": "阔苞蝎尾蕉（库中P4024）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796981-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6110",
+  "name_zh": "钻形蝎尾蕉",
+  "name_sci": "Heliconia subulata",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "厄瓜多尔至阿根廷（米西奥内斯、萨尔塔）",
+  "life_form": "多年生大型草本",
+  "key_features": "多年生大型草本，具根状茎",
+  "leaf": "叶二列，长椭圆形，具长柄",
+  "flower": "花序直立或下垂，具船形苞片两列排列",
+  "fruit": "核果，成熟时蓝色",
+  "confusables": "鹦鹉蝎尾蕉（库中P4022）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796989-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6111",
+  "name_zh": "粉被蝎尾蕉",
+  "name_sci": "Heliconia farinosa",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西（里约热内卢至南里奥格兰德）、阿根廷",
+  "life_form": "多年生大型草本",
+  "key_features": "多年生大型草本，具根状茎",
+  "leaf": "叶二列，长椭圆形，具长柄",
+  "flower": "花序直立或下垂，具船形苞片两列排列",
+  "fruit": "核果，成熟时蓝色",
+  "confusables": "直立蝎尾蕉（库中P4026）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796948-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6112",
+  "name_zh": "天平蝎尾蕉",
+  "name_sci": "Heliconia librata",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥南部至尼加拉瓜",
+  "life_form": "多年生大型草本",
+  "key_features": "多年生大型草本，具根状茎",
+  "leaf": "叶二列，长椭圆形，具长柄",
+  "flower": "花序直立或下垂，具船形苞片两列排列",
+  "fruit": "核果，成熟时蓝色",
+  "confusables": "阔苞蝎尾蕉（库中P4024）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:119400-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6113",
+  "name_zh": "格氏蝎尾蕉",
+  "name_sci": "Heliconia griggsiana",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "哥伦比亚至厄瓜多尔",
+  "life_form": "多年生大型草本",
+  "key_features": "多年生大型草本，具根状茎",
+  "leaf": "叶二列，长椭圆形，具长柄",
+  "flower": "花序直立或下垂，具船形苞片两列排列",
+  "fruit": "核果，成熟时蓝色",
+  "confusables": "熊掌蝎尾蕉（库中P4031）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:119375-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6114",
+  "name_zh": "垂序蝎尾蕉",
+  "name_sci": "Heliconia pendula",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "圭亚那地区、巴西东北部",
+  "life_form": "多年生大型草本",
+  "key_features": "多年生大型草本，具根状茎",
+  "leaf": "叶二列，长椭圆形，具长柄",
+  "flower": "花序直立或下垂，具船形苞片两列排列",
+  "fruit": "核果，成熟时蓝色",
+  "confusables": "垂花火鸟蕉（库中P528）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:796969-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6115",
+  "name_zh": "长苞蝎尾蕉",
+  "name_sci": "Heliconia longa",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "洪都拉斯至厄瓜多尔",
+  "life_form": "多年生大型草本",
+  "key_features": "多年生大型草本，具根状茎",
+  "leaf": "叶二列，长椭圆形，具长柄",
+  "flower": "花序直立或下垂，具船形苞片两列排列",
+  "fruit": "核果，成熟时蓝色",
+  "confusables": "窄苞蝎尾蕉（库中P4032）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:119402-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6116",
+  "name_zh": "威氏蝎尾蕉",
+  "name_sci": "Heliconia wilsonii",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "哥斯达黎加至巴拿马",
+  "life_form": "多年生大型草本",
+  "key_features": "多年生大型草本，具根状茎",
+  "leaf": "叶二列，长椭圆形，具长柄",
+  "flower": "花序直立或下垂，具船形苞片两列排列",
+  "fruit": "核果，成熟时蓝色",
+  "confusables": "兰氏蝎尾蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:119527-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6117",
+  "name_zh": "斯氏蝎尾蕉",
+  "name_sci": "Heliconia standleyi",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "哥伦比亚南部至秘鲁东北部",
+  "life_form": "多年生大型草本",
+  "key_features": "多年生大型草本，具根状茎",
+  "leaf": "叶二列，长椭圆形，具长柄",
+  "flower": "花序直立或下垂，具船形苞片两列排列",
+  "fruit": "核果，成熟时蓝色",
+  "confusables": "毛苞蝎尾蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:119501-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6118",
+  "name_zh": "冠果蝎尾蕉",
+  "name_sci": "Heliconia lophocarpa",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥（瓦哈卡）、哥斯达黎加至巴拿马",
+  "life_form": "多年生大型草本",
+  "key_features": "多年生大型草本，具根状茎",
+  "leaf": "叶二列，长椭圆形，具长柄",
+  "flower": "花序直立或下垂，具船形苞片两列排列",
+  "fruit": "核果，成熟时蓝色",
+  "confusables": "兰氏蝎尾蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:119405-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6119",
+  "name_zh": "柯林斯蝎尾蕉",
+  "name_sci": "Heliconia collinsiana",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥南部至中美洲",
+  "life_form": "多年生大型草本",
+  "key_features": "多年生大型草本，具根状茎",
+  "leaf": "叶二列，长椭圆形，具长柄",
+  "flower": "花序直立或下垂，具船形苞片两列排列",
+  "fruit": "核果，成熟时蓝色",
+  "confusables": "垂序蝎尾蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:119336-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6120",
+  "name_zh": "橙花蝎尾蕉",
+  "name_sci": "Heliconia aurantiaca",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥东南部至中美洲",
+  "life_form": "多年生大型草本",
+  "key_features": "多年生大型草本，具根状茎",
+  "leaf": "叶二列，长椭圆形，具长柄",
+  "flower": "花序直立或下垂，具船形苞片两列排列",
+  "fruit": "核果，成熟时蓝色",
+  "confusables": "鹦鹉蝎尾蕉（库中P4022）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77177386-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6121",
+  "name_zh": "布尔乔蝎尾蕉",
+  "name_sci": "Heliconia bourgaeana",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥中部至洪都拉斯",
+  "life_form": "多年生大型草本",
+  "key_features": "多年生大型草本，具根状茎",
+  "leaf": "叶二列，长椭圆形，具长柄",
+  "flower": "花序直立或下垂，具船形苞片两列排列",
+  "fruit": "核果，成熟时蓝色",
+  "confusables": "红鸟蕉（库中P4023）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:119314-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P6122",
+  "name_zh": "须花蝎尾蕉",
+  "name_sci": "Heliconia pogonantha",
+  "family": "蝎尾蕉科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "洪都拉斯至哥伦比亚",
+  "life_form": "多年生大型草本",
+  "key_features": "多年生大型草本，具根状茎",
+  "leaf": "叶二列，长椭圆形，具长柄",
+  "flower": "花序直立或下垂，具船形苞片两列排列",
+  "fruit": "核果，成熟时蓝色",
+  "confusables": "垂序蝎尾蕉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P153",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:119444-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
