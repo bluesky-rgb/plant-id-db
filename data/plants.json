@@ -136689,5 +136689,1004 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:942884-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5523",
+  "name_zh": "白花赝靛",
+  "name_sci": "Baptisia alba",
+  "family": "豆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部",
+  "life_form": "多年生草本",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "蓝花赝靛（库中P581）",
+  "caution": "全株误食有毒",
+  "danger": "注意",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1168801-2",
+   "https://plants.ces.ncsu.edu/plants/baptisia-alba/"
+  ],
+  "notes": "NC State 本种页面评为低毒，称全株有毒，误食可致恶心、呕吐和腹泻。"
+ },
+ {
+  "id": "P5524",
+  "name_zh": "黄花赝靛",
+  "name_sci": "Baptisia tinctoria",
+  "family": "豆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中北部和东部",
+  "life_form": "多年生草本",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "白花赝靛（库中本阶段）",
+  "caution": "全株误食有毒",
+  "danger": "注意",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1198899-2",
+   "https://plants.ces.ncsu.edu/plants/baptisia/"
+  ],
+  "notes": "毒性依据 NC State 赝靛属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P5525",
+  "name_zh": "球果赝靛",
+  "name_sci": "Baptisia sphaerocarpa",
+  "family": "豆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部至路易斯安那",
+  "life_form": "多年生草本",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "黄花赝靛（库中本阶段）",
+  "caution": "全株误食有毒",
+  "danger": "注意",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:481001-1",
+   "https://plants.ces.ncsu.edu/plants/baptisia/"
+  ],
+  "notes": "毒性依据 NC State 赝靛属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P5526",
+  "name_zh": "苞片赝靛",
+  "name_sci": "Baptisia bracteata",
+  "family": "豆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部",
+  "life_form": "多年生草本",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "白花赝靛（库中本阶段）",
+  "caution": "全株误食有毒",
+  "danger": "注意",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:480955-1",
+   "https://plants.ces.ncsu.edu/plants/baptisia/"
+  ],
+  "notes": "毒性依据 NC State 赝靛属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P5527",
+  "name_zh": "弗吉尼亚灰毛豆",
+  "name_sci": "Tephrosia virginiana",
+  "family": "豆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "紫花戴尔豆（库中P584）",
+  "caution": "根含鱼藤酮，勿误食",
+  "danger": "注意",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1140591-2",
+   "https://plants.ces.ncsu.edu/plants/tephrosia-virginiana/"
+  ],
+  "notes": "NC State 本种页面评为低毒，称植株含鱼藤酮。"
+ },
+ {
+  "id": "P5528",
+  "name_zh": "得州羽扇豆",
+  "name_sci": "Lupinus texensis",
+  "family": "豆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "俄克拉何马至路易斯安那和墨西哥东北部",
+  "life_form": "一年生草本",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "多年生羽扇豆（库中P1199）",
+  "caution": "大量误食种子等部位有毒",
+  "danger": "注意",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:279946-2",
+   "https://plants.ces.ncsu.edu/plants/lupinus/"
+  ],
+  "notes": "毒性依据 NC State 羽扇豆属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P5529",
+  "name_zh": "黄羽扇豆",
+  "name_sci": "Lupinus luteus",
+  "family": "豆科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "地中海西部和中部",
+  "life_form": "一年生草本",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "多叶羽扇豆（库中P1167）",
+  "caution": "大量误食种子等部位有毒",
+  "danger": "注意",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:504707-1",
+   "https://plants.ces.ncsu.edu/plants/lupinus/"
+  ],
+  "notes": "毒性依据 NC State 羽扇豆属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P5530",
+  "name_zh": "树羽扇豆",
+  "name_sci": "Lupinus arboreus",
+  "family": "豆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚中西部和西南部至墨西哥下加利福尼亚北部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "多叶羽扇豆（库中P1167）",
+  "caution": "大量误食种子等部位有毒",
+  "danger": "注意",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:504137-1",
+   "https://plants.ces.ncsu.edu/plants/lupinus/"
+  ],
+  "notes": "毒性依据 NC State 羽扇豆属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P5531",
+  "name_zh": "白羽扇豆",
+  "name_sci": "Lupinus albus",
+  "family": "豆科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲东南部至土耳其",
+  "life_form": "一年生草本",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "黄羽扇豆（库中本阶段）",
+  "caution": "未经处理的种子大量误食有毒",
+  "danger": "注意",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:504069-1",
+   "https://plants.ces.ncsu.edu/plants/lupinus/"
+  ],
+  "notes": "毒性依据 NC State 羽扇豆属页面（低毒），非本种专门记录。 POWO 的“用作毒药”标签不计为人类毒性。"
+ },
+ {
+  "id": "P5532",
+  "name_zh": "狭叶羽扇豆",
+  "name_sci": "Lupinus angustifolius",
+  "family": "豆科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "地中海地区",
+  "life_form": "一年生草本",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "白羽扇豆（库中本阶段）",
+  "caution": "大量误食种子等部位有毒",
+  "danger": "注意",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:504124-1",
+   "https://plants.ces.ncsu.edu/plants/lupinus/"
+  ],
+  "notes": "毒性依据 NC State 羽扇豆属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P5533",
+  "name_zh": "灌丛羽扇豆",
+  "name_sci": "Lupinus arbustus",
+  "family": "豆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至蒙大拿西部和加利福尼亚",
+  "life_form": "多年生草本",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "树羽扇豆（库中本阶段）",
+  "caution": "大量误食种子等部位有毒",
+  "danger": "注意",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:504138-1",
+   "https://plants.ces.ncsu.edu/plants/lupinus/"
+  ],
+  "notes": "毒性依据 NC State 羽扇豆属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P5534",
+  "name_zh": "高山毒豆",
+  "name_sci": "Laburnum alpinum",
+  "family": "豆科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲中南部和东南部",
+  "life_form": "乔木",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "毒豆（库中P1165）",
+  "caution": "种子含金雀花碱，有毒",
+  "danger": "注意",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:501425-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10189666/"
+  ],
+  "notes": "PMC 文献称毒豆属（含本种）种子含金雀花碱，有毒；有警告但无评级，故定为注意。"
+ },
+ {
+  "id": "P5535",
+  "name_zh": "宽叶山黧豆",
+  "name_sci": "Lathyrus latifolius",
+  "family": "豆科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "欧洲中东部和南部、非洲西北部",
+  "life_form": "攀援多年生草本",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "豌豆（库中P375）",
+  "caution": "大量误食种子有毒",
+  "danger": "注意",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:501802-1",
+   "https://plants.ces.ncsu.edu/plants/lathyrus-latifolius/"
+  ],
+  "notes": "NC State 本种页面评为低毒，称仅大量误食时有毒，可致山黧豆中毒症。"
+ },
+ {
+  "id": "P5536",
+  "name_zh": "香豌豆",
+  "name_sci": "Lathyrus odoratus",
+  "family": "豆科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "意大利南部、西西里",
+  "life_form": "攀援一年生草本",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "宽叶山黧豆（库中本阶段）",
+  "caution": "荚果和种子不可食用",
+  "danger": "注意",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:501909-1",
+   "https://plants.ces.ncsu.edu/plants/lathyrus-odoratus/"
+  ],
+  "notes": "NC State 本种页面评为低毒，称果实不可食且有毒。 POWO 的“用作毒药”标签不计为人类毒性。"
+ },
+ {
+  "id": "P5537",
+  "name_zh": "林山黧豆",
+  "name_sci": "Lathyrus sylvestris",
+  "family": "豆科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马德拉、欧洲至西西伯利亚和高加索",
+  "life_form": "攀援多年生草本",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "宽叶山黧豆（库中本阶段）",
+  "caution": "大量误食种子有毒",
+  "danger": "注意",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:502035-1",
+   "https://plants.ces.ncsu.edu/plants/lathyrus/"
+  ],
+  "notes": "毒性依据 NC State 山黧豆属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P5538",
+  "name_zh": "鱼鳔槐",
+  "name_sci": "Colutea arborescens",
+  "family": "豆科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲中部和南部",
+  "life_form": "灌木",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "鹰爪豆（库中P597）",
+  "caution": "种子可致呕吐，勿食",
+  "danger": "注意",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:486805-1",
+   "https://plants.ces.ncsu.edu/plants/colutea-arborescens/"
+  ],
+  "notes": "NC State 本种页面评为低毒，称种子可致呕吐。"
+ },
+ {
+  "id": "P5539",
+  "name_zh": "棉豆",
+  "name_sci": "Phaseolus lunatus",
+  "family": "豆科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至秘鲁",
+  "life_form": "攀援一年生或多年生草本",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "菜豆（库中P372）",
+  "caution": "生的成熟种子有毒，须彻底煮熟",
+  "danger": "剧毒",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:513918-1",
+   "https://plants.ces.ncsu.edu/plants/phaseolus-lunatus/"
+  ],
+  "notes": "NC State 本种页面评为高毒，称生的成熟种子含氢氰酸，彻底煮熟可破坏。 POWO 的“用作毒药”标签不计为人类毒性。"
+ },
+ {
+  "id": "P5540",
+  "name_zh": "草本刺桐",
+  "name_sci": "Erythrina herbacea",
+  "family": "豆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部至墨西哥东北部",
+  "life_form": "多年生草本或乔木",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "鸡冠刺桐（库中P280）",
+  "caution": "种子有毒，儿童尤需注意",
+  "danger": "注意",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:96601-2",
+   "https://plants.ces.ncsu.edu/plants/erythrina-herbacea/"
+  ],
+  "notes": "NC State 本种页面评为低毒，称种子误食有毒。"
+ },
+ {
+  "id": "P5541",
+  "name_zh": "南非刺桐",
+  "name_sci": "Erythrina lysistemon",
+  "family": "豆科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "坦桑尼亚至南非",
+  "life_form": "乔木",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "刺桐（库中P1181）",
+  "caution": "种子勿误食",
+  "danger": "注意",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:494491-1",
+   "https://plants.ces.ncsu.edu/plants/erythrina-herbacea/"
+  ],
+  "notes": "毒性评级借自同属多种（鸡冠刺桐、刺桐、草本刺桐均为注意），非本种专门记录。"
+ },
+ {
+  "id": "P5542",
+  "name_zh": "短梗紫藤",
+  "name_sci": "Wisteria brachybotrys",
+  "family": "豆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东部、日本中西部和南部",
+  "life_form": "木质藤本",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "多花紫藤（库中P1168）",
+  "caution": "种子和荚果勿误食",
+  "danger": "注意",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:268990-2",
+   "https://plants.ces.ncsu.edu/plants/wisteria/"
+  ],
+  "notes": "毒性依据 NC State 紫藤属页面（低毒），非本种专门记录。"
+ },
+ {
+  "id": "P5543",
+  "name_zh": "侧花槐",
+  "name_sci": "Dermatophyllum secundiflorum",
+  "family": "豆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "新墨西哥东南部至得克萨斯南部和墨西哥",
+  "life_form": "灌木或小乔木",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "苦参（库中P1196）",
+  "caution": "红色种子含金雀花碱，勿误食",
+  "danger": "注意",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77116898-1",
+   "https://plants.ces.ncsu.edu/plants/sophora-secundiflora"
+  ],
+  "notes": "NC State 本种页面评为低毒，称红色种子含毒性生物碱金雀花碱。"
+ },
+ {
+  "id": "P5544",
+  "name_zh": "大猪屎豆",
+  "name_sci": "Crotalaria spectabilis",
+  "family": "豆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至台湾",
+  "life_form": "一年生草本",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "刺毛黧豆（库中P1192）",
+  "caution": "全株有毒，种子尤甚",
+  "danger": "注意",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:322612-2",
+   "https://plants.ces.ncsu.edu/plants/crotalaria-spectabilis/"
+  ],
+  "notes": "NC State 本种页面评为低毒，称全株有毒、种子含量最高。 POWO 的“用作毒药”标签不计为人类毒性。"
+ },
+ {
+  "id": "P5545",
+  "name_zh": "毛刺槐",
+  "name_sci": "Robinia hispida",
+  "family": "豆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部",
+  "life_form": "灌木或小乔木",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "刺槐（库中P035）",
+  "caution": "树皮、种子等勿误食",
+  "danger": "注意",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:517689-1",
+   "https://plants.ces.ncsu.edu/plants/robinia-hispida/"
+  ],
+  "notes": "NC State 本种页面评为低毒。"
+ },
+ {
+  "id": "P5546",
+  "name_zh": "黏刺槐",
+  "name_sci": "Robinia viscosa",
+  "family": "豆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中东部",
+  "life_form": "乔木",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "毛刺槐（库中本阶段）",
+  "caution": "树皮、种子等勿误食",
+  "danger": "注意",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:517799-1",
+   "https://plants.ces.ncsu.edu/plants/robinia-hispida/"
+  ],
+  "notes": "毒性评级借自同属多种（刺槐为注意、毛刺槐 NC State 评为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P5547",
+  "name_zh": "小冠花",
+  "name_sci": "Coronilla varia",
+  "family": "豆科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至伊朗和土库曼斯坦",
+  "life_form": "多年生草本",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "百脉根（库中P1172）",
+  "caution": "全株误食有毒",
+  "danger": "有毒",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:487281-1",
+   "https://plants.ces.ncsu.edu/plants/coronilla-varia/"
+  ],
+  "notes": "NC State 页面（列为 Coronilla varia，旧名 Securigera varia）评为中毒。"
+ },
+ {
+  "id": "P5548",
+  "name_zh": "美洲决明",
+  "name_sci": "Senna hebecarpa",
+  "family": "豆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "望江南（库中P1176）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:234488-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5549",
+  "name_zh": "鹧鸪豆",
+  "name_sci": "Chamaecrista fasciculata",
+  "family": "豆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中部和东部",
+  "life_form": "一年生草本",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "含羞草（库中P006）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:54500-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5550",
+  "name_zh": "紫穗槐",
+  "name_sci": "Amorpha fruticosa",
+  "family": "豆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国至墨西哥北部",
+  "life_form": "灌木",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "灰毛紫穗槐（库中P582）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:11421-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5551",
+  "name_zh": "栗豆树",
+  "name_sci": "Castanospermum australe",
+  "family": "豆科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰至新南威尔士东北部、瓦努阿图",
+  "life_form": "乔木",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "海刀豆（库中P680）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:960752-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5552",
+  "name_zh": "海红豆",
+  "name_sci": "Adenanthera pavonina",
+  "family": "豆科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带亚洲至澳大利亚北部",
+  "life_form": "乔木",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "相思子（库中P127）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:317691-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒药”标签不计为人类毒性。"
+ },
+ {
+  "id": "P5553",
+  "name_zh": "水黄皮",
+  "name_sci": "Pongamia pinnata",
+  "family": "豆科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带亚洲至西太平洋",
+  "life_form": "灌木或乔木",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "海刀豆（库中P680）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:515679-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5554",
+  "name_zh": "直生刀豆",
+  "name_sci": "Canavalia ensiformis",
+  "family": "豆科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带和亚热带美洲",
+  "life_form": "藤本或灌木",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "海刀豆（库中P680）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1209500-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒药”标签不计为人类毒性。"
+ },
+ {
+  "id": "P5555",
+  "name_zh": "豆薯",
+  "name_sci": "Pachyrhizus erosus",
+  "family": "豆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至中美洲",
+  "life_form": "攀援块根藤本",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "葛（库中P1173）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:179936-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5556",
+  "name_zh": "皂荚",
+  "name_sci": "Gleditsia sinensis",
+  "family": "豆科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国",
+  "life_form": "乔木",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "美国皂荚（库中P1163）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:496614-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5557",
+  "name_zh": "美洲土圞儿",
+  "name_sci": "Apios americana",
+  "family": "豆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中部和东部",
+  "life_form": "缠绕多年生草本",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "葛（库中P1173）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30141320-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5558",
+  "name_zh": "截叶铁扫帚",
+  "name_sci": "Lespedeza cuneata",
+  "family": "豆科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "阿富汗至日本和热带亚洲、澳大利亚东部和东南部",
+  "life_form": "亚灌木或多年生草本",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "胡枝子（库中P1174）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:502431-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5559",
+  "name_zh": "染料木",
+  "name_sci": "Genista tinctoria",
+  "family": "豆科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚西南部和阿富汗",
+  "life_form": "亚灌木或灌木",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "金雀儿（库中P1166）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:496408-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5560",
+  "name_zh": "加拿大山蚂蝗",
+  "name_sci": "Desmodium canadense",
+  "family": "豆科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中部和东北部",
+  "life_form": "多年生草本",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "胡枝子（库中P1174）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1051889-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5561",
+  "name_zh": "红豆草",
+  "name_sci": "Onobrychis viciifolia",
+  "family": "豆科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲中部和东南部",
+  "life_form": "多年生草本",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "红车轴草（库中P121）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:510168-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5562",
+  "name_zh": "毒鼠豆",
+  "name_sci": "Gliricidia sepium",
+  "family": "豆科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "墨西哥至哥伦比亚",
+  "life_form": "灌木或乔木",
+  "key_features": "草本、灌木、乔木或藤本，常具根瘤",
+  "leaf": "叶互生，常为羽状或三出复叶，具托叶",
+  "flower": "花多为蝶形，亦有辐射对称或花丝显著者",
+  "fruit": "荚果，成熟时开裂或不裂",
+  "confusables": "刺桐（库中P1181）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P139",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:496639-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
