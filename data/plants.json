@@ -121911,5 +121911,976 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:56626-2"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4923",
+  "name_zh": "欧亚忍冬",
+  "name_sci": "Lonicera xylosteum",
+  "family": "忍冬科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚中部和土耳其东北部",
+  "life_form": "灌木",
+  "key_features": "叶对生，多为单叶",
+  "leaf": "单叶对生，全缘或具齿",
+  "flower": "花冠合瓣，常两侧对称或近辐射对称",
+  "fruit": "浆果、核果或蒴果",
+  "confusables": "新疆忍冬（库中P1805）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:149194-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属在 NC State 的评级不一致（金银花为中毒，新疆忍冬、金银忍冬为低毒），按规则未借用。"
+ },
+ {
+  "id": "P4924",
+  "name_zh": "高山忍冬",
+  "name_sci": "Lonicera alpigena",
+  "family": "忍冬科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲中南部和南部山地",
+  "life_form": "灌木",
+  "key_features": "叶对生，多为单叶",
+  "leaf": "单叶对生，全缘或具齿",
+  "flower": "花冠合瓣，常两侧对称或近辐射对称",
+  "fruit": "浆果、核果或蒴果",
+  "confusables": "黑果忍冬（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:148602-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属在 NC State 的评级不一致（金银花为中毒，新疆忍冬、金银忍冬为低毒），按规则未借用。"
+ },
+ {
+  "id": "P4925",
+  "name_zh": "总苞忍冬",
+  "name_sci": "Lonicera involucrata",
+  "family": "忍冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚北极美洲至墨西哥（索诺拉、杜兰戈、奇瓦瓦）",
+  "life_form": "灌木",
+  "key_features": "叶对生，多为单叶",
+  "leaf": "单叶对生，全缘或具齿",
+  "flower": "花冠合瓣，常两侧对称或近辐射对称",
+  "fruit": "浆果、核果或蒴果",
+  "confusables": "蓝靛果忍冬（库中P1808）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:143461-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属在 NC State 的评级不一致（金银花为中毒，新疆忍冬、金银忍冬为低毒），按规则未借用。"
+ },
+ {
+  "id": "P4926",
+  "name_zh": "黑果忍冬",
+  "name_sci": "Lonicera nigra",
+  "family": "忍冬科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲中部和南部山地",
+  "life_form": "灌木",
+  "key_features": "叶对生，多为单叶",
+  "leaf": "单叶对生，全缘或具齿",
+  "flower": "花冠合瓣，常两侧对称或近辐射对称",
+  "fruit": "浆果、核果或蒴果",
+  "confusables": "高山忍冬（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:148959-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属在 NC State 的评级不一致（金银花为中毒，新疆忍冬、金银忍冬为低毒），按规则未借用。"
+ },
+ {
+  "id": "P4927",
+  "name_zh": "北美藤忍冬",
+  "name_sci": "Lonicera dioica",
+  "family": "忍冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚北极美洲至美国中北部和东部",
+  "life_form": "攀援灌木",
+  "key_features": "叶对生，多为单叶",
+  "leaf": "单叶对生，全缘或具齿",
+  "flower": "花冠合瓣，常两侧对称或近辐射对称",
+  "fruit": "浆果、核果或蒴果",
+  "confusables": "贯月忍冬（库中P1804）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:326317-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属在 NC State 的评级不一致（金银花为中毒，新疆忍冬、金银忍冬为低毒），按规则未借用。"
+ },
+ {
+  "id": "P4928",
+  "name_zh": "毛忍冬",
+  "name_sci": "Lonicera hirsuta",
+  "family": "忍冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中北部和东北部",
+  "life_form": "攀援灌木",
+  "key_features": "叶对生，多为单叶",
+  "leaf": "单叶对生，全缘或具齿",
+  "flower": "花冠合瓣，常两侧对称或近辐射对称",
+  "fruit": "浆果、核果或蒴果",
+  "confusables": "北美藤忍冬（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:148825-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属在 NC State 的评级不一致（金银花为中毒，新疆忍冬、金银忍冬为低毒），按规则未借用。"
+ },
+ {
+  "id": "P4929",
+  "name_zh": "莫氏忍冬",
+  "name_sci": "Lonicera morrowii",
+  "family": "忍冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东北至韩国南部、日本（北海道西南部、本州）",
+  "life_form": "灌木",
+  "key_features": "叶对生，多为单叶",
+  "leaf": "单叶对生，全缘或具齿",
+  "flower": "花冠合瓣，常两侧对称或近辐射对称",
+  "fruit": "浆果、核果或蒴果",
+  "confusables": "金银忍冬（库中P1806）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:148944-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属在 NC State 的评级不一致（金银花为中毒，新疆忍冬、金银忍冬为低毒），按规则未借用。"
+ },
+ {
+  "id": "P4930",
+  "name_zh": "长白忍冬",
+  "name_sci": "Lonicera ruprechtiana",
+  "family": "忍冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至朝鲜北部",
+  "life_form": "灌木",
+  "key_features": "叶对生，多为单叶",
+  "leaf": "单叶对生，全缘或具齿",
+  "flower": "花冠合瓣，常两侧对称或近辐射对称",
+  "fruit": "浆果、核果或蒴果",
+  "confusables": "金银忍冬（库中P1806）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:149065-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属在 NC State 的评级不一致（金银花为中毒，新疆忍冬、金银忍冬为低毒），按规则未借用。"
+ },
+ {
+  "id": "P4931",
+  "name_zh": "地中海忍冬",
+  "name_sci": "Lonicera implexa",
+  "family": "忍冬科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "地中海地区",
+  "life_form": "攀援植物",
+  "key_features": "叶对生，多为单叶",
+  "leaf": "单叶对生，全缘或具齿",
+  "flower": "花冠合瓣，常两侧对称或近辐射对称",
+  "fruit": "浆果、核果或蒴果",
+  "confusables": "羊叶忍冬（库中P1809）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:148839-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属在 NC State 的评级不一致（金银花为中毒，新疆忍冬、金银忍冬为低毒），按规则未借用。"
+ },
+ {
+  "id": "P4932",
+  "name_zh": "蓝叶忍冬",
+  "name_sci": "Lonicera korolkowii",
+  "family": "忍冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿富汗至中亚和西喜马拉雅",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生，多为单叶",
+  "leaf": "单叶对生，全缘或具齿",
+  "flower": "花冠合瓣，常两侧对称或近辐射对称",
+  "fruit": "浆果、核果或蒴果",
+  "confusables": "新疆忍冬（库中P1805）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:148870-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属在 NC State 的评级不一致（金银花为中毒，新疆忍冬、金银忍冬为低毒），按规则未借用。"
+ },
+ {
+  "id": "P4933",
+  "name_zh": "岩生忍冬",
+  "name_sci": "Lonicera rupicola",
+  "family": "忍冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国北部和中部",
+  "life_form": "灌木",
+  "key_features": "叶对生，多为单叶",
+  "leaf": "单叶对生，全缘或具齿",
+  "flower": "花冠合瓣，常两侧对称或近辐射对称",
+  "fruit": "浆果、核果或蒴果",
+  "confusables": "毛花忍冬（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:149064-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属在 NC State 的评级不一致（金银花为中毒，新疆忍冬、金银忍冬为低毒），按规则未借用。"
+ },
+ {
+  "id": "P4934",
+  "name_zh": "西班牙忍冬",
+  "name_sci": "Lonicera splendida",
+  "family": "忍冬科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "西班牙南部",
+  "life_form": "木质藤本",
+  "key_features": "叶对生，多为单叶",
+  "leaf": "单叶对生，全缘或具齿",
+  "flower": "花冠合瓣，常两侧对称或近辐射对称",
+  "fruit": "浆果、核果或蒴果",
+  "confusables": "地中海忍冬（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:149103-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属在 NC State 的评级不一致（金银花为中毒，新疆忍冬、金银忍冬为低毒），按规则未借用。"
+ },
+ {
+  "id": "P4935",
+  "name_zh": "毛花忍冬",
+  "name_sci": "Lonicera trichosantha",
+  "family": "忍冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "西藏南部和东部至中国中部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生，多为单叶",
+  "leaf": "单叶对生，全缘或具齿",
+  "flower": "花冠合瓣，常两侧对称或近辐射对称",
+  "fruit": "浆果、核果或蒴果",
+  "confusables": "岩生忍冬（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:149151-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属在 NC State 的评级不一致（金银花为中毒，新疆忍冬、金银忍冬为低毒），按规则未借用。"
+ },
+ {
+  "id": "P4936",
+  "name_zh": "绵羊荚蒾",
+  "name_sci": "Viburnum lentago",
+  "family": "荚蒾科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中部和东部至美国北部和东部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生，单叶或羽状复叶",
+  "leaf": "叶对生，常具齿",
+  "flower": "聚伞花序，花小，花冠辐状",
+  "fruit": "核果",
+  "confusables": "梨叶荚蒾（库中P1829）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:326266-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅绵毛荚蒾有 NC State 低毒评级，按同属仅一种有评级不借用的做法，此处未借用。"
+ },
+ {
+  "id": "P4937",
+  "name_zh": "低丛荚蒾",
+  "name_sci": "Viburnum edule",
+  "family": "荚蒾科",
+  "continents": [
+   "北美洲",
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东北部、亚北极美洲至美国西部和北部",
+  "life_form": "灌木",
+  "key_features": "叶对生，单叶或羽状复叶",
+  "leaf": "叶对生，常具齿",
+  "flower": "聚伞花序，花小，花冠辐状",
+  "fruit": "核果",
+  "confusables": "欧洲荚蒾（库中P622）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1147396-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅绵毛荚蒾有 NC State 低毒评级，按同属仅一种有评级不借用的做法，此处未借用。"
+ },
+ {
+  "id": "P4938",
+  "name_zh": "槭叶荚蒾",
+  "name_sci": "Viburnum acerifolium",
+  "family": "荚蒾科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中部和东部",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "叶对生，单叶或羽状复叶",
+  "leaf": "叶对生，常具齿",
+  "flower": "聚伞花序，花小，花冠辐状",
+  "fruit": "核果",
+  "confusables": "欧洲荚蒾（库中P622）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:326263-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅绵毛荚蒾有 NC State 低毒评级，按同属仅一种有评级不借用的做法，此处未借用。"
+ },
+ {
+  "id": "P4939",
+  "name_zh": "大叶北美荚蒾",
+  "name_sci": "Viburnum lantanoides",
+  "family": "荚蒾科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国东部",
+  "life_form": "灌木",
+  "key_features": "叶对生，单叶或羽状复叶",
+  "leaf": "叶对生，常具齿",
+  "flower": "聚伞花序，花小，花冠辐状",
+  "fruit": "核果",
+  "confusables": "叉枝荚蒾（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:149769-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅绵毛荚蒾有 NC State 低毒评级，按同属仅一种有评级不借用的做法，此处未借用。"
+ },
+ {
+  "id": "P4940",
+  "name_zh": "锈毛荚蒾",
+  "name_sci": "Viburnum rufidulum",
+  "family": "荚蒾科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部至墨西哥（科阿韦拉）",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生，单叶或羽状复叶",
+  "leaf": "叶对生，常具齿",
+  "flower": "聚伞花序，花小，花冠辐状",
+  "fruit": "核果",
+  "confusables": "梨叶荚蒾（库中P1829）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30314446-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅绵毛荚蒾有 NC State 低毒评级，按同属仅一种有评级不借用的做法，此处未借用。"
+ },
+ {
+  "id": "P4941",
+  "name_zh": "光枝荚蒾",
+  "name_sci": "Viburnum nudum",
+  "family": "荚蒾科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东部至得克萨斯东部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生，单叶或羽状复叶",
+  "leaf": "叶对生，常具齿",
+  "flower": "聚伞花序，花小，花冠辐状",
+  "fruit": "核果",
+  "confusables": "绵羊荚蒾（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:326267-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅绵毛荚蒾有 NC State 低毒评级，按同属仅一种有评级不借用的做法，此处未借用。"
+ },
+ {
+  "id": "P4942",
+  "name_zh": "叉枝荚蒾",
+  "name_sci": "Viburnum furcatum",
+  "family": "荚蒾科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "韩国南部、库页岛至日本",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生，单叶或羽状复叶",
+  "leaf": "叶对生，常具齿",
+  "flower": "聚伞花序，花小，花冠辐状",
+  "fruit": "核果",
+  "confusables": "大叶北美荚蒾（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:149696-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅绵毛荚蒾有 NC State 低毒评级，按同属仅一种有评级不借用的做法，此处未借用。"
+ },
+ {
+  "id": "P4943",
+  "name_zh": "日本荚蒾",
+  "name_sci": "Viburnum japonicum",
+  "family": "荚蒾科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（浙江）、韩国南部、日本中南部和南部至琉球群岛",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生，单叶或羽状复叶",
+  "leaf": "叶对生，常具齿",
+  "flower": "聚伞花序，花小，花冠辐状",
+  "fruit": "核果",
+  "confusables": "珊瑚树（库中P1830）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:149749-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅绵毛荚蒾有 NC State 低毒评级，按同属仅一种有评级不借用的做法，此处未借用。"
+ },
+ {
+  "id": "P4944",
+  "name_zh": "西博尔德荚蒾",
+  "name_sci": "Viburnum sieboldii",
+  "family": "荚蒾科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中部和南部",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "叶对生，单叶或羽状复叶",
+  "leaf": "叶对生，常具齿",
+  "flower": "聚伞花序，花小，花冠辐状",
+  "fruit": "核果",
+  "confusables": "荚蒾（库中P1828）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:149928-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅绵毛荚蒾有 NC State 低毒评级，按同属仅一种有评级不借用的做法，此处未借用。"
+ },
+ {
+  "id": "P4945",
+  "name_zh": "川西荚蒾",
+  "name_sci": "Viburnum davidii",
+  "family": "荚蒾科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川西部）",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生，单叶或羽状复叶",
+  "leaf": "叶对生，常具齿",
+  "flower": "聚伞花序，花小，花冠辐状",
+  "fruit": "核果",
+  "confusables": "地中海荚蒾（库中P1824）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:149642-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅绵毛荚蒾有 NC State 低毒评级，按同属仅一种有评级不借用的做法，此处未借用。"
+ },
+ {
+  "id": "P4946",
+  "name_zh": "宜昌荚蒾",
+  "name_sci": "Viburnum erosum",
+  "family": "荚蒾科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部至朝鲜半岛、日本中部和南部、台湾",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生，单叶或羽状复叶",
+  "leaf": "叶对生，常具齿",
+  "flower": "聚伞花序，花小，花冠辐状",
+  "fruit": "核果",
+  "confusables": "荚蒾（库中P1828）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:149670-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅绵毛荚蒾有 NC State 低毒评级，按同属仅一种有评级不借用的做法，此处未借用。"
+ },
+ {
+  "id": "P4947",
+  "name_zh": "茶荚蒾",
+  "name_sci": "Viburnum setigerum",
+  "family": "荚蒾科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部、台湾",
+  "life_form": "灌木",
+  "key_features": "叶对生，单叶或羽状复叶",
+  "leaf": "叶对生，常具齿",
+  "flower": "聚伞花序，花小，花冠辐状",
+  "fruit": "核果",
+  "confusables": "宜昌荚蒾（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:149925-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅绵毛荚蒾有 NC State 低毒评级，按同属仅一种有评级不借用的做法，此处未借用。"
+ },
+ {
+  "id": "P4948",
+  "name_zh": "法氏荚蒾",
+  "name_sci": "Viburnum farreri",
+  "family": "荚蒾科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "新疆至中国（甘肃）",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生，单叶或羽状复叶",
+  "leaf": "叶对生，常具齿",
+  "flower": "聚伞花序，花小，花冠辐状",
+  "fruit": "核果",
+  "confusables": "香荚蒾（库中P1823）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:149676-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅绵毛荚蒾有 NC State 低毒评级，按同属仅一种有评级不借用的做法，此处未借用。"
+ },
+ {
+  "id": "P4949",
+  "name_zh": "黄花锦带花",
+  "name_sci": "Weigela middendorffiana",
+  "family": "忍冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至日本北部和中北部",
+  "life_form": "灌木",
+  "key_features": "叶对生，多为单叶",
+  "leaf": "单叶对生，全缘或具齿",
+  "flower": "花冠合瓣，常两侧对称或近辐射对称",
+  "fruit": "浆果、核果或蒴果",
+  "confusables": "锦带花（库中P1810）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60463215-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4950",
+  "name_zh": "日本红锦带",
+  "name_sci": "Weigela hortensis",
+  "family": "忍冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本（北海道、本州）",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生，多为单叶",
+  "leaf": "单叶对生，全缘或具齿",
+  "flower": "花冠合瓣，常两侧对称或近辐射对称",
+  "fruit": "浆果、核果或蒴果",
+  "confusables": "锦带花（库中P1810）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60463213-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4951",
+  "name_zh": "日本锦带花",
+  "name_sci": "Weigela japonica",
+  "family": "忍冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部、日本南部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生，多为单叶",
+  "leaf": "单叶对生，全缘或具齿",
+  "flower": "花冠合瓣，常两侧对称或近辐射对称",
+  "fruit": "浆果、核果或蒴果",
+  "confusables": "锦带花（库中P1810）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:150042-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4952",
+  "name_zh": "美丽锦带花",
+  "name_sci": "Weigela decora",
+  "family": "忍冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中部和南部",
+  "life_form": "灌木",
+  "key_features": "叶对生，多为单叶",
+  "leaf": "单叶对生，全缘或具齿",
+  "flower": "花冠合瓣，常两侧对称或近辐射对称",
+  "fruit": "浆果、核果或蒴果",
+  "confusables": "日本锦带花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:150030-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4953",
+  "name_zh": "多花锦带花",
+  "name_sci": "Weigela floribunda",
+  "family": "忍冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本（本州西部和中部、四国）",
+  "life_form": "灌木",
+  "key_features": "叶对生，多为单叶",
+  "leaf": "单叶对生，全缘或具齿",
+  "flower": "花冠合瓣，常两侧对称或近辐射对称",
+  "fruit": "浆果、核果或蒴果",
+  "confusables": "美丽锦带花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60463212-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4954",
+  "name_zh": "西方毛核木",
+  "name_sci": "Symphoricarpos occidentalis",
+  "family": "忍冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "亚北极美洲至美国",
+  "life_form": "灌木",
+  "key_features": "叶对生，多为单叶",
+  "leaf": "单叶对生，全缘或具齿",
+  "flower": "花冠合瓣，常两侧对称或近辐射对称",
+  "fruit": "浆果、核果或蒴果",
+  "confusables": "白雪果（库中P1813）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:149463-1",
+   "https://plants.ces.ncsu.edu/plants/symphoricarpos-albus/",
+   "https://plants.ces.ncsu.edu/plants/symphoricarpos-orbiculatus/"
+  ],
+  "notes": "评级借自同属白雪果和红雪果（NC State 均为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4955",
+  "name_zh": "山地毛核木",
+  "name_sci": "Symphoricarpos oreophilus",
+  "family": "忍冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "内华达至得克萨斯西部",
+  "life_form": "灌木",
+  "key_features": "叶对生，多为单叶",
+  "leaf": "单叶对生，全缘或具齿",
+  "flower": "花冠合瓣，常两侧对称或近辐射对称",
+  "fruit": "浆果、核果或蒴果",
+  "confusables": "白雪果（库中P1813）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:247050-2",
+   "https://plants.ces.ncsu.edu/plants/symphoricarpos-albus/",
+   "https://plants.ces.ncsu.edu/plants/symphoricarpos-orbiculatus/"
+  ],
+  "notes": "评级借自同属白雪果和红雪果（NC State 均为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4956",
+  "name_zh": "小叶毛核木",
+  "name_sci": "Symphoricarpos microphyllus",
+  "family": "忍冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至洪都拉斯",
+  "life_form": "POWO 未注明生活型",
+  "key_features": "叶对生，多为单叶",
+  "leaf": "单叶对生，全缘或具齿",
+  "flower": "花冠合瓣，常两侧对称或近辐射对称",
+  "fruit": "浆果、核果或蒴果",
+  "confusables": "红雪果（库中P1814）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:149458-1",
+   "https://plants.ces.ncsu.edu/plants/symphoricarpos-albus/",
+   "https://plants.ces.ncsu.edu/plants/symphoricarpos-orbiculatus/"
+  ],
+  "notes": "评级借自同属白雪果和红雪果（NC State 均为低毒），非本种专门记录。"
+ },
+ {
+  "id": "P4957",
+  "name_zh": "加拿大接骨木",
+  "name_sci": "Sambucus canadensis",
+  "family": "荚蒾科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "北美洲至委内瑞拉和玻利维亚",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生，单叶或羽状复叶",
+  "leaf": "叶对生，常具齿",
+  "flower": "聚伞花序，花小，花冠辐状",
+  "fruit": "核果",
+  "confusables": "西洋接骨木（库中P205）",
+  "caution": "避免误食",
+  "danger": "注意",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:321978-2",
+   "https://plants.ces.ncsu.edu/plants/sambucus-canadensis/"
+  ],
+  "notes": "NC State 本种页面评为低毒。POWO 用途栏的“用作毒药”标注不作为人体毒性评级。"
+ },
+ {
+  "id": "P4958",
+  "name_zh": "蓝果接骨木",
+  "name_sci": "Sambucus cerulea",
+  "family": "荚蒾科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部至墨西哥西北部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生，单叶或羽状复叶",
+  "leaf": "叶对生，常具齿",
+  "flower": "聚伞花序，花小，花冠辐状",
+  "fruit": "核果",
+  "confusables": "加拿大接骨木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:227134-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属在 NC State 的评级不一致（西洋接骨木为中毒，加拿大接骨木为低毒），按规则未借用。"
+ },
+ {
+  "id": "P4959",
+  "name_zh": "山溪黄锦带",
+  "name_sci": "Diervilla rivularis",
+  "family": "忍冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部",
+  "life_form": "灌木",
+  "key_features": "叶对生，多为单叶",
+  "leaf": "单叶对生，全缘或具齿",
+  "flower": "花冠合瓣，常两侧对称或近辐射对称",
+  "fruit": "浆果、核果或蒴果",
+  "confusables": "黄锦带（库中P1812）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:80184-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4960",
+  "name_zh": "糯米条",
+  "name_sci": "Abelia chinensis",
+  "family": "忍冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南、琉球群岛至台湾",
+  "life_form": "灌木",
+  "key_features": "叶对生，多为单叶",
+  "leaf": "单叶对生，全缘或具齿",
+  "flower": "花冠合瓣，常两侧对称或近辐射对称",
+  "fruit": "浆果、核果或蒴果",
+  "confusables": "猬实（库中P1811）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:148187-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4961",
+  "name_zh": "双盾木",
+  "name_sci": "Dipelta floribunda",
+  "family": "忍冬科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和中东部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生，多为单叶",
+  "leaf": "单叶对生，全缘或具齿",
+  "flower": "花冠合瓣，常两侧对称或近辐射对称",
+  "fruit": "浆果、核果或蒴果",
+  "confusables": "猬实（库中P1811）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:148497-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4962",
+  "name_zh": "穿叶莛子藨",
+  "name_sci": "Triosteum perfoliatum",
+  "family": "忍冬科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "叶对生，多为单叶",
+  "leaf": "单叶对生，全缘或具齿",
+  "flower": "花冠合瓣，常两侧对称或近辐射对称",
+  "fruit": "浆果、核果或蒴果",
+  "confusables": "红缬草（库中P785）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P124",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:149512-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
