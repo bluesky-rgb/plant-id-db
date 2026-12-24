@@ -126797,5 +126797,991 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:729390-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5123",
+  "name_zh": "梣叶槭",
+  "name_sci": "Acer negundo",
+  "family": "无患子科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "北美洲至洪都拉斯",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "红花槭（库中P235）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:781412-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5124",
+  "name_zh": "银白槭",
+  "name_sci": "Acer saccharinum",
+  "family": "无患子科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中北部和东部",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "糖槭（库中P010）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1892-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5125",
+  "name_zh": "栓皮槭",
+  "name_sci": "Acer campestre",
+  "family": "无患子科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至伊朗、阿尔及利亚北部",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "欧亚槭（库中P201）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:781250-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5126",
+  "name_zh": "蒙彼利埃槭",
+  "name_sci": "Acer monspessulanum",
+  "family": "无患子科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲中部和南部至土库曼斯坦和伊朗、非洲西北部",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "栓皮槭（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:781402-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5127",
+  "name_zh": "鞑靼槭",
+  "name_sci": "Acer tataricum",
+  "family": "无患子科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲中东部至日本和伊朗北部",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "三角槭（库中P885）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:781526-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5128",
+  "name_zh": "意大利槭",
+  "name_sci": "Acer opalus",
+  "family": "无患子科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲南部至高加索、非洲西北部",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "蒙彼利埃槭（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:781424-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5129",
+  "name_zh": "穗花槭",
+  "name_sci": "Acer spicatum",
+  "family": "无患子科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中南部和东部、美国中北部和东部",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "条纹槭（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:781514-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5130",
+  "name_zh": "条纹槭",
+  "name_sci": "Acer pensylvanicum",
+  "family": "无患子科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中北部和东部",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "青榨槭（库中P888）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:781446-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5131",
+  "name_zh": "红脉槭",
+  "name_sci": "Acer rufinerve",
+  "family": "无患子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中部和南部",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "青榨槭（库中P888）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:781491-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5132",
+  "name_zh": "青皮槭",
+  "name_sci": "Acer cappadocicum",
+  "family": "无患子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "土耳其北部和东部至中国云南西北部",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "挪威槭（库中P887）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:56622-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5133",
+  "name_zh": "大齿槭",
+  "name_sci": "Acer grandidentatum",
+  "family": "无患子科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中西部至墨西哥（索诺拉、奇瓦瓦）",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "糖槭（库中P010）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1798-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5134",
+  "name_zh": "大叶槭",
+  "name_sci": "Acer macrophyllum",
+  "family": "无患子科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西南部至加利福尼亚",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "挪威槭（库中P887）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:317376-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5135",
+  "name_zh": "青楷槭",
+  "name_sci": "Acer tegmentosum",
+  "family": "无患子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至朝鲜半岛",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "条纹槭（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:781530-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5136",
+  "name_zh": "东北槭",
+  "name_sci": "Acer mandshuricum",
+  "family": "无患子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东南部至中国北部和朝鲜半岛",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "血皮槭（库中P884）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:781382-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5137",
+  "name_zh": "鹅耳枥叶槭",
+  "name_sci": "Acer carpinifolium",
+  "family": "无患子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中部和南部",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "三角槭（库中P885）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:781254-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5138",
+  "name_zh": "毛果槭",
+  "name_sci": "Acer maximowiczianum",
+  "family": "无患子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川东部至浙江西北部）、日本中部和南部",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "血皮槭（库中P884）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:781386-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5139",
+  "name_zh": "白泽槭",
+  "name_sci": "Acer shirasawanum",
+  "family": "无患子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本（本州中西部、四国）",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "羽扇槭（库中P883）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:56804-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5140",
+  "name_zh": "小羽团扇槭",
+  "name_sci": "Acer sieboldianum",
+  "family": "无患子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本中部和南部",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "白泽槭（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:781510-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5141",
+  "name_zh": "落基山槭",
+  "name_sci": "Acer glabrum",
+  "family": "无患子科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "阿拉斯加至美国西部和中西部及墨西哥东北部",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "大叶槭（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:781318-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5142",
+  "name_zh": "黑槭",
+  "name_sci": "Acer nigrum",
+  "family": "无患子科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中北部和中东部",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "糖槭（库中P010）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:781415-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5143",
+  "name_zh": "红花七叶树",
+  "name_sci": "Aesculus pavia",
+  "family": "无患子科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东南部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "欧洲七叶树（库中P198）",
+  "caution": "全株有毒，种子尤甚，严禁误食",
+  "danger": "剧毒",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:781619-1",
+   "https://plants.ces.ncsu.edu/plants/aesculus-pavia/"
+  ],
+  "notes": "NC State 本种页面评为高毒。"
+ },
+ {
+  "id": "P5144",
+  "name_zh": "加州七叶树",
+  "name_sci": "Aesculus californica",
+  "family": "无患子科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "七叶树（库中P170）",
+  "caution": "全株有毒，严禁误食",
+  "danger": "剧毒",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:781583-1",
+   "https://plants.ces.ncsu.edu/plants/aesculus-californica/"
+  ],
+  "notes": "NC State 本种页面评为高毒，称全株误食对人有毒。"
+ },
+ {
+  "id": "P5145",
+  "name_zh": "黄花七叶树",
+  "name_sci": "Aesculus flava",
+  "family": "无患子科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中东部和东部",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "欧洲七叶树（库中P198）",
+  "caution": "全株有毒，严禁误食",
+  "danger": "剧毒",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:271789-2",
+   "https://plants.ces.ncsu.edu/plants/aesculus-flava/"
+  ],
+  "notes": "NC State 本种页面评为高毒。"
+ },
+ {
+  "id": "P5146",
+  "name_zh": "小花七叶树",
+  "name_sci": "Aesculus parviflora",
+  "family": "无患子科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "佐治亚西南部至亚拉巴马",
+  "life_form": "灌木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "红花七叶树（库中本阶段）",
+  "caution": "种子和叶有毒，避免误食",
+  "danger": "有毒",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:781618-1",
+   "https://plants.ces.ncsu.edu/plants/aesculus-parviflora/"
+  ],
+  "notes": "NC State 本种页面评为中毒。"
+ },
+ {
+  "id": "P5147",
+  "name_zh": "光叶七叶树",
+  "name_sci": "Aesculus glabra",
+  "family": "无患子科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中部和东部",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "黄花七叶树（库中本阶段）",
+  "caution": "种子、叶和树皮有毒，避免误食",
+  "danger": "注意",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30124420-2",
+   "https://plants.ces.ncsu.edu/plants/aesculus-glabra/"
+  ],
+  "notes": "NC State 本种页面评为低毒，并称种子、叶和树皮有毒。"
+ },
+ {
+  "id": "P5148",
+  "name_zh": "日本七叶树",
+  "name_sci": "Aesculus turbinata",
+  "family": "无患子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "七叶树（库中P170）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:781631-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 七叶树属各种在 NC State 的评级高低不一（低至高），按规则未借用。"
+ },
+ {
+  "id": "P5149",
+  "name_zh": "阿开木",
+  "name_sci": "Blighia sapida",
+  "family": "无患子科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲西部和中西部",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "荔枝（库中P165）",
+  "caution": "未成熟或处理不当的果实及种子有毒，曾致死亡",
+  "danger": "剧毒",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:782152-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3504255/",
+   "https://www.cdc.gov/mmwr/preview/mmwrhtml/00015987.htm"
+  ],
+  "notes": "PMC 病例报告称食用未成熟假种皮、种子或果壳会引起牙买加呕吐病；CDC 报告记录了死亡病例。"
+ },
+ {
+  "id": "P5150",
+  "name_zh": "文冠果",
+  "name_sci": "Xanthoceras sorbifolium",
+  "family": "无患子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国北部和中东部至朝鲜半岛",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "栾树（库中P040）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:785606-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5151",
+  "name_zh": "复羽叶栾",
+  "name_sci": "Koelreuteria bipinnata",
+  "family": "无患子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至越南北部",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "栾树（库中P040）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:783415-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5152",
+  "name_zh": "车桑子",
+  "name_sci": "Dodonaea viscosa",
+  "family": "无患子科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲",
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带和亚热带地区",
+  "life_form": "亚灌木或灌木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "无患子（库中P055）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30058367-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒物”标签不计入人体毒性评级。"
+ },
+ {
+  "id": "P5153",
+  "name_zh": "倒地铃",
+  "name_sci": "Cardiospermum halicacabum",
+  "family": "无患子科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲",
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "热带和亚热带地区",
+  "life_form": "藤本",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "瓜拉纳（库中P559）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:782206-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒物”标签不计入人体毒性评级。"
+ },
+ {
+  "id": "P5154",
+  "name_zh": "皂果无患子",
+  "name_sci": "Sapindus saponaria",
+  "family": "无患子科",
+  "continents": [
+   "北美洲",
+   "南美洲",
+   "大洋洲"
+  ],
+  "distribution": "太平洋中部、热带和亚热带美洲",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "无患子（库中P055）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30035906-2"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒物”标签不计入人体毒性评级。"
+ },
+ {
+  "id": "P5155",
+  "name_zh": "墨西哥七叶树",
+  "name_sci": "Ungnadia speciosa",
+  "family": "无患子科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "新墨西哥南部至得克萨斯及墨西哥北部和东部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "红花七叶树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:785564-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5156",
+  "name_zh": "蜜果",
+  "name_sci": "Melicoccus bijugatus",
+  "family": "无患子科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "哥伦比亚至南美洲北部",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "龙眼（库中P166）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:783682-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5157",
+  "name_zh": "胡桃叶无患子",
+  "name_sci": "Cupaniopsis anacardioides",
+  "family": "无患子科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新几内亚至澳大利亚北部和东部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "无患子（库中P055）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:782610-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5158",
+  "name_zh": "郁金香木",
+  "name_sci": "Harpullia pendula",
+  "family": "无患子科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东北部和东部",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "假山萝（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:783341-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5159",
+  "name_zh": "假山萝",
+  "name_sci": "Harpullia cupanioides",
+  "family": "无患子科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "中国云南南部和广东至热带亚洲",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "郁金香木（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:783313-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5160",
+  "name_zh": "新西兰无患子",
+  "name_sci": "Alectryon excelsus",
+  "family": "无患子科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "新西兰",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "无患子（库中P055）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:781648-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5161",
+  "name_zh": "番龙眼",
+  "name_sci": "Pometia pinnata",
+  "family": "无患子科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "斯里兰卡至中国云南及南太平洋",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "龙眼（库中P166）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:784485-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5162",
+  "name_zh": "金钱槭",
+  "name_sci": "Dipteronia sinensis",
+  "family": "无患子科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和中东部",
+  "life_form": "乔木",
+  "key_features": "叶对生或互生，常无托叶",
+  "leaf": "单叶掌状分裂或为羽状、掌状复叶",
+  "flower": "花小，辐射对称或两侧对称，常具花盘",
+  "fruit": "翅果、蒴果、核果或浆果状",
+  "confusables": "元宝槭（库中P886）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P129",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:782824-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
