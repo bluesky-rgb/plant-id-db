@@ -120944,5 +120944,972 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:108053-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4883",
+  "name_zh": "卵叶女贞",
+  "name_sci": "Ligustrum ovalifolium",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "日本",
+  "life_form": "灌木或乔木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "日本女贞（库中P1972）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:610056-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属在 NC State 的评级不一致（欧洲女贞、日本女贞、女贞为中毒，小蜡为低毒），按规则未借用。 POWO 用途栏的“用作毒药”标注不作为人体毒性评级。"
+ },
+ {
+  "id": "P4884",
+  "name_zh": "水蜡树",
+  "name_sci": "Ligustrum obtusifolium",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东部至日本",
+  "life_form": "灌木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "小叶女贞（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:610053-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属在 NC State 的评级不一致（欧洲女贞、日本女贞、女贞为中毒，小蜡为低毒），按规则未借用。"
+ },
+ {
+  "id": "P4885",
+  "name_zh": "小叶女贞",
+  "name_sci": "Ligustrum quihoui",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国、韩国南部",
+  "life_form": "灌木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "小蜡（库中P1973）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:610077-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属在 NC State 的评级不一致（欧洲女贞、日本女贞、女贞为中毒，小蜡为低毒），按规则未借用。"
+ },
+ {
+  "id": "P4886",
+  "name_zh": "细女贞",
+  "name_sci": "Ligustrum gracile",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（四川、云南）",
+  "life_form": "灌木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "小叶女贞（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:609984-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属在 NC State 的评级不一致（欧洲女贞、日本女贞、女贞为中毒，小蜡为低毒），按规则未借用。"
+ },
+ {
+  "id": "P4887",
+  "name_zh": "卡罗来纳梣",
+  "name_sci": "Fraxinus caroliniana",
+  "family": "木樨科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部至得克萨斯、古巴",
+  "life_form": "乔木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "南瓜梣（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:608957-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4888",
+  "name_zh": "南瓜梣",
+  "name_sci": "Fraxinus profunda",
+  "family": "木樨科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中北部和东部",
+  "life_form": "乔木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "美国红梣（库中P1964）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:105892-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4889",
+  "name_zh": "绒毛梣",
+  "name_sci": "Fraxinus velutina",
+  "family": "木樨科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国西南部和中南部至墨西哥",
+  "life_form": "乔木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "美国白蜡（库中P1963）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:609264-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4890",
+  "name_zh": "蓝梣",
+  "name_sci": "Fraxinus quadrangulata",
+  "family": "木樨科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "安大略南部至美国中北部和中东部",
+  "life_form": "乔木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "美国白蜡（库中P1963）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:609183-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4891",
+  "name_zh": "黑梣",
+  "name_sci": "Fraxinus nigra",
+  "family": "木樨科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中北部和东北部、马里兰",
+  "life_form": "乔木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "水曲柳（库中P1967）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:609112-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4892",
+  "name_zh": "天山梣",
+  "name_sci": "Fraxinus sogdiana",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "阿富汗至新疆和巴基斯坦西部",
+  "life_form": "乔木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "窄叶白蜡（库中P1966）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:928001-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4893",
+  "name_zh": "墨西哥梣",
+  "name_sci": "Fraxinus uhdei",
+  "family": "木樨科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至中美洲",
+  "life_form": "乔木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "希氏梣（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:105922-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4894",
+  "name_zh": "庐山梣",
+  "name_sci": "Fraxinus sieboldiana",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国东南部至朝鲜半岛、日本中部和南部",
+  "life_form": "乔木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "花梣（库中P1965）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:609216-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4895",
+  "name_zh": "小叶梣",
+  "name_sci": "Fraxinus bungeana",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国北部和中东部",
+  "life_form": "乔木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "白蜡树（库中P039）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:608947-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4896",
+  "name_zh": "光蜡树",
+  "name_sci": "Fraxinus griffithii",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "孟加拉国至琉球群岛、爪哇至小巽他群岛（巴厘岛）",
+  "life_form": "乔木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "白蜡树（库中P039）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:609034-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4897",
+  "name_zh": "希氏梣",
+  "name_sci": "Fraxinus schiedeana",
+  "family": "木樨科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥东部和南部至危地马拉",
+  "life_form": "乔木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "墨西哥梣（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:609210-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4898",
+  "name_zh": "西蜀丁香",
+  "name_sci": "Syringa komarowii",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "暴马丁香（库中P1969）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:611125-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4899",
+  "name_zh": "巧玲花",
+  "name_sci": "Syringa pubescens",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至朝鲜半岛",
+  "life_form": "灌木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "紫丁香（库中P1970）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:611153-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4900",
+  "name_zh": "喜马拉雅丁香",
+  "name_sci": "Syringa emodi",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "巴基斯坦至尼泊尔和西藏（吉隆县）",
+  "life_form": "灌木或乔木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "红丁香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60457202-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4901",
+  "name_zh": "红丁香",
+  "name_sci": "Syringa villosa",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国北部和朝鲜半岛",
+  "life_form": "灌木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "欧洲丁香（库中P1968）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:611182-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4902",
+  "name_zh": "多花素馨",
+  "name_sci": "Jasminum polyanthum",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中南部至缅甸",
+  "life_form": "攀援植物",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "素方花（库中P1975）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:609699-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4903",
+  "name_zh": "素馨花",
+  "name_sci": "Jasminum grandiflorum",
+  "family": "木樨科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "厄立特里亚至卢旺达、阿拉伯半岛、巴基斯坦至中国中南部",
+  "life_form": "蔓生灌木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "素方花（库中P1975）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:328130-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4904",
+  "name_zh": "野迎春",
+  "name_sci": "Jasminum mesnyi",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中南部至越南",
+  "life_form": "蔓生灌木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "迎春花（库中P1976）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:609624-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4905",
+  "name_zh": "毛茉莉",
+  "name_sci": "Jasminum multiflorum",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度次大陆至中南半岛",
+  "life_form": "蔓生灌木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "茉莉花（库中P1977）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:609641-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4906",
+  "name_zh": "南非星茉莉",
+  "name_sci": "Jasminum multipartitum",
+  "family": "木樨科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "南部热带非洲和南部非洲",
+  "life_form": "蔓生灌木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "毛茉莉（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:609642-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4907",
+  "name_zh": "欧洲黄素馨",
+  "name_sci": "Chrysojasminum fruticans",
+  "family": "木樨科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "地中海地区至伊朗北部",
+  "life_form": "灌木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "野迎春（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77144221-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4908",
+  "name_zh": "柊树",
+  "name_sci": "Osmanthus heterophyllus",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "越南（清化）、韩国南部、日本中部和南部至台湾",
+  "life_form": "灌木或乔木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "桂花（库中P047）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:610885-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4909",
+  "name_zh": "山桂花",
+  "name_sci": "Osmanthus delavayi",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中南部",
+  "life_form": "灌木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "柊树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:610868-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4910",
+  "name_zh": "红柄木樨",
+  "name_sci": "Osmanthus armatus",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国（陕西南部、四川东部、湖北西部、湖南北部）",
+  "life_form": "灌木或乔木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "柊树（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:610852-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4911",
+  "name_zh": "金钟花",
+  "name_sci": "Forsythia viridissima",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部、韩国南部",
+  "life_form": "灌木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "连翘（库中P1974）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:608903-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4912",
+  "name_zh": "秦连翘",
+  "name_sci": "Forsythia giraldiana",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中北部（至四川东北部）",
+  "life_form": "灌木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "连翘（库中P1974）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:608890-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4913",
+  "name_zh": "欧洲连翘",
+  "name_sci": "Forsythia europaea",
+  "family": "木樨科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "黑山至阿尔巴尼亚北部",
+  "life_form": "灌木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "金钟花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:608888-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4914",
+  "name_zh": "朝鲜白连翘",
+  "name_sci": "Abeliophyllum distichum",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "韩国",
+  "life_form": "灌木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "金钟花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:608603-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4915",
+  "name_zh": "地中海雪柳",
+  "name_sci": "Fontanesia philliraeoides",
+  "family": "木樨科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "西西里东南部、土耳其至黎巴嫩",
+  "life_form": "灌木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "雪柳（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:608844-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4916",
+  "name_zh": "雪柳",
+  "name_sci": "Fontanesia fortunei",
+  "family": "木樨科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国",
+  "life_form": "灌木或乔木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "小蜡（库中P1973）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:608842-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4917",
+  "name_zh": "宽叶总序桂",
+  "name_sci": "Phillyrea latifolia",
+  "family": "木樨科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "地中海地区",
+  "life_form": "灌木或乔木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "窄叶总序桂（库中P596）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:610971-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4918",
+  "name_zh": "加那利铁橄榄",
+  "name_sci": "Picconia excelsa",
+  "family": "木樨科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马德拉群岛、加那利群岛",
+  "life_form": "灌木或乔木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "油橄榄（库中P026）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:611026-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4919",
+  "name_zh": "好望角油橄榄",
+  "name_sci": "Olea capensis",
+  "family": "木樨科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带和南部非洲、科摩罗、马达加斯加",
+  "life_form": "灌木或乔木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "油橄榄（库中P026）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:610645-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4920",
+  "name_zh": "圆锥木樨榄",
+  "name_sci": "Olea paniculata",
+  "family": "木樨科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "印度次大陆至中国（云南）和西南太平洋",
+  "life_form": "乔木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "好望角油橄榄（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:610763-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4921",
+  "name_zh": "尖叶福木樨",
+  "name_sci": "Forestiera acuminata",
+  "family": "木樨科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东南部",
+  "life_form": "灌木或乔木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "美国流苏树（库中P1978）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30282606-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P4922",
+  "name_zh": "矮流苏树",
+  "name_sci": "Chionanthus pygmaeus",
+  "family": "木樨科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "佛罗里达",
+  "life_form": "乔木",
+  "key_features": "叶多对生，单叶或羽状复叶",
+  "leaf": "叶对生，全缘或具齿",
+  "flower": "花冠合瓣，雄蕊常为二枚",
+  "fruit": "核果、浆果、蒴果或翅果",
+  "confusables": "美国流苏树（库中P1978）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P123",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:56626-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
