@@ -130723,5 +130723,1010 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:357948-1"
   ],
   "notes": "未见本种的毒性评级来源。 同属仅一种有评级，按同属仅一种有评级不借用的做法未借用。"
+ },
+ {
+  "id": "P5283",
+  "name_zh": "抱茎马利筋",
+  "name_sci": "Asclepias amplexicaulis",
+  "family": "夹竹桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "普通马利筋（库中P252）",
+  "caution": "乳汁含强心苷，勿误食，避免接触眼睛",
+  "danger": "注意",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60445583-2",
+   "https://plants.ces.ncsu.edu/plants/asclepias-amplexicaulis/"
+  ],
+  "notes": "NC State 本种页面评为低毒，毒性成分为强心苷。"
+ },
+ {
+  "id": "P5284",
+  "name_zh": "绿花马利筋",
+  "name_sci": "Asclepias viridiflora",
+  "family": "夹竹桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大中西部和东部至墨西哥科阿韦拉",
+  "life_form": "多年生草本",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "绿羚角马利筋（库中本阶段）",
+  "caution": "乳汁含强心苷，勿误食，避免接触眼睛",
+  "danger": "注意",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1167930-2",
+   "https://plants.ces.ncsu.edu/plants/asclepias-viridiflora/"
+  ],
+  "notes": "NC State 本种页面评为低毒，毒性成分为强心苷。"
+ },
+ {
+  "id": "P5285",
+  "name_zh": "沙丘马利筋",
+  "name_sci": "Asclepias humistrata",
+  "family": "夹竹桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国东南部",
+  "life_form": "多年生草本",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "抱茎马利筋（库中本阶段）",
+  "caution": "乳汁含强心苷，勿误食，避免接触眼睛",
+  "danger": "注意",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:94346-1",
+   "https://plants.ces.ncsu.edu/plants/asclepias-humistrata/"
+  ],
+  "notes": "NC State 本种页面评为低毒，毒性成分为强心苷。"
+ },
+ {
+  "id": "P5286",
+  "name_zh": "绿羚角马利筋",
+  "name_sci": "Asclepias viridis",
+  "family": "夹竹桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和中东部",
+  "life_form": "多年生草本",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "绿花马利筋（库中本阶段）",
+  "caution": "乳汁含强心苷，勿误食，避免接触眼睛",
+  "danger": "注意",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:94737-1",
+   "https://plants.ces.ncsu.edu/plants/asclepias-viridis/"
+  ],
+  "notes": "NC State 本种页面评为低毒，毒性成分为强心苷。"
+ },
+ {
+  "id": "P5287",
+  "name_zh": "羚角马利筋",
+  "name_sci": "Asclepias asperula",
+  "family": "夹竹桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国西部和中部至墨西哥北部",
+  "life_form": "多年生草本",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "绿羚角马利筋（库中本阶段）",
+  "caution": "乳汁含强心苷，勿误食，避免接触眼睛",
+  "danger": "注意",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:21143-2",
+   "https://plants.ces.ncsu.edu/plants/asclepias-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/asclepias-tuberosa/",
+   "https://plants.ces.ncsu.edu/plants/asclepias-curassavica/"
+  ],
+  "notes": "本种无自身评级；库中多种马利筋属植物（如马利筋、沼泽马利筋、块根马利筋）在 NC State 均评为低毒，按多种一致借用的做法标为注意，此做法待确认。"
+ },
+ {
+  "id": "P5288",
+  "name_zh": "美丽马利筋",
+  "name_sci": "Asclepias speciosa",
+  "family": "夹竹桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大西部和中部至美国西部和中部",
+  "life_form": "多年生草本",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "普通马利筋（库中P252）",
+  "caution": "乳汁含强心苷，勿误食，避免接触眼睛",
+  "danger": "注意",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:94654-1",
+   "https://plants.ces.ncsu.edu/plants/asclepias-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/asclepias-tuberosa/",
+   "https://plants.ces.ncsu.edu/plants/asclepias-curassavica/"
+  ],
+  "notes": "本种无自身评级；库中多种马利筋属植物（如马利筋、沼泽马利筋、块根马利筋）在 NC State 均评为低毒，按多种一致借用的做法标为注意，此做法待确认。"
+ },
+ {
+  "id": "P5289",
+  "name_zh": "灯芯马利筋",
+  "name_sci": "Asclepias subulata",
+  "family": "夹竹桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "内华达南部至墨西哥西北部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "轮叶马利筋（库中P3729）",
+  "caution": "乳汁含强心苷，勿误食，避免接触眼睛",
+  "danger": "注意",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:94672-1",
+   "https://plants.ces.ncsu.edu/plants/asclepias-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/asclepias-tuberosa/",
+   "https://plants.ces.ncsu.edu/plants/asclepias-curassavica/"
+  ],
+  "notes": "本种无自身评级；库中多种马利筋属植物（如马利筋、沼泽马利筋、块根马利筋）在 NC State 均评为低毒，按多种一致借用的做法标为注意，此做法待确认。"
+ },
+ {
+  "id": "P5290",
+  "name_zh": "墨西哥马利筋",
+  "name_sci": "Asclepias mexicana",
+  "family": "夹竹桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥",
+  "life_form": "多年生草本",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "轮叶马利筋（库中P3729）",
+  "caution": "乳汁含强心苷，勿误食，避免接触眼睛",
+  "danger": "注意",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:94451-1",
+   "https://plants.ces.ncsu.edu/plants/asclepias-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/asclepias-tuberosa/",
+   "https://plants.ces.ncsu.edu/plants/asclepias-curassavica/"
+  ],
+  "notes": "本种无自身评级；库中多种马利筋属植物（如马利筋、沼泽马利筋、块根马利筋）在 NC State 均评为低毒，按多种一致借用的做法标为注意，此做法待确认。"
+ },
+ {
+  "id": "P5291",
+  "name_zh": "高原马利筋",
+  "name_sci": "Asclepias hirtella",
+  "family": "夹竹桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至美国中部和中东部",
+  "life_form": "多年生草本",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "绿花马利筋（库中本阶段）",
+  "caution": "乳汁含强心苷，勿误食，避免接触眼睛",
+  "danger": "注意",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:21200-2",
+   "https://plants.ces.ncsu.edu/plants/asclepias-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/asclepias-tuberosa/",
+   "https://plants.ces.ncsu.edu/plants/asclepias-curassavica/"
+  ],
+  "notes": "本种无自身评级；库中多种马利筋属植物（如马利筋、沼泽马利筋、块根马利筋）在 NC State 均评为低毒，按多种一致借用的做法标为注意，此做法待确认。"
+ },
+ {
+  "id": "P5292",
+  "name_zh": "毛果马利筋",
+  "name_sci": "Asclepias eriocarpa",
+  "family": "夹竹桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚至墨西哥下加利福尼亚北部",
+  "life_form": "多年生草本",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "美丽马利筋（库中本阶段）",
+  "caution": "乳汁含强心苷，勿误食，避免接触眼睛",
+  "danger": "注意",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:94258-1",
+   "https://plants.ces.ncsu.edu/plants/asclepias-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/asclepias-tuberosa/",
+   "https://plants.ces.ncsu.edu/plants/asclepias-curassavica/"
+  ],
+  "notes": "本种无自身评级；库中多种马利筋属植物（如马利筋、沼泽马利筋、块根马利筋）在 NC State 均评为低毒，按多种一致借用的做法标为注意，此做法待确认。"
+ },
+ {
+  "id": "P5293",
+  "name_zh": "苏氏马利筋",
+  "name_sci": "Asclepias sullivantii",
+  "family": "夹竹桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东南部至阿肯色",
+  "life_form": "多年生草本",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "普通马利筋（库中P252）",
+  "caution": "乳汁含强心苷，勿误食，避免接触眼睛",
+  "danger": "注意",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:94678-1",
+   "https://plants.ces.ncsu.edu/plants/asclepias-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/asclepias-tuberosa/",
+   "https://plants.ces.ncsu.edu/plants/asclepias-curassavica/"
+  ],
+  "notes": "本种无自身评级；库中多种马利筋属植物（如马利筋、沼泽马利筋、块根马利筋）在 NC State 均评为低毒，按多种一致借用的做法标为注意，此做法待确认。"
+ },
+ {
+  "id": "P5294",
+  "name_zh": "窄叶马利筋",
+  "name_sci": "Asclepias fascicularis",
+  "family": "夹竹桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国西部至墨西哥下加利福尼亚北部",
+  "life_form": "多年生草本",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "轮叶马利筋（库中P3729）",
+  "caution": "乳汁含强心苷，勿误食，避免接触眼睛",
+  "danger": "注意",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:94272-1",
+   "https://plants.ces.ncsu.edu/plants/asclepias-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/asclepias-tuberosa/",
+   "https://plants.ces.ncsu.edu/plants/asclepias-curassavica/"
+  ],
+  "notes": "本种无自身评级；库中多种马利筋属植物（如马利筋、沼泽马利筋、块根马利筋）在 NC State 均评为低毒，按多种一致借用的做法标为注意，此做法待确认。"
+ },
+ {
+  "id": "P5295",
+  "name_zh": "绒毛马利筋",
+  "name_sci": "Asclepias tomentosa",
+  "family": "夹竹桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "佛罗里达",
+  "life_form": "多年生草本",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "沙丘马利筋（库中本阶段）",
+  "caution": "乳汁含强心苷，勿误食，避免接触眼睛",
+  "danger": "注意",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:94697-1",
+   "https://plants.ces.ncsu.edu/plants/asclepias-incarnata/",
+   "https://plants.ces.ncsu.edu/plants/asclepias-tuberosa/",
+   "https://plants.ces.ncsu.edu/plants/asclepias-curassavica/"
+  ],
+  "notes": "本种无自身评级；库中多种马利筋属植物（如马利筋、沼泽马利筋、块根马利筋）在 NC State 均评为低毒，按多种一致借用的做法标为注意，此做法待确认。"
+ },
+ {
+  "id": "P5296",
+  "name_zh": "细叶水甘草",
+  "name_sci": "Amsonia hubrichtii",
+  "family": "夹竹桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "俄克拉何马东南部至阿肯色西部和中部",
+  "life_form": "多年生草本",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "北美水甘草（库中P3739）",
+  "caution": "修剪时乳汁可刺激皮肤",
+  "danger": "注意",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:12085-2",
+   "https://plants.ces.ncsu.edu/plants/amsonia-hubrichtii/"
+  ],
+  "notes": "NC State 本种页面无评级，但提醒乳白色汁液可刺激皮肤；有警示无评级，按警示规则标注意。"
+ },
+ {
+  "id": "P5297",
+  "name_zh": "杠柳",
+  "name_sci": "Periploca sepium",
+  "family": "夹竹桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至中国",
+  "life_form": "灌木",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "希腊杠柳（库中本阶段）",
+  "caution": "果实和乳汁有毒，接触后洗手",
+  "danger": "有毒",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:100502-1",
+   "https://plants.ces.ncsu.edu/plants/periploca-sepium/"
+  ],
+  "notes": "NC State 本种页面评为中毒，毒性成分为强心苷，有毒部位为果实和汁液。"
+ },
+ {
+  "id": "P5298",
+  "name_zh": "希腊杠柳",
+  "name_sci": "Periploca graeca",
+  "family": "夹竹桃科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲东南部至伊朗北部",
+  "life_form": "攀援亚灌木",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "杠柳（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:100459-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅一种有评级，按同属仅一种有评级不借用的做法未借用。"
+ },
+ {
+  "id": "P5299",
+  "name_zh": "亚洲络石",
+  "name_sci": "Trachelospermum asiaticum",
+  "family": "夹竹桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "印度北部至日本中部和南部及婆罗洲",
+  "life_form": "藤本",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "络石（库中P3736）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:82528-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅一种有评级，按同属仅一种有评级不借用的做法未借用。 NC State 本种页面未给出人体毒性评级（NR）。"
+ },
+ {
+  "id": "P5300",
+  "name_zh": "紫花络石",
+  "name_sci": "Trachelospermum axillare",
+  "family": "夹竹桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国和中南半岛",
+  "life_form": "藤本",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "络石（库中P3736）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:82531-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅一种有评级，按同属仅一种有评级不借用的做法未借用。"
+ },
+ {
+  "id": "P5301",
+  "name_zh": "狗牙花",
+  "name_sci": "Tabernaemontana divaricata",
+  "family": "夹竹桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "喜马拉雅至中国云南南部和中南半岛",
+  "life_form": "灌木或乔木",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "红鸡蛋花（库中P3740）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:82097-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒物”标签不计入人体毒性评级。"
+ },
+ {
+  "id": "P5302",
+  "name_zh": "海檬果",
+  "name_sci": "Cerbera odollam",
+  "family": "夹竹桃科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "印度南部至太平洋地区",
+  "life_form": "灌木或乔木",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "海杧果（库中P679）",
+  "caution": "种子含强心苷，误食可致死，严禁食用",
+  "danger": "剧毒",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77913-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6020632/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7313116/"
+  ],
+  "notes": "PMC 研究称本种种仁是喀拉拉邦植物中毒死亡的主要原因之一，死亡率高；毒性成分为强心苷海檬果苷（cerberin）。"
+ },
+ {
+  "id": "P5303",
+  "name_zh": "糖胶树",
+  "name_sci": "Alstonia scholaris",
+  "family": "夹竹桃科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带亚洲至澳大利亚北部",
+  "life_form": "灌木或乔木",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "狗牙花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60445977-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5304",
+  "name_zh": "长叶毒箭木",
+  "name_sci": "Acokanthera oblongifolia",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "莫桑比克至南非",
+  "life_form": "灌木或乔木",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "大花假虎刺（库中P3734）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77164695-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5305",
+  "name_zh": "水梅",
+  "name_sci": "Wrightia religiosa",
+  "family": "夹竹桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "孟加拉国至中国广东南部和马来半岛西北部",
+  "life_form": "灌木",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "狗牙花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:82877-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5306",
+  "name_zh": "白前草",
+  "name_sci": "Vincetoxicum hirundinaria",
+  "family": "夹竹桃科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至西西伯利亚和土耳其北部、非洲西北部",
+  "life_form": "多年生草本",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "俄罗斯白前（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:102810-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5307",
+  "name_zh": "俄罗斯白前",
+  "name_sci": "Vincetoxicum rossicum",
+  "family": "夹竹桃科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "乌克兰至俄罗斯欧洲部分南部和东南部",
+  "life_form": "攀援多年生草本",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "白前草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60456000-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5308",
+  "name_zh": "斑马剑龙角",
+  "name_sci": "Huernia zebrina",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "津巴布韦南部至南非",
+  "life_form": "肉质亚灌木",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "大花犀角（库中P1037）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:98833-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5309",
+  "name_zh": "天蓝尖瓣藤",
+  "name_sci": "Oxypetalum coeruleum",
+  "family": "夹竹桃科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西南里奥格兰德至乌拉圭",
+  "life_form": "多年生草本",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "马利筋（库中P3725）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:100033-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5310",
+  "name_zh": "白蛾藤",
+  "name_sci": "Araujia sericifera",
+  "family": "夹竹桃科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西东南部和南部至阿根廷东北部",
+  "life_form": "藤本",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "爱之蔓（库中P350）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30117279-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5311",
+  "name_zh": "玻利维亚飘香藤",
+  "name_sci": "Mandevilla boliviensis",
+  "family": "夹竹桃科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "哥斯达黎加至玻利维亚",
+  "life_form": "附生藤本",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "桑德氏飘香藤（库中P3743）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:151935-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5312",
+  "name_zh": "智利素馨",
+  "name_sci": "Mandevilla laxa",
+  "family": "夹竹桃科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "秘鲁至阿根廷北部",
+  "life_form": "木质藤本",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "玻利维亚飘香藤（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:151995-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5313",
+  "name_zh": "钝叶鸡蛋花",
+  "name_sci": "Plumeria obtusa",
+  "family": "夹竹桃科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥东南部至洪都拉斯、加勒比地区",
+  "life_form": "灌木或乔木",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "红鸡蛋花（库中P3740）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:81256-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5314",
+  "name_zh": "匙叶鸡蛋花",
+  "name_sci": "Plumeria pudica",
+  "family": "夹竹桃科",
+  "continents": [
+   "北美洲",
+   "南美洲"
+  ],
+  "distribution": "巴拿马至委内瑞拉北部",
+  "life_form": "灌木或乔木",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "钝叶鸡蛋花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:81268-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5315",
+  "name_zh": "箭毒羊角拗",
+  "name_sci": "Strophanthus gratus",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲西部和中西部",
+  "life_form": "蔓生灌木或木质藤本",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "普氏羊角拗（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:81895-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5316",
+  "name_zh": "普氏羊角拗",
+  "name_sci": "Strophanthus preussii",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "热带非洲西部至坦桑尼亚和安哥拉",
+  "life_form": "灌木或木质藤本",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "箭毒羊角拗（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:81938-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5317",
+  "name_zh": "止泻木",
+  "name_sci": "Holarrhena pubescens",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "肯尼亚至南非、印度次大陆至马来半岛",
+  "life_form": "灌木或乔木",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "狗牙花（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:79318-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5318",
+  "name_zh": "匙羹藤",
+  "name_sci": "Gymnema sylvestre",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "热带和亚热带旧世界至澳大利亚",
+  "life_form": "木质藤本",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "球兰（库中P355）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60454719-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5319",
+  "name_zh": "密花棒槌树",
+  "name_sci": "Pachypodium densiflorum",
+  "family": "夹竹桃科",
+  "continents": [
+   "非洲"
+  ],
+  "distribution": "马达加斯加中部",
+  "life_form": "块茎亚灌木",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "非洲霸王树（库中P1038）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:80697-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5320",
+  "name_zh": "清明花",
+  "name_sci": "Beaumontia grandiflora",
+  "family": "夹竹桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "尼泊尔至中国云南南部、广西西南部和中南半岛",
+  "life_form": "藤本",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "络石（库中P3736）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:77539-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5321",
+  "name_zh": "古城玫瑰树",
+  "name_sci": "Ochrosia elliptica",
+  "family": "夹竹桃科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "昆士兰至西南太平洋",
+  "life_form": "灌木或乔木",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "海杧果（库中P679）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:80500-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5322",
+  "name_zh": "心叶球兰",
+  "name_sci": "Hoya kerrii",
+  "family": "夹竹桃科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中南半岛至马来西亚西部",
+  "life_form": "攀援附生植物",
+  "key_features": "植株常具乳汁",
+  "leaf": "单叶对生或轮生，全缘",
+  "flower": "花冠合瓣，裂片常旋转排列，或具副花冠",
+  "fruit": "蓇葖果、浆果或核果，种子常具种毛",
+  "confusables": "球兰（库中P355）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P133",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:98512-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 NC State 本种页面仅有宠物无毒标签，不计入人体毒性评级。"
  }
 ]
