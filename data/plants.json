@@ -132737,5 +132737,994 @@
    "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:817641-1"
   ],
   "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5363",
+  "name_zh": "格雷格鼠尾草",
+  "name_sci": "Salvia greggii",
+  "family": "唇形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "得克萨斯至墨西哥东北部",
+  "life_form": "亚灌木",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "朱唇（库中P1289）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:456321-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5364",
+  "name_zh": "瓜拉尼鼠尾草",
+  "name_sci": "Salvia guaranitica",
+  "family": "唇形科",
+  "continents": [
+   "南美洲"
+  ],
+  "distribution": "巴西至阿根廷北部",
+  "life_form": "灌木",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "一串红（库中P1283）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:456327-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5365",
+  "name_zh": "轮生鼠尾草",
+  "name_sci": "Salvia verticillata",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲中部至中亚和伊朗",
+  "life_form": "多年生草本",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "林荫鼠尾草（库中P569）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:457502-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5366",
+  "name_zh": "琴叶鼠尾草",
+  "name_sci": "Salvia lyrata",
+  "family": "唇形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "草原鼠尾草（库中P1288）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:284568-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5367",
+  "name_zh": "银毛鼠尾草",
+  "name_sci": "Salvia argentea",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "地中海地区",
+  "life_form": "二年生或多年生草本",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "香紫苏（库中P1285）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:455672-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5368",
+  "name_zh": "黏鼠尾草",
+  "name_sci": "Salvia glutinosa",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至伊朗",
+  "life_form": "多年生草本",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "轮生鼠尾草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:456289-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5369",
+  "name_zh": "荔枝草",
+  "name_sci": "Salvia plebeia",
+  "family": "唇形科",
+  "continents": [
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "伊朗至俄罗斯远东南部和中南半岛北部、苏门答腊北部、菲律宾北部、澳大利亚东部",
+  "life_form": "一年生或二年生草本",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "丹参（库中P430）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:456965-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5370",
+  "name_zh": "白鼠尾草",
+  "name_sci": "Salvia apiana",
+  "family": "唇形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加利福尼亚、墨西哥下加利福尼亚",
+  "life_form": "亚灌木",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "药用鼠尾草（库中P407）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:290024-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5371",
+  "name_zh": "龙胆鼠尾草",
+  "name_sci": "Salvia patens",
+  "family": "唇形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至危地马拉",
+  "life_form": "块根草本",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "蓝花鼠尾草（库中P1284）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:456902-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5372",
+  "name_zh": "玫红鼠尾草",
+  "name_sci": "Salvia involucrata",
+  "family": "唇形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "墨西哥至危地马拉",
+  "life_form": "亚灌木或灌木",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "格雷格鼠尾草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:226671-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5373",
+  "name_zh": "灌丛石蚕",
+  "name_sci": "Teucrium fruticans",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "地中海西部和中部",
+  "life_form": "灌木",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "石蚕香科（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:460416-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5374",
+  "name_zh": "石蚕香科",
+  "name_sci": "Teucrium chamaedrys",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "欧洲至伊朗",
+  "life_form": "亚灌木",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "灌丛石蚕（库中本阶段）",
+  "caution": "长期服用其煎剂可致肝损伤",
+  "danger": "注意",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:460310-1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3987187/"
+  ],
+  "notes": "PMC 文献报告饮用本种煎剂引起的急性肝损伤病例，称肝毒性多在服用约两个月后出现；有警示无评级，按警示规则标注意。"
+ },
+ {
+  "id": "P5375",
+  "name_zh": "林地石蚕",
+  "name_sci": "Teucrium scorodonia",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "非洲"
+  ],
+  "distribution": "马德拉、欧洲、突尼斯",
+  "life_form": "亚灌木",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "石蚕香科（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:460717-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 同属仅石蚕香科有本种警示，未借用。"
+ },
+ {
+  "id": "P5376",
+  "name_zh": "冬凌草",
+  "name_sci": "Isodon rubescens",
+  "family": "唇形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国中部和南部",
+  "life_form": "亚灌木或灌木",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "日本香茶菜（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:915158-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5377",
+  "name_zh": "日本香茶菜",
+  "name_sci": "Isodon japonicus",
+  "family": "唇形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国北部和中部至朝鲜半岛、日本中部和南部",
+  "life_form": "多年生草本",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "冬凌草（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:448584-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5378",
+  "name_zh": "侧花黄芩",
+  "name_sci": "Scutellaria lateriflora",
+  "family": "唇形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大至美国",
+  "life_form": "多年生草本",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "黄芩（库中P427）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:458402-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5379",
+  "name_zh": "弗吉尼亚山薄荷",
+  "name_sci": "Pycnanthemum virginianum",
+  "family": "唇形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "加拿大东部至美国中北部和东部",
+  "life_form": "多年生草本",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "留兰香（库中P404）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:1128143-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5380",
+  "name_zh": "斑点美国薄荷",
+  "name_sci": "Monarda punctata",
+  "family": "唇形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部至墨西哥东北部",
+  "life_form": "多年生草本",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "拟美国薄荷（库中P586）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:452072-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5381",
+  "name_zh": "得州美国薄荷",
+  "name_sci": "Monarda fruticulosa",
+  "family": "唇形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "得克萨斯南部",
+  "life_form": "多年生草本",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "斑点美国薄荷（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:163279-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5382",
+  "name_zh": "野薄荷",
+  "name_sci": "Mentha arvensis",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至堪察加和尼泊尔",
+  "life_form": "多年生草本",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "留兰香（库中P404）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30026217-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5383",
+  "name_zh": "欧亚长叶薄荷",
+  "name_sci": "Mentha longifolia",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚、欧亚大陆温带至南非",
+  "life_form": "多年生草本",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "圆叶薄荷（库中P1295）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:450735-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒物”标签不计入人体毒性评级。"
+ },
+ {
+  "id": "P5384",
+  "name_zh": "科西嘉薄荷",
+  "name_sci": "Mentha requienii",
+  "family": "唇形科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "科西嘉、撒丁岛、意大利",
+  "life_form": "亚灌木",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "普列薄荷（库中P1294）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:451048-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5385",
+  "name_zh": "沼生水苏",
+  "name_sci": "Stachys palustris",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚和西喜马拉雅",
+  "life_form": "多年生草本",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "林地水苏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:459820-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5386",
+  "name_zh": "林地水苏",
+  "name_sci": "Stachys sylvatica",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚、欧洲至西伯利亚中部和西喜马拉雅",
+  "life_form": "多年生草本",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "沼生水苏（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:460020-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5387",
+  "name_zh": "田野水苏",
+  "name_sci": "Stachys arvensis",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚至台湾",
+  "life_form": "一年生草本",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "绵毛水苏（库中P1306）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:459319-1"
+  ],
+  "notes": "未见本种的毒性评级来源。 POWO 的“用作毒物”标签不计入人体毒性评级。"
+ },
+ {
+  "id": "P5388",
+  "name_zh": "臭牡丹",
+  "name_sci": "Clerodendrum bungei",
+  "family": "唇形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国至中南半岛北部、台湾",
+  "life_form": "灌木",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "海州常山（库中P1319）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:861960-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5389",
+  "name_zh": "澳洲迷迭香",
+  "name_sci": "Westringia fruticosa",
+  "family": "唇形科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东部",
+  "life_form": "灌木",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "迷迭香（库中P214）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:461913-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5390",
+  "name_zh": "珍珠枫",
+  "name_sci": "Callicarpa bodinieri",
+  "family": "唇形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "中国南部至中南半岛",
+  "life_form": "灌木",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "日本紫珠（库中P1317）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:861269-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5391",
+  "name_zh": "圆叶薄荷木",
+  "name_sci": "Prostanthera rotundifolia",
+  "family": "唇形科",
+  "continents": [
+   "大洋洲"
+  ],
+  "distribution": "澳大利亚东南部",
+  "life_form": "灌木",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "澳洲迷迭香（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:455065-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5392",
+  "name_zh": "黄荆",
+  "name_sci": "Vitex negundo",
+  "family": "唇形科",
+  "continents": [
+   "非洲",
+   "亚洲",
+   "大洋洲"
+  ],
+  "distribution": "索马里南部至莫桑比克、西印度洋、伊朗至日本和马里亚纳群岛",
+  "life_form": "灌木或乔木",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "穗花牡荆（库中P1318）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:865894-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5393",
+  "name_zh": "加拿大二蕊草",
+  "name_sci": "Collinsonia canadensis",
+  "family": "唇形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "安大略南部至美国中北部和东部",
+  "life_form": "多年生草本",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "拟美国薄荷（库中P586）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:319148-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5394",
+  "name_zh": "鼬瓣花",
+  "name_sci": "Galeopsis tetrahit",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至西伯利亚西南部",
+  "life_form": "一年生草本",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "紫花野芝麻（库中P1304）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:447136-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5395",
+  "name_zh": "匍匐百里香",
+  "name_sci": "Thymus pulegioides",
+  "family": "唇形科",
+  "continents": [
+   "欧洲"
+  ],
+  "distribution": "欧洲",
+  "life_form": "亚灌木",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "铺地百里香（库中P1314）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:461562-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5396",
+  "name_zh": "斑叶野芝麻",
+  "name_sci": "Lamium maculatum",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至高加索、中国北部",
+  "life_form": "多年生草本",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "紫花野芝麻（库中P1304）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:448886-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5397",
+  "name_zh": "日内瓦筋骨草",
+  "name_sci": "Ajuga genevensis",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "亚洲"
+  ],
+  "distribution": "欧洲至高加索",
+  "life_form": "多年生草本",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "匍匐筋骨草（库中P1302）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:444576-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5398",
+  "name_zh": "活血丹",
+  "name_sci": "Glechoma longituba",
+  "family": "唇形科",
+  "continents": [
+   "亚洲"
+  ],
+  "distribution": "俄罗斯远东至越南",
+  "life_form": "亚灌木",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "欧活血丹（库中P1303）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:447372-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5399",
+  "name_zh": "黑夏至草",
+  "name_sci": "Ballota nigra",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "非洲",
+   "亚洲"
+  ],
+  "distribution": "马卡罗尼西亚、欧洲至地中海和伊朗",
+  "life_form": "多年生草本",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "欧益母草（库中P1308）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:444976-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5400",
+  "name_zh": "欧地笋",
+  "name_sci": "Lycopus europaeus",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "亚速尔群岛、非洲西北部、欧洲至西伯利亚和西喜马拉雅",
+  "life_form": "多年生草本",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "弗吉尼亚地笋（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:449641-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5401",
+  "name_zh": "弗吉尼亚地笋",
+  "name_sci": "Lycopus virginicus",
+  "family": "唇形科",
+  "continents": [
+   "北美洲"
+  ],
+  "distribution": "美国中部和东部",
+  "life_form": "多年生草本",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "欧地笋（库中本阶段）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:449692-1"
+  ],
+  "notes": "未见本种的毒性评级来源。"
+ },
+ {
+  "id": "P5402",
+  "name_zh": "欧风轮菜",
+  "name_sci": "Clinopodium vulgare",
+  "family": "唇形科",
+  "continents": [
+   "欧洲",
+   "亚洲",
+   "非洲"
+  ],
+  "distribution": "马卡罗尼西亚、地中海、欧洲至西伯利亚和西喜马拉雅",
+  "life_form": "多年生草本",
+  "key_features": "茎常四棱，植株常有挥发油",
+  "leaf": "单叶对生，少数为复叶",
+  "flower": "花两侧对称，花冠常二唇形",
+  "fruit": "果实常为四枚小坚果，少数为核果",
+  "confusables": "牛至（库中P406）",
+  "caution": "无",
+  "danger": "无",
+  "phase": "P135",
+  "status": "已核实",
+  "sources": [
+   "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:61206-2"
+  ],
+  "notes": "未见本种的毒性评级来源。"
  }
 ]
